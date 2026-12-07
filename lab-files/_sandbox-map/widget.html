@@ -47,7 +47,8 @@
     const root = document.getElementById('one')
     if (!w) { root.innerHTML = '<div class="cap3">Нет такого виджета</div>'; return }
     const vs = versOf(IDX, w).filter(v => v === w.ver || (verMap(IDX, w)[v] || []).length).reverse()
-    let view = w.ver
+    // версия — в адресе кадра (&v=): у каждой версии свой экран, комментарии песочницы ложатся на снимок своей версии
+    let view = vs.includes(q.get('v')) ? q.get('v') : w.ver
     const draw = () => {
       const s = (verMap(IDX, w)[view] || [])[0], cm = CM.filter(c => c.widget === ckey(w) && c.ver === view)
       root.innerHTML = `<h2>${esc(w.name)}</h2>
@@ -55,9 +56,11 @@
           <span class="cap3">${vs.length > 1 ? (view === w.ver ? 'сейчас' : 'прошлая версия · снимок') : 'прошлых версий пока нет — снимок появится, когда выйдет новая'}</span></div>
         ${s ? `<div class="img"><img src="../_widget-snaps/${s.file}" alt="">${cm.filter(c => c.x != null).map((c, i) => `<span class="dot" style="left: ${c.x}%; top: ${c.y}%">${i + 1}</span>`).join('')}</div>`
           : '<div class="nosnap"><span>Нет снимка — виджета нет в Storybook</span></div>'}`
-      parent.postMessage({ виджет: { страница: p.id, виджет: ckey(w) || w.id, имя: w.name, версия: view, сейчас: w.ver } }, '*')
+      // что открыто — песочнице (панель комментариев) и слою комментариев песочницы 2 (comments.ts читает window.WIDGET)
+      window.WIDGET = { страница: p.id, виджет: ckey(w) || w.id, имя: w.name, версия: view, сейчас: w.ver }
+      parent.postMessage({ виджет: window.WIDGET }, '*')
     }
-    root.onclick = e => { const b = e.target.closest('[data-v]'); if (b) { view = b.dataset.v; draw() } }
+    root.onclick = e => { const b = e.target.closest('[data-v]'); if (b && b.dataset.v !== view) { q.set('v', b.dataset.v); location.replace('?' + q) } }
     draw()
   })
 </script></body></html>
