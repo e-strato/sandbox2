@@ -1,0 +1,3201 @@
+{
+ "common/DataTime": {
+  "name": "Когда пришли данные",
+  "versions": {
+   "v6": [
+    {
+     "id": "движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--вовремя",
+     "name": "Вовремя",
+     "file": "common/DataTime/v6/вовремя.jpg"
+    },
+    {
+     "id": "движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--задержка",
+     "name": "Задержка",
+     "file": "common/DataTime/v6/задержка.jpg"
+    },
+    {
+     "id": "движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--пропали",
+     "name": "Пропали",
+     "file": "common/DataTime/v6/пропали.jpg"
+    }
+   ]
+  }
+ },
+ "common/PageCover": {
+  "name": "Обложка",
+  "versions": {
+   "v2": [
+    {
+     "id": "движок-общие-обложка-pagecover-v2--компьютер",
+     "name": "Компьютер",
+     "file": "common/PageCover/v2/компьютер.jpg"
+    },
+    {
+     "id": "движок-общие-обложка-pagecover-v2--телефон",
+     "name": "Телефон",
+     "file": "common/PageCover/v2/телефон.jpg"
+    }
+   ]
+  }
+ },
+ "common/SidePanel": {
+  "name": "Сайдбар",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-общие-сайдбар-sidepanel-v1--обычный",
+     "name": "Обычный",
+     "file": "common/SidePanel/v1/обычный.jpg"
+    },
+    {
+     "id": "движок-общие-сайдбар-sidepanel-v1--сназад",
+     "name": "С «назад»",
+     "file": "common/SidePanel/v1/с-назад.jpg"
+    },
+    {
+     "id": "движок-общие-сайдбар-sidepanel-v1--безстраницы",
+     "name": "Страницы нет",
+     "file": "common/SidePanel/v1/страницы-нет.jpg"
+    },
+    {
+     "id": "движок-общие-сайдбар-sidepanel-v1--безкнопки",
+     "name": "Без кнопки (день)",
+     "file": "common/SidePanel/v1/без-кнопки-день.jpg"
+    }
+   ]
+  }
+ },
+ "common/ListPage": {
+  "name": "Список",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-общие-список-listpage-v1--колонка",
+     "name": "С правой колонкой",
+     "file": "common/ListPage/v1/с-правой-колонкой.jpg"
+    },
+    {
+     "id": "движок-общие-список-listpage-v1--широкая",
+     "name": "Без правой колонки",
+     "file": "common/ListPage/v1/без-правой-колонки.jpg"
+    },
+    {
+     "id": "движок-общие-список-listpage-v1--телефон",
+     "name": "Телефон",
+     "file": "common/ListPage/v1/телефон.jpg"
+    }
+   ]
+  }
+ },
+ "common/StatCompare": {
+  "name": "Сравнение двух сторон",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-общие-сравнение-двух-сторон-statcompare-v1--команды",
+     "name": "Команды",
+     "file": "common/StatCompare/v1/команды.jpg"
+    },
+    {
+     "id": "движок-общие-сравнение-двух-сторон-statcompare-v1--сшапкой",
+     "name": "СШапкой",
+     "file": "common/StatCompare/v1/сшапкой.jpg"
+    }
+   ]
+  }
+ },
+ "common/Transfers": {
+  "name": "Трансферы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-общие-трансферы-transfers-v1--все",
+     "name": "Все",
+     "file": "common/Transfers/v1/все.jpg"
+    },
+    {
+     "id": "движок-общие-трансферы-transfers-v1--команда",
+     "name": "Команда",
+     "file": "common/Transfers/v1/команда.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-общие-трансферы-transfers-v2--все",
+     "name": "Все",
+     "file": "common/Transfers/v2/все.jpg"
+    },
+    {
+     "id": "движок-общие-трансферы-transfers-v2--команда",
+     "name": "Команда",
+     "file": "common/Transfers/v2/команда.jpg"
+    }
+   ],
+   "v3": [
+    {
+     "id": "движок-общие-трансферы-transfers-v3--все",
+     "name": "Все",
+     "file": "common/Transfers/v3/все.jpg"
+    },
+    {
+     "id": "движок-общие-трансферы-transfers-v3--команда",
+     "name": "Команда",
+     "file": "common/Transfers/v3/команда.jpg"
+    }
+   ]
+  }
+ },
+ "common/TourFilter": {
+  "name": "Фильтр турниров",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-общие-фильтр-турниров-tourfilter-v1--все",
+     "name": "Все",
+     "file": "common/TourFilter/v1/все.jpg"
+    },
+    {
+     "id": "движок-общие-фильтр-турниров-tourfilter-v1--выбранбренд",
+     "name": "Выбран бренд · плашка",
+     "file": "common/TourFilter/v1/выбран-бренд-плашка.jpg"
+    }
+   ]
+  }
+ },
+ "common/SiteFooter": {
+  "name": "Футер сайта",
+  "versions": {
+   "v2": [
+    {
+     "id": "движок-общие-футер-сайта-sitefooter-v2--компьютер",
+     "name": "Компьютер",
+     "file": "common/SiteFooter/v2/компьютер.jpg"
+    },
+    {
+     "id": "движок-общие-футер-сайта-sitefooter-v2--телефон",
+     "name": "Телефон",
+     "file": "common/SiteFooter/v2/телефон.jpg"
+    }
+   ]
+  }
+ },
+ "common/SiteHeader": {
+  "name": "Шапка сайта",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v1--матчи",
+     "name": "Матчи · вошёл",
+     "file": "common/SiteHeader/v1/матчи-вошёл.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v1--турниры",
+     "name": "Турниры",
+     "file": "common/SiteHeader/v1/турниры.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v1--гость",
+     "name": "Гость",
+     "file": "common/SiteHeader/v1/гость.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v2--вошёл",
+     "name": "Вошёл",
+     "file": "common/SiteHeader/v2/вошёл.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v2--гость",
+     "name": "Гость",
+     "file": "common/SiteHeader/v2/гость.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v2--матч",
+     "name": "Страница матча",
+     "file": "common/SiteHeader/v2/страница-матча.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v2--турнир",
+     "name": "Страница турнира",
+     "file": "common/SiteHeader/v2/страница-турнира.jpg"
+    }
+   ],
+   "v3": [
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v3--вошёл",
+     "name": "Вошёл",
+     "file": "common/SiteHeader/v3/вошёл.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v3--гость",
+     "name": "Гость",
+     "file": "common/SiteHeader/v3/гость.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v3--матч",
+     "name": "Страница матча",
+     "file": "common/SiteHeader/v3/страница-матча.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v3--турнир",
+     "name": "Страница турнира",
+     "file": "common/SiteHeader/v3/страница-турнира.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v3--непрочитанное",
+     "name": "Непрочитанное · 2",
+     "file": "common/SiteHeader/v3/непрочитанное-2.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v3--без-live",
+     "name": "Нет идущих матчей",
+     "file": "common/SiteHeader/v3/нет-идущих-матчей.jpg"
+    }
+   ],
+   "v4": [
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v4--вошёл",
+     "name": "Вошёл",
+     "file": "common/SiteHeader/v4/вошёл.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v4--гость",
+     "name": "Гость",
+     "file": "common/SiteHeader/v4/гость.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v4--матч",
+     "name": "Страница матча",
+     "file": "common/SiteHeader/v4/страница-матча.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v4--турнир",
+     "name": "Страница турнира",
+     "file": "common/SiteHeader/v4/страница-турнира.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v4--непрочитанное",
+     "name": "Непрочитанное · 2",
+     "file": "common/SiteHeader/v4/непрочитанное-2.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v4--без-live",
+     "name": "Нет идущих матчей",
+     "file": "common/SiteHeader/v4/нет-идущих-матчей.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v4--безстроки",
+     "name": "Без бегущей строки",
+     "file": "common/SiteHeader/v4/без-бегущей-строки.jpg"
+    }
+   ],
+   "v5": [
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v5--вошёл",
+     "name": "Вошёл",
+     "file": "common/SiteHeader/v5/вошёл.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v5--гость",
+     "name": "Гость",
+     "file": "common/SiteHeader/v5/гость.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v5--матч",
+     "name": "Страница матча",
+     "file": "common/SiteHeader/v5/страница-матча.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v5--турнир",
+     "name": "Страница турнира",
+     "file": "common/SiteHeader/v5/страница-турнира.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v5--непрочитанное",
+     "name": "Непрочитанное · 2",
+     "file": "common/SiteHeader/v5/непрочитанное-2.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v5--безстроки",
+     "name": "Без бегущей строки",
+     "file": "common/SiteHeader/v5/без-бегущей-строки.jpg"
+    }
+   ],
+   "v6": [
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--вошёл",
+     "name": "Вошёл",
+     "file": "common/SiteHeader/v6/вошёл.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--гость",
+     "name": "Гость",
+     "file": "common/SiteHeader/v6/гость.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--матч",
+     "name": "Страница матча",
+     "file": "common/SiteHeader/v6/страница-матча.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--турнир",
+     "name": "Страница турнира",
+     "file": "common/SiteHeader/v6/страница-турнира.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--непрочитанное",
+     "name": "Непрочитанное · 2",
+     "file": "common/SiteHeader/v6/непрочитанное-2.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--безстроки",
+     "name": "Без бегущей строки",
+     "file": "common/SiteHeader/v6/без-бегущей-строки.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--профиль",
+     "name": "Страница профиля · меню аватара",
+     "file": "common/SiteHeader/v6/страница-профиля-меню-аватара.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-сайта-siteheader-v6--скрытсчёт",
+     "name": "Скрывать счёт",
+     "file": "common/SiteHeader/v6/скрывать-счёт.jpg"
+    }
+   ]
+  }
+ },
+ "common/PageHeader": {
+  "name": "Шапка страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--турнирненачался",
+     "name": "Турнир · Не начался (пример)",
+     "file": "common/PageHeader/v1/турнир-не-начался-пример.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--сжатая",
+     "name": "Сжатая строка (пример)",
+     "file": "common/PageHeader/v1/сжатая-строка-пример.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--турнир",
+     "name": "Турнир",
+     "file": "common/PageHeader/v1/турнир.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--турнирпрошёл",
+     "name": "Турнир · Прошёл",
+     "file": "common/PageHeader/v1/турнир-прошёл.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--турнирпрокрутка",
+     "name": "Турнир · Прокрути страницу",
+     "file": "common/PageHeader/v1/турнир-прокрути-страницу.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--матч",
+     "name": "Матч",
+     "file": "common/PageHeader/v1/матч.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--матчвсесостояния",
+     "name": "Матч · Все состояния",
+     "file": "common/PageHeader/v1/матч-все-состояния.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--телефонтурнир",
+     "name": "Телефон · Турнир",
+     "file": "common/PageHeader/v1/телефон-турнир.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--телефонматч",
+     "name": "Телефон · Матч",
+     "file": "common/PageHeader/v1/телефон-матч.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v1--телефонвсесостояния",
+     "name": "Телефон · Матч, все состояния",
+     "file": "common/PageHeader/v1/телефон-матч-все-состояния.jpg"
+    }
+   ],
+   "v4": [
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v4--матч",
+     "name": "Матч",
+     "file": "common/PageHeader/v4/матч.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v4--матчвсесостояния",
+     "name": "Матч · Все состояния",
+     "file": "common/PageHeader/v4/матч-все-состояния.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v4--матчособые",
+     "name": "Матч · Особые случаи",
+     "file": "common/PageHeader/v4/матч-особые-случаи.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v4--турнир",
+     "name": "Турнир · Идёт",
+     "file": "common/PageHeader/v4/турнир-идёт.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v4--турнирпрошёл",
+     "name": "Турнир · Прошёл",
+     "file": "common/PageHeader/v4/турнир-прошёл.jpg"
+    }
+   ],
+   "v5": [
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v5--матч",
+     "name": "Матч",
+     "file": "common/PageHeader/v5/матч.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v5--матчвсесостояния",
+     "name": "Матч · Все состояния",
+     "file": "common/PageHeader/v5/матч-все-состояния.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v5--матчособые",
+     "name": "Матч · Особые случаи",
+     "file": "common/PageHeader/v5/матч-особые-случаи.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v5--турнир",
+     "name": "Турнир · Идёт",
+     "file": "common/PageHeader/v5/турнир-идёт.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v5--турнирпрошёл",
+     "name": "Турнир · Прошёл",
+     "file": "common/PageHeader/v5/турнир-прошёл.jpg"
+    }
+   ],
+   "v6": [
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v6--матч",
+     "name": "Матч",
+     "file": "common/PageHeader/v6/матч.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v6--матчвсесостояния",
+     "name": "Матч · Все состояния",
+     "file": "common/PageHeader/v6/матч-все-состояния.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v6--матчособые",
+     "name": "Матч · Особые случаи",
+     "file": "common/PageHeader/v6/матч-особые-случаи.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v6--турнир",
+     "name": "Турнир · Идёт",
+     "file": "common/PageHeader/v6/турнир-идёт.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-pageheader-v6--турнирпрошёл",
+     "name": "Турнир · Прошёл",
+     "file": "common/PageHeader/v6/турнир-прошёл.jpg"
+    }
+   ],
+   "v7": [
+    {
+     "id": "движок-общие-шапка-страницы-matchpageheader-v7--доматча",
+     "name": "ДоМатча",
+     "file": "common/PageHeader/v7/доматча.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-matchpageheader-v7--идёт",
+     "name": "Идёт",
+     "file": "common/PageHeader/v7/идёт.jpg"
+    },
+    {
+     "id": "движок-общие-шапка-страницы-matchpageheader-v7--прошёл",
+     "name": "Прошёл",
+     "file": "common/PageHeader/v7/прошёл.jpg"
+    }
+   ]
+  }
+ },
+ "match/MapDraft": {
+  "name": "Драфт",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-матч-драфт-mapdraft-v1--идёт",
+     "name": "Идёт сам",
+     "file": "match/MapDraft/v1/идёт-сам.jpg"
+    },
+    {
+     "id": "движок-матч-драфт-mapdraft-v1--додрафта",
+     "name": "До драфта",
+     "file": "match/MapDraft/v1/до-драфта.jpg"
+    },
+    {
+     "id": "движок-матч-драфт-mapdraft-v1--середина",
+     "name": "Середина · ход 18",
+     "file": "match/MapDraft/v1/середина-ход-18.jpg"
+    },
+    {
+     "id": "движок-матч-драфт-mapdraft-v1--готов",
+     "name": "Драфт готов",
+     "file": "match/MapDraft/v1/драфт-готов.jpg"
+    },
+    {
+     "id": "движок-матч-драфт-mapdraft-v1--пикиготовы",
+     "name": "Пики готовы",
+     "file": "match/MapDraft/v1/пики-готовы.jpg"
+    }
+   ]
+  }
+ },
+ "match/MapGraph": {
+  "name": "График",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--пикиготовы",
+     "name": "Пики готовы",
+     "file": "match/MapGraph/v1/пики-готовы.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--первые12",
+     "name": "Первые 12′",
+     "file": "match/MapGraph/v1/первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--live",
+     "name": "Live",
+     "file": "match/MapGraph/v1/live.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--после",
+     "name": "После",
+     "file": "match/MapGraph/v1/после.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--наведениенамомент",
+     "name": "Наведение на момент",
+     "file": "match/MapGraph/v1/наведение-на-момент.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--подсказкадраки",
+     "name": "Подсказка драки",
+     "file": "match/MapGraph/v1/подсказка-драки.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--live-map-1",
+     "name": "Live · Map 1",
+     "file": "match/MapGraph/v1/live-map-1.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--live-map-2",
+     "name": "Live · Map 2",
+     "file": "match/MapGraph/v1/live-map-2.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--после-map-1",
+     "name": "После · Map 1",
+     "file": "match/MapGraph/v1/после-map-1.jpg"
+    },
+    {
+     "id": "движок-матч-карта-график-mapgraph-v1--нетданных",
+     "name": "Нет данных",
+     "file": "match/MapGraph/v1/нет-данных.jpg"
+    }
+   ]
+  }
+ },
+ "match/MapTeams": {
+  "name": "Команды",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--доматча",
+     "name": "До матча",
+     "file": "match/MapTeams/v1/до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--драфт",
+     "name": "Драфт",
+     "file": "match/MapTeams/v1/драфт.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--пикиготовы",
+     "name": "Пики готовы",
+     "file": "match/MapTeams/v1/пики-готовы.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--первые12",
+     "name": "Первые 12′",
+     "file": "match/MapTeams/v1/первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--live",
+     "name": "Live",
+     "file": "match/MapTeams/v1/live.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--после",
+     "name": "После",
+     "file": "match/MapTeams/v1/после.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--момент",
+     "name": "Момент наведения",
+     "file": "match/MapTeams/v1/момент-наведения.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--моментпосле",
+     "name": "Момент наведения · после",
+     "file": "match/MapTeams/v1/момент-наведения-после.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--live-map-1",
+     "name": "Live · Map 1",
+     "file": "match/MapTeams/v1/live-map-1.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--live-map-2",
+     "name": "Live · Map 2",
+     "file": "match/MapTeams/v1/live-map-2.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--после-map-1",
+     "name": "После · Map 1",
+     "file": "match/MapTeams/v1/после-map-1.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--нетданных",
+     "name": "Нет данных",
+     "file": "match/MapTeams/v1/нет-данных.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v1--нетданных12",
+     "name": "Нет данных · Первые 12′",
+     "file": "match/MapTeams/v1/нет-данных-первые-12.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--live",
+     "name": "Live",
+     "file": "match/MapTeams/v2/live.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--после",
+     "name": "После",
+     "file": "match/MapTeams/v2/после.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--момент",
+     "name": "Момент наведения",
+     "file": "match/MapTeams/v2/момент-наведения.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--моментпосле",
+     "name": "Момент наведения · после",
+     "file": "match/MapTeams/v2/момент-наведения-после.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--live-map-1",
+     "name": "Live · Map 1",
+     "file": "match/MapTeams/v2/live-map-1.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--live-map-2",
+     "name": "Live · Map 2",
+     "file": "match/MapTeams/v2/live-map-2.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--после-map-1",
+     "name": "После · Map 1",
+     "file": "match/MapTeams/v2/после-map-1.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--нетданных",
+     "name": "Нет данных",
+     "file": "match/MapTeams/v2/нет-данных.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--нетданных12",
+     "name": "Нет данных · Первые 12′",
+     "file": "match/MapTeams/v2/нет-данных-первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--доматча",
+     "name": "До матча",
+     "file": "match/MapTeams/v2/до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--драфт",
+     "name": "Драфт",
+     "file": "match/MapTeams/v2/драфт.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--пикиготовы",
+     "name": "Пики готовы",
+     "file": "match/MapTeams/v2/пики-готовы.jpg"
+    },
+    {
+     "id": "движок-матч-карта-команды-mapteams-v2--первые12",
+     "name": "Первые 12′",
+     "file": "match/MapTeams/v2/первые-12.jpg"
+    }
+   ]
+  }
+ },
+ "match/EventLog": {
+  "name": "Лог событий",
+  "versions": {
+   "v4": [
+    {
+     "id": "движок-матч-карта-лог-событий-eventlog-v4--live",
+     "name": "Live · 33′",
+     "file": "match/EventLog/v4/live-33.jpg"
+    },
+    {
+     "id": "движок-матч-карта-лог-событий-eventlog-v4--первые12",
+     "name": "Первые 12′",
+     "file": "match/EventLog/v4/первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-карта-лог-событий-eventlog-v4--после",
+     "name": "После карты",
+     "file": "match/EventLog/v4/после-карты.jpg"
+    }
+   ]
+  }
+ },
+ "match/Razbor": {
+  "name": "Разбор",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-матч-карта-разбор-razbor-v1--игрок",
+     "name": "Игрок",
+     "file": "match/Razbor/v1/игрок.jpg"
+    },
+    {
+     "id": "движок-матч-карта-разбор-razbor-v1--команда",
+     "name": "Команда",
+     "file": "match/Razbor/v1/команда.jpg"
+    },
+    {
+     "id": "движок-матч-карта-разбор-razbor-v1--герой",
+     "name": "Герой",
+     "file": "match/Razbor/v1/герой.jpg"
+    }
+   ]
+  }
+ },
+ "match/MatchMedia": {
+  "name": "Медиа",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-матч-медиа-matchmedia-v1--идёт",
+     "name": "Идёт",
+     "file": "match/MatchMedia/v1/идёт.jpg"
+    },
+    {
+     "id": "движок-матч-медиа-matchmedia-v1--доматча",
+     "name": "ДоМатча",
+     "file": "match/MatchMedia/v1/доматча.jpg"
+    }
+   ]
+  }
+ },
+ "match/SeriesPreview": {
+  "name": "О серии",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-матч-о-серии-seriespreview-v1--доматча",
+     "name": "ДоМатча",
+     "file": "match/SeriesPreview/v1/доматча.jpg"
+    },
+    {
+     "id": "движок-матч-о-серии-seriespreview-v1--идёт",
+     "name": "Идёт",
+     "file": "match/SeriesPreview/v1/идёт.jpg"
+    },
+    {
+     "id": "движок-матч-о-серии-seriespreview-v1--после",
+     "name": "После",
+     "file": "match/SeriesPreview/v1/после.jpg"
+    }
+   ]
+  }
+ },
+ "match/SeriesStats": {
+  "name": "О серии",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-матч-о-серии-seriesstats-v1--доматча",
+     "name": "ДоМатча",
+     "file": "match/SeriesStats/v1/доматча.jpg"
+    },
+    {
+     "id": "движок-матч-о-серии-seriesstats-v1--идёт",
+     "name": "Идёт",
+     "file": "match/SeriesStats/v1/идёт.jpg"
+    },
+    {
+     "id": "движок-матч-о-серии-seriesstats-v1--после",
+     "name": "После",
+     "file": "match/SeriesStats/v1/после.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-матч-о-серии-seriesstats-v2--доматча",
+     "name": "ДоМатча",
+     "file": "match/SeriesStats/v2/доматча.jpg"
+    },
+    {
+     "id": "движок-матч-о-серии-seriesstats-v2--идёт",
+     "name": "Идёт",
+     "file": "match/SeriesStats/v2/идёт.jpg"
+    },
+    {
+     "id": "движок-матч-о-серии-seriesstats-v2--после",
+     "name": "После",
+     "file": "match/SeriesStats/v2/после.jpg"
+    }
+   ]
+  }
+ },
+ "match/SeriesStory": {
+  "name": "О серии",
+  "versions": {
+   "v14": [
+    {
+     "id": "движок-матч-о-серии-seriesstory-v14--развилка",
+     "name": "Развилка",
+     "file": "match/SeriesStory/v14/развилка.jpg"
+    }
+   ]
+  }
+ },
+ "match/MatchCover": {
+  "name": "Обложка",
+  "versions": {
+   "v3": [
+    {
+     "id": "движок-матч-обложка-matchcover-v3--идёт",
+     "name": "Идёт",
+     "file": "match/MatchCover/v3/идёт.jpg"
+    },
+    {
+     "id": "движок-матч-обложка-matchcover-v3--все",
+     "name": "Все состояния",
+     "file": "match/MatchCover/v3/все-состояния.jpg"
+    },
+    {
+     "id": "движок-матч-обложка-matchcover-v3--особые",
+     "name": "Особые случаи",
+     "file": "match/MatchCover/v3/особые-случаи.jpg"
+    },
+    {
+     "id": "движок-матч-обложка-matchcover-v3--маленькая",
+     "name": "Маленькая (вкладка карты)",
+     "file": "match/MatchCover/v3/маленькая-вкладка-карты.jpg"
+    }
+   ]
+  }
+ },
+ "match/Predictions": {
+  "name": "Прогнозы",
+  "versions": {
+   "v10": [
+    {
+     "id": "движок-матч-прогнозы-v10--live",
+     "name": "Live · один прогноз за раз",
+     "file": "match/Predictions/v10/live-один-прогноз-за-раз.jpg"
+    },
+    {
+     "id": "движок-матч-прогнозы-v10--много",
+     "name": "Пять в очереди",
+     "file": "match/Predictions/v10/пять-в-очереди.jpg"
+    },
+    {
+     "id": "движок-матч-прогнозы-v10--загрузка",
+     "name": "Загрузка",
+     "file": "match/Predictions/v10/загрузка.jpg"
+    },
+    {
+     "id": "движок-матч-прогнозы-v10--ошибка",
+     "name": "Ошибка",
+     "file": "match/Predictions/v10/ошибка.jpg"
+    }
+   ]
+  }
+ },
+ "match/Header": {
+  "name": "Шапка матча",
+  "versions": {
+   "v3": [
+    {
+     "id": "движок-матч-шапка-матча-header-v3--доматча",
+     "name": "До матча",
+     "file": "match/Header/v3/до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--драфт",
+     "name": "Драфт",
+     "file": "match/Header/v3/драфт.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--пикиготовы",
+     "name": "Пики готовы",
+     "file": "match/Header/v3/пики-готовы.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--первые12",
+     "name": "Первые 12′",
+     "file": "match/Header/v3/первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--live",
+     "name": "Live",
+     "file": "match/Header/v3/live.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--после",
+     "name": "После",
+     "file": "match/Header/v3/после.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--выбранастатистика",
+     "name": "Выбрана Статистика",
+     "file": "match/Header/v3/выбрана-статистика.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--анонс",
+     "name": "Анонс · До матча",
+     "file": "match/Header/v3/анонс-до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--перенос",
+     "name": "Перенос · До матча",
+     "file": "match/Header/v3/перенос-до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--отмена",
+     "name": "Отмена · До матча",
+     "file": "match/Header/v3/отмена-до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--нетданных-live",
+     "name": "Нет данных · Live",
+     "file": "match/Header/v3/нет-данных-live.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--нетданных12",
+     "name": "Нет данных · Первые 12′",
+     "file": "match/Header/v3/нет-данных-первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--безтрансляции-live",
+     "name": "Нет данных и трансляции · Live",
+     "file": "match/Header/v3/нет-данных-и-трансляции-live.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--безтрансляции12",
+     "name": "Нет данных и трансляции · Первые 12′",
+     "file": "match/Header/v3/нет-данных-и-трансляции-первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--загрузка",
+     "name": "Загрузка",
+     "file": "match/Header/v3/загрузка.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v3--ошибка",
+     "name": "Ошибка",
+     "file": "match/Header/v3/ошибка.jpg"
+    }
+   ],
+   "v4": [
+    {
+     "id": "движок-матч-шапка-матча-header-v4--доматча",
+     "name": "До матча",
+     "file": "match/Header/v4/до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--драфт",
+     "name": "Драфт",
+     "file": "match/Header/v4/драфт.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--пикиготовы",
+     "name": "Пики готовы",
+     "file": "match/Header/v4/пики-готовы.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--первые12",
+     "name": "Первые 12′",
+     "file": "match/Header/v4/первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--live",
+     "name": "Live",
+     "file": "match/Header/v4/live.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--после",
+     "name": "После",
+     "file": "match/Header/v4/после.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--выбранастатистика",
+     "name": "Выбрана Статистика",
+     "file": "match/Header/v4/выбрана-статистика.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--анонс",
+     "name": "Анонс · До матча",
+     "file": "match/Header/v4/анонс-до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--перенос",
+     "name": "Перенос · До матча",
+     "file": "match/Header/v4/перенос-до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--отмена",
+     "name": "Отмена · До матча",
+     "file": "match/Header/v4/отмена-до-матча.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--нетданных-live",
+     "name": "Нет данных · Live",
+     "file": "match/Header/v4/нет-данных-live.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--нетданных12",
+     "name": "Нет данных · Первые 12′",
+     "file": "match/Header/v4/нет-данных-первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--безтрансляции-live",
+     "name": "Нет данных и трансляции · Live",
+     "file": "match/Header/v4/нет-данных-и-трансляции-live.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--безтрансляции12",
+     "name": "Нет данных и трансляции · Первые 12′",
+     "file": "match/Header/v4/нет-данных-и-трансляции-первые-12.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--загрузка",
+     "name": "Загрузка",
+     "file": "match/Header/v4/загрузка.jpg"
+    },
+    {
+     "id": "движок-матч-шапка-матча-header-v4--ошибка",
+     "name": "Ошибка",
+     "file": "match/Header/v4/ошибка.jpg"
+    }
+   ]
+  }
+ },
+ "tournament/Ticker": {
+  "name": "Бегущая строка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-турнир-бегущая-строка-ticker-v1--ti",
+     "name": "TI 2026 · идёт",
+     "file": "tournament/Ticker/v1/ti-2026-идёт.jpg"
+    },
+    {
+     "id": "движок-турнир-бегущая-строка-ticker-v1--universe",
+     "name": "Universe Ep. 7 · прошёл",
+     "file": "tournament/Ticker/v1/universe-ep-7-прошёл.jpg"
+    },
+    {
+     "id": "движок-турнир-бегущая-строка-ticker-v1--ссылки",
+     "name": "Матч — ссылка",
+     "file": "tournament/Ticker/v1/матч-ссылка.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-турнир-бегущая-строка-ticker-v2--ti",
+     "name": "TI 2026 · идёт",
+     "file": "tournament/Ticker/v2/ti-2026-идёт.jpg"
+    },
+    {
+     "id": "движок-турнир-бегущая-строка-ticker-v2--universe",
+     "name": "Universe Ep. 7 · прошёл",
+     "file": "tournament/Ticker/v2/universe-ep-7-прошёл.jpg"
+    },
+    {
+     "id": "движок-турнир-бегущая-строка-ticker-v2--ссылки",
+     "name": "Матч — ссылка",
+     "file": "tournament/Ticker/v2/матч-ссылка.jpg"
+    }
+   ]
+  }
+ },
+ "tournament/GroupStage": {
+  "name": "Групповой этап",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--universe",
+     "name": "Universe Ep. 7 · как v1 (группы «каждый с каждым»)",
+     "file": "tournament/GroupStage/v1/universe-ep-7-как-v1-группы-каждый-с-каждым.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--ti",
+     "name": "TI 2026",
+     "file": "tournament/GroupStage/v1/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--телефон",
+     "name": "TI 2026 · телефон",
+     "file": "tournament/GroupStage/v1/ti-2026-телефон.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--tiснялась",
+     "name": "TI 2026 · команда снялась",
+     "file": "tournament/GroupStage/v1/ti-2026-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--tiзамена",
+     "name": "TI 2026 · замена команды",
+     "file": "tournament/GroupStage/v1/ti-2026-замена-команды.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--tiпереигровка",
+     "name": "TI 2026 · переигровка",
+     "file": "tournament/GroupStage/v1/ti-2026-переигровка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--universeснялась",
+     "name": "Universe Ep. 7 · команда снялась",
+     "file": "tournament/GroupStage/v1/universe-ep-7-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--universeпереигровка",
+     "name": "Universe Ep. 7 · переигровка",
+     "file": "tournament/GroupStage/v1/universe-ep-7-переигровка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--телефонснялась",
+     "name": "TI 2026 · телефон · команда снялась",
+     "file": "tournament/GroupStage/v1/ti-2026-телефон-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--телефон-universe",
+     "name": "Universe Ep. 7 · телефон · команда снялась",
+     "file": "tournament/GroupStage/v1/universe-ep-7-телефон-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--загрузка",
+     "name": "Загрузка",
+     "file": "tournament/GroupStage/v1/загрузка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v1--ошибка",
+     "name": "Ошибка",
+     "file": "tournament/GroupStage/v1/ошибка.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--universe",
+     "name": "Universe Ep. 7 · как v1 (группы «каждый с каждым»)",
+     "file": "tournament/GroupStage/v2/universe-ep-7-как-v1-группы-каждый-с-каждым.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--ti",
+     "name": "TI 2026",
+     "file": "tournament/GroupStage/v2/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--телефон",
+     "name": "TI 2026 · телефон",
+     "file": "tournament/GroupStage/v2/ti-2026-телефон.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--tiснялась",
+     "name": "TI 2026 · команда снялась",
+     "file": "tournament/GroupStage/v2/ti-2026-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--tiзамена",
+     "name": "TI 2026 · замена команды",
+     "file": "tournament/GroupStage/v2/ti-2026-замена-команды.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--tiпереигровка",
+     "name": "TI 2026 · переигровка",
+     "file": "tournament/GroupStage/v2/ti-2026-переигровка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--universeснялась",
+     "name": "Universe Ep. 7 · команда снялась",
+     "file": "tournament/GroupStage/v2/universe-ep-7-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--universeпереигровка",
+     "name": "Universe Ep. 7 · переигровка",
+     "file": "tournament/GroupStage/v2/universe-ep-7-переигровка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--телефонснялась",
+     "name": "TI 2026 · телефон · команда снялась",
+     "file": "tournament/GroupStage/v2/ti-2026-телефон-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--телефон-universe",
+     "name": "Universe Ep. 7 · телефон · команда снялась",
+     "file": "tournament/GroupStage/v2/universe-ep-7-телефон-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--загрузка",
+     "name": "Загрузка",
+     "file": "tournament/GroupStage/v2/загрузка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v2--ошибка",
+     "name": "Ошибка",
+     "file": "tournament/GroupStage/v2/ошибка.jpg"
+    }
+   ],
+   "v3": [
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--universe",
+     "name": "Universe Ep. 7 · как v1 (группы «каждый с каждым»)",
+     "file": "tournament/GroupStage/v3/universe-ep-7-как-v1-группы-каждый-с-каждым.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--ti",
+     "name": "TI 2026",
+     "file": "tournament/GroupStage/v3/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--телефон",
+     "name": "TI 2026 · телефон",
+     "file": "tournament/GroupStage/v3/ti-2026-телефон.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--tiснялась",
+     "name": "TI 2026 · команда снялась",
+     "file": "tournament/GroupStage/v3/ti-2026-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--tiзамена",
+     "name": "TI 2026 · замена команды",
+     "file": "tournament/GroupStage/v3/ti-2026-замена-команды.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--tiпереигровка",
+     "name": "TI 2026 · переигровка",
+     "file": "tournament/GroupStage/v3/ti-2026-переигровка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--universeснялась",
+     "name": "Universe Ep. 7 · команда снялась",
+     "file": "tournament/GroupStage/v3/universe-ep-7-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--universeпереигровка",
+     "name": "Universe Ep. 7 · переигровка",
+     "file": "tournament/GroupStage/v3/universe-ep-7-переигровка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--телефонснялась",
+     "name": "TI 2026 · телефон · команда снялась",
+     "file": "tournament/GroupStage/v3/ti-2026-телефон-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--телефон-universe",
+     "name": "Universe Ep. 7 · телефон · команда снялась",
+     "file": "tournament/GroupStage/v3/universe-ep-7-телефон-команда-снялась.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--загрузка",
+     "name": "Загрузка",
+     "file": "tournament/GroupStage/v3/загрузка.jpg"
+    },
+    {
+     "id": "движок-турнир-групповой-этап-groupstage-v3--ошибка",
+     "name": "Ошибка",
+     "file": "tournament/GroupStage/v3/ошибка.jpg"
+    }
+   ]
+  }
+ },
+ "tournament/TourCover": {
+  "name": "Обложка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-турнир-обложка-tourcover-v1--идёт",
+     "name": "Идёт · TI 2026",
+     "file": "tournament/TourCover/v1/идёт-ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-обложка-tourcover-v1--прошёл",
+     "name": "Прошёл",
+     "file": "tournament/TourCover/v1/прошёл.jpg"
+    },
+    {
+     "id": "движок-турнир-обложка-tourcover-v1--телефон",
+     "name": "Телефон",
+     "file": "tournament/TourCover/v1/телефон.jpg"
+    }
+   ]
+  }
+ },
+ "tournament/Bracket": {
+  "name": "Сетка плей-офф",
+  "versions": {
+   "v3": [
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v3--ti",
+     "name": "TI 2026 · идёт",
+     "file": "tournament/Bracket/v3/ti-2026-идёт.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v3--ссылки",
+     "name": "Карточка — ссылка на матч",
+     "file": "tournament/Bracket/v3/карточка-ссылка-на-матч.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v3--снялась",
+     "name": "TI 2026 · команда снялась (тех. победа)",
+     "file": "tournament/Bracket/v3/ti-2026-команда-снялась-тех-победа.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v3--universe",
+     "name": "Universe Ep. 7 · сыгран",
+     "file": "tournament/Bracket/v3/universe-ep-7-сыгран.jpg"
+    }
+   ],
+   "v4": [
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v4--ti",
+     "name": "TI 2026 · идёт",
+     "file": "tournament/Bracket/v4/ti-2026-идёт.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v4--ссылки",
+     "name": "Карточка — ссылка на матч",
+     "file": "tournament/Bracket/v4/карточка-ссылка-на-матч.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v4--снялась",
+     "name": "TI 2026 · команда снялась (тех. победа)",
+     "file": "tournament/Bracket/v4/ti-2026-команда-снялась-тех-победа.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v4--universe",
+     "name": "Universe Ep. 7 · сыгран",
+     "file": "tournament/Bracket/v4/universe-ep-7-сыгран.jpg"
+    }
+   ],
+   "v5": [
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v5--ti",
+     "name": "TI 2026 · идёт",
+     "file": "tournament/Bracket/v5/ti-2026-идёт.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v5--ссылки",
+     "name": "Карточка — ссылка на матч",
+     "file": "tournament/Bracket/v5/карточка-ссылка-на-матч.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v5--снялась",
+     "name": "TI 2026 · команда снялась (тех. победа)",
+     "file": "tournament/Bracket/v5/ti-2026-команда-снялась-тех-победа.jpg"
+    },
+    {
+     "id": "движок-турнир-сетка-плей-офф-bracket-v5--universe",
+     "name": "Universe Ep. 7 · сыгран",
+     "file": "tournament/Bracket/v5/universe-ep-7-сыгран.jpg"
+    }
+   ]
+  }
+ },
+ "tournament/HeroStats": {
+  "name": "Статистика героев",
+  "versions": {
+   "v2": [
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v2--universe",
+     "name": "Universe Ep. 7",
+     "file": "tournament/HeroStats/v2/universe-ep-7.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v2--ti",
+     "name": "TI 2026",
+     "file": "tournament/HeroStats/v2/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v2--телефон",
+     "name": "TI 2026 · телефон",
+     "file": "tournament/HeroStats/v2/ti-2026-телефон.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v2--загрузка",
+     "name": "Загрузка",
+     "file": "tournament/HeroStats/v2/загрузка.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v2--ошибка",
+     "name": "Ошибка",
+     "file": "tournament/HeroStats/v2/ошибка.jpg"
+    }
+   ],
+   "v3": [
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v3--universe",
+     "name": "Universe Ep. 7",
+     "file": "tournament/HeroStats/v3/universe-ep-7.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v3--ti",
+     "name": "TI 2026",
+     "file": "tournament/HeroStats/v3/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v3--телефон",
+     "name": "TI 2026 · телефон",
+     "file": "tournament/HeroStats/v3/ti-2026-телефон.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v3--загрузка",
+     "name": "Загрузка",
+     "file": "tournament/HeroStats/v3/загрузка.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v3--ошибка",
+     "name": "Ошибка",
+     "file": "tournament/HeroStats/v3/ошибка.jpg"
+    }
+   ],
+   "v4": [
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v4--universe",
+     "name": "Universe Ep. 7",
+     "file": "tournament/HeroStats/v4/universe-ep-7.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v4--ti",
+     "name": "TI 2026",
+     "file": "tournament/HeroStats/v4/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v4--телефон",
+     "name": "TI 2026 · телефон",
+     "file": "tournament/HeroStats/v4/ti-2026-телефон.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v4--загрузка",
+     "name": "Загрузка",
+     "file": "tournament/HeroStats/v4/загрузка.jpg"
+    },
+    {
+     "id": "движок-турнир-статистика-героев-herostats-v4--ошибка",
+     "name": "Ошибка",
+     "file": "tournament/HeroStats/v4/ошибка.jpg"
+    }
+   ]
+  }
+ },
+ "tournament/LiveStrip": {
+  "name": "Строка матчей",
+  "versions": {
+   "v2": [
+    {
+     "id": "движок-турнир-строка-матчей-livestrip-v2--ti",
+     "name": "TI 2026 · идёт",
+     "file": "tournament/LiveStrip/v2/ti-2026-идёт.jpg"
+    },
+    {
+     "id": "движок-турнир-строка-матчей-livestrip-v2--universe",
+     "name": "Universe Ep. 7 · прошёл",
+     "file": "tournament/LiveStrip/v2/universe-ep-7-прошёл.jpg"
+    },
+    {
+     "id": "движок-турнир-строка-матчей-livestrip-v2--ссылки",
+     "name": "Плашка — ссылка на матч",
+     "file": "tournament/LiveStrip/v2/плашка-ссылка-на-матч.jpg"
+    }
+   ]
+  }
+ },
+ "tournament/Roster": {
+  "name": "Участники",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-турнир-участники-roster-v1--ti",
+     "name": "TI 2026",
+     "file": "tournament/Roster/v1/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-участники-roster-v1--universe",
+     "name": "Universe Ep. 7",
+     "file": "tournament/Roster/v1/universe-ep-7.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-турнир-участники-roster-v2--ti",
+     "name": "TI 2026",
+     "file": "tournament/Roster/v2/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-участники-roster-v2--universe",
+     "name": "Universe Ep. 7",
+     "file": "tournament/Roster/v2/universe-ep-7.jpg"
+    }
+   ],
+   "v3": [
+    {
+     "id": "движок-турнир-участники-roster-v3--ti",
+     "name": "TI 2026",
+     "file": "tournament/Roster/v3/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-участники-roster-v3--universe",
+     "name": "Universe Ep. 7",
+     "file": "tournament/Roster/v3/universe-ep-7.jpg"
+    }
+   ],
+   "v5": [
+    {
+     "id": "движок-турнир-участники-roster-v5--ti",
+     "name": "TI 2026",
+     "file": "tournament/Roster/v5/ti-2026.jpg"
+    },
+    {
+     "id": "движок-турнир-участники-roster-v5--universe",
+     "name": "Universe Ep. 7",
+     "file": "tournament/Roster/v5/universe-ep-7.jpg"
+    }
+   ]
+  }
+ },
+ "tournaments/Featured": {
+  "name": "Избранные",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-турниры-избранные-featured-v1--компьютер",
+     "name": "Компьютер",
+     "file": "tournaments/Featured/v1/компьютер.jpg"
+    },
+    {
+     "id": "движок-турниры-избранные-featured-v1--телефон",
+     "name": "Телефон",
+     "file": "tournaments/Featured/v1/телефон.jpg"
+    }
+   ]
+  }
+ },
+ "tournaments/Calendar": {
+  "name": "Календарь",
+  "versions": {
+   "v10": [
+    {
+     "id": "движок-турниры-календарь-calendar-v10--месяц",
+     "name": "Текущий месяц",
+     "file": "tournaments/Calendar/v10/текущий-месяц.jpg"
+    }
+   ],
+   "v11": [
+    {
+     "id": "движок-турниры-календарь-calendar-v11--месяц",
+     "name": "Текущий месяц",
+     "file": "tournaments/Calendar/v11/текущий-месяц.jpg"
+    }
+   ],
+   "v12": [
+    {
+     "id": "движок-турниры-календарь-calendar-v12--месяц",
+     "name": "Месяц",
+     "file": "tournaments/Calendar/v12/месяц.jpg"
+    },
+    {
+     "id": "движок-турниры-календарь-calendar-v12--год",
+     "name": "Год",
+     "file": "tournaments/Calendar/v12/год.jpg"
+    },
+    {
+     "id": "движок-турниры-календарь-calendar-v12--телефон",
+     "name": "Телефон · месяц",
+     "file": "tournaments/Calendar/v12/телефон-месяц.jpg"
+    }
+   ]
+  }
+ },
+ "tournaments/TourCard": {
+  "name": "Карточка турнира",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-турниры-карточка-турнира-tourcard-v1--идёт",
+     "name": "Идёт",
+     "file": "tournaments/TourCard/v1/идёт.jpg"
+    },
+    {
+     "id": "движок-турниры-карточка-турнира-tourcard-v1--скоро",
+     "name": "Скоро",
+     "file": "tournaments/TourCard/v1/скоро.jpg"
+    },
+    {
+     "id": "движок-турниры-карточка-турнира-tourcard-v1--прошёл",
+     "name": "Прошёл",
+     "file": "tournaments/TourCard/v1/прошёл.jpg"
+    }
+   ]
+  }
+ },
+ "tournaments/ToursTable": {
+  "name": "Таблица",
+  "versions": {
+   "v2": [
+    {
+     "id": "движок-турниры-таблица-tourstable-v2--всетурниры",
+     "name": "Все турниры · с фильтром",
+     "file": "tournaments/ToursTable/v2/все-турниры-с-фильтром.jpg"
+    },
+    {
+     "id": "движок-турниры-таблица-tourstable-v2--прошедшие",
+     "name": "Прошедшие · как на странице",
+     "file": "tournaments/ToursTable/v2/прошедшие-как-на-странице.jpg"
+    },
+    {
+     "id": "движок-турниры-таблица-tourstable-v2--загрузка",
+     "name": "Загрузка",
+     "file": "tournaments/ToursTable/v2/загрузка.jpg"
+    },
+    {
+     "id": "движок-турниры-таблица-tourstable-v2--ошибка",
+     "name": "Ошибка",
+     "file": "tournaments/ToursTable/v2/ошибка.jpg"
+    }
+   ]
+  }
+ },
+ "schedule/GameIcon": {
+  "name": "Значок игры",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-расписание-значок-игры-gameicon-v1--dota-2",
+     "name": "Dota 2",
+     "file": "schedule/GameIcon/v1/dota-2.jpg"
+    },
+    {
+     "id": "движок-расписание-значок-игры-gameicon-v1--все",
+     "name": "Все игры · 16 и 24",
+     "file": "schedule/GameIcon/v1/все-игры-16-и-24.jpg"
+    }
+   ]
+  }
+ },
+ "schedule/MatchCard": {
+  "name": "Карточка матча",
+  "versions": {
+   "v2": [
+    {
+     "id": "движок-расписание-карточка-матча-matchcard-v2--live",
+     "name": "Live",
+     "file": "schedule/MatchCard/v2/live.jpg"
+    },
+    {
+     "id": "движок-расписание-карточка-матча-matchcard-v2--скоро",
+     "name": "Скоро",
+     "file": "schedule/MatchCard/v2/скоро.jpg"
+    },
+    {
+     "id": "движок-расписание-карточка-матча-matchcard-v2--напоминание",
+     "name": "Скоро · напомнить включено",
+     "file": "schedule/MatchCard/v2/скоро-напомнить-включено.jpg"
+    },
+    {
+     "id": "движок-расписание-карточка-матча-matchcard-v2--ждёт",
+     "name": "Ждёт соперника",
+     "file": "schedule/MatchCard/v2/ждёт-соперника.jpg"
+    },
+    {
+     "id": "движок-расписание-карточка-матча-matchcard-v2--итог",
+     "name": "Итог",
+     "file": "schedule/MatchCard/v2/итог.jpg"
+    },
+    {
+     "id": "движок-расписание-карточка-матча-matchcard-v2--загрузка",
+     "name": "Загрузка",
+     "file": "schedule/MatchCard/v2/загрузка.jpg"
+    }
+   ]
+  }
+ },
+ "schedule/TourCards": {
+  "name": "Карточки турниров",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-расписание-карточки-турниров-tourcards-v1--все",
+     "name": "Все турниры",
+     "file": "schedule/TourCards/v1/все-турниры.jpg"
+    },
+    {
+     "id": "движок-расписание-карточки-турниров-tourcards-v1--ещё",
+     "name": "С карточкой «Ещё N»",
+     "file": "schedule/TourCards/v1/с-карточкой-ещё-n.jpg"
+    }
+   ]
+  }
+ },
+ "schedule/ScheduleBar": {
+  "name": "Панель",
+  "versions": {
+   "v2": [
+    {
+     "id": "движок-расписание-панель-schedulebar-v2--компьютер",
+     "name": "Компьютер",
+     "file": "schedule/ScheduleBar/v2/компьютер.jpg"
+    },
+    {
+     "id": "движок-расписание-панель-schedulebar-v2--ещё",
+     "name": "Турниры не влезли — «ещё»",
+     "file": "schedule/ScheduleBar/v2/турниры-не-влезли-ещё.jpg"
+    },
+    {
+     "id": "движок-расписание-панель-schedulebar-v2--телефон",
+     "name": "Телефон",
+     "file": "schedule/ScheduleBar/v2/телефон.jpg"
+    }
+   ],
+   "v4": [
+    {
+     "id": "движок-расписание-полоса-фильтров-schedulebar-v4--dota-2",
+     "name": "Dota 2",
+     "file": "schedule/ScheduleBar/v4/dota-2.jpg"
+    },
+    {
+     "id": "движок-расписание-полоса-фильтров-schedulebar-v4--всеигры",
+     "name": "Все игры",
+     "file": "schedule/ScheduleBar/v4/все-игры.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Login": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-вход-v1--вход",
+     "name": "Вход",
+     "file": "pages/Login/v1/вход.jpg"
+    },
+    {
+     "id": "движок-страницы-вход-v1--кодприглашения",
+     "name": "Регистрация: код",
+     "file": "pages/Login/v1/регистрация-код.jpg"
+    },
+    {
+     "id": "движок-страницы-вход-v1--логинипароль",
+     "name": "Регистрация: логин и пароль",
+     "file": "pages/Login/v1/регистрация-логин-и-пароль.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-страницы-вход-v2--вход",
+     "name": "Вход",
+     "file": "pages/Login/v2/вход.jpg"
+    },
+    {
+     "id": "движок-страницы-вход-v2--кодприглашения",
+     "name": "Регистрация: код",
+     "file": "pages/Login/v2/регистрация-код.jpg"
+    },
+    {
+     "id": "движок-страницы-вход-v2--telegram",
+     "name": "Регистрация: Telegram",
+     "file": "pages/Login/v2/регистрация-telegram.jpg"
+    }
+   ]
+  }
+ },
+ "pages/HeroesList": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-герои-v1--герои",
+     "name": "Герои",
+     "file": "pages/HeroesList/v1/герои.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Hero": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-герой-v1-·-концепт--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "pages/Hero/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-страницы-герой-v1-·-концепт--hoodwink",
+     "name": "Hoodwink · берут чаще всех",
+     "file": "pages/Hero/v1/hoodwink-берут-чаще-всех.jpg"
+    },
+    {
+     "id": "движок-страницы-герой-v1-·-концепт--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "pages/Hero/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-страницы-герой-v2-·-концепт--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "pages/Hero/v2/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-страницы-герой-v2-·-концепт--hoodwink",
+     "name": "Hoodwink · берут чаще всех",
+     "file": "pages/Hero/v2/hoodwink-берут-чаще-всех.jpg"
+    },
+    {
+     "id": "движок-страницы-герой-v2-·-концепт--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "pages/Hero/v2/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Player": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-игрок-v1-·-концепт--pro",
+     "name": "Про · Yatoro",
+     "file": "pages/Player/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-страницы-игрок-v1-·-концепт--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "pages/Player/v1/паблик-rasmus.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-страницы-игрок-v2-·-концепт--pro",
+     "name": "Про · Yatoro",
+     "file": "pages/Player/v2/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-страницы-игрок-v2-·-концепт--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "pages/Player/v2/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "pages/PlayersList": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-игроки-v1-·-концепт--игроки",
+     "name": "Игроки",
+     "file": "pages/PlayersList/v1/игроки.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-страницы-игроки-v2--игроки",
+     "name": "Игроки",
+     "file": "pages/PlayersList/v2/игроки.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Team": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-команда-v1-·-концепт--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "pages/Team/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-страницы-команда-v1-·-концепт--parivision",
+     "name": "PARIVISION",
+     "file": "pages/Team/v1/parivision.jpg"
+    },
+    {
+     "id": "движок-страницы-команда-v1-·-концепт--liquid",
+     "name": "Team Liquid",
+     "file": "pages/Team/v1/team-liquid.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-страницы-команда-v2-·-концепт--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "pages/Team/v2/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-страницы-команда-v2-·-концепт--parivision",
+     "name": "PARIVISION",
+     "file": "pages/Team/v2/parivision.jpg"
+    },
+    {
+     "id": "движок-страницы-команда-v2-·-концепт--liquid",
+     "name": "Team Liquid",
+     "file": "pages/Team/v2/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "pages/TeamsList": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-команды-v1-·-концепт--команды",
+     "name": "Команды",
+     "file": "pages/TeamsList/v1/команды.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-страницы-команды-v2--команды",
+     "name": "Команды",
+     "file": "pages/TeamsList/v2/команды.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Match": {
+  "name": "Страницы",
+  "versions": {
+   "v32": [
+    {
+     "id": "движок-страницы-матч-v32--live",
+     "name": "Live",
+     "file": "pages/Match/v32/live.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v32--первые12",
+     "name": "Первые 12′",
+     "file": "pages/Match/v32/первые-12.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v32--доматча",
+     "name": "До матча",
+     "file": "pages/Match/v32/до-матча.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v32--после",
+     "name": "После",
+     "file": "pages/Match/v32/после.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v32--задержка",
+     "name": "Live · задержка данных",
+     "file": "pages/Match/v32/live-задержка-данных.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v32--пропали",
+     "name": "Live · данные пропали",
+     "file": "pages/Match/v32/live-данные-пропали.jpg"
+    }
+   ],
+   "v33": [
+    {
+     "id": "движок-страницы-матч-v33--live",
+     "name": "Live",
+     "file": "pages/Match/v33/live.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v33--первые12",
+     "name": "Первые 12′",
+     "file": "pages/Match/v33/первые-12.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v33--доматча",
+     "name": "До матча",
+     "file": "pages/Match/v33/до-матча.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v33--после",
+     "name": "После",
+     "file": "pages/Match/v33/после.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v33--задержка",
+     "name": "Live · задержка данных",
+     "file": "pages/Match/v33/live-задержка-данных.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v33--пропали",
+     "name": "Live · данные пропали",
+     "file": "pages/Match/v33/live-данные-пропали.jpg"
+    }
+   ],
+   "v34": [
+    {
+     "id": "движок-страницы-матч-v34--live",
+     "name": "Live",
+     "file": "pages/Match/v34/live.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v34--первые12",
+     "name": "Первые 12′",
+     "file": "pages/Match/v34/первые-12.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v34--доматча",
+     "name": "До матча",
+     "file": "pages/Match/v34/до-матча.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v34--после",
+     "name": "После",
+     "file": "pages/Match/v34/после.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v34--задержка",
+     "name": "Live · задержка данных",
+     "file": "pages/Match/v34/live-задержка-данных.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v34--пропали",
+     "name": "Live · данные пропали",
+     "file": "pages/Match/v34/live-данные-пропали.jpg"
+    }
+   ],
+   "v35": [
+    {
+     "id": "движок-страницы-матч-v35--live",
+     "name": "Live",
+     "file": "pages/Match/v35/live.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v35--первые12",
+     "name": "Первые 12′",
+     "file": "pages/Match/v35/первые-12.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v35--доматча",
+     "name": "До матча",
+     "file": "pages/Match/v35/до-матча.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v35--после",
+     "name": "После",
+     "file": "pages/Match/v35/после.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v35--задержка",
+     "name": "Live · задержка данных",
+     "file": "pages/Match/v35/live-задержка-данных.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v35--пропали",
+     "name": "Live · данные пропали",
+     "file": "pages/Match/v35/live-данные-пропали.jpg"
+    }
+   ],
+   "v36": [
+    {
+     "id": "движок-страницы-матч-v36--live",
+     "name": "Live",
+     "file": "pages/Match/v36/live.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--первые12",
+     "name": "Первые 12′",
+     "file": "pages/Match/v36/первые-12.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--доматча",
+     "name": "До матча",
+     "file": "pages/Match/v36/до-матча.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--после",
+     "name": "После",
+     "file": "pages/Match/v36/после.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--задержка",
+     "name": "Live · задержка данных",
+     "file": "pages/Match/v36/live-задержка-данных.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--пропали",
+     "name": "Live · данные пропали",
+     "file": "pages/Match/v36/live-данные-пропали.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--драфт",
+     "name": "Драфт",
+     "file": "pages/Match/v36/драфт.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--задержкастарта",
+     "name": "Задержка старта",
+     "file": "pages/Match/v36/задержка-старта.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--ждёмстарта",
+     "name": "Ждём старта",
+     "file": "pages/Match/v36/ждём-старта.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--перенос",
+     "name": "Перенос",
+     "file": "pages/Match/v36/перенос.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--отмена",
+     "name": "Отмена",
+     "file": "pages/Match/v36/отмена.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--заменанаматч",
+     "name": "Замена на матч",
+     "file": "pages/Match/v36/замена-на-матч.jpg"
+    },
+    {
+     "id": "движок-страницы-матч-v36--заменанатурнир",
+     "name": "Замена на турнир",
+     "file": "pages/Match/v36/замена-на-турнир.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Profile": {
+  "name": "Страницы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-страницы-профиль-v1-·-концепт--профиль",
+     "name": "Профиль",
+     "file": "pages/Profile/v1/профиль.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Schedule": {
+  "name": "Расписание",
+  "versions": {
+   "v5": [
+    {
+     "id": "движок-страницы-расписание-v5--компьютер",
+     "name": "Компьютер",
+     "file": "pages/Schedule/v5/компьютер.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--телефон",
+     "name": "Телефон",
+     "file": "pages/Schedule/v5/телефон.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--завершённые",
+     "name": "Завершённые",
+     "file": "pages/Schedule/v5/завершённые.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--ничегонеидёт",
+     "name": "Ничего не идёт",
+     "file": "pages/Schedule/v5/ничего-не-идёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--матчейнет",
+     "name": "Матчей нет",
+     "file": "pages/Schedule/v5/матчей-нет.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--загрузка",
+     "name": "Загрузка",
+     "file": "pages/Schedule/v5/загрузка.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--нетсети",
+     "name": "Нет сети",
+     "file": "pages/Schedule/v5/нет-сети.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--источникотстаёт",
+     "name": "Источник отстаёт",
+     "file": "pages/Schedule/v5/источник-отстаёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--всеигры",
+     "name": "Все игры · турниры Tier 1",
+     "file": "pages/Schedule/v5/все-игры-турниры-tier-1.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--двеигры",
+     "name": "Dota 2 + CS2",
+     "file": "pages/Schedule/v5/dota-2-cs2.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v5--телефонвсеигры",
+     "name": "Телефон · все игры",
+     "file": "pages/Schedule/v5/телефон-все-игры.jpg"
+    }
+   ],
+   "v6": [
+    {
+     "id": "движок-страницы-расписание-v6--компьютер",
+     "name": "Компьютер",
+     "file": "pages/Schedule/v6/компьютер.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--телефон",
+     "name": "Телефон",
+     "file": "pages/Schedule/v6/телефон.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--завершённые",
+     "name": "Завершённые",
+     "file": "pages/Schedule/v6/завершённые.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--ничегонеидёт",
+     "name": "Ничего не идёт",
+     "file": "pages/Schedule/v6/ничего-не-идёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--матчейнет",
+     "name": "Матчей нет",
+     "file": "pages/Schedule/v6/матчей-нет.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--загрузка",
+     "name": "Загрузка",
+     "file": "pages/Schedule/v6/загрузка.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--нетсети",
+     "name": "Нет сети",
+     "file": "pages/Schedule/v6/нет-сети.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--источникотстаёт",
+     "name": "Источник отстаёт",
+     "file": "pages/Schedule/v6/источник-отстаёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v6--всеигры",
+     "name": "Все игры",
+     "file": "pages/Schedule/v6/все-игры.jpg"
+    }
+   ],
+   "v7": [
+    {
+     "id": "движок-страницы-расписание-v7--компьютер",
+     "name": "Компьютер",
+     "file": "pages/Schedule/v7/компьютер.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--телефон",
+     "name": "Телефон",
+     "file": "pages/Schedule/v7/телефон.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--завершённые",
+     "name": "Завершённые",
+     "file": "pages/Schedule/v7/завершённые.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--ничегонеидёт",
+     "name": "Ничего не идёт",
+     "file": "pages/Schedule/v7/ничего-не-идёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--матчейнет",
+     "name": "Матчей нет",
+     "file": "pages/Schedule/v7/матчей-нет.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--загрузка",
+     "name": "Загрузка",
+     "file": "pages/Schedule/v7/загрузка.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--нетсети",
+     "name": "Нет сети",
+     "file": "pages/Schedule/v7/нет-сети.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--источникотстаёт",
+     "name": "Источник отстаёт",
+     "file": "pages/Schedule/v7/источник-отстаёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v7--всеигры",
+     "name": "Все игры",
+     "file": "pages/Schedule/v7/все-игры.jpg"
+    }
+   ],
+   "v8": [
+    {
+     "id": "движок-страницы-расписание-v8--компьютер",
+     "name": "Компьютер",
+     "file": "pages/Schedule/v8/компьютер.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--телефон",
+     "name": "Телефон",
+     "file": "pages/Schedule/v8/телефон.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--завершённые",
+     "name": "Завершённые",
+     "file": "pages/Schedule/v8/завершённые.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--ничегонеидёт",
+     "name": "Ничего не идёт",
+     "file": "pages/Schedule/v8/ничего-не-идёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--матчейнет",
+     "name": "Матчей нет",
+     "file": "pages/Schedule/v8/матчей-нет.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--загрузка",
+     "name": "Загрузка",
+     "file": "pages/Schedule/v8/загрузка.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--нетсети",
+     "name": "Нет сети",
+     "file": "pages/Schedule/v8/нет-сети.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--источникотстаёт",
+     "name": "Источник отстаёт",
+     "file": "pages/Schedule/v8/источник-отстаёт.jpg"
+    },
+    {
+     "id": "движок-страницы-расписание-v8--только-dota",
+     "name": "Только Dota 2",
+     "file": "pages/Schedule/v8/только-dota-2.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Tournaments": {
+  "name": "Список турниров",
+  "versions": {
+   "v8": [
+    {
+     "id": "движок-страницы-список-турниров-v8--календарь",
+     "name": "Календарь",
+     "file": "pages/Tournaments/v8/календарь.jpg"
+    }
+   ],
+   "v9": [
+    {
+     "id": "движок-страницы-список-турниров-v9--календарь",
+     "name": "Календарь",
+     "file": "pages/Tournaments/v9/календарь.jpg"
+    }
+   ],
+   "v10": [
+    {
+     "id": "движок-страницы-список-турниров-v10--календарь",
+     "name": "Календарь",
+     "file": "pages/Tournaments/v10/календарь.jpg"
+    }
+   ],
+   "v11": [
+    {
+     "id": "движок-страницы-список-турниров-v11--календарь",
+     "name": "Календарь",
+     "file": "pages/Tournaments/v11/календарь.jpg"
+    }
+   ],
+   "v12": [
+    {
+     "id": "движок-страницы-список-турниров-v12--календарь",
+     "name": "Календарь",
+     "file": "pages/Tournaments/v12/календарь.jpg"
+    }
+   ]
+  }
+ },
+ "pages/Tournament": {
+  "name": "Страницы",
+  "versions": {
+   "v5": [
+    {
+     "id": "движок-страницы-турнир-v5--universe",
+     "name": "Universe Ep. 7 · Зритель",
+     "file": "pages/Tournament/v5/universe-ep-7-зритель.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v5--universe-ed",
+     "name": "Universe Ep. 7 · Редактор",
+     "file": "pages/Tournament/v5/universe-ep-7-редактор.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v5--ti",
+     "name": "TI 2026 · Зритель",
+     "file": "pages/Tournament/v5/ti-2026-зритель.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v5--ti-ed",
+     "name": "TI 2026 · Редактор",
+     "file": "pages/Tournament/v5/ti-2026-редактор.jpg"
+    }
+   ],
+   "v6": [
+    {
+     "id": "движок-страницы-турнир-v6--universe",
+     "name": "Universe Ep. 7 · Зритель",
+     "file": "pages/Tournament/v6/universe-ep-7-зритель.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v6--universe-ed",
+     "name": "Universe Ep. 7 · Редактор",
+     "file": "pages/Tournament/v6/universe-ep-7-редактор.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v6--ti",
+     "name": "TI 2026 · Зритель",
+     "file": "pages/Tournament/v6/ti-2026-зритель.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v6--ti-ed",
+     "name": "TI 2026 · Редактор",
+     "file": "pages/Tournament/v6/ti-2026-редактор.jpg"
+    }
+   ],
+   "v7": [
+    {
+     "id": "движок-страницы-турнир-v7--universe",
+     "name": "Universe Ep. 7 · Зритель",
+     "file": "pages/Tournament/v7/universe-ep-7-зритель.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v7--universe-ed",
+     "name": "Universe Ep. 7 · Редактор",
+     "file": "pages/Tournament/v7/universe-ep-7-редактор.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v7--ti",
+     "name": "TI 2026 · Зритель",
+     "file": "pages/Tournament/v7/ti-2026-зритель.jpg"
+    },
+    {
+     "id": "движок-страницы-турнир-v7--ti-ed",
+     "name": "TI 2026 · Редактор",
+     "file": "pages/Tournament/v7/ti-2026-редактор.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroMeta": {
+  "name": "В мете турнира",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-в-мете-турнира-herometa-v1--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "hero/HeroMeta/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-в-мете-турнира-herometa-v1--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "hero/HeroMeta/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroTeams": {
+  "name": "Команды",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-команды-heroteams-v1--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "hero/HeroTeams/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-команды-heroteams-v1--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "hero/HeroTeams/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroPlayers": {
+  "name": "Кто играл",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-кто-играл-heroplayers-v1--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "hero/HeroPlayers/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-кто-играл-heroplayers-v1--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "hero/HeroPlayers/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroTotals": {
+  "name": "На турнире",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-на-турнире-herototals-v1--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "hero/HeroTotals/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-на-турнире-herototals-v1--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "hero/HeroTotals/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroCover": {
+  "name": "Обложка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-обложка-herocover-v1--a",
+     "name": "Earth Spirit",
+     "file": "hero/HeroCover/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-обложка-herocover-v1--b",
+     "name": "Hoodwink",
+     "file": "hero/HeroCover/v1/hoodwink.jpg"
+    },
+    {
+     "id": "движок-герой-обложка-herocover-v1--телефон",
+     "name": "Телефон · Earth Spirit",
+     "file": "hero/HeroCover/v1/телефон-earth-spirit.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroMatchups": {
+  "name": "Противостояния",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-противостояния-heromatchups-v1--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "hero/HeroMatchups/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-противостояния-heromatchups-v1--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "hero/HeroMatchups/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroSides": {
+  "name": "Стороны",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-стороны-herosides-v1--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "hero/HeroSides/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-стороны-herosides-v1--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "hero/HeroSides/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroBanner": {
+  "name": "Шапка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-шапка-herobanner-v1--earth-spirit",
+     "name": "Earth Spirit · сила",
+     "file": "hero/HeroBanner/v1/earth-spirit-сила.jpg"
+    },
+    {
+     "id": "движок-герой-шапка-herobanner-v1--hoodwink",
+     "name": "Hoodwink · ловкость",
+     "file": "hero/HeroBanner/v1/hoodwink-ловкость.jpg"
+    },
+    {
+     "id": "движок-герой-шапка-herobanner-v1--treant",
+     "name": "Treant Protector",
+     "file": "hero/HeroBanner/v1/treant-protector.jpg"
+    }
+   ]
+  }
+ },
+ "hero/HeroHeader": {
+  "name": "Шапка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-герой-шапка-heroheader-v1--earth-spirit",
+     "name": "Earth Spirit",
+     "file": "hero/HeroHeader/v1/earth-spirit.jpg"
+    },
+    {
+     "id": "движок-герой-шапка-heroheader-v1--treant",
+     "name": "Treant Protector · банят чаще всех",
+     "file": "hero/HeroHeader/v1/treant-protector-банят-чаще-всех.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerActivity": {
+  "name": "Активность",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-активность-playeractivity-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerActivity/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-активность-playeractivity-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerActivity/v1/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerHeroes": {
+  "name": "Герои",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-герои-playerheroes-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerHeroes/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-герои-playerheroes-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerHeroes/v1/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerTrend": {
+  "name": "Динамика",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-динамика-playertrend-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerTrend/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-динамика-playertrend-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerTrend/v1/паблик-rasmus.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-игрок-динамика-playertrend-v2--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerTrend/v2/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-динамика-playertrend-v2--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerTrend/v2/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerCareer": {
+  "name": "Карьера",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-карьера-playercareer-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerCareer/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-карьера-playercareer-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerCareer/v1/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerMatches": {
+  "name": "Матчи",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-матчи-playermatches-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerMatches/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-матчи-playermatches-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerMatches/v1/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerCover": {
+  "name": "Обложка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-обложка-playercover-v1--a",
+     "name": "Профи",
+     "file": "player/PlayerCover/v1/профи.jpg"
+    },
+    {
+     "id": "движок-игрок-обложка-playercover-v1--b",
+     "name": "Пабы",
+     "file": "player/PlayerCover/v1/пабы.jpg"
+    },
+    {
+     "id": "движок-игрок-обложка-playercover-v1--телефон",
+     "name": "Телефон · Профи",
+     "file": "player/PlayerCover/v1/телефон-профи.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerRoster": {
+  "name": "Состав",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-состав-playerroster-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerRoster/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-состав-playerroster-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerRoster/v1/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerTotals": {
+  "name": "Цифры",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-цифры-playertotals-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerTotals/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-цифры-playertotals-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerTotals/v1/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "player/PlayerHeader": {
+  "name": "Шапка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-игрок-шапка-playerheader-v1--pro",
+     "name": "Про · Yatoro",
+     "file": "player/PlayerHeader/v1/про-yatoro.jpg"
+    },
+    {
+     "id": "движок-игрок-шапка-playerheader-v1--pub",
+     "name": "Паблик · Rasmus_=",
+     "file": "player/PlayerHeader/v1/паблик-rasmus.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamDraft": {
+  "name": "Драфт",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-драфт-teamdraft-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamDraft/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-драфт-teamdraft-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamDraft/v1/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamSimilar": {
+  "name": "Кто драфтит похоже",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-кто-драфтит-похоже-teamsimilar-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamSimilar/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-кто-драфтит-похоже-teamsimilar-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamSimilar/v1/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamTotals": {
+  "name": "На турнире",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-на-турнире-teamtotals-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamTotals/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-на-турнире-teamtotals-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamTotals/v1/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamCover": {
+  "name": "Обложка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-обложка-teamcover-v1--a",
+     "name": "Team Spirit",
+     "file": "team/TeamCover/v1/team-spirit.jpg"
+    },
+    {
+     "id": "движок-команда-обложка-teamcover-v1--b",
+     "name": "Team Liquid",
+     "file": "team/TeamCover/v1/team-liquid.jpg"
+    },
+    {
+     "id": "движок-команда-обложка-teamcover-v1--телефон",
+     "name": "Телефон · Team Spirit",
+     "file": "team/TeamCover/v1/телефон-team-spirit.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamTiles": {
+  "name": "Плитки",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-плитки-teamtiles-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamTiles/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-плитки-teamtiles-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamTiles/v1/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamMatches": {
+  "name": "Последние матчи",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-последние-матчи-teammatches-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamMatches/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-последние-матчи-teammatches-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamMatches/v1/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamRoster": {
+  "name": "Состав",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-состав-teamroster-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamRoster/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-состав-teamroster-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamRoster/v1/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamTournament": {
+  "name": "Турнир",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-турнир-teamtournament-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamTournament/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-турнир-teamtournament-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamTournament/v1/team-liquid.jpg"
+    }
+   ],
+   "v2": [
+    {
+     "id": "движок-команда-турнир-teamtournament-v2--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamTournament/v2/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-турнир-teamtournament-v2--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamTournament/v2/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "team/TeamHeader": {
+  "name": "Шапка",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-команда-шапка-teamheader-v1--spirit",
+     "name": "Team Spirit · идёт матч",
+     "file": "team/TeamHeader/v1/team-spirit-идёт-матч.jpg"
+    },
+    {
+     "id": "движок-команда-шапка-teamheader-v1--liquid",
+     "name": "Team Liquid",
+     "file": "team/TeamHeader/v1/team-liquid.jpg"
+    }
+   ]
+  }
+ },
+ "profile/ProfileGraph": {
+  "name": "Баллы по матчам",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-профиль-баллы-по-матчам-profilegraph-v1--месяц",
+     "name": "Месяц",
+     "file": "profile/ProfileGraph/v1/месяц.jpg"
+    }
+   ]
+  }
+ },
+ "profile/ProfileBest": {
+  "name": "Где угадываю лучше",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-профиль-где-угадываю-лучше-profilebest-v1--месяц",
+     "name": "Месяц",
+     "file": "profile/ProfileBest/v1/месяц.jpg"
+    }
+   ]
+  }
+ },
+ "profile/ProfileTotals": {
+  "name": "Итоги",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-профиль-итоги-profiletotals-v1--месяц",
+     "name": "Месяц",
+     "file": "profile/ProfileTotals/v1/месяц.jpg"
+    }
+   ]
+  }
+ },
+ "profile/ProfileWallet": {
+  "name": "Кошелёк",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-профиль-кошелёк-profilewallet-v1--месяц",
+     "name": "Месяц",
+     "file": "profile/ProfileWallet/v1/месяц.jpg"
+    }
+   ]
+  }
+ },
+ "profile/ProfileSettings": {
+  "name": "Настройки",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-профиль-настройки-profilesettings-v1--месяц",
+     "name": "Месяц",
+     "file": "profile/ProfileSettings/v1/месяц.jpg"
+    }
+   ]
+  }
+ },
+ "profile/ProfilePredictions": {
+  "name": "Прогнозы",
+  "versions": {
+   "v1": [
+    {
+     "id": "движок-профиль-прогнозы-profilepredictions-v1--месяц",
+     "name": "Месяц",
+     "file": "profile/ProfilePredictions/v1/месяц.jpg"
+    }
+   ]
+  }
+ },
+ "page:PlayersList/head": {
+  "name": "Шапка списка",
+  "versions": {
+   "v2": [
+    {
+     "id": "players-list-engine",
+     "name": "Страница",
+     "file": "page/PlayersList/head/v2/страница.jpg"
+    }
+   ]
+  },
+  "order": 0
+ },
+ "page:PlayersList/main1": {
+  "name": "Все игроки",
+  "versions": {
+   "v2": [
+    {
+     "id": "players-list-engine",
+     "name": "Страница",
+     "file": "page/PlayersList/main1/v2/страница.jpg"
+    }
+   ]
+  },
+  "order": 1
+ },
+ "page:TeamsList/head": {
+  "name": "Шапка списка",
+  "versions": {
+   "v2": [
+    {
+     "id": "teams-list-engine",
+     "name": "Страница",
+     "file": "page/TeamsList/head/v2/страница.jpg"
+    }
+   ]
+  },
+  "order": 0
+ },
+ "page:TeamsList/main1": {
+  "name": "Рейтинг команд",
+  "versions": {
+   "v2": [
+    {
+     "id": "teams-list-engine",
+     "name": "Страница",
+     "file": "page/TeamsList/main1/v2/страница.jpg"
+    }
+   ]
+  },
+  "order": 1
+ },
+ "page:HeroesList/head": {
+  "name": "Шапка списка",
+  "versions": {
+   "v1": [
+    {
+     "id": "heroes-list-engine",
+     "name": "Страница",
+     "file": "page/HeroesList/head/v1/страница.jpg"
+    }
+   ]
+  },
+  "order": 0
+ },
+ "page:HeroesList/main1": {
+  "name": "Все герои",
+  "versions": {
+   "v1": [
+    {
+     "id": "heroes-list-engine",
+     "name": "Страница",
+     "file": "page/HeroesList/main1/v1/страница.jpg"
+    }
+   ]
+  },
+  "order": 1
+ },
+ "page:HeroesList/side1": {
+  "name": "Чаще всех в игре",
+  "versions": {
+   "v1": [
+    {
+     "id": "heroes-list-engine",
+     "name": "Страница",
+     "file": "page/HeroesList/side1/v1/страница.jpg"
+    }
+   ]
+  },
+  "order": 2
+ },
+ "page:HeroesList/side2": {
+  "name": "Лучший винрейт",
+  "versions": {
+   "v1": [
+    {
+     "id": "heroes-list-engine",
+     "name": "Страница",
+     "file": "page/HeroesList/side2/v1/страница.jpg"
+    }
+   ]
+  },
+  "order": 3
+ }
+}

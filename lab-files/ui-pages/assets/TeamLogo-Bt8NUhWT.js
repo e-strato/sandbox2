@@ -1,0 +1,1 @@
+import{a as e,j as m}from"./Button-Dw-Nn8Tf.js";import{A as s}from"./Widget-D-40VZID.js";var p=e();function x({team:a,size:o=16,className:r,alt:t}){return m.jsx(s,{kind:"team",id:a,size:o,alt:t,className:["team-logo",r].filter(Boolean).join(" ")})}export{x as T,p as r};

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v13 · Шрифты вне шкалы в слитых стилях (07.12). -->
+<title>v13 · Шрифты на токенах</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row img { display: block; max-width: 1000px; width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .cols { display: grid; gap: var(--space-28); }
+</style></head>
+<body><main>
+  <h1>Шрифты на токенах — 26 из 27</h1>
+  <section class="it"><h2>Сделано — вид тот же <span class="tag v">в коде</span></h2>
+    <div class="cols">
+      <div class="row"><h3>Обложка матча</h3><p>Названия команд, счёт, перекидные часы — размеры при прокрутке теперь от токенов (22 → 18, 22 → 15, 20 → 14 — те же числа).</p><img src="img/v13-cover-match.png" alt="" /></div>
+      <div class="row"><h3>Обложка команды</h3><p>Заголовок 32 → 20 при прокрутке — от токенов «Крупная цифра» и Title 2.</p><img src="img/v13-cover-team.png" alt="" /></div>
+      <ul class="ch">
+        <li>Чуть меняется (1–2 px, на глаз не видно): часы до начала матча 28 → 26; высота строки «Шансы» 30 → 32; в меню аккаунта строка 18 → 20; значок в ячейке таблицы 14 → 12.</li>
+        <li>14 высот строк — совпали со шкалой точно, вид тот же.</li>
+      </ul>
+    </div></section>
+  <section class="it"><h2>Одно место — решить <span class="tag y">решить</span></h2>
+    <ul class="ch"><li>«Статистика серии» — большое число 56 (самый крупный шрифт на сайте). Шкала кончается на 32. Варианты: (а) завести токен 56 «Герой-цифра»; (б) уменьшить до 32.</li></ul>
+  </section>
+</main></body></html>

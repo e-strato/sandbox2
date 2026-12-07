@@ -1,0 +1,1 @@
+import{r as e,j as m}from"./Button-BETCZ1Qy.js";import{A as s}from"./Widget-C7aaCn-U.js";var p=e();function x({team:o,size:r=16,className:a,alt:t}){return m.jsx(s,{kind:"team",id:o,size:r,alt:t,className:["team-logo",a].filter(Boolean).join(" ")})}export{x as T,p as r};

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Виджеты страницы</title>
+<link rel="stylesheet" href="../site-map/_t.css" />
+<style>
+  html, body { margin: 0; height: 100%; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
+  /* Виджеты страницы — как в лабе «(C) Карта сайта» v15 */
+  .w7in { display: grid; gap: var(--layout-widget-gap); padding: var(--space-16); }
+  .wc { display: grid; gap: var(--space-8); width: 100%; text-align: left; padding: var(--pad-card); border-radius: var(--radius-widget); background: var(--w-mid-bg); outline: 2px solid transparent; }
+  .wc:hover { outline-color: var(--w-star); }
+  .wc img { display: block; max-width: 100%; border-radius: var(--radius-card); }
+  .wch { display: flex; align-items: baseline; gap: var(--space-8); font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); }
+  .wch b { font-weight: 600; }
+  .wch em { font-style: normal; color: var(--w-star); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+  .cap3 { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  .nosnap { display: grid; place-items: center; min-height: 120px; border: 1px dashed var(--w-border); border-radius: var(--radius-card); color: var(--w-muted-fg); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+
+</style></head>
+<body><div class="w7in" id="list"></div>
+<script src="../site-map/_data.js"></script>
+<script>
+  // Виджеты страницы движка для песочницы (#/страница/<id> → «Виджеты»): карточка — снимок текущей версии; клик — вкладка виджета
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+  const by = id => SITEMAP.find(p => p.id === id), byGs = gs => SITEMAP.find(p => 'gs-' + p.file === gs)
+  const vnum = v => +String(v).slice(1)
+  const ckey = w => w.snapKey || (w.file.match(/src\/engine\/(.+?)\/(?:v\d+\/|$)/) || [])[1]
+  const load = (u, d) => fetch(u).then(r => r.ok ? r.json() : d).catch(() => d)
+  // снимки версий (shoot.mjs) и комментарии к версиям (раскладываются из пачек «Лаборатории»)
+  const DATA = Promise.all([load('../_widget-snaps/index.json', {}), load('../_widget-snaps/comments.json', [])])
+  const verMap = (IDX, w) => (IDX[ckey(w)] || {}).versions || {}
+  const versOf = (IDX, w) => [...new Set([...Object.keys(verMap(IDX, w)), w.ver])].sort((a, b) => vnum(a) - vnum(b))
+  const go = h => { if (parent !== window) parent.location.hash = h; else location.hash = h }
+  const gs = new URLSearchParams(location.search).get('page'), p = byGs(gs)
+  const inner = w => !['SiteHeader', 'SiteFooter'].includes(w.id)
+  DATA.then(([IDX, CM]) => {
+    const ws = p ? p.widgets.filter(inner) : []
+    document.getElementById('list').innerHTML = ws.length ? ws.map(w => { const vs = verMap(IDX, w), s = (vs[w.ver] || [])[0], past = versOf(IDX, w).filter(v => v !== w.ver && (vs[v] || []).length).length, n = CM.filter(c => c.widget === ckey(w)).length
+      return `<button class="wc" data-w="${w.id}"><div class="wch"><b>${esc(w.name)}</b><span class="cap3">${w.ver}${past ? ` · прошлых версий: ${past}` : ''}</span>${n ? `<em>● ${n}</em>` : ''}</div>
+        ${s ? `<img src="../_widget-snaps/${s.file}" alt="">` : '<div class="nosnap"><span>Нет снимка — виджета нет в Storybook</span></div>'}</button>` }).join('')
+      : '<div class="cap3">У страницы нет виджетов в Storybook</div>'
+    document.getElementById('list').onclick = e => { const b = e.target.closest('[data-w]'); if (b) go(`#/виджеты/${gs}/${b.dataset.w}`) }
+  })
+</script></body></html>

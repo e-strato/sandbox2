@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v1 · Сверка ДС — правки кода по пунктам: сейчас / будет / что изменится. Снимки — с собранных страниц (ui-pages) и историй Storybook, 04.12 -->
+<title>v1 · Правки кода по пунктам</title>
+<link rel="stylesheet" href="_t.css" />
+<style>
+  body { margin: 0; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  main { max-width: 1200px; margin: 0 auto; padding: var(--space-40) var(--space-24); display: grid; gap: var(--layout-widget-gap); }
+  h1 { font-size: var(--fs-title-1); line-height: var(--lh-title-1); margin: 0 0 var(--space-4); }
+  .lead { color: var(--w-muted-fg); margin: 0 0 var(--space-16); }
+  .it { background: var(--w-bg); border: 1px solid var(--w-border); border-radius: var(--radius-widget); padding: var(--pad-block); display: grid; gap: var(--space-12); }
+  .it h2 { margin: 0; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); display: flex; gap: var(--space-8); align-items: baseline; }
+  .it h2 small { color: var(--w-muted-fg); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); font-weight: 400; }
+  .n { color: var(--w-muted-fg); }
+  .why { margin: 0; color: var(--w-muted-fg); }
+  .pair { display: flex; flex-wrap: wrap; gap: var(--space-12); align-items: flex-start; }
+  figure { margin: 0; display: grid; gap: var(--space-6); }
+  figcaption { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  figure img { display: block; max-width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .w1 img { width: 230px; } .w2 img { width: 560px; } .w3 img { width: 340px; } .w4 img { width: 160px; } .w5 img { width: 120px; }
+  ul.ch { margin: 0; padding-left: var(--space-20); display: grid; gap: var(--space-4); }
+  .q { background: var(--w-mid-bg); border-radius: var(--radius-card); padding: var(--pad-card); }
+  .q b { color: var(--w-star); }
+  .tag { font-size: var(--fs-tag); line-height: var(--lh-tag); padding: var(--space-2) var(--space-6); border-radius: var(--radius-4); background: var(--w-muted); color: var(--w-muted-fg); }
+  .tag.v { background: var(--w-up-bg); color: var(--w-up-fg); }
+</style></head>
+<body><main>
+  <h1>Сверка ДС — правки кода по пунктам</h1>
+  <p class="lead">Где код рисует сам вместо атома или делает в обход. По каждому пункту: как сейчас на сайте, как станет на атоме и что изменится на глаз. «Будет» — примерка: класс атома на настоящей странице или сам атом из Storybook.</p>
+
+  <section class="it">
+    <h2><span class="n">0</span> Что на сайте ≠ что в index <span class="tag v">вид не меняется</span></h2>
+    <p class="why">Index — «текущая версия» компонента. В 2 местах он указывает не на то, что стоит на сайте: MVP (index v2, на сайте v3), полоса расписания (index v4, на сайте v2). «Составы» и «Турнир» в «О серии» уже поправил. Ещё: новые версии страниц собраны из кусков старых (матч v36 тянет части v34, v32 и ещё 15 версий).</p>
+    <ul class="ch"><li>Index = то, что на сайте; куски старых версий — переносим в текущую.</li><li>На глаз — ничего. Нужно, чтобы Storybook, сверка и Figma смотрели на одно и то же.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">1</span> Кнопки «О турнире», «О герое», «Трансляции» в обложках <small>обложка матча, обложка страницы, шапка страницы</small></h2>
+    <p class="why">Своя кнопка <code>ph2-btn</code> вместо атома Button.</p>
+    <div class="pair">
+      <figure class="w1"><figcaption>Матч · сейчас</figcaption><img src="img/1-обложка-матча-сейчас.png" alt="" /></figure>
+      <figure class="w1"><figcaption>Матч · будет (Button secondary S)</figcaption><img src="img/1-обложка-матча-будет.png" alt="" /></figure>
+    </div>
+    <div class="pair">
+      <figure class="w5"><figcaption>Герой · сейчас</figcaption><img src="img/1-обложка-героя-сейчас.png" alt="" /></figure>
+      <figure class="w5"><figcaption>Герой · будет</figcaption><img src="img/1-обложка-героя-будет.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>Размер тот же (32), фон кнопки чуть темнее — как у всех кнопок secondary; наведение и фокус — как у атома.</li></ul>
+    <div class="q"><b>Решить:</b> «Трансляции» с красным «Идёт» — такого вида у атома нет. Добавить в Button вид «эфир» или оставить своей кнопкой?</div>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">2</span> Турнир на странице команды <small>TeamTournament</small></h2>
+    <p class="why">Своя кнопка «назад», «Tier 1» простым текстом, переключатели «Групповой этап / Плей-офф» и «Верхняя / Нижняя» своими кнопками, своя таблица группы, «i» своё.</p>
+    <div class="pair">
+      <figure class="w3"><figcaption>Сейчас</figcaption><img src="img/2-турнир-команды-сейчас.png" alt="" /></figure>
+      <div style="display: grid; gap: var(--space-12);">
+        <figure class="w4"><figcaption>Атом «Tier» (маленький)</figcaption><img src="img/2-tier-атом.png" alt="" /></figure>
+        <figure class="w4"><figcaption>Атом «Сегмент» (маленький)</figcaption><img src="img/2-сегмент-атом.png" alt="" /></figure>
+      </div>
+    </div>
+    <ul class="ch"><li>«Tier 1» станет плашкой, как в списке турниров.</li><li>Переключатели — сегментом: подложка и бегунок как везде.</li><li>Таблица группы — общей таблицей, «i» — атомом-подсказкой. Кнопка «назад» на вид та же.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">3</span> Значок героя в обложке героя <small>PageCover</small></h2>
+    <p class="why">Картинка <code>&lt;img&gt;</code> вместо атома «Иконка героя».</p>
+    <div class="pair">
+      <figure class="w2"><figcaption>Сейчас</figcaption><img src="img/3-значок-героя-сейчас.png" alt="" /></figure>
+      <figure class="w4"><figcaption>Атом «Иконка героя»</figcaption><img src="img/3-значок-героя-атом.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>Значок у названия станет как у атома (скругление и обрезка). Размер подберём под заголовок.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">4</span> «Трансферы» <small>Transfers</small></h2>
+    <p class="why">Своя таблица (<code>table / th / td</code>) вместо общей; флаг — картинкой вместо атома «Флаг».</p>
+    <div class="pair">
+      <figure class="w3"><figcaption>Сейчас</figcaption><img src="img/4-трансферы-сейчас.png" alt="" /></figure>
+      <figure class="w3"><figcaption>Общая таблица (пример: правая колонка 320)</figcaption><img src="img/4-таблица-атом.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>Шапка колонок, высота строк и наведение — как у общей таблицы. Флаг на вид тот же.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">5</span> Значки соцсетей в футере <small>SiteFooter</small> <span class="tag v">вид не меняется</span></h2>
+    <p class="why">5 значков своими svg. В атом Icon добавить Twitch, YouTube, Discord, X (Telegram уже есть).</p>
+    <figure class="w1"><figcaption>Сейчас</figcaption><img src="img/5-футер-сейчас.png" alt="" /></figure>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">6</span> Перебивки вида атомов — 53 правила <small>следующим шагом, по атомам</small></h2>
+    <p class="why">CSS компонента меняет атом изнутри: поля, шрифт, цвет. Больше всего — Widget, тег, кнопка, сегмент.</p>
+    <ul class="ch"><li>По каждому: либо это новый вариант атома (добавляем в атом), либо убираем — и место становится как атом.</li><li>Покажу отдельной страницей по каждому атому: сейчас / как атом.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">7</span> Импорты мимо index — 41 <span class="tag v">вид не меняется</span></h2>
+    <p class="why">Компонент тянет чужую версию напрямую (<code>…/v4/…</code>), а не через index. Порядок в коде, на экране — ничего.</p>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">8</span> Проверка «Структура» <span class="tag v">вид не меняется</span></h2>
+    <p class="why">Сравнение дерева: элементы кода ↔ слои Figma. Покажет лишние и двойные обёртки с обеих сторон.</p>
+  </section>
+</main></body></html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v9 · Фон виджета и что ждёт решения (дирижёр 04.12 по v8). Снимки — настоящие страницы; «предлагаю» — примерка стилем поверх страницы. -->
+<title>v9 · Фон виджета и что ждёт</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row p b { color: var(--w-star); }
+  .row img { display: block; max-width: 900px; width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .cols { display: grid; gap: var(--space-28); }
+</style></head>
+<body><main>
+  <h1>Фон виджета и что ждёт решения</h1>
+
+  <section class="it">
+    <h2>1. Фон и поля виджета <span class="tag y">решить</span></h2>
+    <div class="cols">
+      <p class="why">Почему так: атом «Виджет» сделан со старой страницы — фон как у страницы, рамка, поле шапки 16. Блоки движка (матч, команда, турнир) получают свой фон #141416 без рамки не от атома, а от обёртки страницы. Поэтому где обёртки нет — виджет с рамкой, без фона, и поля шапки другие («Все новости» почти у края).</p>
+      <div class="row"><h3>«Новости»</h3><img src="img/v9-news.png" alt="" /></div>
+      <div class="row"><h3>Виджет на странице «Турниры»</h3><img src="img/v9-tours.png" alt="" /></div>
+      <p><b>Предлагаю:</b> перенести вид блоков движка в сам атом: фон #141416, без рамки, поля шапки 12 с обеих сторон. Тогда виджет везде одинаковый, обёртка страницы не нужна.</p>
+    </div>
+  </section>
+
+  <section class="it">
+    <h2>2. Ждут решения <span class="tag y">решить</span></h2>
+    <div class="cols">
+      <div class="row"><h3>Всплывашка таблицы «Колонки»</h3><p>Слева сейчас, справа — как обычная всплывашка. Вам не нравятся оба. Нужно: какой вид у всплывашки таблиц.</p><img src="img/v7-tt-pop.png" alt="" /></div>
+      <div class="row"><h3>Всплывашка таблицы «Фильтр»</h3><p>То же: справа без своих правок она разъезжается.</p><img src="img/v7-tf-pop.png" alt="" /></div>
+      <div class="row"><h3>«Трансферы»</h3><p>Слева сейчас (своя таблица), справа — на общей таблице. Нужно: оставить своей таблицей (особый компонент) или переводить на общую.</p>
+        <div class="pair"><img src="img/4-трансферы-сейчас.png" alt="" style="max-width: 340px;" /><img src="img/v2-4-трансферы-v3.png" alt="" style="max-width: 340px;" /></div></div>
+      <div class="row"><h3>Кошелёк в шапке сайта</h3><p>Очки при росте — зелёные, это своя правка. Снять не смог: открывается по клику. Предлагаю: свойство атома «Очки» — «тон» (зелёный). На вид не изменится.</p></div>
+    </div>
+  </section>
+</main></body></html>

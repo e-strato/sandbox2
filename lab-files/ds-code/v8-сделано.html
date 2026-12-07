@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v8 · Сделано по ответам дирижёра к v7 (04.12). «Было» — сборка страниц из git (02.12), «Стало» — сейчас; настоящие страницы. -->
+<title>v8 · Сделано по v7</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row img { display: block; max-width: 900px; width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .cols { display: grid; gap: var(--space-28); }
+</style></head>
+<body><main>
+  <h1>Сделано по вашим ответам к v7</h1>
+  <p class="lead">Сверху на картинке — было, снизу — стало. Настоящие страницы.</p>
+
+  <section class="it">
+    <h2>Сделано <span class="tag v">в коде</span></h2>
+    <div class="cols">
+      <div class="row"><h3>«Новости»</h3><p>Карточка — как виджет везде (с рамкой). Тег в тексте («Cr1t-», «SumaiL-») теперь стоит на одной линии с текстом — поправлено в самом теге, значит везде.</p><img src="img/v8-news.png" alt="" style="max-width: 420px;" /></div>
+      <div class="row"><h3>«Матчи» — лента турниров</h3><p>Теперь это атом «Сегмент». На вид то же.</p><img src="img/v8-rib.png" alt="" /></div>
+      <div class="row"><h3>Крупные цифры — токен «Крупная цифра» 32</h3><p>Профиль (баллы, ROI, винрейт), баланс кошелька — были 32 числом, теперь токеном, на вид то же. Счёт в слайдере «Матчей» и у команды — 28 → 32, чуть крупнее.</p><img src="img/v8-profile.png" alt="" /><img src="img/v8-slider.png" alt="" style="max-width: 160px;" /></div>
+      <div class="row"><h3>Надпись на карточке медиа — 40 → 26</h3><p>Как на картинке справа.</p><img src="img/v7-f-media.png" alt="" style="max-width: 650px;" /></div>
+      <ul class="ch">
+        <li>Кнопка «Настройки» таблицы — фон как у кнопки tonal везде.</li>
+        <li>«Составы» — имя игрока показывает сам тег, правка убрана; на вид то же.</li>
+        <li>Черта под шапкой таблицы — правка убрана.</li>
+        <li>Скругления вне шкалы — 47 мест в 32 файлах: 3 → 4, 5 → 6, 7 → 8, 9 → 10, 13 → 12, 16 → 14, капсулы (11, 18) → полное. Сдвиг 1 px, на глаз не видно.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="it">
+    <h2>Не трогал — ждут <span class="tag y">решить</span></h2>
+    <ul class="ch">
+      <li>Всплывашки таблицы «Колонки» и «Фильтр» — без правок выглядят плохо, вы не знаете как. Оставил как есть.</li>
+      <li>«Трансферы» — особый компонент или общая таблица.</li>
+      <li>Кошелёк: зелёный цвет очков при росте.</li>
+      <li>Буква-заглушка 48 на фото игрока в составе команды — часть картинки, оставил.</li>
+    </ul>
+  </section>
+</main></body></html>

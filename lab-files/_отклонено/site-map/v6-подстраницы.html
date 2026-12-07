@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v6 · по v5: у страницы — состояния и подстраницы (матч: О серии / Map 1–3), состояния виджета — списком сбоку,
+     ссылки между разделами — каждая своей полосой справа, области сплошные (точки холста под ними не видны) -->
+<title>v6 · Подстраницы и состояния</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  html, body { height: 100%; overflow: hidden; }
+  /* холст */
+  .ws { position: fixed; inset: 0; overflow: hidden; background-color: var(--w-page); background-image: radial-gradient(var(--w-white-18) 1px, transparent 1px); background-size: 24px 24px; cursor: grab; }
+  .ws.drag { cursor: grabbing; }
+  .world { position: absolute; top: 0; left: 0; transform-origin: 0 0; display: flex; gap: 160px; /* вне-токенов: расстояние колонок холста под линии */ align-items: center; padding: var(--space-40); }
+  .stack { display: grid; gap: var(--space-64); }
+  .area { position: relative; z-index: 1; background: var(--w-bg); border: 1px solid var(--w-border); border-radius: var(--radius-widget); padding: var(--space-16) var(--space-24) var(--space-24); display: grid; gap: var(--space-12); }
+  .area > .cap { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); color: var(--w-muted-fg); }
+  .area .nodes { display: flex; gap: 120px; /* вне-токенов: место под линию список → карточка */ align-items: start; }
+  .node { width: 280px; display: grid; gap: var(--space-6); cursor: pointer; background: var(--w-mid-bg); outline: 2px solid transparent; }
+  .node:hover { outline-color: var(--w-star); }
+  .node img { aspect-ratio: 16 / 9; }
+  .node .wl { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .node .row { justify-content: space-between; flex-wrap: nowrap; }
+  .node .sub { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; padding-top: var(--space-4); border-top: 1px solid var(--w-border); }
+  .chip.pg-sub { background: var(--w-a-bg); color: var(--w-a-fg); }
+  svg.lk { position: absolute; top: 0; left: 0; width: 1px; height: 1px; z-index: 2; pointer-events: none; overflow: visible; }
+  svg.lk path { fill: none; stroke: var(--w-white-30); stroke-width: 2; }
+  svg.lk path.x { stroke-dasharray: 6 6; opacity: 0; }
+  svg.lk.hi path { opacity: .2; }
+  svg.lk.hi path.on { opacity: 1; stroke: var(--w-star); }
+  svg.lk circle { fill: var(--w-white-30); }
+  .tb { position: fixed; left: var(--space-16); bottom: var(--space-16); z-index: 3; display: flex; gap: var(--space-4); align-items: center; background: var(--w-bg); border-radius: var(--radius-8); padding: var(--space-4); }
+  .tb button { padding: var(--space-4) var(--space-10); }
+  .tb .z { min-width: 52px; text-align: center; font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); cursor: pointer; }
+  .hint { position: fixed; left: var(--space-16); top: var(--space-16); z-index: 3; max-width: 560px; display: grid; gap: var(--space-4); }
+  .lg { display: flex; flex-wrap: wrap; gap: var(--space-16); align-items: center; }
+  .lg i { display: inline-block; width: 24px; border-top: 2px solid var(--w-white-30); vertical-align: middle; margin-right: var(--space-6); }
+  .lg i.x { border-top-style: dashed; }
+  /* страница на весь экран */
+  .pg { position: fixed; inset: 0; z-index: 5; background: var(--w-page); display: none; grid-template-rows: auto 1fr; }
+  .pg.open { display: grid; }
+  .pg .hd { display: flex; align-items: center; gap: var(--space-12); padding: var(--space-12) var(--space-16); border-bottom: 1px solid var(--w-border); }
+  .pg .hd h2 span { color: var(--w-muted-fg); font-weight: 400; }
+  .pg .hd .sp { flex: 1; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; min-height: 0; }
+  .left { display: grid; grid-template-rows: auto 1fr; min-height: 0; border-right: 1px solid var(--w-border); }
+  .ctl { display: grid; gap: var(--space-8); padding: var(--space-12) var(--space-16); border-bottom: 1px solid var(--w-border); }
+  .ctl .row { flex-wrap: nowrap; align-items: baseline; }
+  .ctl .cap { width: 96px; flex-shrink: 0; }
+  .seg { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .seg button { padding: var(--space-4) var(--space-10); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); background: var(--w-mid-bg); }
+  .seg button.on { background: var(--w-primary); color: var(--w-primary-fg); }
+  .live { position: relative; overflow: hidden; }
+  .live iframe { position: absolute; top: 0; left: 0; width: 1440px; border: 0; transform-origin: 0 0; }
+  .wcol { overflow: auto; min-height: 0; }
+  .toc { position: sticky; top: 0; z-index: 1; background: var(--w-page); display: flex; flex-wrap: wrap; gap: var(--space-4); padding: var(--space-12) var(--space-16); border-bottom: 1px solid var(--w-border); }
+  .toc button { padding: var(--space-4) var(--space-8); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+  .wlist { padding: var(--space-16); display: grid; gap: var(--layout-widget-gap); }
+  .wd { display: grid; gap: var(--space-12); scroll-margin-top: 64px; }
+  .wd .row { justify-content: space-between; }
+  .wd h3 span { color: var(--w-muted-fg); font-weight: 400; }
+  .wd .body { display: grid; grid-template-columns: 168px 1fr; gap: var(--space-12); align-items: start; }
+  .wd .body.solo { grid-template-columns: 1fr; }
+  .sts { display: grid; gap: var(--space-2); }
+  .sts button { text-align: left; background: transparent; color: var(--w-muted-fg); padding: var(--space-6) var(--space-8); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+  .sts button:hover { background: var(--w-hover); color: var(--w-fg); }
+  .sts button.on { background: var(--w-mid-bg); color: var(--w-fg); }
+  .sts .k { font-size: var(--fs-micro); line-height: var(--lh-micro); color: var(--w-muted-fg); padding: 0 var(--space-8); }
+  .wd iframe { width: 100%; height: 420px; border: 0; border-radius: var(--radius-card); background: var(--w-page); }
+  .none { padding: var(--space-16); border-radius: var(--radius-card); background: var(--w-mid-bg); color: var(--w-muted-fg); }
+</style></head>
+<body>
+<div class="ws" id="ws"><div class="world" id="world"><svg class="lk" id="sv"></svg></div></div>
+<div class="hint box"><b>Карта сайта</b><span class="cap">Тяни холст, ⌘ + колесо — масштаб, F — всё. Наведи на страницу — её переходы. Клик — страница и её виджеты.</span>
+  <div class="lg cap"><span><i></i>по меню и вглубь раздела</span><span><i class="x"></i>между разделами (при наведении)</span><span class="row"><span class="chip pg-sub">Map 1</span>подстраница</span></div></div>
+<div class="tb"><button id="out">−</button><span class="z" id="zv">100%</span><button id="in">+</button><button id="fit">Показать всё</button></div>
+<div class="pg" id="pg"></div>
+<script src="_data.js"></script><script src="_comments.js"></script>
+<script>
+  const SB = 'http://localhost:6007/iframe.html?viewMode=story&id='
+  const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
+  const $ = id => document.getElementById(id), by = id => SITEMAP.find(p => p.id === id)
+  const inner = w => !['SiteHeader', 'SiteFooter'].includes(w.id)
+
+  // Состояния страницы — параметры адреса страниц движка (ui/build-pages/*.tsx); подстраницы — вкладки внутри страницы
+  const PAGE = {
+    match: { states: [['state', [['pre0', 'До матча'], ['draft', 'Драфт'], ['pre', 'Пики готовы'], ['live12', 'Первые 12′'], ['live', 'Live'], ['post', 'После']], 'live'],
+                      ['case', [['none', 'Обычный'], ['announce', 'Анонс'], ['startDelay', 'Задержка старта'], ['waiting', 'Ждём старта'], ['delayed', 'Перенос'], ['cancel', 'Отмена'], ['subMatch', 'Замена на матч'], ['subTour', 'Замена на турнир'], ['nodata', 'Нет данных']], 'none'],
+                      ['auth', [['in', 'Вошёл'], ['guest', 'Гость']], 'in']],
+             subs: ['О серии', 'Map 1', 'Map 2', 'Map 3'], tab: /^(О серии|Map \d)/ },
+    tournament: { states: [['tour', [['ep7', 'Идёт · Universe Ep. 7'], ['ti', 'Прошёл · TI 2026']], 'ep7'], ['who', [['fan', 'Болельщик'], ['ed', 'Редактор']], 'fan']] },
+    player: { states: [['who', [['pro', 'Про'], ['pub', 'Паблик']], 'pro']] },
+  }
+  const LBL = { state: 'Состояние', case: 'Особый случай', auth: 'Кто смотрит', tour: 'Турнир', who: 'Кто' }
+
+  const AREAS = [['Матч', ['match']], ['Турниры', ['tournaments', 'tournament']], ['Команды', ['teams', 'team']], ['Игроки', ['players', 'player']], ['Герои', ['heroes', 'hero']], ['Профиль', ['profile']]]
+  const MAIN = [['login', 'schedule'], ...AREAS.map(a => ['schedule', a[1][0]]), ...AREAS.filter(a => a[1][1]).map(a => [a[1][0], a[1][1]])]
+  const CROSS = [['match', 'tournament'], ['match', 'team'], ['match', 'player'], ['match', 'hero'], ['tournament', 'match'], ['tournament', 'team'], ['team', 'player'], ['team', 'match'], ['player', 'team'], ['player', 'hero'], ['hero', 'player']]
+
+  const node = id => { const p = by(id), n = CM.page(id), x = PAGE[id] || {}
+    const ns = (x.states || []).reduce((s, a) => s + a[1].length, 0)
+    return `<div class="card node" id="n-${id}" data-id="${id}"><img class="cover" src="${p.cover}" alt="" draggable="false">
+      <div class="row"><h3>${p.name}${p.sub ? ` <span class="muted">· ${p.sub}</span>` : ''}</h3>${n ? `<span class="cm">● ${n}</span>` : ''}</div>
+      <div class="wl">${p.widgets.filter(inner).map(w => `<span class="chip">${esc(w.name)}</span>`).join('')}</div>
+      ${x.subs || ns ? `<div class="sub">${(x.subs || []).map(s => `<span class="chip pg-sub">${s}</span>`).join('')}${ns ? `<span class="cap">${ns} состояний страницы</span>` : ''}</div>` : ''}</div>` }
+  $('world').insertAdjacentHTML('beforeend', `
+    <div class="area"><span class="cap">Вход</span><div class="nodes">${node('login')}</div></div>
+    <div class="area"><span class="cap">Главная</span><div class="nodes">${node('schedule')}</div></div>
+    <div class="stack" id="stack">${AREAS.map(([t, ids]) => `<div class="area"><span class="cap">${t}</span><div class="nodes">${ids.map(node).join('')}</div></div>`).join('')}</div>`)
+
+  // Линии под прямым углом. Основные — шиной от главной. Между разделами — каждая своей полосой справа от областей,
+  // входят в страницу справа со своим смещением: друг на друга не ложатся.
+  const box = el => { const w = $('world').getBoundingClientRect(), r = el.getBoundingClientRect(); return { x: (r.left - w.left) / V.k, y: (r.top - w.top) / V.k, w: r.width / V.k, h: r.height / V.k } }
+  const nb = id => box($('n-' + id))
+  function draw() {
+    const main = MAIN.map(([a, b]) => { const A = nb(a), B = nb(b), x1 = A.x + A.w, y1 = A.y + 80, x2 = B.x, y2 = B.y + 80, xm = x1 + Math.min(60, (x2 - x1) / 2)
+      return `<path data-a="${a}" data-b="${b}" d="M${x1},${y1} H${xm} V${y2} H${x2}"/>` })
+    const S = box($('stack')), right = S.x + S.w, outN = {}, inN = {}
+    const cross = CROSS.map(([a, b], i) => { const A = nb(a), B = nb(b), lane = right + 24 + i * 16
+      const ya = A.y + 40 + (outN[a] = (outN[a] || 0) + 1) * 14, yb = B.y + 40 + (inN[b] = (inN[b] || 0) + 1) * 14 + 6
+      return `<path class="x" data-a="${a}" data-b="${b}" d="M${A.x + A.w},${ya} H${lane} V${yb} H${B.x + B.w}"/>` })
+    $('sv').innerHTML = main.join('') + cross.join('')
+  }
+  function hl(id) {
+    $('sv').classList.toggle('hi', !!id)
+    $('sv').querySelectorAll('path').forEach(p => { const on = !!id && (p.dataset.a === id || p.dataset.b === id); p.classList.toggle('on', on); if (p.classList.contains('x')) p.style.opacity = on ? 1 : 0 })
+  }
+  document.querySelectorAll('.node').forEach(n => { n.onmouseenter = () => hl(n.dataset.id); n.onmouseleave = () => hl(null) })
+
+  // холст как в Figma
+  const V = { x: 0, y: 0, k: 1 }, ws = $('ws'), world = $('world')
+  const apply = () => { world.style.transform = `translate(${V.x}px,${V.y}px) scale(${V.k})`; $('zv').textContent = Math.round(V.k * 100) + '%' }
+  function fit() { const W = world.scrollWidth + 260, H = world.scrollHeight; V.k = Math.min((innerWidth - 48) / W, (innerHeight - 140) / H, 1); V.x = (innerWidth - W * V.k) / 2; V.y = 100 + (innerHeight - 140 - H * V.k) / 2; apply() }
+  function zoomAt(f, cx = innerWidth / 2, cy = innerHeight / 2) { const k = Math.min(3, Math.max(.1, V.k * f)); V.x = cx - (cx - V.x) * k / V.k; V.y = cy - (cy - V.y) * k / V.k; V.k = k; apply() }
+  ws.addEventListener('wheel', e => { e.preventDefault(); if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * .01), e.clientX, e.clientY); else { V.x -= e.deltaX; V.y -= e.deltaY; apply() } }, { passive: false })
+  let drag = null, moved = false
+  ws.addEventListener('pointerdown', e => { drag = { x: e.clientX - V.x, y: e.clientY - V.y, sx: e.clientX, sy: e.clientY }; moved = false; ws.classList.add('drag') })
+  addEventListener('pointermove', e => { if (!drag) return; if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 3) moved = true; if (moved) { V.x = e.clientX - drag.x; V.y = e.clientY - drag.y; apply() } })
+  addEventListener('pointerup', e => { ws.classList.remove('drag'); const was = drag; drag = null; if (was && !moved) { const n = e.target.closest('.node'); if (n) location.hash = n.dataset.id } })
+  $('in').onclick = () => zoomAt(1.25); $('out').onclick = () => zoomAt(.8); $('fit').onclick = fit; $('zv').onclick = fit
+
+  // Страница на весь экран: слева живая страница с переключателями состояния и подстраницы, справа её виджеты
+  let P = null, Q = {}, SUB = 0
+  const liveSrc = () => `../ui-pages/${P.file}.html?` + new URLSearchParams(Q)
+  function scaleLive() { const l = document.querySelector('.live'); if (!l) return; const f = l.querySelector('iframe'), k = l.clientWidth / 1440; f.style.transform = `scale(${k})`; f.style.height = l.clientHeight / k + 'px' }
+  // подстраница — нажать вкладку внутри страницы (тот же адрес, страница своя)
+  function goSub(i, tries = 20) {
+    SUB = i; const x = PAGE[P.id]; if (!x || !x.subs) return
+    document.querySelectorAll('[data-sub]').forEach(b => b.classList.toggle('on', +b.dataset.sub === i))
+    const d = document.querySelector('.live iframe').contentDocument
+    const t = d && [...d.querySelectorAll('button, a, [role=tab]')].find(e => e.textContent.trim().startsWith(x.subs[i]))
+    if (t) t.click(); else if (tries) setTimeout(() => goSub(i, tries - 1), 250)
+  }
+  function ctl() {
+    const x = PAGE[P.id]; if (!x) return ''
+    return `<div class="ctl">${(x.states || []).map(([k, opts]) => `<div class="row"><span class="cap">${LBL[k]}</span><div class="seg">${opts.map(([v, l]) => `<button data-k="${k}" data-v="${v}" class="${Q[k] === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>`).join('')}
+      ${x.subs ? `<div class="row"><span class="cap">Подстраница</span><div class="seg">${x.subs.map((s, i) => `<button data-sub="${i}" class="${i === SUB ? 'on' : ''}">${s}</button>`).join('')}</div></div>` : ''}</div>`
+  }
+  function widgets() {
+    const ws_ = P.widgets.filter(inner)
+    return `<div class="toc">${ws_.map(w => `<button data-go="${w.id}">${esc(w.name)}</button>`).join('')}</div><div class="wlist">
+      ${ws_.map(w => { const n = CM.count(P.id + '/' + w.id)
+        return `<section class="box wd" id="w-${w.id}"><div class="row"><h3>${esc(w.name)} <span>${w.ver}</span></h3>${n ? `<span class="cm">● ${n} комм.</span>` : ''}</div>
+          ${w.states.length ? `<div class="body"><div class="sts" data-w="${w.id}"><span class="k">Состояния · ${w.states.length}</span>${w.states.map((s, i) => `<button data-i="${i}" class="${i ? '' : 'on'}">${esc(s.name)}</button>`).join('')}</div>
+            <iframe loading="lazy" src="${SB + encodeURIComponent(w.states[0].id)}"></iframe></div>`
+          : '<div class="none">В Storybook нет — виден только на странице слева</div>'}</section>` }).join('') || '<div class="none">Страница целиком, без виджетов</div>'}</div>`
+  }
+  function openPage(id) {
+    P = by(id); if (!P) return closePage()
+    const x = PAGE[id] || {}; Q = Object.fromEntries((x.states || []).map(([k, , d]) => [k, d])); SUB = 0
+    $('pg').innerHTML = `<div class="hd"><button id="back">← Карта сайта</button><h2>${P.name} <span>· ${P.widgets.filter(inner).length} виджетов</span></h2><span class="sp"></span><a class="btn" id="ext" href="${liveSrc()}" target="_blank">Открыть страницу ↗</a></div>
+      <div class="two"><div class="left"><div id="ctl">${ctl()}</div><div class="live"><iframe src="${liveSrc()}"></iframe></div></div><div class="wcol">${widgets()}</div></div>`
+    $('pg').classList.add('open'); $('back').onclick = () => location.hash = ''
+    const fr = document.querySelector('.live iframe')
+    fr.onload = () => { if (SUB) goSub(SUB) }
+    $('ctl').onclick = e => { const b = e.target.closest('button'); if (!b) return
+      if (b.dataset.k) { Q[b.dataset.k] = b.dataset.v; fr.src = liveSrc(); $('ext').href = liveSrc(); $('ctl').innerHTML = ctl() } else goSub(+b.dataset.sub) }
+    $('pg').querySelector('.wcol').onclick = e => {
+      const g = e.target.closest('[data-go]'); if (g) return $('w-' + g.dataset.go).scrollIntoView({ behavior: 'smooth' })
+      const c = e.target.closest('.sts button'); if (!c) return
+      const st = c.parentElement, w = P.widgets.find(x => x.id === st.dataset.w)
+      st.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === c)); st.nextElementSibling.src = SB + encodeURIComponent(w.states[+c.dataset.i].id)
+    }
+    scaleLive()
+  }
+  function closePage() { P = null; $('pg').classList.remove('open'); $('pg').innerHTML = '' }
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape') return void (location.hash = '')
+    if (!P && 'fFаА'.includes(e.key)) fit()
+    // ↑ ↓ — соседнее состояние у виджета под мышью
+    if (P && (e.key === 'ArrowUp' || e.key === 'ArrowDown')) { const wd = document.querySelector('.wd:hover .sts'); if (!wd) return; e.preventDefault()
+      const bs = [...wd.querySelectorAll('button')], i = bs.findIndex(b => b.classList.contains('on')), j = Math.max(0, Math.min(bs.length - 1, i + (e.key === 'ArrowDown' ? 1 : -1))); bs[j].click() }
+  })
+  const route = () => { const id = location.hash.slice(1); id ? openPage(id) : closePage() }
+  addEventListener('hashchange', route); addEventListener('resize', () => { fit(); scaleLive() })
+  fit(); draw(); route(); addEventListener('load', () => { fit(); draw() })
+</script>
+</body></html>

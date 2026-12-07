@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v3 · Схема переходов: страницы узлами, стрелки — куда с неё уходят; клик → страница в v2 -->
+<title>v3 · Схема переходов</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .stage { position: relative; }
+  .cols { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-64); }
+  .col { display: grid; gap: var(--space-24); align-content: start; }
+  .col > .cap { text-transform: none; }
+  .node { display: grid; gap: var(--space-6); text-decoration: none; }
+  .node img { aspect-ratio: 16 / 7; }
+  .node .wl { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; overflow: visible; }
+  path { fill: none; stroke: var(--w-border); stroke-width: 1.5; }
+  .hi path.on { stroke: var(--w-star); }
+</style></head>
+<body><main>
+  <h1>Карта сайта · переходы</h1>
+  <p class="lead">Страницы узлами, линии — куда пользователь уходит со страницы. Наведи на узел — подсветятся его переходы. Клик — страница с виджетами (v2).</p>
+  <div class="stage box" id="st"><svg id="sv"></svg><div class="cols" id="cols"></div></div>
+</main>
+<script src="_data.js"></script><script src="_comments.js"></script>
+<script>
+  const COLS = [['Вход', ['login', 'schedule', 'tournaments']], ['Событие', ['match', 'tournament']], ['Сущность', ['team', 'player', 'hero']], ['Списки и я', ['players', 'teams', 'heroes', 'profile']]]
+  const LINKS = [['login', 'schedule'], ['schedule', 'match'], ['schedule', 'tournament'], ['tournaments', 'tournament'], ['match', 'tournament'], ['match', 'team'], ['match', 'player'], ['match', 'hero'], ['tournament', 'match'], ['tournament', 'team'], ['tournament', 'hero'], ['team', 'player'], ['player', 'hero'], ['players', 'player'], ['teams', 'team'], ['heroes', 'hero'], ['schedule', 'profile']]
+  const by = id => SITEMAP.find(p => p.id === id)
+  document.getElementById('cols').innerHTML = COLS.map(([t, ids]) => `<div class="col"><span class="cap">${t}</span>${ids.map(id => { const p = by(id), n = CM.page(id)
+    return `<a class="card node clickable" id="n-${id}" data-id="${id}" href="v2-провалиться.html#${id}">
+      <img class="cover" src="${p.cover}" alt=""><div class="row" style="justify-content: space-between"><h3>${p.name}</h3>${n ? `<span class="cm">● ${n}</span>` : ''}</div>
+      <div class="wl">${p.widgets.filter(w => w.id !== 'SiteHeader' && w.id !== 'SiteFooter').map(w => `<span class="chip">${w.name}</span>`).join('')}</div></a>` }).join('')}</div>`).join('')
+  const st = document.getElementById('st'), sv = document.getElementById('sv')
+  function draw() {
+    const o = st.getBoundingClientRect()
+    sv.innerHTML = LINKS.map(([a, b]) => {
+      const A = document.getElementById('n-' + a).getBoundingClientRect(), B = document.getElementById('n-' + b).getBoundingClientRect()
+      const fwd = B.left > A.left + 10, same = Math.abs(B.left - A.left) < 10
+      const x1 = (same ? A.left : fwd ? A.right : A.left) - o.left, y1 = A.top + A.height / 2 - o.top
+      const x2 = (same ? B.left : fwd ? B.left : B.right) - o.left, y2 = B.top + B.height / 2 - o.top
+      const dx = same ? -40 : (x2 - x1) / 2
+      return `<path data-a="${a}" data-b="${b}" d="M${x1},${y1} C${x1 + dx},${y1} ${x2 - (same ? -40 : dx)},${y2} ${x2},${y2}"/>`
+    }).join('')
+  }
+  document.querySelectorAll('.node').forEach(n => {
+    n.onmouseenter = () => { sv.classList.add('hi'); sv.querySelectorAll('path').forEach(p => p.classList.toggle('on', p.dataset.a === n.dataset.id || p.dataset.b === n.dataset.id)) }
+    n.onmouseleave = () => sv.classList.remove('hi')
+  })
+  addEventListener('load', draw); addEventListener('resize', draw); draw()
+</script>
+</body></html>

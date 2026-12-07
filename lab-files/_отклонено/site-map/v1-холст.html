@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v1 · Холст как CJM: всё разом, строка = страница, справа её виджеты и состояния -->
+<title>v1 · Холст</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .lane { display: grid; grid-template-columns: 260px 1fr; gap: var(--space-16); align-items: start; }
+  .pg { display: grid; gap: var(--space-8); }
+  .pg h2 small { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); font-weight: 400; margin-left: var(--space-6); }
+  .ws { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+  .w { width: 200px; display: grid; gap: var(--space-6); align-content: start; }
+  .w h3 { font-size: var(--fs-body-1); line-height: var(--lh-body-1); display: flex; justify-content: space-between; gap: var(--space-6); }
+  .w h3 span { color: var(--w-muted-fg); font-weight: 400; flex-shrink: 0; }
+  .w { min-width: 0; overflow: hidden; }
+  .w .row { gap: var(--space-4); }
+</style></head>
+<body><main>
+  <h1>Карта сайта</h1>
+  <p class="lead">Все страницы разом, как CJM на холсте. Строка — страница: обложка слева, справа её виджеты и их состояния из Storybook. Клик по виджету → он в «Провалиться» (v2).</p>
+  <div id="map" style="display: grid; gap: var(--layout-widget-gap)"></div>
+</main>
+<script src="_data.js"></script><script src="_comments.js"></script>
+<script>
+  const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
+  document.getElementById('map').innerHTML = SITEMAP.map(p => `
+    <section class="box lane">
+      <div class="pg">
+        <img class="cover" src="${p.cover}" alt="">
+        <h2>${p.name}<small>${p.sub || ''}</small></h2>
+        <div class="row"><span class="cap">${p.widgets.length} виджетов</span>${CM.page(p.id) ? `<span class="cm">● ${CM.page(p.id)}</span>` : ''}
+          <a class="btn" href="../ui-pages/${p.file}.html" target="_blank">Открыть ↗</a></div>
+      </div>
+      <div class="ws">${p.widgets.length ? p.widgets.map(w => {
+        const n = CM.count(p.id + '/' + w.id)
+        return `<a class="card w clickable" href="v2-провалиться.html#${p.id}/${w.id}" style="text-decoration: none">
+          <h3>${esc(w.name)}<span>${w.ver}</span></h3>
+          <div class="row">${w.states.slice(0, 5).map(s => `<span class="chip">${esc(s.name)}</span>`).join('')}${w.states.length > 5 ? `<span class="chip">+${w.states.length - 5}</span>` : ''}${w.states.length ? '' : '<span class="chip warn">нет в Storybook</span>'}</div>
+          ${n ? `<span class="cm">● ${n} комм.</span>` : ''}
+        </a>` }).join('') : '<p class="muted">Страница целиком, без виджетов</p>'}</div>
+    </section>`).join('')
+</script>
+</body></html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v8 · в настоящей «Песочнице для отправки 2»: её разметка и стили сняты как есть (_sb2/, снимок 07.12), меняется только:
+     в центре главной — переключатель «Карта | Список»; страница открывается как сейчас (без левой колонки), сверху — «Страница | Виджеты» -->
+<title>v8 · В песочнице</title>
+<link rel="stylesheet" href="_t.css" />
+<style>
+  /* Карта в центральной области (холст v6) */
+  .smap { position: relative; overflow: hidden; background-color: var(--w-page); background-image: radial-gradient(var(--w-white-18) 1px, transparent 1px); background-size: 24px 24px; cursor: grab; border-radius: 0 0 var(--radius-14) var(--radius-14); }
+  .smap.drag { cursor: grabbing; }
+  .smap .world { position: absolute; top: 0; left: 0; transform-origin: 0 0; display: flex; gap: 160px; /* вне-токенов: расстояние колонок холста под линии */ align-items: center; padding: var(--space-40); }
+  .smap .stack { display: grid; gap: var(--space-64); }
+  .smap .area { position: relative; z-index: 1; background: var(--w-bg); border: 1px solid var(--w-border); border-radius: var(--radius-widget); padding: var(--space-16) var(--space-24) var(--space-24); display: grid; gap: var(--space-12); }
+  .smap .area > span { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); color: var(--w-muted-fg); }
+  .smap .nodes { display: flex; gap: 120px; /* вне-токенов: место под линию список → карточка */ align-items: start; }
+  .smap .node { width: 280px; display: grid; gap: var(--space-6); cursor: pointer; background: var(--w-mid-bg); border-radius: var(--radius-card); padding: var(--pad-card); outline: 2px solid transparent; color: var(--w-fg); }
+  .smap .node:hover { outline-color: var(--w-star); }
+  .smap .node img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: var(--radius-card); }
+  .smap .node b { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); font-weight: 500; }
+  .smap .wl { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .smap .chip, .swid .chip { font-size: var(--fs-tag); line-height: var(--lh-tag); padding: var(--space-2) var(--space-6); border-radius: var(--radius-4); background: var(--w-muted); color: var(--w-muted-fg); }
+  .smap .chip.sub { background: var(--w-a-bg); color: var(--w-a-fg); }
+  .smap svg { position: absolute; top: 0; left: 0; width: 1px; height: 1px; z-index: 2; pointer-events: none; overflow: visible; }
+  .smap path { fill: none; stroke: var(--w-white-30); stroke-width: 2; }
+  .smap path.x { stroke-dasharray: 6 6; opacity: 0; }
+  .smap svg.hi path { opacity: .2; }
+  .smap svg.hi path.on { opacity: 1; stroke: var(--w-star); }
+  .smap .tb { position: absolute; left: var(--space-16); top: var(--space-16); z-index: 3; display: flex; gap: var(--space-4); align-items: center; background: var(--w-bg); border-radius: var(--radius-8); padding: var(--space-4); color: var(--w-fg); }
+  .smap .tb button { background: var(--w-control); border-radius: var(--radius-6); padding: var(--space-4) var(--space-10); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+  .smap .tb span { min-width: 48px; text-align: center; font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  /* Переключатели — копия вида песочницы («Движок | Сайт», «Зритель»): её классов в снятых стилях нет */
+  .sw { display: flex; height: 32px; align-items: center; gap: 2px; border-radius: 6px; background: #2c2c2c; padding: 2px; } /* вне-токенов: копия вида песочницы */
+  .sw button { height: 28px; border-radius: 5px; padding: 0 12px; font-size: 12px; font-weight: 500; color: #a8a8a8; } /* вне-токенов: копия вида песочницы */
+  .sw button:hover { color: #fff; } /* вне-токенов: копия вида песочницы */
+  .sw button.on { background: #383838; color: #fff; } /* вне-токенов: копия вида песочницы */
+  .ps { display: flex; flex-wrap: wrap; gap: 2px; border-radius: 8px; background: #262626; padding: 2px; } /* вне-токенов: копия вида песочницы */
+  .ps button { border-radius: 6px; padding: 4px 8px; font-size: 12px; line-height: 16px; color: #a3a3a3; } /* вне-токенов: копия вида песочницы */
+  .ps button:hover { color: #fff; } /* вне-токенов: копия вида песочницы */
+  .ps button.on { background: #525252; color: #fff; } /* вне-токенов: копия вида песочницы */
+  /* Виджеты страницы — вместо рамки страницы */
+  .swid { position: absolute; inset: 0; overflow: auto; padding: var(--space-16); display: grid; gap: var(--layout-widget-gap); align-content: start; color: var(--w-fg); }
+  .swid .wd { background: var(--w-bg); border-radius: var(--radius-widget); padding: var(--pad-block); display: grid; gap: var(--space-12); }
+  .swid h3 { margin: 0; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); font-weight: 500; }
+  .swid h3 span { color: var(--w-muted-fg); font-weight: 400; }
+  .swid .body { display: grid; grid-template-columns: 180px 1fr; gap: var(--space-12); align-items: start; }
+  .swid .sts { display: grid; gap: var(--space-2); }
+  .swid .sts button { text-align: left; color: var(--w-muted-fg); border-radius: var(--radius-6); padding: var(--space-6) var(--space-8); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+  .swid .sts button:hover { background: var(--w-hover); color: var(--w-fg); }
+  .swid .sts button.on { background: var(--w-mid-bg); color: var(--w-fg); }
+  .swid iframe { width: 100%; height: 440px; border: 0; border-radius: var(--radius-card); background: var(--w-page); }
+  .swid .none { padding: var(--space-16); border-radius: var(--radius-card); background: var(--w-mid-bg); color: var(--w-muted-fg); }
+</style></head>
+<body><div id="app"></div>
+<script src="_data.js"></script>
+<script>
+  const SB = 'http://localhost:6007/iframe.html?viewMode=story&id='
+  const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
+  const by = id => SITEMAP.find(p => p.id === id), byGs = gs => SITEMAP.find(p => 'gs-' + p.file === gs)
+  const plw = n => n + ' ' + (n % 10 === 1 && n % 100 !== 11 ? 'виджет' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'виджета' : 'виджетов')
+  const inner = w => !['SiteHeader', 'SiteFooter'].includes(w.id)
+  const FILES = { 'gs-match-cs-engine': ['Один матч Counter-Strike', '../cs-match/_concept/page.html?v=64&look=photo&alt=e&sv=f'] }
+  // Состояния страниц — параметры адреса страниц движка (ui/build-pages/*.tsx); подстраницы — вкладки внутри страницы
+  const PAGE = {
+    match: { states: [['state', 'Матч', [['pre0', 'До матча'], ['draft', 'Драфт'], ['pre', 'Пики готовы'], ['live12', 'Первые 12′'], ['live', 'Live'], ['post', 'После']], 'live'],
+                      ['case', 'Особый случай', [['none', 'Нет'], ['announce', 'Анонс'], ['startDelay', 'Задержка'], ['waiting', 'Ждём старта'], ['delayed', 'Перенос'], ['cancel', 'Отмена'], ['subMatch', 'Замена на матч'], ['subTour', 'Замена на турнир'], ['nodata', 'Нет данных']], 'none'],
+                      ['auth', 'Зритель', [['in', 'Вошёл'], ['guest', 'Гость']], 'in']],
+             subs: ['О серии', 'Map 1', 'Map 2', 'Map 3'], sub0: { pre0: 0, draft: 1, pre: 1, live12: 3, live: 3, post: 3 } },
+    tournament: { states: [['tour', 'Турнир', [['ep7', 'Идёт · Ep. 7'], ['ti', 'Прошёл · TI']], 'ep7'], ['who', 'Кто', [['fan', 'Болельщик'], ['ed', 'Редактор']], 'fan']] },
+    player: { states: [['who', 'Игрок', [['pro', 'Про'], ['pub', 'Паблик']], 'pro']] },
+  }
+  const AREAS = [['Матч', ['match']], ['Турниры', ['tournaments', 'tournament']], ['Команды', ['teams', 'team']], ['Игроки', ['players', 'player']], ['Герои', ['heroes', 'hero']], ['Профиль', ['profile']]]
+  const MAIN = [['login', 'schedule'], ...AREAS.map(a => ['schedule', a[1][0]]), ...AREAS.filter(a => a[1][1]).map(a => [a[1][0], a[1][1]])]
+  const CROSS = [['match', 'tournament'], ['match', 'team'], ['match', 'player'], ['match', 'hero'], ['tournament', 'match'], ['tournament', 'team'], ['team', 'player'], ['team', 'match'], ['player', 'team'], ['player', 'hero'], ['hero', 'player']]
+
+  // Переключатель — та же разметка, что «Движок | Сайт» в песочнице
+  const seg = (items, on) => `<div class="sw">${items.map(([v, t]) => `<button data-sw="${v}" class="${v === on ? 'on' : ''}">${t}</button>`).join('')}</div>`
+  // Сегмент правой панели — как «Зритель»
+  const pseg = (k, opts, cur) => `<div class="ps">${opts.map(([v, t]) => `<button type="button" data-k="${k}" data-v="${v}" class="${v === cur ? 'on' : ''}">${t}</button>`).join('')}</div>`
+
+  let T = {}
+  Promise.all(['shell.css.txt', 'home.txt', 'page.txt'].map(f => fetch('_sb2/' + f).then(r => r.text()))).then(([css, home, page]) => {
+    const st = document.createElement('style'); st.textContent = css; document.head.prepend(st)
+    document.fonts.add(new FontFace('Sandbox Symbols', 'url(_sb2/symbols.woff2)', { weight: '100 700', display: 'block' }))
+    T = { home, page }; addEventListener('hashchange', route); route()
+  })
+  // ссылки оболочки (#/…) не уводят со страницы
+  document.addEventListener('click', e => { const a = e.target.closest('a[href^="#/"]'); if (a) e.preventDefault() }, true)
+
+  function route() {
+    const [a, gs, view] = location.hash.slice(1).split('/')
+    if (a === 'p') page(gs, view === 'widgets' ? 'widgets' : 'page'); else home(a === 'map' ? 'map' : 'list')
+  }
+
+  // ── Главная песочницы: «Карта | Список» в шапке центральной области
+  function home(mode) {
+    const app = document.getElementById('app'); app.innerHTML = T.home
+    const hd = document.getElementById('pub-h').parentElement, main = hd.parentElement
+    hd.querySelector('.ml-auto')?.insertAdjacentHTML('afterbegin', seg([['map', 'Карта'], ['list', 'Список']], mode))
+    hd.onclick = e => { const b = e.target.closest('[data-sw]'); if (b) location.hash = b.dataset.sw === 'map' ? 'map' : 'list' }
+    document.getElementById('pub-h').querySelector('b').textContent = mode === 'map' ? 'Карта сайта' : 'Готовые страницы'
+    app.querySelectorAll('[data-gs]').forEach(i => i.closest('[role=button]').onclick = () => location.hash = `p/${i.dataset.gs}/page`)
+    if (mode === 'list') return
+    ;[...main.children].forEach(c => { if (c !== hd) c.style.display = 'none' })
+    main.style.overflow = 'hidden'; main.style.display = 'flex'; main.style.flexDirection = 'column'
+    const box = document.createElement('div'); box.className = 'smap'; box.style.flex = '1'; main.append(box); map(box)
+  }
+
+  function map(ws) {
+    const node = id => { const p = by(id), x = PAGE[id] || {}
+      return `<div class="node" id="n-${id}" data-id="${id}"><img src="${p.cover}" alt="" draggable="false"><b>${p.name}</b>
+        <div class="wl">${p.widgets.filter(inner).map(w => `<span class="chip">${esc(w.name)}</span>`).join('')}${(x.subs || []).map(s => `<span class="chip sub">${s}</span>`).join('')}</div></div>` }
+    ws.innerHTML = `<div class="world"><svg></svg>
+      <div class="area"><span>Вход</span><div class="nodes">${node('login')}</div></div>
+      <div class="area"><span>Главная</span><div class="nodes">${node('schedule')}</div></div>
+      <div class="stack">${AREAS.map(([t, ids]) => `<div class="area"><span>${t}</span><div class="nodes">${ids.map(node).join('')}</div></div>`).join('')}</div></div>
+      <div class="tb"><button data-z="out">−</button><span>100%</span><button data-z="in">+</button><button data-z="fit">Показать всё</button></div>`
+    const world = ws.querySelector('.world'), sv = ws.querySelector('svg'), V = { x: 0, y: 0, k: 1 }
+    const apply = () => { world.style.transform = `translate(${V.x}px,${V.y}px) scale(${V.k})`; ws.querySelector('.tb span').textContent = Math.round(V.k * 100) + '%' }
+    const fit = () => { const r = ws.getBoundingClientRect(), W = world.scrollWidth + 260, H = world.scrollHeight; V.k = Math.min((r.width - 32) / W, (r.height - 72) / H, 1); V.x = (r.width - W * V.k) / 2; V.y = (r.height - 56 - H * V.k) / 2; apply() }
+    const zoomAt = (f, cx, cy) => { const r = ws.getBoundingClientRect(); cx = (cx ?? r.left + r.width / 2) - r.left; cy = (cy ?? r.top + r.height / 2) - r.top; const k = Math.min(3, Math.max(.1, V.k * f)); V.x = cx - (cx - V.x) * k / V.k; V.y = cy - (cy - V.y) * k / V.k; V.k = k; apply() }
+    const bx = el => { const w = world.getBoundingClientRect(), r = el.getBoundingClientRect(); return { x: (r.left - w.left) / V.k, y: (r.top - w.top) / V.k, w: r.width / V.k, h: r.height / V.k } }
+    const nb = id => bx(ws.querySelector('#n-' + id))
+    const draw = () => {
+      const main = MAIN.map(([a, b]) => { const A = nb(a), B = nb(b), x1 = A.x + A.w, y1 = A.y + 80, x2 = B.x, y2 = B.y + 80, xm = x1 + Math.min(60, (x2 - x1) / 2); return `<path data-a="${a}" data-b="${b}" d="M${x1},${y1} H${xm} V${y2} H${x2}"/>` })
+      const S = bx(ws.querySelector('.stack')), right = S.x + S.w, o = {}, n = {}
+      const cross = CROSS.map(([a, b], i) => { const A = nb(a), B = nb(b), lane = right + 24 + i * 16, ya = A.y + 40 + (o[a] = (o[a] || 0) + 1) * 14, yb = B.y + 46 + (n[b] = (n[b] || 0) + 1) * 14
+        return `<path class="x" data-a="${a}" data-b="${b}" d="M${A.x + A.w},${ya} H${lane} V${yb} H${B.x + B.w}"/>` })
+      sv.innerHTML = main.join('') + cross.join('')
+    }
+    const hl = id => { sv.classList.toggle('hi', !!id); sv.querySelectorAll('path').forEach(p => { const on = !!id && (p.dataset.a === id || p.dataset.b === id); p.classList.toggle('on', on); if (p.classList.contains('x')) p.style.opacity = on ? 1 : 0 }) }
+    ws.querySelectorAll('.node').forEach(n => { n.onmouseenter = () => hl(n.dataset.id); n.onmouseleave = () => hl(null) })
+    ws.addEventListener('wheel', e => { e.preventDefault(); if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * .01), e.clientX, e.clientY); else { V.x -= e.deltaX; V.y -= e.deltaY; apply() } }, { passive: false })
+    let drag = null, moved = false
+    ws.onpointerdown = e => { if (e.target.closest('.tb')) return; drag = { x: e.clientX - V.x, y: e.clientY - V.y, sx: e.clientX, sy: e.clientY }; moved = false; ws.classList.add('drag') }
+    onpointermove = e => { if (!drag) return; if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 3) moved = true; if (moved) { V.x = e.clientX - drag.x; V.y = e.clientY - drag.y; apply() } }
+    onpointerup = e => { ws.classList.remove('drag'); const was = drag; drag = null; if (was && !moved) { const n = e.target.closest('.node'); if (n) location.hash = `p/gs-${by(n.dataset.id).file}/page` } }
+    ws.querySelector('.tb').onclick = e => { const z = e.target.dataset.z; if (z === 'in') zoomAt(1.25); if (z === 'out') zoomAt(.8); if (z === 'fit') fit() }
+    onkeydown = e => { if ('fFаА'.includes(e.key) && document.querySelector('.smap')) fit() }
+    fit(); draw()
+  }
+
+  // ── Страница: как сейчас открывается в песочнице, сверху «Страница | Виджеты»
+  let Q = {}, SUB = 0, QG = null
+  function page(gs, view) {
+    const p = byGs(gs), x = (p && PAGE[p.id]) || {}, name = p ? p.name : (FILES[gs] || [gs])[0]
+    if (QG !== gs) { Q = Object.fromEntries((x.states || []).map(([k, , , d]) => [k, d])); SUB = x.sub0 ? x.sub0[Q.state] : 0; QG = gs }
+    const src = () => p ? `../ui-pages/${p.file}.html?fit=1&` + new URLSearchParams(Q) : FILES[gs][1]
+    const app = document.getElementById('app'); app.innerHTML = T.page.replaceAll('Один матч Dota', esc(name))
+    const bar = app.querySelector('.h-12'), tabs = bar.children
+    tabs[0].onclick = () => location.hash = 'list'
+    bar.querySelector('.flex-1').insertAdjacentHTML('afterend', `<div class="flex items-center pr-2">${seg([['page', 'Страница'], ['widgets', 'Виджеты']], view)}</div>`)
+    bar.onclick = e => { const b = e.target.closest('[data-sw]'); if (b && (p || b.dataset.sw === 'page')) location.hash = `p/${gs}/${b.dataset.sw}` }
+    const frame = app.querySelector('.rounded-2xl'), panel = app.querySelector('aside .flex.h-full')
+    panel.querySelector('.text-xs.text-neutral-400').textContent = p ? `${plw(p.widgets.filter(inner).length)}` : ''
+    // правая панель: состояния страницы и подстраница — сегментами, как «Зритель»
+    const ctl = panel.querySelector('.flex.flex-col.gap-3')
+    const drawCtl = () => ctl.innerHTML = (x.states || []).map(([k, l, opts]) => `<div class="flex flex-col gap-1.5"><span class="text-xs text-neutral-400">${l}</span>${pseg(k, opts, Q[k])}</div>`).join('')
+      + (x.subs ? `<div class="flex flex-col gap-1.5"><span class="text-xs text-neutral-400">Подстраница</span>${pseg('sub', x.subs.map((s, i) => [String(i), s]), String(SUB))}</div>` : '')
+    drawCtl()
+    if (view === 'widgets') {
+      const ws_ = p.widgets.filter(inner)
+      frame.innerHTML = `<div class="swid">${ws_.map(w => `<section class="wd"><h3>${esc(w.name)} <span>${w.ver}${w.states.length ? ' · ' + w.states.length + ' состояний' : ''}</span></h3>
+        ${w.states.length ? `<div class="body"><div class="sts" data-w="${w.id}">${w.states.map((s, i) => `<button data-i="${i}" class="${i ? '' : 'on'}">${esc(s.name)}</button>`).join('')}</div><iframe loading="lazy" src="${SB + encodeURIComponent(w.states[0].id)}"></iframe></div>`
+        : '<div class="none">В Storybook нет — виден только на странице</div>'}</section>`).join('') || '<div class="none">Страница целиком, без виджетов</div>'}</div>`
+      frame.onclick = e => { const c = e.target.closest('.sts button'); if (!c) return; const st = c.parentElement, w = p.widgets.find(z => z.id === st.dataset.w)
+        st.querySelectorAll('button').forEach(z => z.classList.toggle('on', z === c)); st.nextElementSibling.src = SB + encodeURIComponent(w.states[+c.dataset.i].id) }
+      ctl.style.opacity = .4; ctl.style.pointerEvents = 'none'   // состояния страницы — для вида «Страница»
+      return
+    }
+    const box = frame.querySelector('[style*="inset"]'), fr = box.querySelector('iframe'), grip = box.children[1], lab = box.querySelector('.font-mono')
+    const fit = () => { const W = box.clientWidth - 16, k = Math.min(1, W / 1440); fr.style.transform = `scale(${k})`; fr.style.height = box.clientHeight / k + 'px'; grip.style.left = 1440 * k + 'px'; grip.style.height = box.clientHeight + 'px'; lab.textContent = `1440 × ${Math.round(box.clientHeight / k)} · ${Math.round(k * 100)}%` }
+    fr.src = src(); fr.onload = () => { if (x.subs && SUB !== x.sub0[Q.state]) goSub() }; fit(); onresize = fit
+    const goSub = (tries = 20) => { const d = fr.contentDocument, t = d && [...d.querySelectorAll('button, a, [role=tab]')].find(e => e.textContent.trim().startsWith(x.subs[SUB])); if (t) t.click(); else if (tries) setTimeout(() => goSub(tries - 1), 250) }
+    ctl.onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return
+      if (b.dataset.k === 'sub') { SUB = +b.dataset.v; drawCtl(); return goSub() }
+      Q[b.dataset.k] = b.dataset.v; if (b.dataset.k === 'state' && x.sub0) SUB = x.sub0[Q.state]; drawCtl(); fr.src = src() }
+  }
+</script>
+</body></html>

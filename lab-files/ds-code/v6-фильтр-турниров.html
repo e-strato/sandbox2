@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v6 · Фильтр турниров на настоящей странице «Турниры» (дирижёр 04.12 по v5: «показать на нормальном примере»). «Было» — сборка страниц из git (02.12), «Стало» — сейчас. Выбран бренд кликом. -->
+<title>v6 · Фильтр турниров — на странице</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row img { display: block; max-width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+</style></head>
+<body><main>
+  <h1>Фильтр турниров — на настоящей странице</h1>
+  <p class="lead">Страница «Турниры», в ленте брендов выбран бренд (клик). Сверху — как было до правки, снизу — как стало: фильтр теперь собран на атоме «Сегмент», цвет выбранного пункта — новое свойство атома «цвет пункта».</p>
+
+  <section class="it">
+    <h2>3. Фильтр турниров <span class="tag y">проверить</span></h2>
+    <div class="row"><h3>Выбран The International</h3><p>Цвет пункта и плашка турнира под лентой — те же. Выбранный пункт чуть уже (на 2–4 px): размер пункта теперь как у сегмента везде.</p><img src="img/v6-tf1.png" alt="" /></div>
+    <div class="row"><h3>Выбран другой бренд (LEC)</h3><p>То же: цвет — бренда турнира, остальное как было.</p><img src="img/v6-tf2.png" alt="" /></div>
+    <div class="row"><h3>Ещё бренд</h3><img src="img/v6-tf3.png" alt="" /></div>
+    <ul class="ch"><li>Что поменялось внутри: раньше фильтр рисовал разметку «как у сегмента» сам и перекрашивал её своими правилами; теперь это сам атом, а цвет выбранного — его свойство. Тот же цвет можно поставить любому сегменту на сайте.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2>6. MVP — «В твоём составе» <span class="tag v">в коде</span></h2>
+    <div class="row"><p>Сделано, как решили: у плашки виджета свойства «без стрелки» и «зелёный тон». На вид то же, что было; своя правка MVP убрана.</p><img src="img/v6-mvp.png" alt="" /></div>
+  </section>
+</main></body></html>

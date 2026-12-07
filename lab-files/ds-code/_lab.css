@@ -1,0 +1,21 @@
+  body { margin: 0; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  main { max-width: 1200px; margin: 0 auto; padding: var(--space-40) var(--space-24); display: grid; gap: var(--layout-widget-gap); }
+  h1 { font-size: var(--fs-title-1); line-height: var(--lh-title-1); margin: 0 0 var(--space-4); }
+  .lead { color: var(--w-muted-fg); margin: 0 0 var(--space-16); }
+  .it { background: var(--w-bg); border: 1px solid var(--w-border); border-radius: var(--radius-widget); padding: var(--pad-block); display: grid; gap: var(--space-12); }
+  .it h2 { margin: 0; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); display: flex; gap: var(--space-8); align-items: baseline; }
+  .it h2 small { color: var(--w-muted-fg); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); font-weight: 400; }
+  .n { color: var(--w-muted-fg); }
+  .why { margin: 0; color: var(--w-muted-fg); }
+  .pair { display: flex; flex-wrap: wrap; gap: var(--space-12); align-items: flex-start; }
+  figure { margin: 0; display: grid; gap: var(--space-6); }
+  figcaption { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  figure img { display: block; max-width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .w1 img { width: 230px; } .w2 img { width: 560px; } .w3 img { width: 340px; } .w4 img { width: 160px; } .w5 img { width: 120px; }
+  ul.ch { margin: 0; padding-left: var(--space-20); display: grid; gap: var(--space-4); }
+  .q { background: var(--w-mid-bg); border-radius: var(--radius-card); padding: var(--pad-card); }
+  .q b { color: var(--w-star); }
+  .tag { font-size: var(--fs-tag); line-height: var(--lh-tag); padding: var(--space-2) var(--space-6); border-radius: var(--radius-4); background: var(--w-muted); color: var(--w-muted-fg); }
+  .tag.v { background: var(--w-up-bg); color: var(--w-up-fg); }
+  .tag.w { background: var(--w-down-bg); color: var(--w-down-fg); }
+  .tag.y { background: var(--w-star-25); color: var(--w-star); }

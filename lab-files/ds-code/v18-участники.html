@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v18 · «Участники»: починен сломанный комментарий в стилях (07.12). Страница турнира, вид «Карточки». -->
+<title>v18 · «Участники» — починка стилей</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row img { display: block; max-width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+</style></head>
+<body><main>
+  <h1>«Участники» — починка стилей</h1>
+  <p class="lead">Комментарий в начале файла стилей закрывался на строку раньше — браузер выбрасывал первое правило виджета. Теперь правило работает: сглаживание шрифта, слой виджета, голубой цвет второй пары игроков (виден только в режиме пар).</p>
+  <section class="it"><h2>Было / стало <span class="tag v">в коде</span></h2>
+    <div class="row"><p>Компьютер. Разница — тоньше сглаживание текста; раскладка та же.</p><img src="img/v18-part-1440.png" alt="" /></div>
+    <div class="row"><p>Телефон — без разницы.</p><img src="img/v18-part-390.png" alt="" style="max-width: 760px;" /></div>
+  </section>
+</main></body></html>

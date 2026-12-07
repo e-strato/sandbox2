@@ -1,0 +1,23 @@
+/* Лаба «Карта сайта» — общий вид трёх вариантов. Значения — токенами (_t.css = ui/src/tokens/tokens.css) */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+main { padding: var(--space-24); display: grid; gap: var(--layout-widget-gap); }
+h1 { margin: 0; font-size: var(--fs-large-title); line-height: var(--lh-large-title); }
+h2 { margin: 0; font-size: var(--fs-title-3); line-height: var(--lh-title-3); }
+h3 { margin: 0; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); }
+a { color: inherit; }
+.muted { color: var(--w-muted-fg); }
+.lead { margin: 0; color: var(--w-muted-fg); }
+.box { background: var(--w-bg); border-radius: var(--radius-widget); padding: var(--pad-block); }
+.card { background: var(--w-mid-bg); border-radius: var(--radius-card); padding: var(--pad-card); }
+.chip { display: inline-flex; align-items: center; gap: var(--space-4); font-size: var(--fs-tag); line-height: var(--lh-tag); padding: var(--space-2) var(--space-6); border-radius: var(--radius-4); background: var(--w-muted); color: var(--w-muted-fg); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.chip.on { background: var(--w-primary); color: var(--w-primary-fg); }
+.chip.warn { background: var(--w-star-25); color: var(--w-star); }
+.cm { display: inline-flex; align-items: center; gap: var(--space-4); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-star); }
+.row { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; }
+.cap { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+button, .btn { font: inherit; font-size: var(--fs-body-1); line-height: var(--lh-body-1); color: var(--w-fg); background: var(--w-control); border: 0; border-radius: var(--radius-8); padding: var(--space-6) var(--space-12); cursor: pointer; text-decoration: none; }
+button:hover, .btn:hover { background: var(--w-hover); }
+.cover { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: var(--radius-card); background: var(--w-mid-bg); }
+.clickable { cursor: pointer; transition: background .15s; }
+.clickable:hover { background: var(--w-hover); }

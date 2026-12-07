@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v14 · «Структура»: дерево кода ↔ слои Figma (07.12). Отчёт целиком — задачи/07.12-структура.md -->
+<title>v14 · Структура: код ↔ Figma</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  table { width: 100%; border-collapse: collapse; font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  th, td { padding: var(--space-8) var(--space-10); border-bottom: 1px solid var(--w-border); text-align: left; vertical-align: top; }
+  th { color: var(--w-muted-fg); font-weight: 500; }
+  td b { color: var(--w-fg); }
+</style></head>
+<body><main>
+  <h1>«Структура»: код ↔ Figma</h1>
+  <p class="lead">Сравнил 27 компонентов: дерево из Storybook и слои Figma. 20 — совпадают (разница только в состоянии примера). Ниже — 7 настоящих расхождений. На вид ничего не меняется — это порядок в «дереве».</p>
+  <section class="it"><h2>Расхождения <span class="tag y">решить</span></h2>
+    <table>
+      <tr><th>Компонент</th><th>Что</th><th>Где лишнее</th><th>Предлагаю</th></tr>
+      <tr><td><b>Медиа матча</b></td><td>Карточка обёрнута в лишний div (ради клика)</td><td>Код</td><td>Клик — на саму карточку, обёртку убрать</td></tr>
+      <tr><td><b>«О серии» → Турнир</b></td><td>Шапка колонки — лишняя обёртка <code>st-tour__hd</code></td><td>Код</td><td>Убрать обёртку</td></tr>
+      <tr><td><b>Разбор (сайдбар)</b></td><td>Фото в своей рамке <code>spn__pic</code></td><td>Код</td><td>Убрать рамку, фото — атом как есть</td></tr>
+      <tr><td><b>Карточка матча</b></td><td>Форма команды (кружки) — в Figma атом «Форма», в коде рисуется ячейкой таблицы</td><td>Код</td><td>Завести атом «Форма» в коде и поставить сюда</td></tr>
+      <tr><td><b>Сравнение статистики</b></td><td>Лишние рамки «Head» и «Rows»</td><td>Figma</td><td>Claude-A — убрать рамки</td></tr>
+      <tr><td><b>График карты</b></td><td>Значок события в лишней рамке</td><td>Figma</td><td>Claude-A — убрать рамку</td></tr>
+      <tr><td><b>Настройки профиля</b></td><td>В Figma другая разметка, чем в коде (имена рамок не совпадают)</td><td>Figma</td><td>Claude-A — переименовать по классам кода</td></tr>
+    </table>
+    <ul class="ch"><li>Не считал расхождением: «О серии» целиком (внутри — готовые компоненты), «Команды на карте» и «Драфт» (в Figma и Storybook разные состояния примера).</li></ul>
+  </section>
+</main></body></html>

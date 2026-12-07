@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Карта сайта</title>
+<link rel="stylesheet" href="../site-map/_t.css" />
+<style>
+  html, body { margin: 0; height: 100%; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
+  /* Карта сайта — как в лабе «(C) Карта сайта» v15 */
+  .smap { position: relative; overflow: hidden; background-color: var(--w-page); background-image: radial-gradient(var(--w-white-18) 1px, transparent 1px); background-size: 24px 24px; cursor: grab;  }
+  .smap.drag { cursor: grabbing; }
+  .smap .world { position: absolute; top: 0; left: 0; transform-origin: 0 0; display: flex; gap: 160px; /* вне-токенов: расстояние колонок холста под линии */ align-items: center; padding: var(--space-40); }
+  .smap .stack { display: grid; gap: var(--space-64); }
+  .smap .area { position: relative; z-index: 1; background: var(--w-bg); border: 1px solid var(--w-border); border-radius: var(--radius-widget); padding: var(--space-16) var(--space-24) var(--space-24); display: grid; gap: var(--space-12); }
+  .smap .area > span { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); color: var(--w-muted-fg); }
+  .smap .nodes { display: flex; gap: 120px; /* вне-токенов: место под линию список → карточка */ align-items: start; }
+  .smap .node { width: 280px; display: grid; gap: var(--space-6); cursor: pointer; background: var(--w-mid-bg); border-radius: var(--radius-card); padding: var(--pad-card); outline: 2px solid transparent; color: var(--w-fg); }
+  .smap .node:hover { outline-color: var(--w-star); }
+  .smap .node img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: var(--radius-card); }
+  .smap .node b { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); font-weight: 500; }
+  .smap .node b .v { color: var(--w-muted-fg); font-weight: 400; }
+  .smap .wl { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .smap .chip, .swid .chip { font-size: var(--fs-tag); line-height: var(--lh-tag); padding: var(--space-2) var(--space-6); border-radius: var(--radius-4); background: var(--w-muted); color: var(--w-muted-fg); }
+  .smap .chip.sub { background: var(--w-a-bg); color: var(--w-a-fg); }
+  .smap svg { position: absolute; top: 0; left: 0; width: 1px; height: 1px; z-index: 2; pointer-events: none; overflow: visible; }
+  .smap path { fill: none; stroke: var(--w-white-30); stroke-width: 2; }
+  .smap path.x { stroke-dasharray: 6 6; opacity: 0; }
+  .smap svg.hi path { opacity: .2; }
+  .smap svg.hi path.on { opacity: 1; stroke: var(--w-star); }
+  .smap .tb { position: absolute; left: var(--space-16); top: var(--space-16); z-index: 3; display: flex; gap: var(--space-4); align-items: center; background: var(--w-bg); border-radius: var(--radius-8); padding: var(--space-4); color: var(--w-fg); }
+  .smap .tb button { background: var(--w-control); border-radius: var(--radius-6); padding: var(--space-4) var(--space-10); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+  .smap .tb span { min-width: 48px; text-align: center; font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  #ws.smap { position: absolute; inset: 0; }
+</style></head>
+<body><div class="smap" id="ws"></div>
+<script src="../site-map/_data.js"></script>
+<script>
+  // Карта страниц движка для песочницы (#/карта): клик по странице — её экран в песочнице
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+  const by = id => SITEMAP.find(p => p.id === id), byGs = gs => SITEMAP.find(p => 'gs-' + p.file === gs)
+  const vnum = v => +String(v).slice(1)
+  const ckey = w => w.snapKey || (w.file.match(/src\/engine\/(.+?)\/(?:v\d+\/|$)/) || [])[1]
+  const load = (u, d) => fetch(u).then(r => r.ok ? r.json() : d).catch(() => d)
+  // снимки версий (shoot.mjs) и комментарии к версиям (раскладываются из пачек «Лаборатории»)
+  const DATA = Promise.all([load('../_widget-snaps/index.json', {}), load('../_widget-snaps/comments.json', [])])
+  const verMap = (IDX, w) => (IDX[ckey(w)] || {}).versions || {}
+  const versOf = (IDX, w) => [...new Set([...Object.keys(verMap(IDX, w)), w.ver])].sort((a, b) => vnum(a) - vnum(b))
+  const go = h => { if (parent !== window) parent.location.hash = h; else location.hash = h }
+  const PAGE = {
+    match: { states: [['state', 'Матч', [['pre0', 'До матча'], ['draft', 'Драфт'], ['pre', 'Пики готовы'], ['live12', 'Первые 12′'], ['live', 'Live'], ['post', 'После']], 'live'],
+                      ['case', 'Особый случай', [['none', 'Нет'], ['announce', 'Анонс'], ['startDelay', 'Задержка'], ['waiting', 'Ждём старта'], ['delayed', 'Перенос'], ['cancel', 'Отмена'], ['subMatch', 'Замена на матч'], ['subTour', 'Замена на турнир'], ['nodata', 'Нет данных']], 'none'],
+                      ['auth', 'Зритель', [['in', 'Вошёл'], ['guest', 'Гость']], 'in']],
+             subs: ['О серии', 'Map 1', 'Map 2', 'Map 3'], sub0: { pre0: 0, draft: 1, pre: 1, live12: 3, live: 3, post: 3 } },
+    tournament: { states: [['tour', 'Турнир', [['ep7', 'Идёт · Ep. 7'], ['ti', 'Прошёл · TI']], 'ep7'], ['who', 'Кто', [['fan', 'Болельщик'], ['ed', 'Редактор']], 'fan']] },
+    player: { states: [['who', 'Игрок', [['pro', 'Про'], ['pub', 'Паблик']], 'pro']] },
+  }
+  const AREAS = [['Матч', ['match']], ['Турниры', ['tournaments', 'tournament']], ['Команды', ['teams', 'team']], ['Игроки', ['players', 'player']], ['Герои', ['heroes', 'hero']], ['Профиль', ['profile']]]
+  const MAIN = [['login', 'schedule'], ...AREAS.map(a => ['schedule', a[1][0]]), ...AREAS.filter(a => a[1][1]).map(a => [a[1][0], a[1][1]])]
+  const CROSS = [['match', 'tournament'], ['match', 'team'], ['match', 'player'], ['match', 'hero'], ['tournament', 'match'], ['tournament', 'team'], ['team', 'player'], ['team', 'match'], ['player', 'team'], ['player', 'hero'], ['hero', 'player']]
+
+  function map(ws) {
+    const node = id => { const p = by(id), x = PAGE[id] || {}
+      return `<div class="node" id="n-${id}" data-id="${id}"><img src="${p.cover}" alt="" draggable="false"><b>${p.name} <span class="v">${p.ver}</span></b>
+        ${x.subs ? `<div class="wl">${x.subs.map(s => `<span class="chip sub">${s}</span>`).join('')}</div>` : ''}</div>` }
+    ws.innerHTML = `<div class="world"><svg></svg>
+      <div class="area"><span>Вход</span><div class="nodes">${node('login')}</div></div>
+      <div class="area"><span>Главная</span><div class="nodes">${node('schedule')}</div></div>
+      <div class="stack">${AREAS.map(([t, ids]) => `<div class="area"><span>${t}</span><div class="nodes">${ids.map(node).join('')}</div></div>`).join('')}</div></div>
+      <div class="tb"><button data-z="out">−</button><span>100%</span><button data-z="in">+</button><button data-z="fit">Показать всё</button></div>`
+    const world = ws.querySelector('.world'), sv = ws.querySelector('svg'), V = { x: 0, y: 0, k: 1 }
+    const apply = () => { world.style.transform = `translate(${V.x}px,${V.y}px) scale(${V.k})`; ws.querySelector('.tb span').textContent = Math.round(V.k * 100) + '%' }
+    const fit = () => { const r = ws.getBoundingClientRect(), W = world.scrollWidth + 260, H = world.scrollHeight; V.k = Math.min((r.width - 32) / W, (r.height - 72) / H, 1); V.x = (r.width - W * V.k) / 2; V.y = (r.height - 56 - H * V.k) / 2; apply() }
+    const zoomAt = (f, cx, cy) => { const r = ws.getBoundingClientRect(); cx = (cx ?? r.left + r.width / 2) - r.left; cy = (cy ?? r.top + r.height / 2) - r.top; const k = Math.min(3, Math.max(.1, V.k * f)); V.x = cx - (cx - V.x) * k / V.k; V.y = cy - (cy - V.y) * k / V.k; V.k = k; apply() }
+    const bx = el => { const w = world.getBoundingClientRect(), r = el.getBoundingClientRect(); return { x: (r.left - w.left) / V.k, y: (r.top - w.top) / V.k, w: r.width / V.k, h: r.height / V.k } }
+    const nb = id => bx(ws.querySelector('#n-' + id))
+    const draw = () => {
+      const main = MAIN.map(([a, b]) => { const A = nb(a), B = nb(b), x1 = A.x + A.w, y1 = A.y + 80, x2 = B.x, y2 = B.y + 80, xm = x1 + Math.min(60, (x2 - x1) / 2); return `<path data-a="${a}" data-b="${b}" d="M${x1},${y1} H${xm} V${y2} H${x2}"/>` })
+      const S = bx(ws.querySelector('.stack')), right = S.x + S.w, o = {}, n = {}
+      const cross = CROSS.map(([a, b], i) => { const A = nb(a), B = nb(b), lane = right + 24 + i * 16, ya = A.y + 40 + (o[a] = (o[a] || 0) + 1) * 14, yb = B.y + 46 + (n[b] = (n[b] || 0) + 1) * 14
+        return `<path class="x" data-a="${a}" data-b="${b}" d="M${A.x + A.w},${ya} H${lane} V${yb} H${B.x + B.w}"/>` })
+      sv.innerHTML = main.join('') + cross.join('')
+    }
+    const hl = id => { sv.classList.toggle('hi', !!id); sv.querySelectorAll('path').forEach(p => { const on = !!id && (p.dataset.a === id || p.dataset.b === id); p.classList.toggle('on', on); if (p.classList.contains('x')) p.style.opacity = on ? 1 : 0 }) }
+    ws.querySelectorAll('.node').forEach(n => { n.onmouseenter = () => hl(n.dataset.id); n.onmouseleave = () => hl(null) })
+    ws.addEventListener('wheel', e => { e.preventDefault(); if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * .01), e.clientX, e.clientY); else { V.x -= e.deltaX; V.y -= e.deltaY; apply() } }, { passive: false })
+    let drag = null, moved = false
+    ws.onpointerdown = e => { if (e.target.closest('.tb')) return; drag = { x: e.clientX - V.x, y: e.clientY - V.y, sx: e.clientX, sy: e.clientY }; moved = false; ws.classList.add('drag') }
+    onpointermove = e => { if (!drag) return; if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 3) moved = true; if (moved) { V.x = e.clientX - drag.x; V.y = e.clientY - drag.y; apply() } }
+    onpointerup = e => { ws.classList.remove('drag'); const was = drag; drag = null; if (was && !moved) { const n = e.target.closest('.node'); if (n) go(`#/страница/gs-${by(n.dataset.id).file}`) } }
+    ws.querySelector('.tb').onclick = e => { const z = e.target.dataset.z; if (z === 'in') zoomAt(1.25); if (z === 'out') zoomAt(.8); if (z === 'fit') fit() }
+    onkeydown = e => { if ('fFаА'.includes(e.key) && document.querySelector('.smap')) fit() }
+    fit(); draw()
+  }
+
+  map(document.getElementById('ws'))
+</script></body></html>

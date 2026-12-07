@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v5 · Сверка ДС — сделано по решениям дирижёра 04.12 к v4 (вопросы 1–6). Снимки — Storybook, режим «Статично». -->
+<title>v5 · Сделано по вопросам</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row img { display: block; max-width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .cols { display: grid; gap: var(--space-28); }
+  .row img { max-width: 900px; }
+</style></head>
+<body><main>
+  <h1>Вопросы 1–6 — сделано, проверить</h1>
+  <p class="lead">По вашим ответам к v4. Где был вид, который атом не умел, — завёл его в сам атом или сделал особый компонент. На картинках подписано: было / стало, или сейчас / если убрать.</p>
+
+  <section class="it">
+    <h2>Сделано <span class="tag v">в коде</span></h2>
+    <div class="cols">
+      <div class="row"><h3>1. Черта стороны под героем — без скруглений</h3><p>В атом тега добавлено свойство «сторона»: прямая черта под картинкой, низ картинки без скругления. Лента событий берёт его вместо своей правки.</p><img src="img/v5-side.png" alt="" /></div>
+      <div class="row"><h3>2. Драфт — особый компонент «Ячейка героя драфта»</h3><p>Новый DraftHero (Storybook: Ядро → Особые): ждёт — серый, пик — цветной в рамке стороны, бан — крест, ход — вспышка. Вид тот же, что был; атом «Иконка героя» больше не перебивается.</p><img src="img/v5-draft.png" alt="" /><img src="img/v5-dhero.png" alt="" style="max-width: 220px;" /></div>
+      <div class="row"><h3>3. Фильтр турниров — цвет пункта у сегмента</h3><p>У атома «Сегмент» свойство «цвет пункта»: выбранный — плашкой цвета турнира. Фильтр турниров теперь настоящий атом сегмента (раньше рисовал похожую разметку сам).</p><img src="img/v5-filter.png" alt="" /></div>
+      <div class="row"><h3>5. Карточка матча — проигравшая тише</h3><p>Взял готовое свойство тега «тише». Отличие: раньше бледнее было только лого, теперь — весь тег (лого и имя), как у тега везде. При наведении — ярко.</p><img src="img/v5-card.png" alt="" /></div>
+    </div>
+  </section>
+
+  <section class="it">
+    <h2>Как будет — посмотреть <span class="tag y">решить</span></h2>
+    <div class="cols">
+      <div class="row"><h3>4. Прогнозы — «Да / Нет»</h3><p>Сделал: кнопка — атом как есть, строки «ответ · очки · процент» — её содержимое. На вид ничего не поменялось.</p><img src="img/v5-pred.png" alt="" style="max-width: 360px;" /></div>
+      <div class="row"><h3>6. MVP — «В твоём составе»</h3><p>Сейчас в этой плашке стрелку прячет своя правка — плашка никуда не ведёт. Если правку убрать — появится стрелка, как у «Взять в фэнтези». Вариант: у плашки виджета свойство «без стрелки». Не трогал — решите по картинке.</p><img src="img/v5-mvp.png" alt="" /></div>
+    </div>
+  </section>
+</main></body></html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v12 · Сделано по v11 (дирижёр 04.12). -->
+<title>v12 · Сделано по v11</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row img { display: block; max-width: 900px; width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .cols { display: grid; gap: var(--space-28); }
+</style></head>
+<body><main>
+  <h1>Сделано по v11</h1>
+  <section class="it"><h2>1. Всплывашки таблиц — особый компонент <span class="tag v">в коде</span></h2>
+    <div class="cols">
+      <div class="row"><p>«Всплывашка таблицы» (TablePopover): два вида — «Настройки» и «Фильтр». Вид тот же, теперь он у особого компонента, а не правкой поверх атома.</p><img src="img/v12-колонки.png" alt="" /></div>
+      <div class="row"><img src="img/v12-фильтр.png" alt="" /></div>
+    </div></section>
+  <section class="it"><h2>2–5 <span class="tag v">в коде</span></h2>
+    <ul class="ch">
+      <li>2. Кошелёк — у атома «Очки» свойство «рост»; на вид то же.</li>
+      <li>3. Импорты мимо index — 31 импорт кода переведён на index (если у index версия новее — берётся она). Все 8 страниц движка открываются без ошибок. Осталось: 81 подключение стилей старых версий (новая версия подтягивает CSS прошлых) — их надо сливать в один файл и переводить на токены, отдельный заход.</li>
+      <li>4. «Структура» — проверка готова: сторона кода снята, 105 компонентов, у 55 есть обёртки-кандидаты. Сторона Figma — после пересъёмки у Claude-A.</li>
+      <li>5. Claude-A — всё написано в чате.</li>
+    </ul></section>
+</main></body></html>

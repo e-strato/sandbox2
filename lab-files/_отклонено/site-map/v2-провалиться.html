@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v2 · Провалиться: страницы → страница (превью + виджеты) → виджет (состояния из Storybook + комментарии) -->
+<title>v2 · Провалиться</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .crumbs { display: flex; gap: var(--space-6); align-items: center; color: var(--w-muted-fg); }
+  .crumbs a { color: var(--w-muted-fg); text-decoration: none; } .crumbs a:hover { color: var(--w-fg); }
+  .crumbs b { color: var(--w-fg); font-weight: 500; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--layout-widget-gap); }
+  .grid .card { display: grid; gap: var(--space-8); }
+  .split { display: grid; grid-template-columns: 1fr 380px; gap: var(--layout-col-gap); align-items: start; }
+  .pv { position: relative; height: 760px; overflow: hidden; border-radius: var(--radius-card); background: var(--w-page); }
+  .pv iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 1900px; border: 0; transform: scale(.55); transform-origin: 0 0; }
+  .list { display: grid; gap: var(--space-6); }
+  .wi { display: flex; justify-content: space-between; align-items: center; gap: var(--space-8); }
+  .wi h3 { font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .sb { height: 620px; width: 100%; border: 0; border-radius: var(--radius-card); background: var(--w-page); }
+  .thread { display: grid; gap: var(--space-8); }
+  .c { display: grid; gap: var(--space-2); }
+  .c b { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); font-weight: 500; }
+  textarea { font: inherit; color: var(--w-fg); background: var(--w-mid-bg); border: 1px solid var(--w-border); border-radius: var(--radius-8); padding: var(--space-8); min-height: 72px; resize: vertical; }
+</style></head>
+<body><main id="app"></main>
+<script src="_data.js"></script><script src="_comments.js"></script>
+<script>
+  const SB = 'http://localhost:6007/iframe.html?viewMode=story&id='
+  const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
+  const app = document.getElementById('app')
+  const crumbs = (...xs) => `<nav class="crumbs">${xs.map((x, i) => i < xs.length - 1 ? `<a href="#${x[1]}">${x[0]}</a> ›` : `<b>${x[0]}</b>`).join(' ')}</nav>`
+
+  function home() {
+    app.innerHTML = `${crumbs(['Карта сайта', ''])}<h1>Карта сайта</h1>
+      <p class="lead">Уровень 1 — все страницы. Клик → страница и её виджеты → виджет, его состояния и комментарии.</p>
+      <div class="grid">${SITEMAP.map(p => `<a class="card clickable" href="#${p.id}" style="text-decoration: none">
+        <img class="cover" src="${p.cover}" alt=""><h2>${p.name}</h2>
+        <div class="row"><span class="cap">${p.widgets.length} виджетов · ${p.widgets.reduce((n, w) => n + w.states.length, 0)} состояний</span>${CM.page(p.id) ? `<span class="cm">● ${CM.page(p.id)}</span>` : ''}</div></a>`).join('')}</div>`
+  }
+  function page(p) {
+    app.innerHTML = `${crumbs(['Карта сайта', ''], [p.name, p.id])}<h1>${p.name}</h1>
+      <div class="split">
+        <div class="box" style="display: grid; gap: var(--space-8)"><div class="row" style="justify-content: space-between"><span class="cap">Превью страницы, как есть</span><a class="btn" href="../ui-pages/${p.file}.html" target="_blank">Открыть ↗</a></div>
+          <div class="pv"><iframe src="../ui-pages/${p.file}.html" loading="lazy"></iframe></div></div>
+        <div class="box list"><h2>Виджеты · ${p.widgets.length}</h2>${p.widgets.map(w => {
+          const n = CM.count(p.id + '/' + w.id)
+          return `<a class="card wi clickable" href="#${p.id}/${w.id}" style="text-decoration: none"><div><h3>${esc(w.name)}</h3><span class="cap">${[w.ver, w.states.length ? w.states.length + ' сост.' : 'нет в Storybook'].filter(Boolean).join(' · ')}</span></div>${n ? `<span class="cm">● ${n}</span>` : ''}</a>` }).join('') || '<p class="muted">Страница целиком</p>'}</div>
+      </div>`
+  }
+  function widget(p, w, si) {
+    const k = p.id + '/' + w.id, s = w.states[si]
+    app.innerHTML = `${crumbs(['Карта сайта', ''], [p.name, p.id], [w.name, k])}<h1>${esc(w.name)} <span class="muted">${w.ver}</span></h1>
+      <div class="split">
+        <div class="box" style="display: grid; gap: var(--space-8)">
+          <div class="row">${w.states.map((x, i) => `<a class="chip ${i === si ? 'on' : ''}" href="#${k}/${i}" style="text-decoration: none">${esc(x.name)}</a>`).join('') || '<span class="chip warn">Состояний в Storybook нет — смотреть на странице</span>'}</div>
+          ${s ? `<iframe class="sb" src="${SB + encodeURIComponent(s.id)}"></iframe>` : `<div class="pv"><iframe src="../ui-pages/${p.file}.html"></iframe></div>`}
+        </div>
+        <div class="box thread"><h2>Комментарии</h2>
+          ${CM.list(k).map(c => `<div class="card c"><b>${c.who}${c.state ? ' · ' + esc(c.state) : ''}</b>${esc(c.t)}</div>`).join('') || '<p class="muted">Пока пусто</p>'}
+          <textarea id="t" placeholder="Что проработать: наведение, состояние, референс…"></textarea>
+          <div class="row"><button id="add">Комментировать${s ? ' · ' + esc(s.name) : ''}</button><span class="cap">Хранится в этом браузере</span></div>
+        </div>
+      </div>`
+    document.getElementById('add').onclick = () => { const t = document.getElementById('t').value.trim(); if (t) { CM.add(k, t, s && s.name); widget(p, w, si) } }
+  }
+  function route() {
+    const [pid, wid, si] = decodeURIComponent(location.hash.slice(1)).split('/')
+    const p = SITEMAP.find(x => x.id === pid), w = p && p.widgets.find(x => x.id === wid)
+    w ? widget(p, w, +(si || 0)) : p ? page(p) : home()
+    scrollTo(0, 0)
+  }
+  addEventListener('hashchange', route); route()
+</script>
+</body></html>

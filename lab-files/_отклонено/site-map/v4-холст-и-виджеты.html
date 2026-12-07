@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v4 · Холст как в Figma (на основе v3) + клик по странице: экран делится, справа её виджеты подряд, живыми историями Storybook -->
+<title>v4 · Холст и виджеты</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  html, body { height: 100%; overflow: hidden; }
+  .app { display: grid; grid-template-columns: 1fr; height: 100vh; }
+  .app.split { grid-template-columns: 1fr 1fr; }
+  /* холст */
+  .ws { position: relative; overflow: hidden; background-color: var(--w-page); background-image: radial-gradient(var(--w-white-12) 1px, transparent 1px); background-size: 24px 24px; cursor: grab; }
+  .ws.drag { cursor: grabbing; }
+  .world { position: absolute; top: 0; left: 0; transform-origin: 0 0; }
+  .cols { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 320px); gap: var(--space-64); }
+  .col { display: grid; gap: var(--space-40); align-content: start; }
+  .col > .cap { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); }
+  .node { display: grid; gap: var(--space-6); cursor: pointer; background: var(--w-bg); outline: 2px solid transparent; }
+  .node:hover { outline-color: var(--w-border); }
+  .node.sel { outline-color: var(--w-star); }
+  .node img { aspect-ratio: 16 / 9; }
+  .node .wl { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  svg.lk { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; overflow: visible; }
+  svg.lk path { fill: none; stroke: var(--w-white-20); stroke-width: 2; }
+  svg.lk path.on { stroke: var(--w-star); }
+  .tb { position: absolute; left: var(--space-16); bottom: var(--space-16); z-index: 2; display: flex; gap: var(--space-4); align-items: center; background: var(--w-bg); border-radius: var(--radius-8); padding: var(--space-4); }
+  .tb button { padding: var(--space-4) var(--space-10); }
+  .tb .z { min-width: 52px; text-align: center; font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); cursor: pointer; }
+  .hint { position: absolute; left: var(--space-16); top: var(--space-16); z-index: 2; max-width: 520px; }
+  /* правая половина — виджеты страницы подряд */
+  .side { display: none; overflow: auto; background: var(--w-page); border-left: 1px solid var(--w-border); }
+  .app.split .side { display: block; }
+  .sh { position: sticky; top: 0; z-index: 2; background: var(--w-page); padding: var(--space-16) var(--space-16) var(--space-12); display: grid; gap: var(--space-8); border-bottom: 1px solid var(--w-border); }
+  .sh .row { justify-content: space-between; }
+  .toc { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .toc a { text-decoration: none; }
+  .stack { padding: var(--space-16); display: grid; gap: var(--layout-widget-gap); }
+  .wd { display: grid; gap: var(--space-8); scroll-margin-top: 120px; }
+  .wd .row { justify-content: space-between; }
+  .wd h3 span { color: var(--w-muted-fg); font-weight: 400; }
+  .wd .st { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .wd .st .chip { cursor: pointer; }
+  .wd iframe { width: 100%; height: 460px; border: 0; border-radius: var(--radius-card); background: var(--w-page); }
+  .none { padding: var(--space-16); border-radius: var(--radius-card); background: var(--w-mid-bg); color: var(--w-muted-fg); }
+</style></head>
+<body><div class="app" id="app">
+  <div class="ws" id="ws">
+    <div class="hint box"><b>Карта сайта</b> <span class="cap">· тяни холст мышью, ⌘ + колесо — масштаб, F — показать всё. Клик по странице — справа её виджеты подряд.</span></div>
+    <div class="world" id="world"><svg class="lk" id="sv"></svg><div class="cols" id="cols"></div></div>
+    <div class="tb"><button id="out">−</button><span class="z" id="zv">100%</span><button id="in">+</button><button id="fit">Показать всё</button></div>
+  </div>
+  <aside class="side" id="side"></aside>
+</div>
+<script src="_data.js"></script><script src="_comments.js"></script>
+<script>
+  const SB = 'http://localhost:6007/iframe.html?viewMode=story&id='
+  const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
+  const COLS = [['Вход', ['login', 'schedule', 'tournaments']], ['Событие', ['match', 'tournament']], ['Сущность', ['team', 'player', 'hero']], ['Списки и я', ['players', 'teams', 'heroes', 'profile']]]
+  const LINKS = [['login', 'schedule'], ['schedule', 'match'], ['schedule', 'tournament'], ['tournaments', 'tournament'], ['match', 'tournament'], ['match', 'team'], ['match', 'player'], ['match', 'hero'], ['tournament', 'match'], ['tournament', 'team'], ['tournament', 'hero'], ['team', 'player'], ['player', 'hero'], ['players', 'player'], ['teams', 'team'], ['heroes', 'hero'], ['schedule', 'profile']]
+  const by = id => SITEMAP.find(p => p.id === id)
+  const inner = w => !['SiteHeader', 'SiteFooter'].includes(w.id)
+  const $ = id => document.getElementById(id)
+
+  $('cols').innerHTML = COLS.map(([t, ids]) => `<div class="col"><span class="cap">${t}</span>${ids.map(id => { const p = by(id), n = CM.page(id)
+    return `<div class="card node" id="n-${id}" data-id="${id}">
+      <img class="cover" src="${p.cover}" alt="" draggable="false"><div class="row" style="justify-content: space-between"><h3>${p.name}</h3>${n ? `<span class="cm">● ${n}</span>` : ''}</div>
+      <div class="wl">${p.widgets.filter(inner).map(w => `<span class="chip">${esc(w.name)}</span>`).join('')}</div></div>` }).join('')}</div>`).join('')
+
+  // линии считаем в координатах мира (без масштаба)
+  function draw() {
+    const pos = el => ({ x: el.offsetLeft, y: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight })
+    $('sv').innerHTML = LINKS.map(([a, b]) => {
+      const A = pos($('n-' + a)), B = pos($('n-' + b)), same = Math.abs(A.x - B.x) < 10, fwd = B.x > A.x
+      const x1 = same ? A.x : fwd ? A.x + A.w : A.x, y1 = A.y + A.h / 2, x2 = same ? B.x : fwd ? B.x : B.x + B.w, y2 = B.y + B.h / 2
+      const d = same ? -60 : (x2 - x1) / 2
+      return `<path data-a="${a}" data-b="${b}" d="M${x1},${y1} C${x1 + d},${y1} ${x2 - (same ? -60 : d)},${y2} ${x2},${y2}"/>`
+    }).join('')
+  }
+  const hl = id => $('sv').querySelectorAll('path').forEach(p => p.classList.toggle('on', !!id && (p.dataset.a === id || p.dataset.b === id)))
+
+  // холст: перетаскивание, масштаб, «показать всё» — как в Figma
+  const V = { x: 0, y: 0, k: 1 }, ws = $('ws'), world = $('world')
+  const apply = () => { world.style.transform = `translate(${V.x}px,${V.y}px) scale(${V.k})`; $('zv').textContent = Math.round(V.k * 100) + '%' }
+  function fit() {
+    const r = ws.getBoundingClientRect(), W = world.scrollWidth, H = world.scrollHeight
+    V.k = Math.min((r.width - 64) / W, (r.height - 140) / H, 1); V.x = (r.width - W * V.k) / 2; V.y = 96 + (r.height - 140 - H * V.k) / 2; apply()
+  }
+  function zoomAt(f, cx, cy) {
+    const r = ws.getBoundingClientRect(); cx = (cx ?? r.left + r.width / 2) - r.left; cy = (cy ?? r.top + r.height / 2) - r.top
+    const k = Math.min(3, Math.max(.15, V.k * f)); V.x = cx - (cx - V.x) * k / V.k; V.y = cy - (cy - V.y) * k / V.k; V.k = k; apply()
+  }
+  ws.addEventListener('wheel', e => { e.preventDefault(); if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * .01), e.clientX, e.clientY); else { V.x -= e.deltaX; V.y -= e.deltaY; apply() } }, { passive: false })
+  let drag = null, moved = false
+  ws.addEventListener('pointerdown', e => { if (e.target.closest('.tb,.hint')) return; drag = { x: e.clientX - V.x, y: e.clientY - V.y, sx: e.clientX, sy: e.clientY }; moved = false; ws.classList.add('drag') })
+  addEventListener('pointermove', e => { if (!drag) return; if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 3) moved = true; if (!moved) return; V.x = e.clientX - drag.x; V.y = e.clientY - drag.y; apply() })
+  addEventListener('pointerup', e => {
+    ws.classList.remove('drag'); const was = drag; drag = null
+    if (was && !moved) { const n = e.target.closest('.node'); if (n) open(n.dataset.id) }
+  })
+  $('in').onclick = () => zoomAt(1.25); $('out').onclick = () => zoomAt(.8); $('fit').onclick = fit; $('zv').onclick = fit
+  addEventListener('keydown', e => { if (e.target.tagName === 'TEXTAREA') return; if (e.key === 'f' || e.key === 'F' || e.key === 'а' || e.key === 'А') fit(); if (e.key === 'Escape') close() })
+  document.querySelectorAll('.node').forEach(n => { n.onmouseenter = () => hl(n.dataset.id); n.onmouseleave = () => hl(cur) })
+
+  // правая половина: виджеты страницы подряд, у каждого — состояния переключателем
+  let cur = null
+  function open(id) {
+    const p = by(id); cur = id; hl(id)
+    document.querySelectorAll('.node').forEach(n => n.classList.toggle('sel', n.dataset.id === id))
+    $('app').classList.add('split')
+    const ws_ = p.widgets.filter(inner)
+    $('side').innerHTML = `<div class="sh">
+        <div class="row"><h2>${p.name} <span class="muted">· ${ws_.length} виджетов</span></h2><div class="row"><a class="btn" href="../ui-pages/${p.file}.html" target="_blank">Страница ↗</a><button id="x">Закрыть · Esc</button></div></div>
+        <div class="toc">${ws_.map(w => `<a class="chip" href="#w-${w.id}">${esc(w.name)}</a>`).join('')}</div></div>
+      <div class="stack">${ws_.map(w => { const n = CM.count(p.id + '/' + w.id)
+        return `<section class="box wd" id="w-${w.id}">
+          <div class="row"><h3>${esc(w.name)} <span>${w.ver}</span></h3>${n ? `<span class="cm">● ${n} комм.</span>` : ''}</div>
+          ${w.states.length ? `<div class="st" data-w="${w.id}">${w.states.map((s, i) => `<span class="chip ${i ? '' : 'on'}" data-i="${i}">${esc(s.name)}</span>`).join('')}</div>
+            <iframe loading="lazy" src="${SB + encodeURIComponent(w.states[0].id)}"></iframe>`
+          : `<div class="none">В Storybook нет — виден только на странице целиком</div>`}
+        </section>` }).join('') || '<div class="none">Страница целиком, без виджетов</div>'}</div>`
+    $('x').onclick = close
+    $('side').querySelectorAll('.st').forEach(st => st.onclick = e => {
+      const c = e.target.closest('[data-i]'); if (!c) return; const w = p.widgets.find(x => x.id === st.dataset.w)
+      st.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); st.nextElementSibling.src = SB + encodeURIComponent(w.states[+c.dataset.i].id)
+    })
+    requestAnimationFrame(fit)
+  }
+  function close() { cur = null; hl(null); $('app').classList.remove('split'); document.querySelectorAll('.node').forEach(n => n.classList.remove('sel')); requestAnimationFrame(fit) }
+
+  addEventListener('load', () => { draw(); fit() }); addEventListener('resize', fit); draw(); fit()
+</script>
+</body></html>

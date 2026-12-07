@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v11 · Что осталось по сверке ДС (дирижёр 04.12: «всё в лабе покажи, решу на просмотре»). -->
+<title>v11 · Что осталось</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row p b { color: var(--w-star); }
+  .row img { display: block; max-width: 460px; width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .cols { display: grid; gap: var(--space-28); }
+</style></head>
+<body><main>
+  <h1>Что осталось — 5 пунктов</h1>
+  <p class="lead">Вид меняется только в п. 1. Остальное — порядок в коде, на экране не видно.</p>
+
+  <section class="it">
+    <h2>1. Всплывашки таблиц «Колонки» и «Фильтр» <span class="tag y">решить</span></h2>
+    <div class="cols">
+      <div class="row"><h3>«Колонки» — как сейчас</h3><img src="img/v11-колонки.png" alt="" /></div>
+      <div class="row"><h3>«Фильтр» — как сейчас</h3><img src="img/v11-фильтр.png" alt="" /></div>
+      <p><b>Предлагаю:</b> оставить этот вид и сделать их особыми компонентами — «Настройки таблицы» и «Фильтр таблицы». Внутри — атомы (кнопки, сегмент), свой вид — только у оболочки. На экране ничего не меняется; в Figma появятся на странице «Особые». Если хотите другой вид — скажите, сделаю 3 варианта.</p>
+    </div>
+  </section>
+
+  <section class="it">
+    <h2>2. Кошелёк в шапке сайта <span class="tag y">решить</span></h2>
+    <div class="cols"><div class="row"><img src="img/v11-кошелёк.png" alt="" style="max-width: 340px;" />
+      <p>Когда очков стало больше, число зеленеет — это своя правка кошелька поверх атома «Очки». <b>Предлагаю:</b> свойство атома «Очки» — «тон: рост» (зелёный). На вид то же.</p></div></div>
+  </section>
+
+  <section class="it">
+    <h2>3. Импорты мимо index — 72 места в 22 компонентах <span class="tag">сделаю сам</span></h2>
+    <div class="cols"><div class="row"><p>Страница берёт компонент не «текущую версию», а конкретную старую папку или кусок старой версии (стили, подписи). Самые большие: «О серии» 8, обложка матча 7, шапка сайта 7, слайдер и фильтр «Матчей» по 6. Опасно тем, что правишь текущую версию — а на сайте стоит старая. На вид не меняется.</p></div></div>
+  </section>
+
+  <section class="it">
+    <h2>4. Проверка «Структура» <span class="tag">сделаю сам</span></h2>
+    <div class="cols"><div class="row"><p>Скрипт сравнит дерево компонента в коде со слоями в Figma: лишняя обёртка, другое имя, атом не тот — сразу видно, с какой стороны. Это инструмент для нас с Claude-A, на сайте ничего не меняется.</p></div></div>
+  </section>
+
+  <section class="it">
+    <h2>5. Передать Claude-A в Figma <span class="tag">сделаю сам</span></h2>
+    <div class="cols"><div class="row"><p>Виджет — фон блоков движка, без рамки, поля шапки 12; «Трансферы» на общей таблице; размер «Крупная цифра» 32; скругления по шкале; «Новости» — обычный виджет; тег в тексте на линии текста.</p></div></div>
+  </section>
+</main></body></html>

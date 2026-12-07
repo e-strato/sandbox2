@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v2 · Сверка ДС — правки кода сделаны по решениям дирижёра 04.12 (v1). «Было» — снимки v1, «Стало» — настоящий продукт после правки (ui-pages, Storybook) -->
+<title>v2 · Сделано — проверить</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" /></head>
+<body><main>
+  <h1>Сверка ДС — правки кода: сделано, проверить</h1>
+  <p class="lead">По решениям из v1. «Было» — до правки, «Стало» — настоящая страница после правки. Зелёная метка — на сайте, жёлтая — сделано, но на сайт не поставлено: решить.</p>
+
+  <section class="it">
+    <h2><span class="n">0</span> Index = что на сайте <span class="tag v">на сайте</span></h2>
+    <ul class="ch"><li>MVP: index → v3 (тот, что на странице матча); страница матча берёт его через index. Вид не менялся.</li>
+      <li>«Составы» и «Турнир» в «О серии» — так же, через index на v2.</li>
+      <li>Полоса расписания — не трогал: страница «Матчи» v8 берёт у неё только подписи и стили, саму полосу рисует сама. Это кусок старой версии — уйдёт в п. 7.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">1</span> Кнопки обложек → Button, «Трансляции» → особый компонент <span class="tag v">на сайте</span></h2>
+    <div class="pair">
+      <figure class="w1"><figcaption>Матч · было</figcaption><img src="img/1-обложка-матча-сейчас.png" alt="" /></figure>
+      <figure class="w1"><figcaption>Матч · стало</figcaption><img src="img/v2-1-обложка-матча.png" alt="" /></figure>
+      <figure class="w5"><figcaption>Герой · было</figcaption><img src="img/1-обложка-героя-сейчас.png" alt="" /></figure>
+      <figure class="w5"><figcaption>Герой · стало</figcaption><img src="img/v2-1-обложка-героя-кнопка.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>«О турнире», «О герое», «Об игроке», «О команде» — атом Button (secondary, S): высота та же 34; текст на 1 px крупнее (13 вместо 12), скругление 8 вместо 10.</li>
+      <li>Значок «i» — контурный (новый в атоме Icon: <code>info-outline</code>, Material Symbols Rounded); 18 вместо 15 — размер иконки кнопки S.</li>
+      <li>«Трансляции» — новый особый компонент StreamsButton (Storybook: Ядро → Особые → Трансляции): та же кнопка, в эфире — «● Идёт» и красноватый фон. Стоит в обложке матча и шапке страницы.</li>
+      <li>Фон Button secondary в атоме — теперь цвет кнопок обложки (<code>--c-control</code>). Посветлели все обычные кнопки сайта:</li></ul>
+    <div class="pair">
+      <figure class="w3"><figcaption>«Все трансферы» · было (низ виджета)</figcaption><img src="img/4-трансферы-сейчас.png" alt="" /></figure>
+      <figure class="w3"><figcaption>«Все трансферы» · стало</figcaption><img src="img/v2-1-кнопка-все-трансферы.png" alt="" /></figure>
+    </div>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">2</span> Турнир на странице команды — v2 <span class="tag v">на сайте</span></h2>
+    <div class="pair">
+      <figure class="w3"><figcaption>Было (v1)</figcaption><img src="img/2-турнир-команды-сейчас.png" alt="" /></figure>
+      <figure class="w3"><figcaption>Стало (v2)</figcaption><img src="img/v2-2-турнир-команды.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>«Tier 1» — атом Tier; «Групповой этап / Плей-офф» и «Верхняя / Нижняя» — атом Сегмент; «Верхняя / Нижняя» — под сеткой.</li>
+      <li>«Назад» — атом Button (ghost, XS). Скругление блока 12 вместо 14 — по канону блоков; всё в стилях — токенами.</li>
+      <li>Таблицу группы и «i» не трогал — в v1 не решали.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">3</span> Значок героя — атомом <span class="tag v">на сайте</span></h2>
+    <div class="pair">
+      <figure class="w2"><figcaption>Было</figcaption><img src="img/3-значок-героя-сейчас.png" alt="" /></figure>
+      <figure class="w2"><figcaption>Стало</figcaption><img src="img/v2-3-значок-героя.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>Та же картинка-значок, теперь атом «Иконка героя» (вид «значок»): 30, скругление 8 и подложка — как у атома везде. При прокрутке сжимается вместе с названием.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">4</span> «Трансферы» на общей таблице — v3 <span class="tag y">не на сайте — решить</span></h2>
+    <div class="pair">
+      <figure class="w3"><figcaption>Сейчас на сайте (v2, своя таблица)</figcaption><img src="img/4-трансферы-сейчас.png" alt="" /></figure>
+      <figure class="w3"><figcaption>v3 — общая таблица как есть</figcaption><img src="img/v2-4-трансферы-v3.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>Общая таблица в колонке 320 получается хуже: закреплённая колонка «Игрок» встаёт первой (дата уезжает), ники режутся, роль под лого («Запас», «Тренер») не помещается, стрелку пришлось сделать плашкой.</li>
+      <li>Причина — у ячейки таблицы нет вида «лого с подписью снизу» и «стрелка», и закреплённая колонка всегда первая.</li></ul>
+    <div class="q"><b>Решить:</b> (а) добавить в ячейку таблицы два вида — «лого + подпись снизу» и «стрелка-переход» — и порядок колонок с закреплённой не первой, потом «Трансферы» на неё; или (б) оставить «Трансферы» своей таблицей как особый компонент.</div>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">5</span> Значки соцсетей — атомом Icon <span class="tag v">на сайте</span></h2>
+    <div class="pair">
+      <figure class="w1"><figcaption>Было</figcaption><img src="img/5-футер-сейчас.png" alt="" /></figure>
+      <figure class="w1"><figcaption>Стало</figcaption><img src="img/v2-5-футер.png" alt="" /></figure>
+    </div>
+    <ul class="ch"><li>В атом Icon добавлены Twitch, YouTube, Discord, X. Telegram — из атома (знак чуть другой). Стили футера v1 перенесены в v2 — без импорта старой версии.</li></ul>
+  </section>
+
+  <section class="it">
+    <h2><span class="n">6–8</span> Перебивки, импорты, «Структура» <span class="tag">следующим заходом</span></h2>
+    <ul class="ch"><li>6 — убрать все 53 перебивки (решено: только атомы). Где без перебивки атом выглядит иначе, чем сейчас, — покажу снимками.</li>
+      <li>7 — импорты мимо index и куски старых версий, вид не меняется.</li>
+      <li>8 — проверка «Структура» (дерево кода ↔ слои Figma).</li></ul>
+  </section>
+</main></body></html>

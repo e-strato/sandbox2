@@ -1,0 +1,1 @@
+import{j as e,I as r}from"./Button-e2NbMWDg.js";function c({children:t,href:n="#",onClick:i,className:s}){return e.jsxs("a",{className:"widget-dock"+(s?" "+s:""),href:n,onClick:o=>{n==="#"&&o.preventDefault(),i?.()},children:[e.jsx("span",{children:t}),e.jsx(r,{name:"chevron-right",size:16})]})}export{c as W};

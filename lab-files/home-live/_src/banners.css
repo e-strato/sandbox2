@@ -1,0 +1,67 @@
+/* Лаба home-banner — баннер топ-матча (214-8). Всё токенами (режим 2). */
+.bn-wrap { margin-bottom: var(--layout-widget-gap); }
+.bn { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: var(--space-10); min-height: 176px; padding: var(--space-16) var(--space-24); border-radius: var(--radius-widget); background: var(--c-surface-widget); color: var(--c-text); box-shadow: inset 0 0 0 1px var(--w-white-8); }
+.bn-blur { position: absolute; inset: 0; z-index: -1; }
+.bn-blur img { position: absolute; top: -50%; width: 60%; height: 200%; object-fit: cover; filter: blur(64px) saturate(2.2) brightness(1.2); opacity: .9; }
+.bn-blur .a { left: -10%; }
+.bn-blur .b { right: -10%; }
+.bn-blur::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, var(--w-black-60), var(--w-black-20)); }
+.bn-why { position: absolute; top: var(--space-12); left: 50%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: var(--space-6); height: 26px; padding: 0 var(--space-10); border-radius: var(--radius-full); background: var(--c-gold); color: var(--c-page); font: var(--type-caption-1-strong); white-space: nowrap; }
+.bn-row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: var(--space-24); margin-top: var(--space-16); }
+.bn-side { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-12); min-width: 0; }
+.bn-side.is-b { flex-direction: row-reverse; }
+.bn-side b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-large-title); line-height: var(--lh-large-title); font-weight: 700; }
+.bn-k { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); min-width: 120px; }
+.bn-k b { font: var(--num-display); }
+.bn-k.is-big b { font: var(--num-hero); }
+.bn-k small { font: var(--num-caption-1); color: var(--c-text-2); }
+.bn-ft { display: flex; align-items: center; justify-content: space-between; gap: var(--space-12); }
+.bn-chips { display: flex; gap: var(--space-6); min-width: 0; overflow: hidden; }
+.bn-chip { flex: none; display: inline-flex; align-items: center; height: 24px; padding: 0 var(--space-10); border-radius: var(--radius-6); background: var(--w-white-10); color: var(--c-text); font: var(--type-caption-1); white-space: nowrap; }
+.bn-live { height: 26px; }
+.bn-remind { display: inline-flex; align-items: center; gap: var(--space-6); height: 26px; padding: 0 var(--space-10); border-radius: var(--radius-6); background: var(--w-white-10); font: var(--type-caption-1-medium); }
+
+/* b2 — постер на две стороны */
+.bn2 { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); grid-template-rows: 1fr auto; align-items: center; column-gap: var(--space-24); min-height: 220px; }
+.bn2-half { position: absolute; top: 0; bottom: 0; width: 50%; z-index: -1; overflow: hidden; }
+.bn2-half.is-a { left: 0; }
+.bn2-half.is-b { right: 0; }
+.bn2-half img { position: absolute; top: -30%; width: 120%; height: 160%; object-fit: cover; filter: blur(48px) saturate(2.4) brightness(1.1); opacity: .85; }
+.bn2-half.is-a img { left: -30%; }
+.bn2-half.is-b img { right: -30%; }
+.bn2-half::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, var(--w-black-20), var(--w-black-60)); }
+.bn2-t { display: flex; flex-direction: column; align-items: center; gap: var(--space-8); min-width: 0; }
+.bn2-t b { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-large-title); line-height: var(--lh-large-title); font-weight: 700; }
+.bn2-c { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); }
+.bn2-why { font-size: var(--fs-title-2); line-height: var(--lh-title-2); font-weight: 700; color: var(--c-gold); text-transform: none; }
+.bn2-sub { max-width: 420px; text-align: center; font: var(--type-caption-1); color: var(--c-text-2); }
+.bn2-ft { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; margin-top: var(--space-12); }
+
+/* b3 — топ дня тремя постерами */
+.bn3 { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: var(--layout-widget-gap); }
+.bn3-t { min-height: 176px; justify-content: flex-start; padding: var(--space-12) var(--space-16); }
+.bn3-hd { display: flex; align-items: center; justify-content: space-between; }
+.bn3-t .bn-why { position: static; transform: none; }
+.bn3-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--space-12); margin-top: var(--space-6); }
+.bn3-nm { display: grid; grid-template-columns: 1fr auto 1fr; gap: var(--space-8); font: var(--type-body-1); color: var(--c-text-2); }
+.bn3-nm b { color: var(--c-text); font-weight: 600; }
+.bn3-nm b:last-child { text-align: right; }
+.bn3-sub { font: var(--type-caption-1); color: var(--c-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bn3-t.is-first .bn-k b { font: var(--num-display); }
+
+/* b4 — живой баннер: график фоном */
+.bn4 { min-height: 196px; }
+.bn4-g { position: absolute; left: 0; right: 0; bottom: 0; z-index: -1; opacity: .6; }
+.bn4-g .mm { height: 176px; }
+.bn4-c { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); }
+.bn4-gold { font: var(--num-body-2-strong); }
+.bn4-gold.is-a { color: var(--c-radiant); }
+.bn4-gold.is-b { color: var(--c-dire); }
+.bn4-ev { display: flex; justify-content: center; min-height: 28px; }
+.bn4-pop { display: inline-flex; align-items: center; gap: var(--space-6); height: 28px; padding: 0 var(--space-12); border-radius: var(--radius-full); background: var(--w-surface-2-95); font: var(--type-caption-1-medium); animation: bn-pop 2.4s var(--ease-emph) forwards; }
+@keyframes bn-pop { 0% { opacity: 0; transform: translateY(8px) scale(.92); } 15% { opacity: 1; transform: none; } 80% { opacity: 1; } 100% { opacity: 0; transform: translateY(-6px); } }
+.bn4-pop.is-a { box-shadow: inset 0 0 0 1px var(--c-radiant); }
+.bn4-pop.is-b { box-shadow: inset 0 0 0 1px var(--c-dire); }
+.bn4-dots { display: flex; gap: var(--space-6); }
+.bn4-dots i { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--w-white-30); }
+.bn4-dots i.is-on { width: 18px; background: var(--c-text); }

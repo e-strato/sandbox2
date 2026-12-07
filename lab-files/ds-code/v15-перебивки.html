@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- v15 · Остаток перебивок атомов (07.12). Слева — сейчас, справа — если убрать правку места (снято прямо на странице). -->
+<title>v15 · Остаток перебивок</title>
+<link rel="stylesheet" href="_t.css" /><link rel="stylesheet" href="_lab.css" />
+<style>
+  .row { display: grid; gap: var(--space-6); }
+  .row h3 { margin: 0; font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+  .row p { margin: 0; color: var(--w-muted-fg); font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+  .row img { display: block; max-width: 100%; border-radius: var(--radius-card); border: 1px solid var(--w-border); }
+  .cols { display: grid; gap: var(--space-28); }
+</style></head>
+<body><main>
+  <h1>Остаток перебивок — решить по картинкам</h1>
+  <p class="lead">Слева — сейчас, справа — если убрать правку места и оставить атом как есть.</p>
+  <section class="it"><h2>Убрал молча <span class="tag v">в коде</span></h2>
+    <ul class="ch">
+      <li>Ленты турниров «Турниры», вкладки карт, список героев — правки для старой разметки, на странице уже не действовали (5).</li>
+      <li>«Новости» (иконка в сегменте) и фильтр таблицы (кнопки) — без правки вид тот же (4).</li>
+    </ul>
+  </section>
+  <section class="it"><h2>Меняется вид <span class="tag y">решить</span></h2>
+    <div class="cols">
+      <div class="row"><h3>1. Команды на карте — герои и игроки</h3><p>Правки: размер ника, цифры позиции моноширинные, цвет позиции (подходит / нет). Без них ники и цифры чуть другие.</p><img src="img/v15-mapteams.png" alt="" /><p>Предлагаю: оставить — цвет позиции «подходит / нет» сделать свойством атома «Иконка героя».</p></div>
+      <div class="row"><h3>2. «О турнире» — лого в шапке</h3><p>Без правки лого турнира другого размера.</p><img src="img/v15-about.png" alt="" /><p>Предлагаю: убрать, взять размер тега L.</p></div>
+      <div class="row"><h3>3. Аватар в шапке сайта</h3><p>Без правки — другое скругление и нет подсветки при наведении.</p><img src="img/v15-avatar.png" alt="" style="max-width: 240px;" /><p>Предлагаю: подсветку при наведении — в атом «Аватар» (для кликабельного), правку убрать.</p></div>
+      <div class="row"><h3>4. Меню выбора игры в шапке</h3><p>Без правки меню чуть шире, поля другие.</p><img src="img/v15-games.png" alt="" /><p>Предлагаю: убрать — меню как всплывашка везде.</p></div>
+    </div>
+  </section>
+</main></body></html>
