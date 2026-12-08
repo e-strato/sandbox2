@@ -1,0 +1,165 @@
+/* Токены продукта — один источник цвета, текста, радиусов и отступов.
+   Перенесены из лабы: widget-tournament/_w.css (палитра shadcn/ui dark, zinc) + widgets-unified/_type.css (текст), дирижёр 20–22.10.
+   Правило: в компонентах цвет и шрифт — только var(--…); новое значение — сначала сюда. */
+:root {
+  color-scheme: dark;
+  /* цвет */
+  --w-page: #000; --w-bg: #09090b; --w-fg: #fafafa; --w-muted: #27272a; --w-muted-fg: #a1a1aa; --w-border: #27272a; --w-ring: #52525b;
+  --w-hover: #3f3f46; --w-skel: #3f3f46;
+  --w-primary: #fafafa; --w-primary-fg: #18181b;
+  --w-up: #22c55e; --w-up-bg: rgba(34, 197, 94, .12); --w-up-fg: #86efac;
+  --w-down: #ef4444; --w-down-bg: rgba(239, 68, 68, .14); --w-down-fg: #fca5a5; --w-mid-bg: #18181b; --w-control: #202023;
+  --w-star: #facc15; --w-a: #60a5fa; --w-a-bg: rgba(96, 165, 250, .26); --w-a-fg: #bfdbfe; --w-b: #f59e0b;
+  /* прозрачные (03.12, Figma overlay/*): белый и чёрный поверх фона — число = непрозрачность в % */
+  --w-white-0: rgba(255, 255, 255, 0); --w-white-2: rgba(255, 255, 255, .02); --w-white-3: rgba(255, 255, 255, .03); --w-white-4: rgba(255, 255, 255, .04); --w-white-5: rgba(255, 255, 255, .05); --w-white-6: rgba(255, 255, 255, .06); --w-white-7: rgba(255, 255, 255, .07); --w-white-8: rgba(255, 255, 255, .08); --w-white-10: rgba(255, 255, 255, .1); --w-white-12: rgba(255, 255, 255, .12); --w-white-18: rgba(255, 255, 255, .18); --w-white-20: rgba(255, 255, 255, .2); --w-white-27: rgba(255, 255, 255, .27); --w-white-30: rgba(255, 255, 255, .3); --w-white-60: rgba(255, 255, 255, .6); --w-white-70: rgba(255, 255, 255, .7);
+  --w-black-35: rgba(0, 0, 0, .35); --w-black-40: rgba(0, 0, 0, .4); --w-black-50: rgba(0, 0, 0, .5); --w-black-55: rgba(0, 0, 0, .55); --w-black-60: rgba(0, 0, 0, .6); --w-black-66: rgba(0, 0, 0, .66); --w-black-72: rgba(0, 0, 0, .72); --w-black-80: rgba(0, 0, 0, .8); --w-black-85: rgba(0, 0, 0, .85); --w-black-90: rgba(0, 0, 0, .9);
+  --w-gray-0: rgba(102, 102, 102, 0); --w-gray-13: rgba(102, 102, 102, .13); --w-gray-30: rgba(102, 102, 102, .3);   /* рамка сегмента v3 */
+  --w-bg-85: rgba(9, 9, 11, .85); --w-star-25: rgba(250, 204, 21, .25); --w-a-35: rgba(96, 165, 250, .35); --w-gold-20: rgba(242, 193, 78, .2);
+  /* 03.12: hex из компонентов — сюда (белый/чёрный и прозрачные подложки) */
+  --w-black: #000; --w-black-47: rgba(0, 0, 0, .47); --w-black-53: rgba(0, 0, 0, .53); --w-black-67: rgba(0, 0, 0, .67); --w-black-87: rgba(0, 0, 0, .87); --w-black-93: rgba(0, 0, 0, .93); --w-surface-2-70: rgba(24, 24, 27, .7); --w-surface-2-87: rgba(24, 24, 27, .87); --w-surface-2-95: rgba(24, 24, 27, .95); --w-surface-95: rgba(17, 17, 19, .95); --w-white: #fff; --w-white-13: rgba(255, 255, 255, .13); --w-white-19: rgba(255, 255, 255, .19);
+  /* 03.12: цвета со смыслом из компонентов — золото LoL, атрибуты героя, вторая пара игроков */
+  --c-lol-gold-1: #f0e6d2; --c-lol-gold-2: #c8aa6e; --c-lol-gold-3: #785a28; --c-attr-agi: #46a758; --c-attr-int: #3e8ef7; --c-attr-all: #c8a26b; --c-pair-2: #38bdf8;
+  --c-gs-ink: #0b0910; --c-gs-violet: #6115d8; --c-gs-signal: #7b55e8; --c-gs-lilac: #c9b8ff; --c-gs-blaze: #ff5a1f; --c-gs-deep: #1b0c35;   /* бренд GoatScout — страница входа */
+  /* 03.12: из rgb(… / a) компонентов */
+  --w-black-14: rgba(0, 0, 0, .14); --w-white-14: rgba(255, 255, 255, .14); --w-white-16: rgba(255, 255, 255, .16); --w-black-20: rgba(0, 0, 0, .2); --w-black-22: rgba(0, 0, 0, .22); --w-black-28: rgba(0, 0, 0, .28); --w-black-30: rgba(0, 0, 0, .3); --w-black-45: rgba(0, 0, 0, .45); --w-white-50: rgba(255, 255, 255, .5); --w-black-70: rgba(0, 0, 0, .7); --w-black-95: rgba(0, 0, 0, .95);
+  /* сведено 12.11 из локальных переменных компонентов (повторялись в 3+ местах) */
+  --w-zinc-200: #e4e4e7; --w-zinc-300: #d4d4d8; --w-zinc-500: #71717a;   /* светлый текст · текст в подсказке · «нет данных», счётчики */
+  --w-surface: #111113; --w-surface-2: #18181b;                          /* фон всплывашек и подложек */
+  --w-red: #e5484d;                                                       /* live, Dire, поражение, падение */
+  --w-green: #2fbf71; --w-green-2: #30a46c;                               /* Radiant, победа, «угадал» */
+  --w-gold: #FFB23F;                                                      /* золото (на матче) — цвет Марата (amber, 08.12); баллы с 16.11 — фиолетовые (--c-brand) */
+  --w-violet: #6115D8; --w-violet-glow: #7B55E8;                          /* акцент портала — цвета Марата (goatscout-design, 08.12; было #3f238b) · блик «Новый» и фокус */
+  /* радиусы */
+  --w-r: 12px; --w-r-sm: 8px;
+  /* ── Шрифт и текст (лаба fonts, дирижёр 18.11): роли как во Fluent 2, размеры — из нашего кода (частые сочетания размер / строка), интерфейс плотный — крупнее 26 нет.
+        Цифры — Geist Mono (лаба fonts v4); названия — пока основной (решить с начальником) ── */
+  /* семейства */
+  --font-sans: "Google Sans", "Google Sans Flex", "Google Sans Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;   /* цифры, счёт, рейтинг, время, маленькие плашки */
+  --font-display: var(--font-sans);                                       /* названия турниров, ключевые метрики промокарточек — пока = основной */
+  /* размер / высота строки по ролям (в скобках — сколько раз было в коде до токенов) */
+  --fs-micro: 9px;        --lh-micro: 12px;        /* 8–9 (58): метки на аватарах, оси графиков */
+  --fs-tag: 10px;         --lh-tag: 14px;          /* 10 (139 с --t-tag): плашки */
+  --fs-caption-2: 11px;   --lh-caption-2: 14px;    /* 11 (96): заголовки колонок, подписи */
+  --fs-caption-1: 12px;   --lh-caption-1: 16px;    /* 12 (59): вторые строки, ссылки */
+  --fs-body-1: 13px;      --lh-body-1: 18px;       /* 13 (104): текст таблиц и списков */
+  --fs-body-2: 14px;      --lh-body-2: 20px;       /* 14 (73): текст страницы; Strong — заголовок виджета */
+  --fs-subtitle-2: 15px;  --lh-subtitle-2: 20px;   /* 15 (17): заголовки карточек */
+  --fs-subtitle-1: 16px;  --lh-subtitle-1: 22px;   /* 16 (10) */
+  --fs-title-3: 18px;     --lh-title-3: 24px;      /* 18 (10) */
+  --fs-title-2: 20px;     --lh-title-2: 26px;      /* 20 (4) */
+  --fs-title-1: 22px;     --lh-title-1: 28px;      /* 22 (12): заголовок страницы */
+  --fs-large-title: 26px; --lh-large-title: 32px;  /* 24–34 (13): крупный счёт, промо — потолок текста */
+  --fs-display: 32px;     --lh-display: 38px;      /* «Крупная цифра» (дирижёр 04.12, сверка ДС): итоги профиля, баланс, счёт в слайдере — только цифры */
+  --fs-hero: 56px;        --lh-hero: 60px;         /* «Герой-цифра» (дирижёр 07.12): одно большое число блока — «Статистика серии» */
+  /* роли — font целиком, вес входит в токен (дирижёр 18.11: как в Figma — один токен = один стиль, font-weight отдельно не ставим): Regular 400 · Medium 500 · Strong 600 */
+  --type-micro: 600 var(--fs-micro)/var(--lh-micro) var(--font-sans);
+  --type-tag: 600 var(--fs-tag)/var(--lh-tag) var(--font-sans);
+  --type-caption-2: 400 var(--fs-caption-2)/var(--lh-caption-2) var(--font-sans);
+  --type-caption-2-medium: 500 var(--fs-caption-2)/var(--lh-caption-2) var(--font-sans);
+  --type-caption-2-strong: 600 var(--fs-caption-2)/var(--lh-caption-2) var(--font-sans);
+  --type-caption-1: 400 var(--fs-caption-1)/var(--lh-caption-1) var(--font-sans);
+  --type-caption-1-medium: 500 var(--fs-caption-1)/var(--lh-caption-1) var(--font-sans);
+  --type-caption-1-strong: 600 var(--fs-caption-1)/var(--lh-caption-1) var(--font-sans);
+  --type-body-1: 400 var(--fs-body-1)/var(--lh-body-1) var(--font-sans);
+  --type-body-1-medium: 500 var(--fs-body-1)/var(--lh-body-1) var(--font-sans);
+  --type-body-1-strong: 600 var(--fs-body-1)/var(--lh-body-1) var(--font-sans);
+  --type-body-2: 400 var(--fs-body-2)/var(--lh-body-2) var(--font-sans);
+  --type-body-2-strong: 600 var(--fs-body-2)/var(--lh-body-2) var(--font-sans);
+  --type-subtitle-2: 600 var(--fs-subtitle-2)/var(--lh-subtitle-2) var(--font-sans);
+  --type-subtitle-1: 600 var(--fs-subtitle-1)/var(--lh-subtitle-1) var(--font-sans);
+  --type-title-3: 600 var(--fs-title-3)/var(--lh-title-3) var(--font-sans);
+  --type-title-2: 600 var(--fs-title-2)/var(--lh-title-2) var(--font-sans);
+  --type-title-1: 600 var(--fs-title-1)/var(--lh-title-1) var(--font-display);
+  --type-large-title: 600 var(--fs-large-title)/var(--lh-large-title) var(--font-display);
+  /* цифры в тексте — та же роль, что у текста рядом, моноширинным (Figma: Numeric/…) */
+  --num-micro: 600 var(--fs-micro)/var(--lh-micro) var(--font-mono);
+  --num-tag: 600 var(--fs-tag)/var(--lh-tag) var(--font-mono);
+  --num-caption-2: 500 var(--fs-caption-2)/var(--lh-caption-2) var(--font-mono);
+  --num-caption-2-strong: 600 var(--fs-caption-2)/var(--lh-caption-2) var(--font-mono);
+  --num-caption-1: 500 var(--fs-caption-1)/var(--lh-caption-1) var(--font-mono);
+  --num-caption-1-strong: 600 var(--fs-caption-1)/var(--lh-caption-1) var(--font-mono);
+  --num-body-1: 500 var(--fs-body-1)/var(--lh-body-1) var(--font-mono);
+  --num-body-1-strong: 600 var(--fs-body-1)/var(--lh-body-1) var(--font-mono);
+  --num-body-2: 500 var(--fs-body-2)/var(--lh-body-2) var(--font-mono);
+  --num-body-2-strong: 600 var(--fs-body-2)/var(--lh-body-2) var(--font-mono);
+  --num-display: 600 var(--fs-display)/var(--lh-display) var(--font-mono);   /* «Крупная цифра» 32 — дирижёр 04.12 */
+  --num-hero: 500 var(--fs-hero)/var(--lh-hero) var(--font-mono);   /* «Герой-цифра» 56 — дирижёр 07.12 */
+  --type-display: 700 var(--fs-display)/var(--lh-display) var(--font-display);
+  --type-hero: 700 var(--fs-hero)/var(--lh-hero) var(--font-display);   /* ⚠️ сверх шкалы (дирижёр 08.12): буква-заглушка фото игрока в «Составе» команды — уникальный крупный текст 56 */
+  /* крупные числа — не заголовки, а метрики: баллы, шанс %, кошелёк, перевес золота (дирижёр 18.11: имена одинаковые в коде и Figma — Metric/S…XL) */
+  --metric-s: 600 var(--fs-subtitle-2)/var(--lh-subtitle-2) var(--font-mono);    /* 15/20 */
+  --metric-m: 600 var(--fs-title-3)/var(--lh-title-3) var(--font-mono);          /* 18/24 */
+  --metric-l: 600 var(--fs-title-1)/var(--lh-title-1) var(--font-mono);          /* 22/28 */
+  --metric-xl: 600 var(--fs-large-title)/var(--lh-large-title) var(--font-mono); /* 26/32 */
+  /* сетка */
+  --g-hd: 52px; --g-row: 52px; --g-cell: 32px; --g-pad: 12px;
+  /* раскладка страницы (дирижёр 23.11): между главной и боковой колонкой · между виджетами внутри колонки */
+  --layout-col-gap: var(--space-12); --layout-widget-gap: var(--space-12);   /* 27.11 (165-6, лаба page-gaps v5): было 16 — дирижёр: «давай 12 ставим» */
+  /* 27.11 (165-6, дирижёр: «отступы между колонками и между блоками — 16, никаких 24; крошки к заголовку — свой отступ ≈ 4; правая колонка — одно правило для всех страниц»):
+     крошки → первый блок под ними · верх правой колонки = высота крошек (14) + их отступ — вровень с первым блоком основной колонки */
+  --layout-radius: var(--radius-12);   /* 27.11 (158-37, правило «в»): одно скругление у всех блоков страницы — виджеты, обложка, плитки, шапка */
+  --layout-crumbs-gap: var(--space-4); --layout-aside-top: calc(var(--crumbs-h) + var(--layout-crumbs-gap));
+  /* поля и скругления блоков (лаба block-pads v21, дирижёр 01.12): одно поле у всех блоков, по уровням — блок → карточка внутри → её содержимое */
+  --pad-block: var(--space-12);      /* поле блока (виджет, плитка, обложка): от края до содержимого */
+  --pad-card: var(--space-12);       /* поле карточки внутри блока: от её края до содержимого */
+  --widget-hd-h: 48px;               /* шапка виджета — одна высота у всех */
+  --radius-widget: var(--layout-radius);   /* виджеты, плитки, обложки — 12 */
+  --radius-card: var(--radius-8);    /* карточки внутри блока; кнопки, сегменты, чипы — своими скруглениями */
+  /* прилипание (лаба block-pads v21): крошки липнут под шапкой сайта и видны всегда; одна линия прилипания — шапка сайта + крошки + отступ */
+  --crumbs-h: 14px;                  /* высота строки крошек */
+  --crumbs-stuck-opacity: .5;        /* текст крошек при прокрутке */
+  --stuck-fade-h: 16px;              /* полоса под прилипшей шапкой — мягкий спад до прозрачного */
+  --stuck-wide: 4px;                 /* прилипшая шапка шире на столько с каждой стороны — вместе со сжатием */
+  /* ── Шкалы (12.11, петля улучшений; образец — shadcn/ui + Radix, линейка — IBM Carbon). Имя = значение в px: точное соответствие, вид не меняется ── */
+  /* отступы: padding / margin / gap. Нечётные 1, 3, 5, 7 — оптические подгонки лабы, оставлены числом */
+  --space-2: 2px; --space-4: 4px; --space-6: 6px; --space-8: 8px; --space-10: 10px; --space-12: 12px; --space-14: 14px;
+  --space-16: 16px; --space-20: 20px; --space-24: 24px; --space-28: 28px; --space-32: 32px; --space-40: 40px; --space-64: 64px;
+  /* скругления */
+  --radius-2: 2px; --radius-4: 4px; --radius-6: 6px; --radius-8: 8px; --radius-10: 10px; --radius-12: 12px; --radius-14: 14px; --radius-full: 999px;
+  /* тени */
+  --shadow-ring: inset 0 0 0 1px var(--w-border);                       /* обводка без смены размера */
+  --shadow-pop: 0 0 0 1px var(--w-border), 0 8px 24px #0008;           /* всплывашка, подсказка */
+  /* движение */
+  --dur-120: .12s; --dur-150: .15s; --dur-200: .2s; --dur-250: .25s; --dur-300: .3s; --dur-350: .35s; --dur-400: .4s; --dur-500: .5s;
+  --ease-soft: cubic-bezier(.2, .8, .2, 1);     /* мягкий выезд */
+  --ease-emph: cubic-bezier(.3, .7, .2, 1);     /* выразительный */
+  --ease-spring: cubic-bezier(.3, 1.3, .5, 1);  /* пружина (подложка вкладок) */
+  --ease-back: cubic-bezier(.34, 1.5, .5, 1);   /* с отскоком */
+  /* слои (z-index) — только «глобальные»; 0–5 внутри компонента остаются числом */
+  --z-header: 7; --z-pop: 30; --z-overlay: 100; --z-modal: 1000; --z-top: 9999;
+  /* брейкпоинты — для справки и JS (в @media var() не работает): движок — десктоп */
+  --bp-phone: 390px; --bp-tablet: 800px; --bp-desktop: 1440px;
+
+  /* ── Смысловой слой цвета: компоненты берут смысл, палитра — под ним. Вторая тема = переопределить только этот слой ── */
+  --c-text: var(--w-fg); --c-text-2: var(--w-muted-fg);
+  --c-text-3: #8d8d94;   /* третий уровень текста: ≥ 4,5 : 1 на всех фонах (было #71717a — 4,1 : 1; дирижёр 12.11 «добьём контраст») */
+  --c-border: var(--w-border); --c-surface: var(--w-bg); --c-surface-2: var(--w-mid-bg); --c-surface-widget: #141416; /* фон блоков движка (виджеты, шапка сайта, плитки) — дирижёр 01.12, лаба block-pads v13 */ --c-surface-widget-stuck: #1c1c1f; /* прилипшая шапка страницы — светлее блоков (лаба block-pads v21) */ --c-control: var(--w-control); --c-page: var(--w-page);
+  --c-danger: var(--w-red); --c-success: var(--w-green); --c-live: var(--w-red); --c-accent: var(--w-violet-glow); --c-gold: var(--w-gold);
+  --c-on-success: #06210f; --c-on-danger: #2a0708;   /* тёмный текст на залитых «Да» / «Нет» */
+  /* акцент портала (16.11, DECISIONS «акцент и жёлтый»): тиры, главные кнопки, выбранное, баллы, «Новый». Один цвет, без светлого: текстом на чёрном не читается — только заливкой с белым */
+  --c-brand: var(--w-violet); --c-on-brand: #fff; --c-brand-glow: var(--w-violet-glow);
+  --c-brand-2: #4A2186; --c-brand-3: #1B0C35;   /* Tier 2 · Tier 3 — цвета Марата (08.12) */
+  /* стороны в играх (голосовое 16.11, 16-2; лаба side-colors v4–v5, DECISIONS 18.11): цвета самой игры — «хорошо / плохо» у нас фиолетом и штриховкой, не путаются.
+     Дота — как в клиенте (чистые зелёный / красный, = --w-up / --w-down); LoL — CSS клиента, история матчей; CS — «цветной» (дирижёр 18.11: клиентские #96C8FA / #EABE54 блёклые) */
+  --c-side-dota-radiant: #22c55e; --c-side-dota-dire: #ef4444;
+  --c-side-lol-blue: #0A96AA; --c-side-lol-red: #BE1E37;
+  --c-side-cs-ct: #5D79AE; --c-side-cs-t: #DE9B35;
+  /* стороны Dota — как подписи «Radiant / Dire» под командами (MapTeams): кнопки прогноза на команду */
+  --c-radiant: var(--c-side-dota-radiant); --c-dire: var(--c-side-dota-dire);
+  --c-skeleton: var(--w-skel);
+
+  /* акцент live-вкладок (w-tabs-s) */
+  --wts-violet: #8b5cf6; --wts-violet-fg: #a78bfa;
+}
+html, body { background: var(--c-page); color: var(--c-text); font: var(--type-body-2); margin: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+*, *::before, *::after { box-sizing: border-box; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* Системная настройка «уменьшить движение» — анимации и переходы почти мгновенные (WCAG 2.3.3, Carbon/Material) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+/* Видимый фокус с клавиатуры — единый для всех интерактивных (мышью не появляется) */
+:where(button, a, [role="button"], [role="tab"], [tabindex]):focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; }

@@ -24,10 +24,10 @@ const nd = <span className="mc__nd">—</span>
 const win = (m: LM, i: number) => (m.state === 'done' ? (m.series[i] > m.series[1 - i] ? 1 : -1) : 0)
 
 /** Мини-график в языке MapGraph: rich — шкала 10′, время карты плашкой, значки объектов */
-export function MiniMG({ m, h = 84, rich, noVal, clean }: { m: LM; h?: number; rich?: boolean; noVal?: boolean; clean?: boolean }) {
+export function MiniMG({ m, h = 84, rich, noVal, clean, split, axes, noNow }: { m: LM; h?: number; rich?: boolean; noVal?: boolean; clean?: boolean; split?: boolean; axes?: boolean; noNow?: boolean }) {
   const uid = 'mm' + useId().replace(/[^a-zA-Z0-9]/g, '')
   const W = 300, g = m.g.length > 1 ? m.g : [0, 0], T = Math.max(m.t, 600), n = T / 30
-  const mx = Math.max(1500, ...g.map(Math.abs)) * 1.05, top = 4, bot = rich ? 20 : 4, H = h - top - bot
+  const mx = Math.max(1500, ...g.map(Math.abs)) * 1.05, top = 4, bot = rich ? 20 : axes ? 18 : 4, H = h - top - bot
   const x = (i: number) => (i / n) * W, y = (v: number) => top + H / 2 - (v / mx) * (H / 2)
   const L = lead(m), side = L >= 0 ? 'a' : 'b'
   const pts = g.map((v, i) => [x(i), y(v)] as const)
@@ -40,21 +40,37 @@ export function MiniMG({ m, h = 84, rich, noVal, clean }: { m: LM; h?: number; r
   const ex = pts[pts.length - 1][0], ey = pts[pts.length - 1][1]
   const obj = m.ev.filter((e) => e.kind === 'tower' || e.kind === 'rax' || e.kind === 'rosh')
   const fights = m.ev.filter((e) => e.kind === 'fight')
+  // v52: оси — по золоту шаг 1k/2k/5k (линии и подписи справа), по времени 5′ (10′ на длинной карте), текущее время плашкой
+  const yStep = [1000, 2000, 5000, 10000].find((s) => mx / s <= 3) ?? 10000
+  const yTicks = axes ? Array.from({ length: Math.floor(mx / yStep) }, (_, k) => (k + 1) * yStep).flatMap((v) => [v, -v]) : []
+  const tStep = T > 2700 ? 600 : 300
+  const tTicks = axes ? Array.from({ length: Math.floor(T / tStep) }, (_, k) => (k + 1) * tStep).filter((s) => noNow || Math.abs(x(s / 30) - ex) > 30) : []
+  const kf = (v: number) => (v ? (Math.abs(v) / 1000).toFixed(1) + 'k' : '0')
   return (
     <div className={'mm is-' + side} style={{ height: h }}>
       <svg viewBox={`0 0 ${W} ${h}`} preserveAspectRatio="none" aria-hidden>
         <defs><linearGradient id={uid + 'a'} x1="0" y1="0" x2="0" y2="1"><stop offset="0" className="mm__st0" /><stop offset="1" className="mm__st1" /></linearGradient>
           <linearGradient id={uid + 'b'} x1="0" y1="1" x2="0" y2="0"><stop offset="0" className="mm__st0" /><stop offset="1" className="mm__st1" /></linearGradient></defs>
-        {[-.5, .5].map((f) => <line key={f} className="map-graph__grid mm__grid" x1="0" x2={W} y1={top + H / 2 + f * H / 2} y2={top + H / 2 + f * H / 2} />)}
+        {(axes ? yTicks.map((v) => y(v)) : [-.5, .5].map((f) => top + H / 2 + f * H / 2)).map((yy) => <line key={yy} className="map-graph__grid mm__grid" x1="0" x2={W} y1={yy} y2={yy} />)}
         <line className="map-graph__zero mm__zero" x1="0" x2={W} y1={y(0)} y2={y(0)} />
         {rich && [600, 1200, 1800, 2400, 3000].filter((s) => s < T).map((s) => <line key={s} className="mm__vx" x1={x(s / 30)} x2={x(s / 30)} y1={top} y2={top + H} />)}
+        {split ? <>{/* v49: выше нуля — перевес Radiant (зелёный), ниже — Dire (красный) */}
+          <defs><clipPath id={uid + 'u'}><rect x="0" y="0" width={W} height={y(0)} /></clipPath><clipPath id={uid + 'd'}><rect x="0" y={y(0)} width={W} height={h - y(0)} /></clipPath></defs>
+          <g className="mm__half is-a" clipPath={`url(#${uid}u)`}><linearGradient id={uid + 'ua'} x1="0" y1="0" x2="0" y2="1"><stop offset="0" className="mm__st0" /><stop offset="1" className="mm__st1" /></linearGradient>
+            <path className="mm__ar" d={area} fill={`url(#${uid}ua)`} /><path className="map-graph__ln mm__ln" d={line} vectorEffect="non-scaling-stroke" /></g>
+          <g className="mm__half is-b" clipPath={`url(#${uid}d)`}><linearGradient id={uid + 'db'} x1="0" y1="1" x2="0" y2="0"><stop offset="0" className="mm__st0" /><stop offset="1" className="mm__st1" /></linearGradient>
+            <path className="mm__ar" d={area} fill={`url(#${uid}db)`} /><path className="map-graph__ln mm__ln" d={line} vectorEffect="non-scaling-stroke" /></g>
+        </> : <>
         <path className={'mm__ar is-' + side} d={area} fill={`url(#${uid}${side})`} />
-        <path className={'map-graph__ln mm__ln is-' + side} d={line} vectorEffect="non-scaling-stroke" />
+        <path className={'map-graph__ln mm__ln is-' + side} d={line} vectorEffect="non-scaling-stroke" /></>}
       </svg>
       {!clean && fights.map((e) => <i key={e.id} className={'mm__dm is-' + (e.side ? 'b' : 'a')} style={{ left: `${(x(e.t / 30) / W) * 100}%`, top: y(g[Math.min(g.length - 1, Math.round(e.t / 30))] ?? 0) }} />)}
       <i className={'mm__dot is-' + side} style={{ left: `${(ex / W) * 100}%`, top: ey }} />
-      {!noVal && <span className={'mm__val is-' + side} style={{ top: ey }}>{k1(Math.abs(L))}</span>}
+      {!noVal && <span className={'mm__val is-' + side} style={{ top: ey }}>{axes ? kf(L) : k1(Math.abs(L))}</span>}
       {rich && <div className="mm__obj">{obj.map((e) => <i key={e.id} className={'is-' + (e.side ? 'b' : 'a')} style={{ left: `${(x(e.t / 30) / W) * 100}%` }}><Icon name={EV_ICON[e.kind]} size={12} /></i>)}</div>}
+      {axes && <div className="mm__yax">{[0, ...yTicks].filter((v) => Math.abs(y(v) - ey) > 9).map((v) => <span key={v} style={{ top: y(v) }}>{kf(v)}</span>)}</div>}
+      {axes && <div className="mm__tax">{tTicks.map((s) => <span key={s} style={{ left: `${(x(s / 30) / W) * 100}%` }}>{s / 60}′</span>)}
+        {!noNow && <span className="mm__tnow" style={{ left: `${(ex / W) * 100}%` }}><i className={'is-' + side} />{clock(m.t)}</span>}</div>}
       {rich && <span className="mg9-now mm__now" style={{ left: `${(ex / W) * 100}%` }}><i />{clock(m.t)}</span>}
     </div>
   )

@@ -14,6 +14,9 @@ import { CellTagsProvider } from '@/common/Table/Cell'
 import { DB } from '@/data/db'
 import { MatchCardSkeleton } from '@/engine/schedule/MatchCard'
 import { useSim } from './sim'
+import { LiveCard } from './card83'
+import { LiveCard as LiveCard86 } from './card86'
+const WST = (new URLSearchParams(location.search).get('wst') || 'ready') as 'ready' | 'loading' | 'error'
 import { CardV1, CardV2, CardV3, TileV4, RowV4, CardV5, CardSc } from './cards'
 import { CardMC } from './cardmc'
 import { CardMT } from './cardmt'
@@ -55,7 +58,54 @@ const CARD = [CardV1, CardV1, CardV2, CardV3, CardV1, CardV5, sc(6), sc(7), sc(8
   (p: { m: any; now: number }) => <CardMid6 {...p} ahead />,
   (p: { m: any; now: number }) => <CardMid6 {...p} ahead v38 />,
   (p: { m: any; now: number }) => <CardMid6 {...p} ahead v38 big />,
-  (p: { m: any; now: number }) => <CardMid6 {...p} ahead v38 big tight />][V] ?? CardV1
+  (p: { m: any; now: number }) => <CardMid6 {...p} ahead v38 big tight />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v41 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 dr="row" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 dr="stack" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 dr="stack" v49 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 dr="mini" v49 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v58 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="h2h" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="bg" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" v69 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" v69="stake" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" v69="tv" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" v69="h2h" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="b" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="c" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" v76 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" v76 dr77="one" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" v76 dr77="two" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" v76 dr77="line" />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" v76 dr77="line" v80 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" v76 dr77="line" v80 v81 />,
+  (p: { m: any; now: number }) => <CardMT {...p} lay="row" mid v16 v17 v42 v43 v44 v45 v46 v49 v51 v52 v54 v55 v56 v57 v59 v60 v61 v62 v63 v64 v65 pre66="cd" pre73="a" v76 dr77="line" v80 v81 v82 />,
+  (p: { m: any; now: number }) => <LiveCard m={p.m} now={p.now} />,
+  (p: { m: any; now: number }) => <LiveCard m={p.m} now={p.now} sideIcon />,
+  (p: { m: any; now: number }) => <LiveCard m={p.m} now={p.now} sideIcon />,
+  (p: { m: any; now: number }) => <LiveCard86 m={p.m} now={p.now} status={WST} onRetry={() => location.reload()} />,
+  (p: { m: any; now: number }) => <LiveCard86 m={p.m} now={p.now} status={WST} onRetry={() => location.reload()} fixed />][V] ?? CardV1
 
 /** Игры: Dota 2, CS2, LoL (Valorant и Mobile Legends на старте не будет) */
 const G = GAMES.filter((g) => g.id === 'dota2' || g.id === 'cs2' || g.id === 'lol')
@@ -113,8 +163,12 @@ export function LabPage({ state = 'ok', viewer = 'in', tab: tab0 = (new URLSearc
   const [el, setEl] = useState(0)
   useEffect(() => { const h = setInterval(() => setEl((x) => x + 1000), 1000); return () => clearInterval(h) }, [])
   const NOW0 = useMemo(() => DB().now(), []), NOWMS = NOW0 + el, F = useSim(NOW0), tabOfF = (s: string): Tab => (s === 'live' || s === 'draft' ? 'live' : s === 'done' ? 'done' : 'soon')
-  const counts = { live: F.filter((m) => tabOfF(m.state) === 'live').length, soon: F.filter((m) => tabOfF(m.state) === 'soon').length, done: F.filter((m) => tabOfF(m.state) === 'done').length }
-  const L = F.filter((m) => tabOfF(m.state) === tab)
+  // v53: только 4 матча — с датой, драфт, идёт (обычный и со сменой перевеса); f-s3 и f-x — только для v53
+  const F0 = V >= 53 ? ['f-s3', 'f-draft', 'f-1', 'f-x'].map((id) => F.find((m) => m.id === id)!).filter(Boolean) : F.filter((m) => m.id !== 'f-s3' && m.id !== 'f-x')
+  const counts = { live: F0.filter((m) => tabOfF(m.state) === 'live').length, soon: F0.filter((m) => tabOfF(m.state) === 'soon').length, done: F0.filter((m) => tabOfF(m.state) === 'done').length }
+  // v49: все состояния в одном списке — до матча, драфт, идёт, завершён
+  const ORD: Record<string, number> = { soon: 0, draft: 1, live: 2, done: 3 }
+  const L = V >= 53 ? F0 : V === 49 || V === 50 || V === 51 || V === 52 ? [...F0].sort((a, b) => ORD[a.state] - ORD[b.state]) : F0.filter((m) => tabOfF(m.state) === tab)
   const onlyOther = !games.has('dota2')
 
   // игра — сегмент: «Все» и значки, цветной только выбранный
@@ -159,7 +213,7 @@ export function LabPage({ state = 'ok', viewer = 'in', tab: tab0 = (new URLSearc
       <SiteHeader active="matches" viewer={viewer} />
       <div className="sp8-cols">
         <div className="sp8-col">
-          {B >= 5 ? <Banner2 k={B} M={F} now={NOWMS} /> : B ? <Banner k={B} M={F} now={NOWMS} /> : <TopSlider matches={ALL} now={nowIso} />}
+          {B >= 5 ? <Banner2 k={B} M={F0} now={NOWMS} /> : B ? <Banner k={B} M={F0} now={NOWMS} /> : <TopSlider matches={ALL} now={nowIso} />}
           <div className="sp6-fl"><div className="sp8-row">{gameBar}{ribbon}{settings}{tabs}</div></div>
           {st === 'offline' && (
             <div className="spage__off" role="status"><i /><b>{t('pages:schedule.offline')}</b><span>{t('pages:schedule.offlineData', { time: hm(nowIso) })}</span><Button variant="tonal" size="sm" onClick={() => setSt('ok')}>{t('pages:schedule.refresh')}</Button></div>

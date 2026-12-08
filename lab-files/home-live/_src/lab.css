@@ -341,6 +341,95 @@
 .mtc.is-v17 .mtc__pulse { border-radius: inherit; }
 .mtc.is-v17 .mtc__lead .hl-bump { animation-name: mtc-bump-s; }
 @keyframes mtc-bump-s { 0% { transform: scale(1.12); } 100% { transform: scale(1); } }
+/* v41 — команды строками, как в v28 (cs__tm, cs__ser); строка 48, черта между строками */
+.mtc__rows { display: flex; flex-direction: column; }
+.mtc__rh, .mtc__r41 { display: grid; grid-template-columns: minmax(0, 1fr) 56px; align-items: center; column-gap: var(--space-8); }
+.mtc__rh .mtc__lb { text-align: center; }
+.mtc__r41 { height: 48px; padding: 0 var(--space-6); margin: 0 calc(-1 * var(--space-6)); border-radius: var(--radius-6); transition: background var(--dur-500) var(--ease-soft); }
+.mtc__r41 + .mtc__r41 { box-shadow: inset 0 1px 0 var(--c-border); }
+.mtc__r41.is-hit { background: var(--w-white-5); }
+/* v42 — слева направо: команда (сторона и форма под тегом) · Карты · Gold · Kills · герои; строка 56 */
+.mtc__rows--42 .mtc__rh, .mtc__r42 { display: grid; grid-template-columns: minmax(0, 1fr) 56px 64px 56px auto; align-items: center; column-gap: var(--space-12); }
+.mtc__rows--42 .mtc__rh .mtc__lb { text-align: center; }
+.mtc__rows--42 .mtc__rh .mtc__lb:last-child { text-align: left; }
+.mtc__r42 { height: 56px; padding: 0 var(--space-6); margin: 0 calc(-1 * var(--space-6)); border-radius: var(--radius-6); transition: background var(--dur-500) var(--ease-soft); }
+.mtc__r42 + .mtc__r42 { box-shadow: inset 0 1px 0 var(--c-border); }
+.mtc__r42.is-hit { background: var(--w-white-5); }
+.mtc__t42 { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); min-width: 0; }
+.mtc__r42 .cs__n { text-align: center; }
+.mtc__hs { display: flex; gap: var(--space-2); }
+/* v43 — колонки прижаты влево: имя команды — колонка 200, дальше Карты · Gold · Kills · герои, свободное место — справа */
+.mtc__rows--42.is-v43 .mtc__rh, .mtc__rows--42.is-v43 .mtc__r42 { grid-template-columns: 200px 56px 64px 56px auto 1fr; }
+/* v44 — у героя: иконка, ник игрока, линия Easy / Mid / Hard с процентом; строка выше (по содержимому) */
+.mtc__rows--42.is-v44 .mtc__r42 { height: auto; padding-top: var(--space-6); padding-bottom: var(--space-6); }
+.mtc__hs.is-v44 { gap: var(--space-4); }
+.mtc__h44 { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); width: 64px; min-width: 0; }
+.mtc__nk { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: var(--type-caption-2-medium); color: var(--c-text); }
+.mtc__ln { font: var(--num-micro); color: var(--c-text-3); white-space: nowrap; }
+.mtc__ln.is-easy { color: var(--c-gold); }
+.mtc__ln.is-mid { color: var(--c-success); }
+.mtc__ln.is-hard { color: var(--c-danger); }
+/* v46 — после героев колонки Towers и Бараки (снесено командой) */
+.mtc__rows--42.is-v46 .mtc__rh, .mtc__rows--42.is-v46 .mtc__r42 { grid-template-columns: 200px 56px 64px 56px 336px 56px 56px 1fr; }
+.mtc__rows--42.is-v46 .mtc__rh .mtc__lb:last-child { text-align: center; }
+.mtc__rows--42.is-v46 .mtc__rh .mtc__lb:nth-child(5) { text-align: left; }
+/* v47 — драфт справа строкой: пики команд по краям, таймер посередине, под ними баны */
+.dr47 { display: flex; flex-direction: column; gap: var(--space-6); width: 100%; }
+.dr47__top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); }
+.dr47__top .hl-dr__p { gap: var(--space-2); }
+.dr47__tm { display: flex; flex-direction: column; align-items: center; flex: 0 0 auto; }
+.dr47__cap { font: var(--type-micro); color: var(--c-text-3); white-space: nowrap; }
+.dr47__tm b { font: var(--num-caption-1-strong); color: var(--c-text); }
+.dr47__bans { display: flex; justify-content: space-between; }
+.dr47__bans .hl-dr__b { gap: var(--space-2); }
+/* v48 — драфт справа столбиком: строка команды — пики и баны, между строками — время */
+.dr48 .hl-dr__b { gap: var(--space-2); }
+/* v49 — график завершённого: выше нуля зелёный (Radiant), ниже красный (Dire) */
+.mm__half.is-a { --mm-c: var(--c-radiant); }
+.mm__half.is-b { --mm-c: var(--c-dire); }
+/* v49 — до матча: часы как в обложке матча */
+.pc49 { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-6); width: 100%; }
+.pc49__top { display: inline-flex; align-items: center; gap: var(--space-4); font: var(--type-caption-2-strong); color: var(--c-text-2); }
+.pc49__flip { display: inline-flex; align-items: center; gap: var(--space-4); }
+.pc49__flip span { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 34px; border-radius: var(--radius-6); background: color-mix(in srgb, var(--c-text) 8%, transparent); font: 600 var(--fs-title-2)/var(--lh-title-2) var(--font-mono); color: var(--c-text); }
+.pc49__flip span::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--w-black-55); }
+.pc49__flip i { font: 600 var(--fs-title-2)/var(--lh-title-2) var(--font-mono); font-style: normal; color: var(--c-text-3); }
+.pc49__tl { display: flex; align-items: center; gap: var(--space-8); padding-bottom: var(--space-12); font: var(--type-caption-2); color: var(--c-text-2); }
+.pc49__tl b { font: var(--type-caption-2-strong); color: var(--c-text); }
+.pc49__ln { position: relative; width: 72px; height: 2px; border-radius: var(--radius-2); background: color-mix(in srgb, var(--c-text) 14%, transparent); }
+.pc49__ln::before { content: ''; position: absolute; inset: 0; transform-origin: left; transform: scaleX(var(--p)); border-radius: inherit; background: var(--c-text-2); }
+.pc49__ln em { position: absolute; left: 50%; top: var(--space-4); transform: translateX(-50%); font: var(--type-micro); font-style: normal; color: var(--c-text-3); white-space: nowrap; }
+/* v50 — справа и время, и график, и драфт */
+.lv50 { display: flex; flex-direction: column; gap: var(--space-6); width: 100%; }
+.lv50__hd { display: flex; align-items: center; justify-content: space-between; font: var(--type-caption-2); color: var(--c-text-2); }
+.lv50__hd b { font: var(--num-caption-1-strong); color: var(--c-text); }
+.lv50 .mm { margin: 0 !important; width: 100% !important; }
+.lv50__dr { gap: var(--space-4); }
+/* v51 — драфт как на странице матча (MapDraft v1): два блока команд рядом, номер хода в уголке, текущая ячейка — обводка и таймер */
+.ds51 { display: flex; flex-direction: column; gap: var(--space-2); width: 100%; }
+.ds51__st { font: var(--type-caption-2); color: var(--c-text-2); text-align: center; }
+.ds51__st b { font: var(--type-caption-2-strong); color: var(--c-text); }
+.ds51__row { display: flex; flex-direction: column; gap: var(--space-4); }
+/* драфт команды — на одной линии с её строкой слева: блоки друг под другом, высота как у строки (70) */
+.mtc .mtc__r.is-ds51 { justify-content: flex-start; padding-top: var(--space-40); }
+.ds51__ln { display: flex; align-items: flex-end; gap: var(--space-6); }
+.ds51__t { height: 66px; }
+.ds51__t { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; padding: var(--space-6); border-radius: var(--radius-8); background: color-mix(in srgb, var(--c-text) 3%, transparent); }
+.ds51__t.is-turn { background: color-mix(in srgb, var(--c-text) 6%, transparent); }
+.ds51__hd { display: flex; align-items: center; gap: var(--space-4); min-width: 0; }
+.ds51__nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: var(--type-caption-2-strong); color: var(--c-text); }
+.ds51__side { flex: none; padding: 0 var(--space-4); border-radius: var(--radius-4); font: var(--type-micro); }
+.ds51__side.is-a { background: color-mix(in srgb, var(--c-radiant) 16%, transparent); color: var(--c-radiant); }
+.ds51__side.is-b { background: color-mix(in srgb, var(--c-dire) 16%, transparent); color: var(--c-dire); }
+.ds51__res { flex: none; margin-left: auto; font: var(--num-micro); color: var(--c-text-3); }
+.ds51__pk { display: grid; grid-template-columns: repeat(5, 24px); gap: var(--space-2); }
+.ds51__bn { display: grid; grid-template-columns: repeat(7, 16px); gap: var(--space-2); }
+.ds51__s { position: relative; display: grid; place-items: center; aspect-ratio: 1; border-radius: var(--radius-4); overflow: hidden; background: color-mix(in srgb, var(--c-text) 4%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c-text) 8%, transparent); }
+.ds51__s > .hero-icon, .ds51__s > img, .ds51__s > span:not(.ds51__n) { width: 100%; height: 100%; }
+.ds51__s.is-now { box-shadow: inset 0 0 0 1px var(--c-text); }
+.ds51__s i { font: var(--num-micro); font-style: normal; color: var(--c-text); }
+.ds51__n { position: absolute; top: 1px; left: 1px; z-index: 1; padding: 0 var(--space-2); border-radius: var(--radius-2); background: var(--c-page); font: var(--num-micro); color: var(--c-text-2); }
+.ds51__s.is-ban .ds51__n { display: none; }
 
 /* ── v18 · график посередине: команды по краям, над графиком — счёт карт и перевес ── */
 .hl-page .mc.cm { grid-template-columns: minmax(0, 1fr); }
@@ -610,3 +699,192 @@
 .c32__tm.is-b .c40__tx { align-items: flex-end; }
 .c40__tx .etag { --etag-pic: 22px; --etag-pl: 0; --etag-pr: 0; padding: 0; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); font-weight: 600; }
 .c32__tm.is-b .c40__tx .mtc__sd { flex-direction: row-reverse; }
+
+/* v52: оси графика — золото справа, время снизу, плашка текущего времени */
+.lv52 .mm { width: calc(100% - var(--space-40)) !important; overflow: visible; }
+.lv52 .mm__val { z-index: 1; }
+.mm__yax span { position: absolute; left: calc(100% + var(--space-6)); transform: translateY(-50%); font: var(--num-micro); color: var(--c-text-3); white-space: nowrap; }
+.mm__tax { position: absolute; left: 0; right: 0; bottom: 0; height: var(--space-14); }
+.mm__tax span { position: absolute; bottom: 0; transform: translateX(-50%); font: var(--num-micro); color: var(--c-text-3); white-space: nowrap; }
+.mm__tax .mm__tnow { display: inline-flex; align-items: center; gap: var(--space-4); padding: 0 var(--space-4); border-radius: var(--radius-4); background: var(--w-white-8); color: var(--c-text); font: var(--num-micro); }
+.mm__tnow i { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--c-text-2); }
+.mm__tnow i.is-a { background: var(--c-radiant); }
+.mm__tnow i.is-b { background: var(--c-dire); }
+
+/* v54: справа одинаковые поля у всех состояний; драфт друг под другом (Figma 2049:227); сетка героев; игроки до матча; убитые герои */
+.mtc .mtc__r.is-v54 { padding: var(--pad-block); justify-content: center; gap: 0; }
+.lv54 .lv50__hd { gap: var(--space-8); }
+.lv54 .lv50__hd > span:first-child { flex: 1; }
+.d54 { display: flex; flex-direction: column; gap: var(--space-8); width: 100%; }
+.d54__pk, .d54__bn { display: flex; gap: var(--space-2); }
+.d54__st { text-align: left; }
+.hb54 { display: flex; flex-wrap: wrap; gap: 1px; padding-top: var(--space-6); }
+.hb54__h { display: grid; border-radius: var(--radius-2); box-shadow: inset 0 0 0 1px transparent; }
+.hb54__h .hero-icon > img { filter: grayscale(1); opacity: .45; }
+.hb54__h.is-a, .hb54__h.is-b { box-shadow: 0 0 0 1px var(--c-radiant); }
+.hb54__h.is-b { box-shadow: 0 0 0 1px var(--c-dire); }
+.hb54__h.is-a .hero-icon > img, .hb54__h.is-b .hero-icon > img { filter: none; opacity: 1; }
+.p54 { display: inline-flex; align-items: center; gap: var(--space-2); font: var(--type-micro); color: var(--c-text-3); white-space: nowrap; }
+.p54.is-ok { color: var(--c-success); }
+.hl-dr__slot { position: relative; }
+.d54__rs { position: absolute; inset: 0; display: grid; place-items: center; font: var(--num-micro); color: var(--c-text); }
+.hb54__h.is-ban { position: relative; }
+.hb54__h.is-ban::after { content: '✕'; position: absolute; inset: 0; display: grid; place-items: center; font: var(--type-micro); color: var(--c-text); }   /* бан — крест поверх, как на трансляции */
+.d54 .ds51__s.is-now .ds51__n { display: none; }   /* у текущего слота — только таймер, номер хода не налезает */
+/* v55: график занимает всю правую часть — поля 12 со всех сторон, шапка сверху, график до низа */
+.mtc .mtc__r.is-v54:has(.lv55) { justify-content: stretch; }
+.lv55 { flex: 1; min-height: 0; }
+.g55 { flex: 1; min-height: 0; position: relative; }
+.g55 .mm { position: absolute; inset: 0 var(--space-40) 0 0; width: auto !important; }
+/* v56: до матча и драфт — на всю правую часть, как график: шапка сверху, содержимое до низа, поля 12 */
+.mtc .mtc__r.is-v54:has(.r56) { justify-content: stretch; }
+.r56 { display: flex; flex-direction: column; gap: var(--space-6); flex: 1; min-height: 0; width: 100%; }
+.r56__body { flex: 1; min-height: 0; display: flex; }
+.r56__day { display: inline-flex; align-items: center; gap: var(--space-4); }
+.r56 .p56__flip { margin: auto; gap: var(--space-6); }
+.r56 .p56__flip span { width: 40px; height: 56px; border-radius: var(--radius-8); font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); }
+.r56 .p56__flip i { font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); font-style: normal; }
+.p56__tl { display: flex; align-items: center; gap: var(--space-8); font: var(--type-caption-2); color: var(--c-text-2); }
+.p56__tl b { font: var(--type-caption-2-strong); color: var(--c-text); }
+.p56__tl .p56__ln { flex: 1; width: auto; }
+.d56 { flex-direction: column; justify-content: space-between; }
+.d56__pk { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-4); height: 36px; }
+.d56__bn { display: grid; grid-template-columns: repeat(7, 1fr); gap: var(--space-4); height: 20px; }
+.d56__s { aspect-ratio: auto; }
+.d56__s > .hero-icon { width: 100% !important; height: 100% !important; }
+.d56__s > .hero-icon > img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+.d56__st { text-align: left; }
+/* v57: одна шапка — турнир · Bo · стадия в колонке команд, на одной строке с «Карты · Gold · Kills · Драфт · Towers · Бараки»;
+   колонки прижаты вправо — командам больше места; подвал — только бегущая строка; статус — в шапке правой части */
+.mtc__rows--42.is-v57 .mtc__rh, .mtc__rows--42.is-v57 .mtc__r42 { grid-template-columns: minmax(0, 1fr) 56px 64px 56px 336px 56px 56px; }
+.h57 { display: flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.h57 .mc__stg { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.ft57 .hl-fx { flex: 1; margin: 0; }
+.st57 { flex: none; }
+.lv54 .lv50__hd > .st57 + span, .r56 .lv50__hd > .st57 + span { flex: 1; }
+.lv54 .lv50__hd > span.st57:first-child { flex: none; }
+.t58 { display: inline-flex; align-items: center; margin-right: calc(var(--space-6) * -1); }
+.r56 .lv50__hd { gap: var(--space-8); }   /* v57: статус и подпись в шапке справа — через отступ */
+.r56__day { white-space: nowrap; }
+/* v59 (от v57): команды — тег размера L (лого 22, высота 26); драфт реже — по плотности как график и часы:
+   ячейки меньше и фиксированной ширины (пик 40×24, бан 28×16), пустые — едва видны, ряды разнесены по высоте */
+.mtc.is-v59 .d56__pk { grid-template-columns: repeat(5, 40px); height: 24px; gap: var(--space-6); }
+.mtc.is-v59 .d56__bn { grid-template-columns: repeat(7, 28px); height: 16px; gap: var(--space-6); }
+.mtc.is-v59 .d56 { padding-block: var(--space-4); }
+.mtc.is-v59 .d56__s { background: color-mix(in srgb, var(--c-text) 3%, transparent); box-shadow: none; border-radius: var(--radius-4); }
+.mtc.is-v59 .d56__s.is-now { box-shadow: inset 0 0 0 1px var(--c-text); }
+.mtc.is-v59 .d56__s .ds51__n { background: none; color: var(--c-text-3); }
+/* v60 (от v59): поля — правая часть 16 от края карточки, как текст чёрной части (4 до чёрной + 12 внутри);
+   шрифты шапок — по одной шкале: подписи (Bo, стадия, карта, день) — caption-1 12 обычный, цифры справа — num-caption-1 12;
+   метки колонок — мельче и тише (micro 9, белый 30 %) — они менее важны, чем турнир */
+.mtc.is-v60 .mtc__r.is-v54 { padding: var(--space-16); }
+.mtc.is-v60 .h57 .mc__bo, .mtc.is-v60 .h57 .mc__stg { font: var(--type-caption-1); color: var(--c-text-3); }
+.mtc.is-v60 .mtc__rh .mtc__lb { font: var(--type-micro); color: var(--w-white-30); }
+.mtc.is-v60 .mtc__r .lv50__hd > span:not(.st57):not(.t58), .mtc.is-v60 .mtc__r .r56__day { font: var(--type-caption-1); color: var(--c-text-3); }
+.mtc.is-v60 .mtc__r .lv50__hd > b { font: var(--num-caption-1); color: var(--c-text-2); }
+.mtc.is-v60 .mtc__r .st57 { font: var(--type-caption-1); }
+/* v61 (от v60): в шапке слева и в шапке справа — один размер 13 (как название турнира в теге), важность — только цветом:
+   турнир и время — белый, Bo и «через…» — серый 2, стадия, карта, день — серый 3, метки колонок — белый 30 % */
+.mtc.is-v61 .h57 .mc__bo { font: var(--type-body-1); color: var(--c-text-2); }
+.mtc.is-v61 .h57 .mc__stg { font: var(--type-body-1); color: var(--c-text-3); }
+.mtc.is-v61 .mtc__rh .mtc__lb { font: var(--type-body-1); color: var(--w-white-30); }
+.mtc.is-v61 .mtc__r .lv50__hd > span:not(.st57):not(.t58), .mtc.is-v61 .mtc__r .r56__day { font: var(--type-body-1); color: var(--c-text-3); }
+.mtc.is-v61 .mtc__r .lv50__hd > b { font: var(--num-body-1); color: var(--c-text); }
+.mtc.is-v61 .mtc__r .r56 .lv50__hd > b { color: var(--c-text-2); }
+.mtc.is-v61 .mtc__r .st57 { font: var(--type-body-1); }
+.hl-fx.is-loop .hl-fx__run { gap: 0; }
+.hl-fx.is-loop .hl-fx__it { padding-right: var(--space-32); }
+/* v62 (от v61): график без повторов — время только в шапке (без плашки на шкале), перевес — в таблице (без плашки у точки); у драфта низ 16, как у всех */
+.mtc.is-v62 .d56 { padding-block: 0; }
+/* v63 (от v62): чёрная часть — от шапки до первой команды столько же, сколько от второй команды до ленты (10), снизу поле как сверху (12);
+   метка карты — как вкладка идущей карты на странице матча: «● Map 3 31:45», точка и время фиолетовые */
+.mtc.is-v63 .mc__l { padding-bottom: var(--space-12); }
+.mtc.is-v63 .mtc__rh { margin-bottom: var(--space-4); }
+.mtc.is-v63 .ft57 { height: auto; }
+.m63 { display: inline-flex; align-items: center; gap: var(--space-6); height: 24px; padding: 0 var(--space-8); border-radius: var(--radius-6); background: var(--c-control); font: var(--type-body-1); color: var(--c-text); white-space: nowrap; }
+.m63 small { font: var(--num-caption-2); color: var(--c-text-2); }
+.m63.is-live small { color: var(--wts-violet-fg); }
+.m63__dot { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--wts-violet); animation: m63-blink 1.4s ease-in-out infinite; }
+@keyframes m63-blink { 50% { opacity: .35; } }
+.lv50__hd > .m63 + span:empty { flex: 1; }
+/* v64 (от v63): драфт — пики крупнее (52×30), баны мельче (24×14); «чей ход» — тегом команды; герои — сеткой на всю область */
+.mtc.is-v64 .d56__pk { grid-template-columns: repeat(5, 52px); height: 30px; }
+.mtc.is-v64 .d56__bn { grid-template-columns: repeat(7, 24px); height: 14px; gap: var(--space-4); }
+.d64__st { display: flex; align-items: center; gap: var(--space-6); font: var(--type-body-1); color: var(--c-text-3); }
+.hb64 { flex: 1; min-height: 0; display: flex; margin-top: var(--space-8); }
+.hb64__g { display: grid; gap: var(--space-2); align-content: start; }
+.mtc.is-v64 .lv55:has(.hb64) { display: flex; flex-direction: column; }
+/* v65 (от v64): метка карты — по центру шапки во всех карточках, один размер (13) и белый текст; «График | Герои» — иконками справа;
+   у графика справа поле вдвое меньше (8) — оптическая поправка: место под моноширинные подписи и так даёт воздух */
+.mtc.is-v65 .mtc__r .lv50__hd { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.mtc.is-v65 .mtc__r .lv50__hd > .m63 { grid-column: 2; }
+.mtc.is-v65 .mtc__r .lv50__hd > span:empty { display: none; }
+.mtc.is-v65 .mtc__r .lv50__hd > .segment, .mtc.is-v65 .mtc__r .lv50__hd > :last-child:not(.m63) { grid-column: 3; justify-self: end; }
+.mtc.is-v65 .m63 small, .mtc.is-v65 .m63.is-live small { font: var(--num-body-1); color: var(--c-text); }
+.mtc.is-v65 .g55 { margin-right: calc(var(--space-8) * -1); }
+.mtc.is-v65 .mtc__r .lv50__hd > .m63 { font: var(--type-body-1); color: var(--c-text); }   /* метка — белая целиком */
+.mtc.is-v65.is-v61 .mtc__r .lv50__hd > span.m63:not(.st57):not(.t58) { font: var(--type-body-1); color: var(--c-text); }   /* перебить правило шапки v61 */
+/* v66–v68 (от v65): метка карты — снова слева (белая, 13); до матча — три направления */
+.mtc.is-v66 .mtc__r .lv50__hd { display: flex; }
+.mtc.is-v66 .mtc__r .lv50__hd > span:empty { display: block; flex: 1; }
+.mtc.is-v66 .mtc__r .lv50__hd > .segment { margin-left: auto; }
+.p66 { position: relative; }
+.p66__hm { font: var(--num-body-1); color: var(--c-text); }
+.p66__cd { align-items: center; justify-content: center; gap: var(--space-16); }
+.p66__u { display: flex; flex-direction: column; align-items: center; gap: var(--space-6); }
+.p66__u small { font: var(--type-caption-1); color: var(--c-text-3); }
+.p66__h2h { flex-direction: column; justify-content: center; gap: var(--space-8); }
+.p66__cap { font: var(--type-caption-1); color: var(--c-text-3); }
+.p66__g { display: grid; grid-template-columns: 1fr auto 1fr auto; align-items: center; gap: var(--space-8); font: var(--type-caption-1); color: var(--c-text-3); }
+.p66__g > b { font: var(--num-body-1); color: var(--c-text); }
+.p66__g > :nth-child(3) { justify-self: start; }
+.p66--bg { overflow: hidden; }
+.p66__art { position: absolute; right: calc(var(--space-24) * -1); top: 50%; width: 220px; height: 220px; object-fit: contain; transform: translateY(-50%); opacity: .12; filter: grayscale(.3); pointer-events: none; }
+.p66--bg > :not(.p66__art) { position: relative; }
+.p66__tour { font: var(--type-caption-1); color: var(--c-text-3); }
+/* v69 (от v66): у даты — значок календаря; снизу строка для баланса: сколько игроков подтверждено на матч · часовой пояс */
+.m63 > svg { color: var(--c-text-3); flex: none; }
+.p69 { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); font: var(--type-caption-1); color: var(--c-text-3); }
+.p69__ok { display: inline-flex; align-items: center; gap: var(--space-4); }
+.p69__ok svg { color: var(--c-success); }
+.p69 > span { white-space: nowrap; }
+/* v70–v72: другие идеи низа «до матча» — на кону, где смотреть, личные встречи */
+.p69__ok.is-gold svg { color: var(--c-gold); }
+.p69__ok.is-tv svg { color: var(--c-text-2); }
+.p69__h2h { display: inline-flex; align-items: center; gap: var(--space-6); }
+.p69__h2h b { font: var(--num-body-1); color: var(--c-text); }
+/* v73–v75: до матча — по центру время старта (МСК), внизу — сколько осталось */
+.p73__mid { flex-direction: column; align-items: center; justify-content: center; gap: var(--space-4); }
+.p73__mid .p56__flip { margin: 0; }
+.p73__tz { font: var(--type-caption-1); color: var(--c-text-3); }
+.p73__big { font: 600 var(--fs-hero)/var(--lh-hero) var(--font-mono); color: var(--c-text); letter-spacing: -.02em; }
+.p73__ft { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); font: var(--type-body-1); color: var(--c-text-3); white-space: nowrap; }
+.p73__ft b { font: var(--num-body-1); color: var(--c-text); }
+.r56 .p73__sm { gap: var(--space-2); }
+.r56 .p73__sm span { width: 16px; height: 22px; border-radius: var(--radius-4); font: 600 var(--fs-body-1)/var(--lh-body-1) var(--font-mono); }
+.r56 .p73__sm i { font: 600 var(--fs-body-1)/var(--lh-body-1) var(--font-mono); }
+.p73__ln { flex: 1; width: auto; }
+/* v76 (от v73): драфт меньше и квадратами — иконки героев (пик 28, бан 18), ряды и «чей ход» — по центру, отступы между рядами равные */
+.mtc.is-v76 .d56 { align-items: center; justify-content: space-evenly; }
+.mtc.is-v76 .d56__pk { grid-template-columns: repeat(5, 28px); height: 28px; gap: var(--space-6); }
+.mtc.is-v76 .d56__bn { grid-template-columns: repeat(7, 18px); height: 18px; gap: var(--space-4); }
+.mtc.is-v76 .d56__s { aspect-ratio: 1; }
+.mtc.is-v76 .d56__st, .mtc.is-v76 .d64__st { justify-content: center; text-align: center; }
+/* v77–v79: драфт на высотах строк таблицы — ряды команд на линии своих строк, «чей ход» — на линии разделителя */
+.d77__body { position: relative; flex: 1; min-height: 0; }
+.d77__at { position: absolute; left: 0; right: 0; transform: translateY(-50%); display: flex; align-items: center; }
+.d77__t { display: flex; align-items: center; gap: var(--space-10); }
+.d77__t.is-two { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+.d77__pk { display: grid; grid-template-columns: repeat(5, 28px); gap: var(--space-4); }
+.d77__bn { display: grid; grid-template-columns: repeat(7, 18px); gap: var(--space-2); }
+.d77__s { aspect-ratio: 1; }
+.d77__s > .hero-icon { width: 100% !important; height: 100% !important; }
+.d77__st { display: inline-flex; align-items: center; gap: var(--space-6); font: var(--type-body-1); color: var(--c-text-3); white-space: nowrap; }
+.d77__mid.is-line::before { content: ''; position: absolute; left: calc(var(--space-16) * -1); right: calc(var(--space-16) * -1); top: 50%; height: 1px; background: var(--c-border); }
+.d77__mid.is-line .d77__st { position: relative; padding-right: var(--space-8); background: var(--c-surface-2); }
+.lv55 > .p73__ft { margin-top: var(--space-6); }   /* v81: время карты внизу, под графиком */
+.mtc.is-v66 .mtc__r .lv54 .lv50__hd > .m63 { flex: none; }   /* метка карты — по содержимому, не тянется */
+/* v82 (от v81): нижняя строка у всех состояний мельче (12), «Live» вместо «Идёт», от графика ближе */
+.mtc.is-v82 .p73__ft { font: var(--type-caption-1); }
+.mtc.is-v82 .p73__ft b { font: var(--num-caption-1); }
+.mtc.is-v82 .lv55 > .p73__ft { margin-top: 0; }

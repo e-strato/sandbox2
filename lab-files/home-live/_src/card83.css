@@ -1,0 +1,103 @@
+/* v83 — карточка живого матча, чистая сборка (вид v82). Только токены: отступы --space-*, скругления --radius-*, текст --type-* / --num-*, цвет --c-* / --w-*.
+   Ширину и высоту не проверяем — места под колонки фиксированы, как в v82. */
+.lc { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); border-radius: var(--radius-widget); background: var(--c-surface-2); overflow: hidden; }
+
+/* ── чёрная часть: поля 12, от шапки до первой команды и от второй до ленты — по 10 ── */
+.lc-main { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; margin: var(--space-4) 0 var(--space-4) var(--space-4); padding: var(--space-12); border-radius: var(--radius-card); background: var(--c-page); }
+.lc-head, .lc-team { display: grid; grid-template-columns: minmax(0, 1fr) 56px 64px 56px 336px 56px 56px; align-items: center; column-gap: var(--space-12); }
+.lc-head { margin-bottom: var(--space-4); }
+.lc-head__tour { display: flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.lc-head__bo { font: var(--type-body-1); color: var(--c-text-2); }
+.lc-head__stg { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; font: var(--type-body-1); color: var(--c-text-3); }
+.lc-head__lb { font: var(--type-body-1); color: var(--w-white-30); text-align: center; }
+.lc-head__lb:nth-child(5) { text-align: left; }
+
+/* строка команды: 6 сверху и снизу, черта между командами; событие — подсветка строки */
+.lc-team { padding: var(--space-6); margin: 0 calc(var(--space-6) * -1); border-radius: var(--radius-6); transition: background var(--dur-500) var(--ease-soft); }
+/* разделитель команд — прямая черта на всю чёрную часть (до её краёв), посередине зазора между строками; продолжается чертой «чей ход» в драфте */
+.lc-team { position: relative; }
+.lc-team + .lc-team::before { content: ''; position: absolute; left: calc(var(--space-6) * -1); right: calc(var(--space-6) * -1); top: calc(var(--space-2) * -1); height: 1px; background: var(--c-border); }
+.lc-team.is-hit { background: var(--w-white-5); }
+.lc-team__nm { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); min-width: 0; }
+.lc-team__sd { display: flex; align-items: center; gap: var(--space-6); }
+.lc-side-name { font: var(--type-caption-2); }
+.lc-side-name.is-a { color: var(--c-radiant); }
+.lc-side-name.is-b { color: var(--c-dire); }
+.lc-num { text-align: center; font: var(--num-body-1-strong); color: var(--c-text); }
+.lc-num--big { font: 900 var(--fs-title-3)/var(--lh-title-3) var(--font-mono); }
+.lc-team.is-lose .lc-num--big { color: var(--c-text-3); }
+.lc-gold.is-a, .lc-gold.is-b { color: var(--c-dire); }
+.lc-gold.is-a { color: var(--c-radiant); }
+.lc-dim { color: var(--c-text-3); font: var(--num-body-1); }
+
+/* игроки / герои: 5 ячеек по 64 */
+.lc-team__pl { display: flex; gap: var(--space-4); }
+.lc-pl { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); width: 64px; min-width: 0; }
+.lc-pl .entity-tag { max-width: 100%; }
+.lc-pl__hero { position: relative; display: grid; }
+.lc-pl__rs { position: absolute; inset: 0; display: grid; place-items: center; font: var(--num-micro); color: var(--c-text); }
+.lc-pl__ok { display: inline-flex; align-items: center; gap: var(--space-2); font: var(--type-micro); color: var(--c-text-3); white-space: nowrap; }
+.lc-pl__ok.is-ok { color: var(--c-success); }
+.lc-pl__gap { height: var(--lh-micro); }
+
+/* вспышка значения */
+.lc-pulse { position: relative; display: inline-block; }
+.lc-pulse__ring { position: absolute; inset: calc(var(--space-4) * -1); border-radius: var(--radius-6); background: var(--w-white-10); animation: lc-ring var(--dur-500) var(--ease-soft) forwards; }
+.lc-pulse__bump { position: relative; display: inline-block; animation: lc-bump var(--dur-500) var(--ease-back); }
+@keyframes lc-ring { to { opacity: 0; } }
+@keyframes lc-bump { 0% { transform: scale(1.5); } 100% { transform: scale(1); } }
+
+/* лента фактов — по высоте текста */
+.lc-foot { display: flex; min-width: 0; }
+.lc-foot .hl-fx { flex: 1; margin: 0; }
+
+/* ── правая часть: поля 16 со всех сторон, метка сверху, строка снизу ── */
+.lc-side { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; padding: var(--space-16); }
+.lc-side__hd { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); }
+.lc-side__body { flex: 1; min-height: 0; display: flex; position: relative; }
+.lc-side__ft { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); font: var(--type-caption-1); color: var(--c-text-3); white-space: nowrap; }
+.lc-side__ft b { font: var(--num-caption-1); color: var(--c-text); }
+
+/* метка карты — как вкладка идущей карты на странице матча */
+.lc-chip { display: inline-flex; align-items: center; gap: var(--space-6); height: 24px; padding: 0 var(--space-8); border-radius: var(--radius-6); background: var(--c-control); font: var(--type-body-1); color: var(--c-text); white-space: nowrap; }
+.lc-chip > svg { flex: none; color: var(--c-text-3); }
+.lc-chip__dot { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--wts-violet); animation: lc-blink 1.4s ease-in-out infinite; }   /* мигание как у вкладки идущей карты (Header v4) */
+@keyframes lc-blink { 50% { opacity: .35; } }
+
+/* до матча: время старта плитками по центру, «МСК» */
+.lc-pre .lc-side__body { flex-direction: column; align-items: center; justify-content: center; gap: var(--space-4); }
+.lc-pre__tz { font: var(--type-caption-1); color: var(--c-text-3); }
+.lc-tiles { display: inline-flex; align-items: center; gap: var(--space-6); }
+.lc-tiles span { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 56px; border-radius: var(--radius-8); background: var(--w-white-8); font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); color: var(--c-text); }
+.lc-tiles span::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--w-black-55); }
+.lc-tiles i { font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); font-style: normal; color: var(--c-text-3); }
+
+/* драфт: ряды на высотах строк команд, «чей ход» на линии разделителя */
+.lc-draft__area { position: relative; flex: 1; }
+.lc-draft__at { position: absolute; left: 0; right: 0; transform: translateY(-50%); display: flex; align-items: center; }
+.lc-draft__row { display: flex; align-items: center; gap: var(--space-10); }
+.lc-draft__pk { display: grid; grid-template-columns: repeat(5, 28px); gap: var(--space-4); }
+.lc-draft__bn { display: grid; grid-template-columns: repeat(7, 18px); gap: var(--space-2); }
+.lc-draft__turn::before { content: ''; position: absolute; left: calc(var(--space-16) * -1); right: calc(var(--space-16) * -1); top: 50%; height: 1px; background: var(--c-border); }
+.lc-draft__st { position: relative; display: inline-flex; align-items: center; gap: var(--space-6); padding-right: var(--space-8); background: var(--c-surface-2); font: var(--type-body-1); color: var(--c-text-3); white-space: nowrap; }
+.lc-slot { position: relative; display: grid; place-items: center; aspect-ratio: 1; border-radius: var(--radius-4); overflow: hidden; background: var(--w-white-4); box-shadow: inset 0 0 0 1px var(--w-white-8); }
+.lc-slot > .hero-icon { width: 100% !important; height: 100% !important; }
+.lc-slot.is-now { box-shadow: inset 0 0 0 1px var(--c-text); }
+.lc-slot i { font: var(--num-micro); font-style: normal; color: var(--c-text); }
+.lc-slot__n { position: absolute; top: 1px; left: 1px; z-index: 1; padding: 0 var(--space-2); border-radius: var(--radius-2); background: var(--c-page); font: var(--num-micro); color: var(--c-text-2); }
+.lc-slot.is-ban .lc-slot__n { display: none; }
+
+/* идёт / завершён: график до низа (справа поле 8 — оптическая поправка под подписи), сетка героев */
+.lc-graph { position: relative; flex: 1; min-height: 0; margin-right: calc(var(--space-8) * -1); }
+.lc-graph .mm { position: absolute; inset: 0 var(--space-40) 0 0; width: auto; margin: 0; }
+.lc-board { flex: 1; min-height: 0; display: flex; margin-top: var(--space-8); }
+.lc-board__grid { display: grid; gap: var(--space-2); align-content: start; }
+.lc-board__h { position: relative; display: grid; border-radius: var(--radius-2); }
+.lc-board__h .hero-icon > img { filter: grayscale(1); opacity: .45; }
+.lc-board__h.is-a { box-shadow: 0 0 0 1px var(--c-radiant); }
+.lc-board__h.is-b { box-shadow: 0 0 0 1px var(--c-dire); }
+.lc-board__h.is-a .hero-icon > img, .lc-board__h.is-b .hero-icon > img { filter: none; opacity: 1; }
+.lc-board__h.is-ban::after { content: '✕'; position: absolute; inset: 0; display: grid; place-items: center; font: var(--type-micro); color: var(--c-text); }
+/* v84: иконка стороны перед Radiant / Dire (от Никиты 08.12) */
+.lc-side-name { display: inline-flex; align-items: center; gap: var(--space-4); }
+.lc-side-ic { width: 14px; height: 14px; border-radius: var(--radius-2); object-fit: cover; }

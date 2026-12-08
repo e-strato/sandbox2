@@ -1,0 +1,76 @@
+/* Лаба «Графики в библиотеках»: страница — блоки подряд, поля и отступы токенами ДС */
+body { background: var(--c-page); }
+.cl-page { display: flex; flex-direction: column; gap: var(--layout-widget-gap); max-width: 1280px; margin: 0 auto; padding: var(--space-24) var(--space-16); }
+.cl-head h1 { margin: 0; font: var(--type-title-1); }
+.cl-meta { margin: var(--space-4) 0 0; font: var(--type-body-1-medium); color: var(--c-text-2); }
+.cl-note { margin: var(--space-4) 0 0; font: var(--type-body-1); color: var(--c-text-3); max-width: 900px; }
+.cl-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--layout-col-gap); align-items: start; }
+.cl-body { padding: var(--pad-block); }
+.cl-w--spark .cl-body, .cl-w--ring .cl-body { display: flex; align-items: center; justify-content: center; min-height: 120px; }
+.cl-hint { margin: var(--space-4) 0 0; font: var(--type-caption-2); color: var(--c-text-3); }
+
+/* подсказка при наведении — одна на все библиотеки */
+.cl-box { position: relative; }
+.cl-tip { position: absolute; top: var(--space-12); z-index: 5; display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-6) var(--space-8); border-radius: var(--radius-card); background: var(--w-surface-2-95); box-shadow: var(--shadow-pop); font: var(--type-caption-1); pointer-events: none; white-space: nowrap; }
+.cl-tip b { font: var(--type-caption-1-strong); }
+.cl-tip .is-rad { color: var(--c-radiant); } .cl-tip .is-dire { color: var(--c-dire); }
+
+/* как сейчас */
+.cl-gold { height: 360px; }
+.cl-spark { width: 104px; height: 68px; padding: var(--space-4); border-radius: var(--radius-card); background: var(--c-surface-2); }
+.cl-spark svg { display: block; width: 96px; height: 60px; overflow: visible; }
+.cl-spark--ours line { stroke: var(--c-border); stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+.cl-spark--ours path { fill: none; stroke: var(--c-text); stroke-width: 1.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.cl-spark--ours circle { fill: var(--c-text); }
+.cl-ring { display: flex; align-items: center; justify-content: center; }
+
+/* visx — всё красим токенами в CSS */
+.cl-visx__grid line { stroke: var(--w-white-6); }
+.cl-visx__zero { stroke: var(--c-border); } .cl-visx__zero.is-dash { stroke-dasharray: 2 3; }
+.cl-visx__up { fill: var(--w-up-bg); } .cl-visx__dn { fill: var(--w-down-bg); }
+.cl-visx__line { fill: none; stroke-width: 2; } .cl-visx__line.is-rad { stroke: var(--c-radiant); } .cl-visx__line.is-dire { stroke: var(--c-dire); }
+.cl-visx__fight { stroke: var(--c-surface-widget); stroke-width: 1.5; transition: r .12s; }
+.cl-visx__fight.is-rad, .cl-visx__obj.is-rad, .cl-visx__dot.is-rad, .cl-visx__arc.is-w.is-up { fill: var(--c-radiant); }
+.cl-visx__fight.is-dire, .cl-visx__obj.is-dire, .cl-visx__dot.is-dire, .cl-visx__arc.is-w.is-down { fill: var(--c-dire); }
+.cl-visx__rosh { fill: var(--c-gold); }
+.cl-visx__cross { stroke: var(--c-text-3); stroke-dasharray: 3 3; }
+.cl-visx__tick text { fill: var(--c-text-3); font-family: var(--font-mono); font-size: var(--fs-micro); }
+.cl-visx__brush { display: block; margin-top: var(--space-8); }
+.cl-visx__mini { fill: var(--w-white-10); }
+.cl-visx__spark { fill: none; stroke: var(--c-text); stroke-width: 1.5; }
+.cl-visx__sdot { fill: var(--c-text); }
+.cl-visx__pts { fill: none; stroke: var(--c-text); stroke-width: 2; }
+.cl-visx__pt { fill: var(--c-text); transition: r .12s; }
+.cl-visx__arc { fill: var(--w-white-6); } .cl-visx__arc.is-w { fill: var(--c-text-2); }
+.cl-visx__ringv { fill: var(--c-text); text-anchor: middle; font: var(--type-subtitle-2); font-family: var(--font-mono); }
+.cl-visx__ringl { fill: var(--c-text-2); text-anchor: middle; font: var(--type-caption-1); }
+.cl-visx__wheel { fill: var(--w-white-18); cursor: pointer; transition: fill .12s; } .cl-visx__wheel.is-on { fill: var(--c-text); }
+.cl-wheel { position: relative; width: 260px; height: 260px; margin: 0 auto; }
+.cl-wheel svg { display: block; }
+.cl-wheel__ic { position: absolute; transform: translate(-50%, -50%); line-height: 0; }
+
+/* ECharts / uPlot / Lightweight Charts — размеры холстов */
+.cl-ec--gold { height: 380px; }
+.cl-ec--line, .cl-lwc__line { height: 240px; }
+.cl-ec--wheel { height: 300px; }
+.cl-ec--spark, .cl-lwc__spark { width: 96px; height: 60px; }
+.cl-ec--ring { width: 96px; height: 96px; }
+.cl-lwc__gold { height: 340px; }
+.cl-up .uplot { font-family: var(--font-mono); }
+.cl-up--spark { width: 96px; height: 60px; }
+
+/* v6 · visx под наш дизайн: классы нашего графика (graph-base.css), здесь — только то, чего у него нет */
+.cl-v6 { height: 340px; min-height: 0; cursor: crosshair; }
+.cl-v6__gu { stop-color: var(--mg-up); } .cl-v6__gd { stop-color: var(--mg-dn); }
+.cl-v6__up { stroke: var(--mg-up); } .cl-v6__dn { stroke: var(--mg-dn); }
+.cl-v6 .map-graph__zc { bottom: auto; top: var(--space-8); }
+.cl-v6__brush { display: block; margin-top: var(--space-8); }
+.cl-v6__mini { fill: var(--w-white-8); }
+
+/* v7 · простые графики под наш дизайн */
+.cl-v7-ring__bg { fill: var(--w-white-10); }
+.cl-v7-ring__fg { fill: var(--c-text-2); }
+.cl-v7-ring.is-up .cl-v7-ring__fg { fill: var(--c-success); } .cl-v7-ring.is-down .cl-v7-ring__fg { fill: var(--c-danger); }
+.cl-v7-ring__v { fill: var(--c-text); text-anchor: middle; font: 600 var(--fs-body-1)/var(--lh-body-1) var(--font-mono); }
+.cl-v7-dot { fill: var(--w-surface); stroke: var(--c-brand); stroke-width: 2; }
+.cl-v7-dot.is-on { fill: var(--c-brand); }

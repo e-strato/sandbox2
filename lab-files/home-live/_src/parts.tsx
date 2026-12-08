@@ -95,10 +95,13 @@ export function PreBanner({ m, now, compact }: { m: LM; now: number; compact?: b
 }
 
 /** Лента фактов: «бегущая строка» (marquee) или «по одному» (смена каждые 5 с) */
-export function Facts({ m, mode = 'run' }: { m: LM; mode?: 'run' | 'one' }) {
+export function Facts({ m, mode = 'run', loop }: { m: LM; mode?: 'run' | 'one'; loop?: boolean }) {
   const [i, setI] = useState(0)
   useEffect(() => { if (mode !== 'one') return; const h = setInterval(() => setI((x) => x + 1), 5000); return () => clearInterval(h) }, [mode])
   if (mode === 'one') { const f = m.facts[i % m.facts.length]; return <div className="hl-fx is-one"><Icon name="bolt" size={12} /><span key={i} className="hl-fx__one">{f}</span></div> }
+  // v61 (loop): лента не кончается — половина ленты из фактов, повторённых до 6+ штук (шире любой карточки), две одинаковые половины; отступ — у каждого факта справа, чтобы сдвиг на −50 % шёл без скачка
+  if (loop) { const half = Array.from({ length: Math.max(2, Math.ceil(6 / m.facts.length)) }, () => m.facts).flat(), run = [...half, ...half]
+    return <div className="hl-fx is-loop"><div className="hl-fx__run" style={{ animationDuration: `${half.length * 9}s` }}>{run.map((f, j) => <span key={j} className="hl-fx__it"><Icon name="bolt" size={12} />{f}</span>)}</div></div> }
   const run = [...m.facts, ...m.facts]
   return <div className="hl-fx"><div className="hl-fx__run" style={{ animationDuration: `${m.facts.length * 9}s` }}>{run.map((f, j) => <span key={j} className="hl-fx__it"><Icon name="bolt" size={12} />{f}</span>)}</div></div>
 }

@@ -1,0 +1,11 @@
+/* лаба состояний: одна карточка по центру, подпись сверху, точки снизу */
+.cs { display: flex; flex-direction: column; gap: var(--space-12); max-width: 1376px; margin: 0 auto; padding: var(--space-32) var(--space-32) var(--space-64); }
+.cs__cap { display: flex; align-items: baseline; gap: var(--space-12); font: var(--type-body-1); color: var(--c-text-3); }
+.cs__cap b { font: var(--type-title-3); color: var(--c-text); }
+.cs__dots { display: flex; justify-content: center; gap: var(--space-8); }
+.cs__dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: var(--radius-full); background: var(--w-white-20); cursor: pointer; }
+.cs__dot.is-on { background: var(--c-text); }
+/* v2: кнопки состояний по группам сверху */
+.cs__bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-8) var(--space-16); }
+.cs__grp { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); }
+.cs__gn { margin-right: var(--space-4); font: var(--type-caption-1); color: var(--c-text-3); }

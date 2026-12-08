@@ -1,0 +1,136 @@
+/* v86 — карточка живого матча, чистая сборка (вид v82). Только токены: отступы --space-*, скругления --radius-*, текст --type-* / --num-*, цвет --c-* / --w-*.
+   Ширину и высоту не проверяем — места под колонки фиксированы, как в v82. */
+.lcard { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); border-radius: var(--radius-widget); background: var(--c-surface-2); overflow: hidden; }
+
+/* ── чёрная часть: поля 12, от шапки до первой команды и от второй до ленты — по 10 ── */
+.lcard-main { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; margin: var(--space-4) 0 var(--space-4) var(--space-4); padding: var(--space-12); border-radius: var(--radius-card); background: var(--c-page); }
+.lcard-head, .lcard-team { display: grid; grid-template-columns: minmax(0, 1fr) 56px 64px 56px 376px 56px 56px; align-items: center; column-gap: var(--space-12); }
+.lcard-head { margin-bottom: var(--space-4); }
+.lcard-head__tour { display: flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.lcard-head__bo { font: var(--type-body-1); color: var(--c-text-2); }
+.lcard-head__stg { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; font: var(--type-body-1); color: var(--c-text-3); }
+.lcard-head__lb { font: var(--type-body-1); color: var(--w-white-30); text-align: center; }
+.lcard-head__lb:nth-child(5) { text-align: left; }
+
+/* строка команды: 6 сверху и снизу, черта между командами; событие — подсветка строки */
+.lcard-team { padding: var(--space-6); margin: 0 calc(var(--space-6) * -1); border-radius: var(--radius-6); transition: background var(--dur-500) var(--ease-soft); }
+/* разделитель команд — прямая черта на всю чёрную часть (до её краёв), посередине зазора между строками; продолжается чертой «чей ход» в драфте */
+.lcard-team { position: relative; }
+.lcard-team + .lcard-team::before { content: ''; position: absolute; left: calc(var(--space-6) * -1); right: calc(var(--space-6) * -1); top: calc(var(--space-2) * -1); height: 1px; background: var(--c-border); }
+.lcard-team.is-hit { background: var(--w-white-5); }
+.lcard-team__nm { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); min-width: 0; }
+.lcard-team__sd { display: flex; align-items: center; gap: var(--space-6); }
+.lcard-side-name { font: var(--type-caption-2); }
+.lcard-side-name.is-a { color: var(--c-radiant); }
+.lcard-side-name.is-b { color: var(--c-dire); }
+.lcard-num { text-align: center; font: var(--num-body-1-strong); color: var(--c-text); }
+.lcard-num--big { font: 900 var(--fs-title-3)/var(--lh-title-3) var(--font-mono); }
+.lcard-team.is-lose .lcard-num--big { color: var(--c-text-3); }
+.lcard-gold.is-a, .lcard-gold.is-b { color: var(--c-dire); }
+.lcard-gold.is-a { color: var(--c-radiant); }
+.lcard-dim { color: var(--c-text-3); font: var(--num-body-1); }
+
+/* игроки / герои: 5 ячеек по 72 — ники помещаются целиком (дирижёр 08.12: «чтоб под них больше места») */
+.lcard-team__pl { display: flex; gap: var(--space-4); }
+.lcard-pl { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); width: 72px; min-width: 0; }
+.lcard-pl .entity-tag { max-width: 100%; }
+.lcard-pl__hero { position: relative; display: grid; }
+.lcard-pl__rs { position: absolute; inset: 0; display: grid; place-items: center; font: var(--num-micro); color: var(--c-text); }
+.lcard-pl__ok { display: inline-flex; align-items: center; gap: var(--space-2); font: var(--type-micro); color: var(--c-text-3); white-space: nowrap; }
+.lcard-pl__ok.is-ok { color: var(--c-success); }
+.lcard-pl__gap { height: var(--lh-micro); }
+
+/* вспышка значения */
+.lcard-pulse { position: relative; display: inline-block; }
+.lcard-pulse__ring { position: absolute; inset: calc(var(--space-4) * -1); border-radius: var(--radius-6); background: var(--w-white-10); animation: lcard-ring var(--dur-500) var(--ease-soft) forwards; }
+.lcard-pulse__bump { position: relative; display: inline-block; animation: lcard-bump var(--dur-500) var(--ease-back); }
+@keyframes lcard-ring { to { opacity: 0; } }
+@keyframes lcard-bump { 0% { transform: scale(1.5); } 100% { transform: scale(1); } }
+
+/* лента фактов — по высоте текста */
+.lcard-foot { display: flex; min-width: 0; }
+.lcard-foot .hl-fx { flex: 1; margin: 0; }
+
+/* ── правая часть: поля 16 со всех сторон, метка сверху, строка снизу ── */
+.lcard-side { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; padding: var(--space-16); }
+.lcard-side__hd { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); }
+.lcard-side__body { flex: 1; min-height: 0; display: flex; position: relative; }
+.lcard-side__ft { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); font: var(--type-caption-1); color: var(--c-text-3); white-space: nowrap; }
+.lcard-side__ft b { font: var(--num-caption-1); color: var(--c-text); }
+
+/* метка карты — как вкладка идущей карты на странице матча */
+.lcard-chip { display: inline-flex; align-items: center; gap: var(--space-6); height: 24px; padding: 0 var(--space-8); border-radius: var(--radius-6); background: var(--c-control); font: var(--type-body-1); color: var(--c-text); white-space: nowrap; }
+.lcard-chip > svg { flex: none; color: var(--c-text-3); }
+.lcard-chip__dot { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--wts-violet); animation: lcard-blink 1.4s ease-in-out infinite; }   /* мигание как у вкладки идущей карты (Header v4) */
+@keyframes lcard-blink { 50% { opacity: .35; } }
+
+/* до матча: время старта плитками по центру, «МСК» */
+.lcard-pre .lcard-side__body { flex-direction: column; align-items: center; justify-content: center; gap: var(--space-4); }
+.lcard-pre__tz { font: var(--type-caption-1); color: var(--c-text-3); }
+.lcard-tiles { display: inline-flex; align-items: center; gap: var(--space-6); }
+.lcard-tiles span { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 56px; border-radius: var(--radius-8); background: var(--w-white-8); font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); color: var(--c-text); }
+.lcard-tiles span::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--w-black-55); }
+.lcard-tiles i { font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); font-style: normal; color: var(--c-text-3); }
+
+/* драфт: ряды на высотах строк команд, «чей ход» на линии разделителя */
+.lcard-draft__area { position: relative; flex: 1; }
+.lcard-draft__at { position: absolute; left: 0; right: 0; transform: translateY(-50%); display: flex; align-items: center; }
+.lcard-draft__row { display: flex; align-items: center; gap: var(--space-10); }
+.lcard-draft__pk { display: grid; grid-template-columns: repeat(5, 28px); gap: var(--space-4); }
+.lcard-draft__bn { display: grid; grid-template-columns: repeat(7, 18px); gap: var(--space-2); }
+.lcard-draft__turn::before { content: ''; position: absolute; left: calc(var(--space-16) * -1); right: calc(var(--space-16) * -1); top: 50%; height: 1px; background: var(--c-border); }
+.lcard-draft__st { position: relative; display: inline-flex; align-items: center; gap: var(--space-6); padding-right: var(--space-8); background: var(--c-surface-2); font: var(--type-body-1); color: var(--c-text-3); white-space: nowrap; }
+.lcard-slot { position: relative; display: grid; place-items: center; aspect-ratio: 1; border-radius: var(--radius-4); overflow: hidden; background: var(--w-white-4); box-shadow: inset 0 0 0 1px var(--w-white-8); }
+.lcard-slot > .hero-icon { width: 100% !important; height: 100% !important; }
+.lcard-slot.is-now { box-shadow: inset 0 0 0 1px var(--c-text); }
+.lcard-slot i { font: var(--num-micro); font-style: normal; color: var(--c-text); }
+.lcard-slot__n { position: absolute; top: 1px; left: 1px; z-index: 1; padding: 0 var(--space-2); border-radius: var(--radius-2); background: var(--c-page); font: var(--num-micro); color: var(--c-text-2); }
+.lcard-slot.is-ban .lcard-slot__n { display: none; }
+
+/* идёт / завершён: график до низа (справа поле 8 — оптическая поправка под подписи), сетка героев */
+.lcard-graph { position: relative; flex: 1; min-height: 0; margin-right: calc(var(--space-8) * -1); }
+.lcard-graph .mm { position: absolute; inset: 0 var(--space-40) 0 0; width: auto; margin: 0; }
+.lcard-board { flex: 1; min-height: 0; display: flex; margin-top: var(--space-8); }
+.lcard-board__grid { display: grid; gap: var(--space-2); align-content: start; }
+.lcard-board__h { position: relative; display: grid; border-radius: var(--radius-2); }
+.lcard-board__h .hero-icon > img { filter: grayscale(1); opacity: .45; }
+.lcard-board__h.is-a { box-shadow: 0 0 0 1px var(--c-radiant); }
+.lcard-board__h.is-b { box-shadow: 0 0 0 1px var(--c-dire); }
+.lcard-board__h.is-a .hero-icon > img, .lcard-board__h.is-b .hero-icon > img { filter: none; opacity: 1; }
+.lcard-board__h.is-ban::after { content: '✕'; position: absolute; inset: 0; display: grid; place-items: center; font: var(--type-micro); color: var(--c-text); }
+/* v84: иконка стороны перед Radiant / Dire (от Никиты 08.12) */
+.lcard-side-name { display: inline-flex; align-items: center; gap: var(--space-4); }
+.lcard-side-ic { width: 14px; height: 14px; border-radius: var(--radius-2); object-fit: cover; }
+
+/* линия игрока — как на странице матча (MapTeams): «Easy 61%», цвет по проценту */
+.lcard-pl__lane { font: var(--num-caption-2-strong); white-space: nowrap; }
+
+/* загрузка и ошибка */
+.lcard.is-loading .lcard-side__body > * { flex: 1; }
+.lcard-sk__nm { display: flex; flex-direction: column; gap: var(--space-6); }
+.lcard-sk__row > .skeleton { justify-self: center; }
+.lcard.is-error { display: flex; min-height: 168px; padding: var(--space-16); }
+.lcard.is-error > * { flex: 1; }
+.lcard-head__tour > .entity-tag, .lcard-head__bo { flex: none; }   /* турнир и Bo не обрезаются — обрезается стадия */
+
+/* особые состояния — тон как у обложки страницы матча: перенос / задержка / замена — золото, отмена — красный */
+.lcard-chip.is-warn, .lcard-chip.is-warn > svg { color: var(--c-gold); }
+.lcard-chip.is-bad, .lcard-chip.is-bad > svg { color: var(--c-danger); }
+.lcard-chip.is-on > svg { color: var(--c-text-2); }
+.lcard-tiles.is-struck span { color: var(--c-text-3); text-decoration: line-through; }
+.lcard-case__word { font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); color: var(--c-text); }
+.lcard-case .lcard-side__body > .empty-state { flex: 1; }
+.lcard.is-cancel .lcard-main { opacity: .6; }
+.lcard-pl.is-sub .entity-tag { box-shadow: 0 0 0 1px var(--c-gold); }
+
+/* одна высота у всех состояний (лаба состояний v3): строка команды — 78 (иконка 28 · ник · третья строка одной высоты: линия / «В составе» / пусто), карточка — 242.
+   Заглушки загрузки — те же строки 78, ошибка — на всю карточку. Высоту не проверяем токенами (дирижёр 02.12) — она задана заранее */
+.lcard-fix > .lcard { height: 242px; }
+.lcard-fix .lcard-team { height: 78px; padding-top: 0; padding-bottom: 0; }
+.lcard-fix .lcard-pl > :last-child { display: flex; align-items: center; height: var(--lh-caption-2); }
+.lcard-fix .lcard.is-loading .lcard-main { justify-content: flex-start; }
+.lcard-fix .lcard.is-loading .lcard-foot, .lcard-fix .lcard.is-loading .lcard-main > .skeleton:last-child { margin-top: auto; }
+.lcard-fix .lcard.is-error { min-height: 0; align-items: stretch; }
+/* шапка и нижняя строка — одной высоты и у заглушек: строки команд и низ стоят на тех же местах, что у карточки */
+.lcard-fix .lcard-head { height: 20px; }
+.lcard-fix .lcard-side__ft { height: var(--lh-caption-1); }
