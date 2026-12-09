@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Лаба «(A) Показатели виджетов» v6 (дирижёр 09.12 по v5: «показатели меняются с версией — у старых не показывать; вернуть разделение по источникам; вписать в песочницу»).
+     Как v5, плюс: у каждого показателя — откуда (провайдер / база / считаем / пример), в шапке — сколько каких; у прошлой версии показателей нет.
+     Данные и вид — общие с вкладкой «Виджеты» песочницы: _data.js и _wm.js рядом. -->
+<title>v6 · Матч Dota — показатели с источниками, по версиям</title>
+<link rel="stylesheet" href="../site-map/_t.css" />
+<style>
+  html, body { margin: 0; height: 100%; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
+  .top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: var(--space-12); padding: var(--space-8) var(--space-16); background: var(--w-page); border-bottom: 1px solid var(--w-border); }
+  .top b { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); font-weight: 600; }
+  .top .ps { margin-left: auto; }
+  .ps { display: flex; flex-wrap: wrap; gap: 2px; border-radius: 8px; background: #262626; padding: 2px; } /* вне-токенов: вид сегмента песочницы */
+  .ps button { border-radius: 6px; padding: 4px 8px; font-size: 12px; line-height: 16px; color: #a3a3a3; } /* вне-токенов: вид сегмента песочницы */
+  .ps button:hover { color: #fff; } .ps button.on { background: #525252; color: #fff; } /* вне-токенов: вид сегмента песочницы */
+  .page { display: block; width: 100%; height: calc(100vh - 49px); border: 0; }
+  .w7in { display: grid; gap: var(--layout-widget-gap); padding: var(--space-16); }
+  .wc { display: grid; gap: var(--space-8); padding: var(--pad-card); border-radius: var(--radius-widget); background: var(--w-mid-bg); }
+  .wch { display: flex; align-items: center; gap: var(--space-8); flex-wrap: wrap; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); }
+  .wch b { font-weight: 600; }
+  .cap3 { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  .wm-body img { display: block; max-width: 100%; border-radius: var(--radius-card); }
+  .wm-body > img { flex: 0 1 auto; }
+</style></head>
+<body>
+<div class="top"><b id="ttl"></b><span class="cap3" id="sum"></span><div class="ps" id="mode"></div></div>
+<div id="view"></div>
+<script src="_data.js"></script>
+<script src="_wm.js"></script>
+<script>
+  const GS = 'gs-match-engine', P = WM.page(GS)
+  let mode = 'widgets', IDX = {}
+  const sel = {}
+  const past = (w) => Object.entries((IDX[w.snap] || {}).versions || {}).filter(([v, s]) => v !== w.ver && s.length).map(([v, s]) => [v, s[0].file]).sort((a, b) => +b[0].slice(1) - +a[0].slice(1))
+  function card(w, i) {
+    const v = sel[i] || w.ver, ps = past(w), snap = (ps.find((x) => x[0] === v) || [])[1]
+    const seg = `<div class="ps">${[[w.ver, w.ver + ' · сейчас'], ...ps.map(([p]) => [p, p])].map(([x, l]) => `<button data-v="${x}" class="${x === v ? 'on' : ''}">${l}</button>`).join('')}</div>`
+    return `<div class="wc" data-i="${i}"><div class="wch"><b>${w.name}</b>${seg}<span class="cap3">${v === w.ver ? 'живой виджет' : 'прошлая версия · снимок'}</span></div>
+      <div class="wm-body">${v === w.ver ? WM.live(w) : `<img src="../_widget-snaps/${snap}" alt="">`}${WM.metrics(w, v)}</div></div>`
+  }
+  function draw() {
+    document.getElementById('ttl').textContent = P.name
+    const all = P.widgets.flatMap((w) => w.m)
+    document.getElementById('sum').innerHTML = `страница ${P.ver} · ${P.widgets.length} виджетов · ${all.length} показателей ${WM.count(all).map(([k, n]) => WM.chip(k, n)).join(' ')} ${WM.ex(all.filter((x) => x[2]).length)}`
+    document.getElementById('mode').innerHTML = [['page', 'Страница'], ['widgets', 'Виджеты']].map(([v, l]) => `<button data-m="${v}" class="${v === mode ? 'on' : ''}">${l}</button>`).join('')
+    document.getElementById('view').innerHTML = mode === 'page' ? '<iframe class="page" src="../ui-pages/match-engine.html" title="Страница"></iframe>' : `<div class="w7in">${P.widgets.map(card).join('')}</div>`
+    WM.queue()
+  }
+  document.addEventListener('click', (e) => {
+    const m = e.target.closest('[data-m]'); if (m) { mode = m.dataset.m; draw(); return }
+    const b = e.target.closest('[data-v]'); if (b) { const c = b.closest('[data-i]'), i = +c.dataset.i; sel[i] = b.dataset.v; c.outerHTML = card(P.widgets[i], i); WM.queue() }
+  })
+  fetch('../_widget-snaps/index.json').then((r) => r.json()).catch(() => ({})).then((x) => { IDX = x; draw() })
+</script></body></html>

@@ -1,0 +1,1 @@
+.side-tag{flex:none;display:inline-flex;align-items:center;padding:1px var(--space-6);border-radius:var(--radius-4);font:var(--type-caption-2-strong);white-space:nowrap}.side-tag--radiant{background:color-mix(in srgb,var(--c-radiant) 22%,transparent);color:var(--c-radiant)}.side-tag--dire{background:color-mix(in srgb,var(--c-dire) 22%,transparent);color:var(--c-dire)}

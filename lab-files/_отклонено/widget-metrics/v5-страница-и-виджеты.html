@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Лаба «(A) Показатели виджетов» v5 (дирижёр 09.12 по v4: «где показатели? хочу полную страницу, как в лабе: матч, виджеты, у них показатели, старые варианты;
+     актуальные — не скрином, а настоящим виджетом»). Как экран страницы в песочнице: «Страница | Виджеты».
+     Страница — живая (ui-pages/match-engine.html). Виджеты — текущая версия живьём из Storybook (историей компонента), прошлые — снимком (_widget-snaps);
+     справа у каждого — показатели, которые он получает. Список виджетов и версий — по коду страницы 09.12. -->
+<title>v5 · Матч Dota — страница, виджеты, показатели</title>
+<link rel="stylesheet" href="../../site-map/_t.css" />
+<style>
+  html, body { margin: 0; height: 100%; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
+  .top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: var(--space-12); padding: var(--space-8) var(--space-16); background: var(--w-page); border-bottom: 1px solid var(--w-border); }
+  .top b { font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); font-weight: 600; }
+  .top .ps { margin-left: auto; }
+  /* сегмент — как в песочнице (_sandbox-map/widget.html) */
+  .ps { display: flex; flex-wrap: wrap; gap: 2px; border-radius: 8px; background: #262626; padding: 2px; } /* вне-токенов: вид сегмента песочницы */
+  .ps button { border-radius: 6px; padding: 4px 8px; font-size: 12px; line-height: 16px; color: #a3a3a3; } /* вне-токенов: вид сегмента песочницы */
+  .ps button:hover { color: #fff; } .ps button.on { background: #525252; color: #fff; } /* вне-токенов: вид сегмента песочницы */
+  .page { display: block; width: 100%; height: calc(100vh - 49px); border: 0; }
+  /* карточки — как вкладка «Виджеты» (_sandbox-map/widgets.html) */
+  .w7in { display: grid; gap: var(--layout-widget-gap); padding: var(--space-16); }
+  .wc { display: grid; gap: var(--space-8); padding: var(--pad-card); border-radius: var(--radius-widget); background: var(--w-mid-bg); }
+  .wch { display: flex; align-items: center; gap: var(--space-8); flex-wrap: wrap; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); }
+  .wch b { font-weight: 600; }
+  .cap3 { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  .wbody { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: var(--space-16); align-items: start; }
+  .live { display: block; width: 100%; border: 0; border-radius: var(--radius-card); background: var(--w-page); }
+  .wbody img { display: block; max-width: 100%; border-radius: var(--radius-card); }
+  .met h4 { margin: 0 0 var(--space-4); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); font-weight: 600; color: var(--w-muted-fg); }
+  .met div { padding: var(--space-4) 0; border-top: 1px solid var(--w-border); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+</style></head>
+<body>
+<div class="top"><b>Один матч Dota</b><span class="cap3">страница v37</span><div class="ps" id="mode"></div></div>
+<div id="view"></div>
+<script>
+  // виджет: имя, версия сейчас, история Storybook сейчас, высота истории (px, при ширине 1100), прошлые версии {версия: снимок}, показатели
+  const SB = location.protocol + '//' + location.hostname + ':6007/iframe.html?viewMode=story&id='
+  const SN = '../../_widget-snaps/'
+  const W = [
+    ['Обложка матча', 'v3', 'движок-матч-обложка-matchcover-v3--идёт', 188, {}, ['Команды', 'Счёт серии', 'Формат (Bo)', 'Стадия', 'Турнир', 'Время начала', 'Минута и перевес идущей карты', 'Убийства идущей карты', 'Очные встречи', 'Трансляции']],
+    ['Вкладки серии', 'v4', 'движок-матч-шапка-матча-header-v4--live', 101, { v3: 'match/Header/v3/до-матча.jpg' }, ['Число карт', 'Победитель карты', 'Минута идущей карты']],
+    ['Превью серии', 'v1', 'движок-матч-о-серии-seriespreview-v1--идёт', 168, {}, ['Очные встречи', 'Результат на турнире', 'Счёт серии']],
+    ['Статистика серии', 'v2', 'движок-матч-о-серии-seriesstats-v2--идёт', 1014, { v1: 'match/SeriesStats/v1/доматча.jpg' }, ['Игрок, позиция, роль', 'Лучшие герои: игр, % побед', 'Победы %', 'Карты', 'Убийства', 'Смерти', 'Помощь', 'Участие в убийствах %', 'GPM', 'XPM', 'Урон', 'Форма команды', 'Первая кровь %', 'Гонка до 10 %', 'Первая башня %', 'Первый Рошан %', 'Длительность']],
+    ['Драфт', 'v2', 'движок-матч-драфт-mapdraft-v2--середина', 419, { v1: 'match/MapDraft/v1/идёт-сам.jpg' }, ['Порядок ходов', 'Баны', 'Пики', 'Таймер хода и резерв', 'Перевес по драфту %', 'Позиции после пиков']],
+    ['График', 'v1', 'движок-матч-карта-график-mapgraph-v1--live', 581, {}, ['Перевес по золоту по минутам', 'Драки: убийства, погибшие', 'Башни', 'Казармы', 'Рошан', 'Время карты', 'Прогноз к 12′ по линиям']],
+    ['Команды', 'v3', 'движок-матч-карта-команды-mapteams-v3--live', 216, { v2: 'match/MapTeams/v2/live.jpg', v1: 'match/MapTeams/v1/до-матча.jpg' }, ['Герои и позиции', 'Ник игрока', 'K/D/A', 'Линия игрока %', 'Ульта готова', 'Возрождение', 'Золото команды', 'Перевес по золоту', 'Убийства команды', 'Форма команды', 'Сторона', 'До карты: MMR и место Valve']],
+    ['Лог событий', 'v4', 'движок-матч-карта-лог-событий-eventlog-v4--live', 942, {}, ['Смерти', 'Драки', 'Башни и казармы', 'Рошан', 'Перевес в момент события']],
+    ['Разбор', 'v1', 'движок-матч-карта-разбор-razbor-v1--игрок', 788, {}, ['K/D/A', 'Net Worth', 'GPM', 'Линия, ульта, возрождение', 'Убийства команд', 'Gold Adv', 'Форма, состав']],
+    ['Прогнозы', 'v10', 'движок-матч-прогнозы-v10--live', 452, {}, ['Вопрос и срок', 'Доли ответов %', 'Баллы', 'Мои ответы']],
+    ['Медиа', 'v1', 'движок-матч-медиа-matchmedia-v1--идёт', 335, {}, ['Моменты карт: время, факт', 'Счётчик карточек']],
+    ['MVP', 'v3', 'движок-матч-mvp-матча-mvp-v3--матч', 387, {}, ['Игрок: ник, фото, команда', 'K/D/A', 'MVP турнира', 'Цена в фэнтези']],
+  ]
+  const q = new URLSearchParams(location.search)
+  let mode = q.get('m') || 'widgets'
+  const sel = {}   // выбранная версия у виджета
+  const seg = (items, on, attr) => `<div class="ps">${items.map(([v, l]) => `<button data-${attr}="${v}" class="${v === on ? 'on' : ''}">${l}</button>`).join('')}</div>`
+  function card(w, i) {
+    const [n, cur, story, h, past, m] = w, v = sel[i] || cur
+    const vs = [[cur, cur + ' · сейчас'], ...Object.keys(past).map((p) => [p, p])]
+    const body = v === cur ? `<iframe class="live" data-src="${SB + encodeURIComponent(story)}" style="height:${h}px" title="${n}"></iframe>` : `<img src="${SN + past[v]}" alt="">`
+    return `<div class="wc" data-i="${i}"><div class="wch"><b>${n}</b>${seg(vs, v, 'v')}<span class="cap3">${v === cur ? 'живой виджет' : 'прошлая версия · снимок'}</span></div>
+      <div class="wbody">${body}<div class="met"><h4>Показатели · ${m.length}</h4>${m.map((x) => `<div>${x}</div>`).join('')}</div></div></div>`
+  }
+  function draw() {
+    document.getElementById('mode').outerHTML = `<div class="ps" id="mode">${[['page', 'Страница'], ['widgets', 'Виджеты']].map(([v, l]) => `<button data-m="${v}" class="${v === mode ? 'on' : ''}">${l}</button>`).join('')}</div>`
+    document.getElementById('view').innerHTML = mode === 'page' ? '<iframe class="page" src="../../ui-pages/match-engine.html" title="Страница"></iframe>' : `<div class="w7in">${W.map(card).join('')}</div>`
+    queue()
+  }
+  // живые виджеты грузим по одному: Storybook собирает каждый кадр сам, 12 сразу — долго
+  function queue() { const f = document.querySelector('iframe.live[data-src]:not([src])'); if (!f) return; f.onload = () => setTimeout(queue, 50); f.src = f.dataset.src }
+  document.addEventListener('click', (e) => {
+    const m = e.target.closest('[data-m]'); if (m) { mode = m.dataset.m; draw(); return }
+    const b = e.target.closest('[data-v]'); if (b) { const i = +b.closest('[data-i]').dataset.i; sel[i] = b.dataset.v; b.closest('[data-i]').outerHTML = card(W[i], i); queue() }
+  })
+  draw()
+</script></body></html>

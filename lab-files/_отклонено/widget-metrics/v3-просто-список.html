@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Лаба «(A) Показатели виджетов» v3 (дирижёр 09.12 по v2: «перебор; нужен просто набор виджетов: страница · виджеты, внутри виджета — показатели; проще, чтобы поддерживать»):
+     как вкладка «Страница | Виджеты» песочницы: у страницы — её виджеты карточками, в карточке — название, версия и список показателей. Без источников и разметки на странице. -->
+<title>v3 · Матч Dota — виджеты и показатели списком</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+<link rel="stylesheet" href="_tokens.css" />
+<style>
+  body { margin: 0; background: var(--c-page); color: var(--c-text); font: var(--type-body-2); }
+  .wm { max-width: 1280px; margin: 0 auto; padding: var(--space-24); }
+  .wm-top { display: flex; align-items: center; gap: var(--space-12); margin-bottom: var(--space-24); }
+  .wm-top h1 { margin: 0; font: var(--type-title-3); }
+  .wm-seg { display: flex; gap: var(--space-2); padding: var(--space-2); border-radius: var(--radius-6); background: var(--w-white-5); }
+  .wm-seg span { padding: var(--space-4) var(--space-12); border-radius: var(--radius-4); font: var(--type-caption-1-medium); color: var(--c-text-2); }
+  .wm-seg span.is-on { background: var(--w-white-12); color: var(--c-text); }
+  .wm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--layout-widget-gap); align-items: start; }
+  .wg { padding: var(--pad-card); border-radius: var(--radius-card); background: var(--c-surface-widget); }
+  .wg h3 { margin: 0; font: var(--type-subtitle-2); }
+  .wg small { display: block; margin: var(--space-2) 0 var(--space-8); font: var(--num-caption-2); color: var(--c-text-3); }
+  .wg ul { margin: 0; padding: 0; list-style: none; }
+  .wg li { padding: var(--space-4) 0; border-top: 1px solid var(--c-border); font: var(--type-caption-1); color: var(--c-text-2); }
+</style>
+</head>
+<body>
+<div class="wm">
+  <div class="wm-top"><h1>Один матч Dota</h1><div class="wm-seg"><span>Страница</span><span class="is-on">Виджеты</span></div></div>
+  <div class="wm-grid" id="g"></div>
+</div>
+<script>
+// данные — как будут лежать у каждого виджета в коде (список показателей рядом с компонентом); здесь — для матча Dota, из кода 09.12
+const W = [
+  ['Обложка матча', 'MatchCover v3', ['Команды', 'Счёт серии', 'Формат (Bo)', 'Стадия', 'Турнир', 'Время начала', 'Минута и перевес идущей карты', 'Убийства идущей карты', 'Очные встречи', 'Трансляции']],
+  ['Вкладки серии', 'Header v4', ['Число карт', 'Победитель карты', 'Минута идущей карты']],
+  ['Превью серии', 'SeriesPreview v1', ['Очные встречи', 'Результат на турнире', 'Счёт серии']],
+  ['Игроки', 'SeriesStats v2', ['Игрок, позиция, роль', 'Лучшие герои игрока: игр, % побед', 'Победы %', 'Карты', 'Убийства', 'Смерти', 'Помощь', 'Участие в убийствах %', 'GPM', 'XPM', 'Урон']],
+  ['Команды', 'SeriesStats v2', ['Форма', 'Лучшие герои команды: карт, % побед', 'Победы %', 'Карты', 'Убийства', 'Смерти', 'Первая кровь %', 'Гонка до 10 %', 'Первая башня %', 'Первый Рошан %', 'Победа после первой крови %', 'Победа после 10 убийств %', 'Длительность']],
+  ['Драфт', 'MapDraft v1', ['Порядок ходов', 'Баны', 'Пики', 'Таймер хода и резерв', 'Перевес по драфту %', 'Позиции после пиков']],
+  ['График перевеса', 'MapGraph v1', ['Перевес по золоту по минутам', 'Драки: убийства, погибшие, сдвиг золота', 'Башни', 'Казармы', 'Рошан', 'Время карты', 'Прогноз к 12′ по линиям']],
+  ['Строка команд', 'MapTeams v3', ['Герои и позиции', 'Ник игрока', 'K/D/A', 'Линия игрока %', 'Ульта готова', 'Возрождение', 'Золото команды', 'Перевес по золоту', 'Убийства команды', 'Форма команды', 'Сторона', 'До карты: MMR и место Valve']],
+  ['Лог событий', 'EventLog v4', ['Смерти', 'Драки', 'Башни и казармы', 'Рошан', 'Перевес в момент события']],
+  ['Прогнозы', 'EnginePredictions v10', ['Вопрос и срок', 'Доли ответов %', 'Баллы', 'Мои ответы']],
+  ['MVP матча', 'Mvp v3', ['Игрок: ник, фото, команда', 'K/D/A', 'MVP турнира', 'Цена в фэнтези']],
+  ['Медиа', 'MatchMedia v1', ['Моменты карт: время, факт', 'Счётчик карточек']],
+  ['Разбор игрока / команды', 'Razbor v1', ['K/D/A', 'Net Worth', 'GPM', 'Линия, ульта, возрождение', 'Убийства команд', 'Gold Adv', 'Форма, состав']],
+]
+document.getElementById('g').innerHTML = W.map(([n, c, m]) => `<article class="wg"><h3>${n}</h3><small>${c}</small><ul>${m.map((x) => `<li>${x}</li>`).join('')}</ul></article>`).join('')
+</script>
+</body></html>

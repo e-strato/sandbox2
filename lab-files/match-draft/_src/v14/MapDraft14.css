@@ -1,0 +1,118 @@
+/* Лаба match-draft v14 — драфт движка (копия engine/match/MapDraft v1/MapDraft.css) на токенах + конец драфта из v13.
+   Длительности и кривые — токенами --dur-* / --ease-*; поля, скругления, шрифты — шкалой. Свои цвета — переменными на корне (в токенах их нет). */
+.map-draft { --emd-rad: var(--c-radiant); --emd-dire: var(--c-dire); --emd-num-bg: var(--c-page); --emd-num-fg: var(--c-on-brand); --emd-reserve: var(--c-gold); --emd-ban: var(--c-skeleton); --emd-shade: var(--w-black-35);
+  --emd-slow: calc(var(--dur-400) * 2);   /* 0,8 с — строка перевеса, гаснущий драфт */
+  padding: var(--space-12) var(--space-12) var(--space-16); color: var(--c-text); font: var(--type-body-1); }
+.map-draft--flow { position: relative; inset: auto; z-index: auto; pointer-events: auto; }   /* то же имя .map-draft у старого драфта поверх графика (match/MapDraft v2) — там он absolute; тут — в потоке */
+.map-draft-in { container-type: inline-size; display: flex; flex-direction: column; gap: var(--space-12); max-width: 1040px; margin: 0 auto; }
+
+/* перевес по драфту — строка сверху */
+.map-draft-bar { display: flex; height: 20px; border-radius: var(--radius-6); overflow: hidden; background: var(--emd-dire); }
+.map-draft-bar > i { display: flex; align-items: center; background: var(--emd-rad); transition: width var(--emd-slow) var(--ease-emph); clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+.map-draft-bar > span { flex: 1; display: flex; align-items: center; justify-content: flex-end; }
+.map-draft-bar b { padding: 0 var(--space-8); color: var(--emd-num-fg); font: var(--num-caption-1-strong); white-space: nowrap; }
+
+/* кто ходит */
+.map-draft-st { display: flex; align-items: center; justify-content: center; gap: var(--space-6); height: 20px; margin: 0; color: var(--c-text-2); font: var(--type-body-1); }
+.map-draft-st b { color: var(--c-text); font: var(--type-body-1-strong); }
+
+/* две команды, у каждой свой блок; Dire — зеркально */
+.map-draft-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--layout-col-gap); }
+.map-draft-t { display: flex; flex-direction: column; gap: var(--space-8); min-width: 0; padding: var(--space-10) var(--pad-card) var(--pad-card); border-radius: var(--radius-widget); background: var(--w-white-3); transition: background var(--dur-300) var(--ease-soft); }
+.map-draft-t.is-on { background: var(--w-white-6); }
+.map-draft-t__header { display: flex; align-items: center; gap: var(--space-8); min-width: 0; height: 24px; }
+.map-draft-t__header > b { min-width: 0; overflow: hidden; font: var(--type-body-2-strong); white-space: nowrap; text-overflow: ellipsis; }
+.map-draft-side { flex: none; padding: 1px var(--space-6); border-radius: var(--radius-4); font: var(--type-caption-2-strong); }
+.map-draft-t--rad .map-draft-side { background: color-mix(in srgb, var(--emd-rad) 22%, transparent); color: var(--emd-rad); }
+.map-draft-t--dire .map-draft-side { background: color-mix(in srgb, var(--emd-dire) 22%, transparent); color: var(--emd-dire); }
+.map-draft-res { flex: none; margin-left: auto; color: var(--c-text-3); font: var(--num-caption-1); }
+.map-draft-res.is-on { color: var(--emd-reserve); }
+.map-draft-t--dire .map-draft-t__header { flex-direction: row-reverse; }
+.map-draft-t--dire .map-draft-res { margin: 0 auto 0 0; }
+
+.map-draft-pk { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-6); }
+.map-draft-bn { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-4); }
+.map-draft-t--dire :is(.map-draft-pk, .map-draft-bn) { direction: rtl; }
+.map-draft-s { display: flex; flex-direction: column; gap: 3px; min-width: 0; direction: ltr; }
+
+/* ячейка: пусто — номер; сделан — герой; текущий — рамка и время хода */
+.map-draft-s__pic { position: relative; aspect-ratio: 16 / 10; border-radius: var(--radius-6); background: var(--w-white-4) center / cover no-repeat; box-shadow: inset 0 0 0 1px var(--w-white-8); }
+.map-draft-s--bn .map-draft-s__pic { border-radius: var(--radius-4); }
+.map-draft-s--bn.is-in .map-draft-s__pic { background-color: var(--emd-ban); background-blend-mode: luminosity; }
+.map-draft-s--bn.is-in .map-draft-s__pic::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: var(--emd-shade); }
+.map-draft-s.is-in .map-draft-s__pic { box-shadow: none; animation: emd-in var(--dur-350) var(--ease-soft); }
+.map-draft-s.is-now .map-draft-s__pic { box-shadow: inset 0 0 0 2px var(--c-text); animation: emd-pulse calc(var(--dur-400) * 3) ease-in-out infinite; }
+@keyframes emd-in { from { opacity: 0; transform: scale(.9); } }
+@keyframes emd-pulse { 50% { background-color: var(--w-white-12); } }
+
+/* номер хода — в уголке, без «#», чёрная плашка с белой цифрой */
+.map-draft-s__num { position: absolute; top: 3px; left: 3px; z-index: 1; min-width: 14px; padding: 0 3px; border-radius: var(--radius-4); background: var(--emd-num-bg); color: var(--emd-num-fg); font: var(--num-tag); text-align: center; }
+.map-draft-s--bn .map-draft-s__num { top: 2px; left: 2px; min-width: 12px; padding: 0 var(--space-2); font: var(--num-micro); }
+/* героя назначила система — плашка снизу ячейки */
+.map-draft-s__auto { position: absolute; left: 3px; right: 3px; bottom: 3px; z-index: 1; padding: 0 var(--space-4); border-radius: var(--radius-4); background: var(--w-black-72); color: var(--emd-reserve); font: var(--type-tag); font-style: normal; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* время хода — в ячейке; резерв — жёлтым */
+.map-draft-team { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; }
+.map-draft-team b { font: var(--metric-s); }
+.map-draft-s--bn .map-draft-team b { font: var(--num-caption-1-strong); }
+.map-draft-team small { color: var(--emd-reserve); font: var(--type-tag); }
+.map-draft-team.is-res b { color: var(--emd-reserve); }
+.map-draft-s--bn .map-draft-team small { display: none; }
+
+/* позиции под героем: возможные — иконками, самая вероятная цветом; ясна — одна иконка */
+.map-draft-s__role { display: flex; align-items: center; justify-content: center; gap: var(--space-4); height: 20px; border-radius: var(--radius-4); background: var(--w-white-4); color: var(--c-text-3); }
+.map-draft-r { display: inline-flex; align-items: center; opacity: .55; }
+.map-draft-r.is-top { opacity: 1; }
+/* плюс-минус перевеса — под карточкой */
+.map-draft-s__d { height: 14px; font: var(--num-caption-2-strong); text-align: center; }
+.map-draft-s__d .is-up { color: var(--c-success); } .map-draft-s__d .is-down { color: var(--c-danger); }
+
+/* все герои — атомом DraftHero */
+.map-draft-pool { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; padding-top: var(--space-12); border-top: 1px solid var(--c-border); }
+
+/* ── v13 на токенах: «Герои выбраны» — большой плашкой на месте списка героев (список гаснет, плашка проявляется поверх, высота не меняется) */
+.map-draft-poolbox { position: relative; }
+.map-draft-poolbox .map-draft-pool { transition: opacity var(--dur-400) var(--ease-soft); }
+.map-draft-poolbox.is-done .map-draft-pool { opacity: 0; }
+.map-draft-ready { position: absolute; inset: var(--space-12) 0 0; z-index: 1; display: flex; align-items: center; justify-content: center; gap: var(--space-12); border-radius: var(--radius-widget);
+  background: color-mix(in srgb, var(--c-success) 10%, var(--c-surface)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c-success) 35%, transparent);
+  color: var(--c-text); font: var(--type-title-1); opacity: 0; transform: scale(.97); pointer-events: none; transition: opacity var(--dur-400) var(--ease-soft), transform var(--dur-400) var(--ease-soft); }
+.map-draft-ready svg { color: var(--c-success); }
+.map-draft-poolbox.is-done .map-draft-ready { opacity: 1; transform: none; }
+
+/* ── v13 на токенах: во время драфта сверху строка игроков, драфт под ней; драфт готов — место под график раскрывается сверху,
+   всё ниже опускается одним куском, график проявляется, драфт гаснет и схлопывается (без рывка прокрутки) */
+.map:has(.map-draft--flow) { --emd-slow: calc(var(--dur-400) * 2); transition: height calc(var(--dur-500) * 2) var(--ease-soft); }   /* v18: высота блока меняется плавно и только до продуктовой — драфт уходит за край блока */   /* v16: переменная — и на блоке карты, иначе у графика и драфта (они выше .map-draft) переход пустой и всё прыгает */
+.map:has(.map-draft--flow) .map__stage { display: contents; }
+.map:has(.map-draft--flow) .map__row { display: contents; }
+.map:has(.map-draft--flow) .map__bd { display: flex; flex-direction: column; }
+.map:has(.map-draft--flow) .map__graph { order: -2; display: block; visibility: visible; flex: none; height: 0; opacity: 0; overflow: hidden; pointer-events: none;
+  transition: height calc(var(--dur-500) * 2) var(--ease-soft), opacity var(--emd-slow) ease; }
+.map:has(.map-draft--flow) .map-teams { order: -1; flex: none; }
+.map:has(.map-draft--flow) .map__draft { order: 0; flex: none; max-height: 1400px; margin-top: var(--layout-widget-gap); overflow: hidden;
+  transition: opacity var(--emd-slow) ease, max-height calc(var(--dur-300) * 2) var(--ease-soft), margin calc(var(--dur-300) * 2) var(--ease-soft); }
+.map:has(.map-draft--flow:is([data-ph="open"], [data-ph="graph"], [data-ph="end"])) .map__graph { height: var(--emd-graph-h, 420px); }   /* v17: до низа окна, как вкладка карты в продукте */
+.map:has(.map-draft--flow:is([data-ph="graph"], [data-ph="end"])) .map__graph { opacity: 1; pointer-events: auto; }
+.map:has(.map-draft--flow:is([data-ph="graph"], [data-ph="end"])) .map__draft { opacity: 0; }
+.map:has(.map-draft--flow[data-ph="end"]) .map__draft { max-height: 0; margin-top: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .map-draft-s__pic, .map-draft-bar > i { animation: none !important; transition: none; }
+  .map:has(.map-draft--flow) :is(.map__graph, .map__draft), .map-draft-ready, .map-draft-poolbox .map-draft-pool { transition: none; }
+}
+
+/* узко (телефон): команды одна под другой, Dire — как Radiant; время в ячейке — ниже номера */
+@container (max-width: 640px) {
+  .map-draft-row { grid-template-columns: minmax(0, 1fr); }
+  .map-draft-t--dire :is(.map-draft-pk, .map-draft-bn) { direction: ltr; }
+  .map-draft-t--dire .map-draft-t__header { flex-direction: row; }
+  .map-draft-t--dire .map-draft-res { margin: 0 0 0 auto; }
+  .map-draft-pool { gap: var(--space-2); }
+  .map-draft-team { padding-top: var(--space-12); }
+  .map-draft-team b { font: var(--num-body-1-strong); }
+  .map-draft-ready { font: var(--type-title-3); }
+}
+
+/* v15 (дирижёр 09.12): пока графика нет — кнопок «События» и «Настройки графика» нет; график проявился — кнопки проявляются вместе с ним */
+.match-page-set__button { transition: opacity var(--dur-400) var(--ease-soft), visibility var(--dur-400); }
+body:has(.map-draft--flow:not([data-ph="graph"], [data-ph="end"])) .match-page-set__button { opacity: 0; visibility: hidden; pointer-events: none; }

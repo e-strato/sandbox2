@@ -1,0 +1,152 @@
+/* Карточка матча в списке «Матчи» v2 — чистовой вид (лаба «(B) Карточка матча — чистовой вид» v36). Только токены: отступы --space-*, скругления --radius-*, текст --type-* / --num-*, цвет --c-* / --w-*.
+   Ширину и высоту не проверяем — места под колонки фиксированы. Нижняя строка — EventFeed.css, график — MiniGraph.css. */
+.live-card { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); border-radius: var(--radius-widget); background: var(--c-surface-2); overflow: hidden; }
+
+/* ── чёрная часть: поля 12, от шапки до первой команды и от второй до ленты — по 10 ── */
+.live-card-main { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; margin: var(--space-4) 0 var(--space-4) var(--space-4); padding: var(--space-12); border-radius: var(--radius-card); background: var(--c-page); }
+.live-card-head, .live-card-team { display: grid; grid-template-columns: minmax(0, 1fr) 64px 64px 48px 416px; align-items: center; column-gap: var(--space-12); }
+.live-card-head { margin-bottom: var(--space-4); }
+.live-card-head__tour { display: flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.live-card-head__bo { font: var(--type-body-1); color: var(--c-text-2); }
+.live-card-head__stg { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; font: var(--type-body-1); color: var(--c-text-3); }
+.live-card-head__lb { font: var(--type-body-1); color: var(--w-white-30); text-align: center; }
+.live-card-head__lb:last-child { text-align: left; }
+.live-card-head__ic { display: inline-flex; justify-content: center; }   /* значки колонок (дирижёр 09.12) */
+.live-card-head__coin { width: 14px; height: 14px; filter: grayscale(1); opacity: .5; }   /* монета золота — серая, как подписи */
+.live-card-head__pos { display: flex; gap: var(--space-4); }
+.live-card-head__pos > span { display: flex; align-items: center; justify-content: center; gap: var(--space-4); width: 80px; font: var(--num-caption-1-strong); color: var(--c-text-3); }   /* как шапка групп в «Составах» */
+/* команда крупнее (дирижёр 09.12) — пока своей перебивкой, потом новым размером тега */
+.live-card-team__nm .entity-tag { --etag-pic: 24px; --etag-h: 28px; }
+.live-card-team__nm .entity-tag__name { font: var(--type-subtitle-1); }
+
+/* строка команды: 6 сверху и снизу, черта между командами; событие — подсветка строки */
+.live-card-team { padding: var(--space-6); margin: 0 calc(var(--space-6) * -1); }
+/* разделитель команд — прямая черта на всю чёрную часть (до её краёв), посередине зазора между строками; продолжается чертой «чей ход» в драфте */
+.live-card-team { position: relative; }
+.live-card-team + .live-card-team::before { content: ''; position: absolute; left: calc(var(--space-6) * -1); right: calc(var(--space-6) * -1); top: calc(var(--space-2) * -1); height: 1px; background: var(--c-border); }
+/* событие команды (взяла объект, убила) — подсветка строки от края до края чёрного блока, по высоте — до разделителя, без скругления */
+.live-card-team::after { content: ''; position: absolute; left: calc(var(--space-6) * -1); right: calc(var(--space-6) * -1); top: calc(var(--space-2) * -1); bottom: calc(var(--space-2) * -1); background: var(--w-white-5); opacity: 0; pointer-events: none; transition: opacity var(--dur-500) var(--ease-soft); }
+.live-card-team.is-hit::after { opacity: 1; }
+.live-card-team__nm { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); min-width: 0; }
+.live-card-team__sd { display: flex; align-items: center; gap: var(--space-6); }
+.live-card-side-name { font: var(--type-caption-2); }
+.live-card-side-name.is-a { color: var(--c-radiant); }
+.live-card-side-name.is-b { color: var(--c-dire); }
+.live-card-num { text-align: center; font: var(--num-body-1-strong); color: var(--c-text); }
+.live-card-num--big { font: var(--type-title-3); }   /* счёт серии — стиль «Заголовок 3» (18), цифры одной ширины — класс num (дирижёр 08.12: «выбрать стиль, который есть») */
+.live-card-team.is-lose .live-card-num--big { color: var(--c-text-3); }
+/* золото (созвон 09.12, 237): жёлтым; изменение — подсветка фона ячейки, гаснет, без пульсации */
+.live-card-gold { position: relative; align-self: stretch; display: grid; place-items: center; color: var(--c-gold); }
+/* счёт по картам — бейдж без подписи (238) */
+.live-card-team__lead { display: flex; align-items: center; gap: var(--space-10); min-width: 0; }   /* счёт серии — слева от команды (дирижёр 09.12) */
+.live-card-score { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--radius-6); background: var(--c-control); font: var(--num-body-1-strong); color: var(--c-text); }
+.live-card-score.is-none { background: none; color: var(--c-text-3); }
+.live-card-team.is-lose .live-card-score { color: var(--c-text-3); }
+/* башни / бараки — значками через слэш, у команды (238) */
+.live-card-head__tb { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); }
+.live-card-head__tb i, .live-card-tb i { font-style: normal; color: var(--c-text-3); }
+.live-card-tb { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-4); }
+.live-card-dim { color: var(--c-text-3); font: var(--num-body-1); }
+
+/* игроки / герои: 5 ячеек по 72 — ники помещаются целиком (дирижёр 08.12: «чтоб под них больше места») */
+.live-card-team__pl { display: flex; gap: var(--space-4); }
+.live-card-pl { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); width: 80px; min-width: 0; }   /* 72 → 80: точка перед ником не съедает ник */
+.live-card-pl .entity-tag { max-width: 100%; }
+.live-card-pl__hero { position: relative; display: grid; }
+/* убитый герой — череп поверх, таймер возрождения в углу, как на странице матча (240) */
+.live-card-pl__skull { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: var(--c-text); opacity: .9; pointer-events: none; }
+.live-card-pl__hero.is-dead .hero-icon > img { opacity: .6; filter: grayscale(.8); }
+.live-card-pl__hero.is-dead .live-card-pl__skull { opacity: .8; }
+.live-card-pl__hero .hero-icon__pos { z-index: 2; min-width: 18px; height: 16px; font: var(--num-caption-2-strong); }
+.live-card-pl__hero .live-card-pl__skull { z-index: 1; left: 35%; top: 35%; }
+/* точка «игрок подтверждён на серию» перед ником (239) */
+/* точка — на месте картинки тега игрока (дирижёр 09.12: «вместо аватарки, поближе к игроку») */
+.live-card-pl__dot { flex: none; width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--c-text-3); }
+.live-card-pl__dot.is-ok { background: var(--c-success); }
+.live-card-pl__ok { display: inline-flex; align-items: center; gap: var(--space-2); font: var(--type-micro); color: var(--c-text-3); white-space: nowrap; }
+.live-card-pl__ok.is-ok { color: var(--c-success); }
+.live-card-pl__gap { height: var(--lh-micro); }
+
+/* вспышка значения */
+.live-card-pulse { position: relative; display: inline-block; }
+.live-card-pulse__ring { position: absolute; inset: calc(var(--space-4) * -1); border-radius: var(--radius-6); background: var(--w-white-10); animation: live-card-ring var(--dur-500) var(--ease-soft) forwards; }
+.live-card-pulse__bump { position: relative; display: inline-block; animation: live-card-bump var(--dur-500) var(--ease-back); }
+@keyframes live-card-ring { to { opacity: 0; } }
+@keyframes live-card-bump { 0% { transform: scale(1.5); } 100% { transform: scale(1); } }
+
+/* нижняя строка — лента событий (EventFeed) */
+.live-card-foot { display: flex; min-width: 0; }
+
+/* ── правая часть: поля 16 со всех сторон, метка сверху, строка снизу ── */
+.live-card-side { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; padding: var(--space-16); }
+.live-card-side__hd { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); }
+.live-card-side__body { flex: 1; min-height: 0; display: flex; position: relative; }
+.live-card-side__ft { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); font: var(--type-caption-1); color: var(--c-text-3); white-space: nowrap; }
+.live-card-side__ft b { font: var(--num-caption-1); color: var(--c-text); }
+
+/* до матча: время старта плитками по центру, «МСК» */
+.live-card-pre .live-card-side__body { flex-direction: column; align-items: center; justify-content: center; gap: var(--space-4); }
+.live-card-pre__tz { font: var(--type-caption-1); color: var(--c-text-3); }
+
+/* драфт поля 16 со всех сторон (у правой части они уже есть), всё прижато влево; пики на всю ширину, баны 20;
+   отступы: бан — пик 12, пик — линия хода 16 */
+.live-card-draft .live-card-side__body { display: block; }
+.live-card-draft__area { position: relative; height: 100%; }
+.live-card-draft__at { position: absolute; left: 0; right: 0; transform: translateY(-50%); display: flex; align-items: center; }
+.live-card-draft__at > .live-card-draft__turn { flex: 1; }
+.live-card-draft__pk { display: flex; gap: var(--space-16); }
+.live-card-draft__bn { display: flex; gap: var(--space-6); }
+.live-card-draft__bn .draft-slot { box-shadow: none; }
+.live-card-draft__bn .draft-slot .hero-icon { opacity: .35; }
+.live-card .hero-board__h.is-ban .hero-icon > img { opacity: .15; }
+.live-card .hero-board__h.is-ban::after { color: var(--c-text-3); opacity: .6; }
+.live-card-draft__turn { position: relative; display: flex; }
+.live-card-draft__turn::before { content: ''; position: absolute; left: calc(var(--space-16) * -1); right: calc(var(--space-16) * -1); top: 50%; height: 1px; background: var(--c-border); }
+.live-card-draft__left { font: var(--num-body-1-strong); color: var(--c-text); }   /* время хода — в линии хода (дирижёр 09.12) */
+.live-card-draft__st { position: relative; display: inline-flex; align-items: center; gap: var(--space-6); padding-right: var(--space-8); background: var(--c-surface-2); font: var(--type-body-2); color: var(--c-text-2); white-space: nowrap; }
+
+
+/* загрузка и ошибка */
+.live-card--loading .live-card-side__body > * { flex: 1; }
+.live-card-sk__nm { display: flex; flex-direction: column; gap: var(--space-6); }
+.live-card-sk__row > .skeleton { justify-self: center; }
+.live-card--error { display: flex; min-height: 168px; padding: var(--space-16); }
+.live-card--error > * { flex: 1; }
+.live-card-head__tour > .entity-tag, .live-card-head__bo { flex: none; }   /* турнир и Bo не обрезаются — обрезается стадия */
+
+/* особые состояния — тон как у обложки страницы матча: перенос / задержка / замена — золото, отмена — красный */
+.live-card-case__word { font: var(--num-display); color: var(--c-text); }
+.live-card-side__body > .empty-state { flex: 1; }   /* «Нет данных», «Ждём старт…» — по центру места */
+.live-card--cancel .live-card-main { opacity: .6; }
+.live-card-pl.is-sub .entity-tag { box-shadow: 0 0 0 1px var(--c-gold); }
+
+/* одна высота у всех состояний (лаба «Карточка матча — состояния» v3): строка команды — 78 (иконка 28 · ник · третья строка одной высоты: линия / «В составе» / пусто), карточка — 242.
+   Заглушки загрузки — те же строки 78, ошибка — на всю карточку. Высоту не проверяем токенами (дирижёр 02.12) — она задана заранее */
+.live-card { height: 242px; }
+.live-card-team { height: 78px; padding-top: 0; padding-bottom: 0; }
+.live-card-pl > :last-child { display: flex; align-items: center; height: var(--lh-caption-2); }
+.live-card--loading .live-card-main { justify-content: flex-start; }
+.live-card--loading .live-card-foot, .live-card--loading .live-card-main > .skeleton:last-child { margin-top: auto; }
+.live-card--error { min-height: 0; align-items: stretch; }
+/* шапка и нижняя строка — одной высоты и у заглушек: строки команд и низ стоят на тех же местах, что у карточки */
+.live-card-head { height: 20px; }
+.live-card-side__ft { height: var(--lh-caption-1); }
+
+/* завершён — победитель крупно (лаба «Карточка матча — итоги» v3) */
+.live-card-done .live-card-side__body { align-items: center; justify-content: center; }
+.live-card-done__c { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); min-width: 0; }
+.live-card-done__t { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: var(--type-title-3); color: var(--c-text); }
+.live-card-done__s { font: var(--type-caption-1); color: var(--c-text-3); }
+.live-card-done__s b { font: var(--num-caption-1-strong); color: var(--c-text); }
+.live-card-done__maps { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-6); margin-top: var(--space-6); }
+.live-card-done__m { display: inline-flex; align-items: center; gap: var(--space-4); height: 20px; padding: 0 var(--space-6); border-radius: var(--radius-6); background: var(--c-control); font: var(--type-caption-2); color: var(--c-text-3); }
+.live-card-done__m.is-w { color: var(--c-text); }
+
+/* наведение — серая рамка на тон светлее, как плитки турниров (TourCards); без обводки; у загрузки и ошибки нет */
+.live-card { cursor: pointer; transition: background var(--dur-200) var(--ease-soft); }
+.live-card:hover:not(.live-card--loading):not(.live-card--error) { background: var(--w-muted); }
+.live-card--loading, .live-card--error { cursor: default; }
+
+/* форма команды: нет данных о матче — серая точка, а не «–» (дирижёр 09.12). ‼️ В продукт — свойством атома Form, не перебивкой */
+.live-card-team .form__dot--none { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--w-white-20); font-size: 0; }
+

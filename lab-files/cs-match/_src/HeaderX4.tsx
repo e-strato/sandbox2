@@ -82,7 +82,7 @@ export function Header({ state, case: kase = 'none', value, onChange, onShare, s
     <div className="match-header">
       {/* турнир, время и Bo — теперь в общей шапке страницы (engine/common/PageHeader); здесь — только «поделиться» и вкладки */}
       {share && <div className="match-header__info"><Button variant="ghost" size="xs" className="match-header__share" title={t('match:header.share')} aria-label={t('match:header.share')} onClick={onShare} icon="share" /></div>}
-      <Segment className="match-header__tabs" aria-label={t('match:header.series')} width={112} options={options} value={cur} onChange={pick} />
+      <Segment size="tabs" className="match-header__tabs" aria-label={t('match:header.series')} width={112} options={options} value={cur} onChange={pick} />
       {/* настройки графика Доты (слои, события) в CS не нужны — справа «Карта · Таблица» */}
       {false && settings && <span className="match-header__set">{settings}</span>}
       {/* скрытая строка для скринридера: турнир, стадия, Bo и команды (лаба .bj-t.h3-sr) */}

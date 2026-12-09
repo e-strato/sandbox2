@@ -1,0 +1,1 @@
+import{r as s,j as a}from"./Button-BqSnCjG0.js";function p({tone:t}){return a.jsx("i",{className:"flash flash--"+t,"aria-hidden":!0})}function m(t,e=!0,n=!0){const[f,c]=s.useState(0),u=s.useRef(t);return s.useEffect(()=>{const r=u.current;u.current=t,!(!e||r===t)&&(!n||typeof t!="number"||typeof r!="number"||t>r)&&c(o=>o+1)},[t,e,n]),f}export{p as F,m as u};

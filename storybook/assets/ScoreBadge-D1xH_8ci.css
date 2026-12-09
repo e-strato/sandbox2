@@ -1,0 +1,1 @@
+.score-badge{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:var(--radius-6);background:var(--c-control);font:var(--num-body-1-strong);color:var(--c-text)}.score-badge--none{background:none;color:var(--c-text-3)}.score-badge--muted{color:var(--c-text-3)}

@@ -1,0 +1,42 @@
+/* Лаба «(A) Матч Доты — мёртвые игроки»: варианты выделения погибшего (?d=) */
+body { margin: 0; background: var(--c-page); color: var(--c-text); font-family: var(--font-sans); }
+.dd { width: 1016px; margin: var(--space-24) auto; }   /* ширина — главная колонка страницы матча на 1440 */
+.dd__range { display: block; width: 100%; margin: 0 0 var(--space-24); }
+
+/* a — как сейчас: рамка со скруглением (ничего не меняем) */
+
+/* b — как золото: без рамки, погибшего выдаёт цвет — ник цветом опасности, как перевес — золотом */
+.dd--b .map-teams__player.is-dead { background: none; box-shadow: none; }
+.dd--b .is-dead .map-teams__hx { opacity: 1; }
+.dd--b .is-dead .map-teams__hx .entity-tag, .dd--b .is-dead .map-teams__hx .entity-tag * { color: var(--c-danger); }
+
+/* c — без рамки, просто тише: ячейка приглушена, иконка ч/б, череп и секунды остаются */
+.dd--c .map-teams__player.is-dead { background: none; box-shadow: none; }
+.dd--c .is-dead .map-teams__hx { opacity: .4; }
+.dd--c .is-dead .map-teams__icon img { filter: grayscale(1); }
+
+/* d — без рамки, только иконка: ник и K/D/A как у живых, на погибшем — иконка ч/б с черепом и секундами */
+.dd--d .map-teams__player.is-dead { background: none; box-shadow: none; }
+.dd--d .is-dead .map-teams__hx { opacity: 1; }
+.dd--d .is-dead .map-teams__icon img { filter: grayscale(1); }
+
+/* v4–v6 (дирижёр 09.12 по v0–v3: «подсветкой, как золото, на всю ширину; тише — нормально»): как тик золота — заливка ячейки на всю ширину и высоту строки, без рамки и скругления */
+.dd--e .map-teams__player.is-dead, .dd--f .map-teams__player.is-dead, .dd--g .map-teams__player.is-dead { align-self: stretch; border-radius: 0; box-shadow: none; }
+/* e — красной подсветкой и тише */
+.dd--e .map-teams__player.is-dead { background: color-mix(in srgb, var(--c-danger) 9%, transparent); }
+.dd--e .is-dead .map-teams__hx { opacity: .4; }
+.dd--e .is-dead .map-teams__icon img { filter: grayscale(1); }
+/* f — нейтральной подсветкой и тише */
+.dd--f .map-teams__player.is-dead { background: color-mix(in srgb, var(--c-text) 6%, transparent); }
+.dd--f .is-dead .map-teams__hx { opacity: .4; }
+.dd--f .is-dead .map-teams__icon img { filter: grayscale(1); }
+/* g — красной подсветкой и ник красным */
+.dd--g .map-teams__player.is-dead { background: color-mix(in srgb, var(--c-danger) 9%, transparent); }
+.dd--g .is-dead .map-teams__hx { opacity: 1; }
+.dd--g .is-dead .map-teams__hx .entity-tag, .dd--g .is-dead .map-teams__hx .entity-tag * { color: var(--c-danger); }
+
+/* v7 (дирижёр 09.12: «показать вспышкой, как с золотом?»): в момент гибели ячейка вспыхивает красным и гаснет (как тик золота), дальше погибший просто тише, без подсветки и рамки */
+.dd--h .map-teams__player.is-dead { align-self: stretch; border-radius: 0; box-shadow: none; background: none; animation: dd-flash 1.1s ease-out; }
+.dd--h .is-dead .map-teams__hx { opacity: .4; }
+.dd--h .is-dead .map-teams__icon img { filter: grayscale(1); }
+@keyframes dd-flash { 0% { background: transparent; } 20% { background: color-mix(in srgb, var(--c-danger) 16%, transparent); } 100% { background: transparent; } }

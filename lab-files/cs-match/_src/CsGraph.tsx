@@ -63,15 +63,21 @@
  *  Клики: событие → радар в этот момент, линия от убийцы к жертве; игрок → выделен везде; «В эфир» и пауза. ‼️ Цифры и события — пример (csRound.ts). */
 import { useMemo, useState, useRef, useLayoutEffect, type CSSProperties, type ReactNode } from 'react'
 import { Segment } from '@/atoms/Segment'
+import { Icon } from '@/atoms/Icon'
 import { TeamLogo } from '@/atoms/TeamLogo'
 import { PlayerPhoto } from '@/atoms/PlayerPhoto'
 import { Button } from '@/atoms/Button'
 import { EntityTag } from '@/atoms/EntityTag'
 import { Kda } from '@/atoms/Kda'
+import { EmptyState } from '@/atoms/EmptyState'
+import { useRazbor } from '@/engine/match/Razbor/v1/Razbor'
+import '@/engine/match/MapTeams/v2/teams-base.css'
+import '@/engine/match/MapTeams/v2/MapTeams.css'
 import { frameAt, setMapNo, mapNo, curMap, NADES, PLAYERS, R17, ROUNDS, LIVE_ROUND, ROUND_LEN, BOMB_LEN, PLANT, TEAMS, MAP_NAME, MAP_IMG, MAPS, MAPS16, MAPS17, MAPS18, CALLOUTS, type MapLook, LABELS, ZONE_LABELS, RADAR_LABELS, REASON, WEAPON_NAME, STATS, sideOf, posAt, hpAt, pastRound, teamOfNick, type Ev, type Team, type Side } from './csRound'
 import { useCs, setCs, goLive } from './csStore'
 import './cs.css'
-import { CsTable, CsTable51, CsTable52, CsTable7, CsTable12 } from './CsTable'
+import { Flash, useFlash } from '@/atoms/Flash'   // v75+: общий атом (ui, 09.12)
+import { CsTable, CsTable51, CsTable52, CsTable7, CsTable12, CsTable66, useMid, moneyK, KK, XV } from './CsTable'
 
 export const V = +(new URLSearchParams(location.search).get('v') ?? 8)
 export const ALT = new URLSearchParams(location.search).get('alt') ?? 'a'
@@ -151,8 +157,9 @@ export function MapGraph({ map }: { map?: number } = {}) {
   const over41 = ALT === 'b' ? { pos: 'bottom', node: <RoundStrip size={13} /> } : ALT === 'c' ? { pos: 'top', node: <RoundStrip size={12} /> } : ALT === 'd' ? { pos: 'clock', node: <span className="csb-onmap"><small>Раунд {s.round}</small>{clk}</span> } : null
   if (V >= 50 && isTable(s)) return <TblView />
   return (
-    <div className={'csg csg--v' + V + (V >= 41 ? ' csg--v41 csg--alt-' + ALT : '') + (V >= 45 ? ' csg--v45' : '') + (V >= 12 ? ' csg--v11 csg--v12' : '') + (V >= 14 ? ' csg--v14' : '') + (V >= 15 ? ' csg--v15' + (MAP.dark ? ' is-sand' : '') : '') + (MAP.grid ? ' is-grid' : '') + (V >= 22 ? ' csg--v22 csg--' + LOOK : '') + (V >= 28 ? ' csg--v28' : '') + (V >= 29 ? ' csg--v29' : '') + (V >= 30 ? ' csg--v30' : '') + (V >= 39 || (V >= 31 && IMG?.startsWith('pix')) ? ' is-pix' : '')}>
+    <div className={'csg csg--v' + V + (V >= 77 ? ' cs77' : '') + (V >= 78 ? ' cs78' : '') + (V >= 41 ? ' csg--v41 csg--alt-' + ALT : '') + (V >= 45 ? ' csg--v45' : '') + (V >= 12 ? ' csg--v11 csg--v12' : '') + (V >= 14 ? ' csg--v14' : '') + (V >= 15 ? ' csg--v15' + (MAP.dark ? ' is-sand' : '') : '') + (MAP.grid ? ' is-grid' : '') + (V >= 22 ? ' csg--v22 csg--' + LOOK : '') + (V >= 28 ? ' csg--v28' : '') + (V >= 29 ? ' csg--v29' : '') + (V >= 30 ? ' csg--v30' : '') + (V >= 39 || (V >= 31 && IMG?.startsWith('pix')) ? ' is-pix' : '')}>
       {V < 12 && hd}
+      {V >= 78 && <ViewSegAt />}{/* v78: «Карта · Таблица» — над картой, на том же месте, что у «Таблицы» (карта в рамке его не режет) */}
       {V === 9
         ? <div className="csg-body csg-body--hud">
             <PlayerCol v={v} x={ct} />
@@ -162,9 +169,9 @@ export function MapGraph({ map }: { map?: number } = {}) {
         : <div className="csg-body">
             {V >= 45 ? <div className="csg-left"><Feed v={v} />{V < 46 && <div className="csg-left__rounds"><RoundStrip size={12} /></div>}</div> : <Feed v={v} />}
             {V >= 49 && isTable(s) ? <div className="csg-tbl">{mapNo() === 3 && <div className="csg-mode csg-mode--tbl"><ViewSeg /></div>}<BottomBoard v={v} /></div>
-              : V >= 27 ? <Radar27 v={v} over={V >= 47 ? { pos: 'segb', node: seg46 } : V >= 46 ? { pos: 'seg', node: seg46 } : V >= 41 && V < 45 ? over41 : null} /> : V >= 22 ? <Radar22 v={v} /> : <Radar v={v}>{V < 14 && ctl}</Radar>}
+              : V >= 27 ? <Radar27 v={v} over={V >= 77 ? null : V >= 47 ? { pos: 'segb', node: seg46 } : V >= 46 ? { pos: 'seg', node: seg46 } : V >= 41 && V < 45 ? over41 : null} /> : V >= 22 ? <Radar22 v={v} /> : <Radar v={v}>{V < 14 && ctl}</Radar>}
           </div>}
-      {V >= 49 && isTable(s) ? bar45 : V >= 45 ? bar45 : V >= 41 ? bar41 : V >= 12 && hd}
+      {V >= 77 ? null : V >= 49 && isTable(s) ? bar45 : V >= 45 ? bar45 : V >= 41 ? bar41 : V >= 12 && hd}
       {V >= 41 && V < 45 && ALT === 'a' && <div className="csb-rounds"><RoundStrip size={13} /></div>}
     </div>)
 }
@@ -313,12 +320,12 @@ function Radar27({ v, over: ov }: { v: View; over?: { pos: string; node: ReactNo
         })}
       </div>
       {V >= 30 && <i className="csg-fade" style={{ left: -el, top: -et, width: el + 140, height: sz.h + et }} />}
-      {V >= 50 && <button type="button" className="csg-zoombtn" style={{ right: -er + 12 }} onClick={() => setMode(mode === 'fight' ? 'all' : 'fight')} title={mode === 'fight' ? 'Вся карта' : 'Ближе к бою'} aria-label={mode === 'fight' ? 'Вся карта' : 'Ближе к бою'}>
+      {V >= 50 && <button type="button" className="csg-zoombtn" style={{ right: V >= 78 ? 8 : -er + 12 }} onClick={() => setMode(mode === 'fight' ? 'all' : 'fight')} title={mode === 'fight' ? 'Вся карта' : 'Ближе к бою'} aria-label={mode === 'fight' ? 'Вся карта' : 'Ближе к бою'}>
         {mode === 'fight' ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6M15 21h6v-6" /></svg>
           : <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="6" /><path d="M20 20l-4.5-4.5M11 8v6M8 11h6" /></svg>}
       </button>}
       {ov && <div className={'csb-over csb-over--' + ov.pos} style={ov.pos === 'segb' ? { left: (sz.w + er - el) / 2 } : ov.pos === 'bottom' ? undefined : { top: -et + 12 }}>{ov.node}</div>}
-      <div className="csg-mode" style={V >= 28 ? { top: -et + 12, right: -er + 12 } : undefined}>{V < 50 && <Segment options={[{ value: 'fight', label: 'Бой' }, { value: 'all', label: 'Вся карта' }]} value={mode} onChange={setMode} aria-label="Карта" />}{V >= 49 && <ViewSeg />}</div>
+      <div className="csg-mode" style={V >= 28 ? { top: -et + 12, right: -er + 12 } : undefined}>{V < 50 && <Segment options={[{ value: 'fight', label: 'Бой' }, { value: 'all', label: 'Вся карта' }]} value={mode} onChange={setMode} aria-label="Карта" />}{V >= 49 && V < 78 && <ViewSeg />}</div>
     </div>)
 }
 
@@ -391,6 +398,55 @@ function PlayerCol({ v, x }: { v: View; x: Team }) {
   return <div className={'csg-col cs-' + v.side[x]}>{PLAYERS.filter((p) => p.team === x).map((p) => <Card key={p.nick} v={v} nick={p.nick} col />)}</div>
 }
 
+/** v67 (дирижёр 09.12 по v66: «подсвечивать, у кого денег больше, не надо; попиксельно как в Доте; при клике на теги — сайдбар»):
+ *  строка — разметкой и стилями блока команд Доты (engine/match/MapTeams v2: map-teams__*), вместо героя — фото игрока 34, под ником K/D/A и деньги;
+ *  посередине «Деньги · Убийства · Убийства · Деньги» без подсветки; клик по игроку или команде — «Разбор» справа (CsRazbor). */
+function Teams67({ v }: { v: View }) {
+  const m = useMid(), rz = useRazbor(), cur = rz?.stack[rz.stack.length - 1]
+  /* v75 (дирижёр 09.12: «как в Доте — одна вспышка»): деньги команды сменились — золотом, вырос счёт убийств — белым, игрок погиб — красным; Flash — копия из лабы dota-dead v8 */
+  const FL = V >= 75
+  // v75: убийства команды — вместе с идущим раундом (раньше — только сыгранные раунды), чтобы колонка вспыхивала на каждом убийстве
+  const tk = (x: Team, i: 0 | 1) => m.k[i] + (FL ? PLAYERS.filter((p) => p.team === x).reduce((a, p) => a + v.kills(p.nick), 0) : 0), KS = [tk('a', 0), tk('b', 1)]
+  const fm = [useFlash(m.eq[0], FL, false), useFlash(m.eq[1], FL, false)], fk = [useFlash(KS[0], FL), useFlash(KS[1], FL)]
+  const tap = (p: { kind: 'team' | 'player'; id: string }) => (e: { preventDefault(): void; stopPropagation(): void }) => { if (!rz) return; e.preventDefault(); e.stopPropagation(); rz.open(p) }
+  const head = (x: Team, dsd: 'radiant' | 'dire') => <span className={`map-teams__tm map-teams__tm--${dsd} rz-tap`} onClickCapture={tap({ kind: 'team', id: x })} title={'Разбор: ' + TEAMS[x].name}>
+    <span className="map-teams__tn"><span className="map-teams__tl"><EntityTag kind="team" id={TEAM_OD[x]} label={TEAMS[x].name} /></span>
+      <small>{V >= 69 && KK === 'a' && <span className={'cs69__dir cs-' + v.side[x]} title={x === 'a' ? 'На графике — вверх' : 'На графике — вниз'}>{x === 'a' ? '▲ вверх' : '▼ вниз'}</span>}<span className={'map-teams__side cs-' + v.side[x] + (V >= 71 ? ' cs71__sd' : '')}>{UP(v.side[x])}</span><span className={'cs67__sc num' + (V >= 71 ? ' cs71__sc' : '')}>{m.score[x === 'a' ? 0 : 1]}</span></small></span></span>
+  const pl = (nick: string) => { const st = STATS[nick], h = v.hp(nick), k = v.kills(nick)
+    return <div key={nick} className={'map-teams__player rz-tap' + (h ? '' : ' is-dead') + (FL ? ' cs75__pl' : '') + (cur?.kind === 'player' && cur.id === nick ? ' is-picked' : '')} onClickCapture={tap({ kind: 'player', id: nick })} title={'Разбор: ' + nick}{...(XV === 'vk' || (V >= 80 && (V < 81 || v.s.km === 'k')) ? { onMouseEnter: () => setCs({ focus: nick }), onMouseLeave: () => setCs({ focus: null }) } : {})}>   {/* v79 vk: наведение — его убийства на графике */}
+      {FL && !h && <Flash tone="down" />}<span className="map-teams__icon"><Photo nick={nick} size={34} radius={6} />{!h && <Ic n="icon_skull_default" s={14} />}</span>
+      <span className="map-teams__hx map-teams__hx"><EntityTag kind="player" id={'cs-' + nick} size="s" noPic label={nick} active={cur?.kind === 'player' && cur.id === nick} />
+        <Kda mono className="map-teams__k" k={st.k + k} d={st.d + (h ? 0 : 1)} a={st.a} />
+        <span className={'map-teams__lane num cs67__money' + (V >= 72 ? ' cs72__eq' : '')}>{V >= 72 && h ? <Wpn w={st.weapon} h={10} /> : null}${st.money.toLocaleString('ru-RU')}</span>   {/* v72 (дирижёр 09.12): оружие возле денег, деньги мельче */}</span>
+    </div> }
+  const ps = (x: Team) => PLAYERS.filter((p) => p.team === x).map((p) => p.nick)
+  const A = (i: 0 | 1) => <b className={'map-teams__advantage map-teams__advantage--' + (i ? 'dire' : 'radiant') + ' num'}>{FL && fm[i] > 0 && <Flash key={fm[i]} tone="gold" />}<span className="map-teams__avatar">{moneyK(m.eq[i])}</span></b>
+  const K = (i: 0 | 1) => <b className={'map-teams__num map-teams__num num' + (FL ? ' cs75__k' : '')}>{FL && fk[i] > 0 && <Flash key={fk[i]} tone="up" />}{KS[i]}</b>
+  return <div className={'map-teams map-teams map-teams no-ava cs67' + (V >= 82 ? ' cs82' : '')}>
+    <div className={'map-teams__header map-teams__header' + (V >= 81 ? ' cs81__hd' : '')}><div className="map-teams__team map-teams__team--radiant">{head('a', 'radiant')}</div>
+      {V >= 82 ? (SW === 'c' ? <KmSeg /> : <span />) : V >= 81 && <Segment size="sm" className="cs81__seg" options={[{ value: 'd', label: 'Разница' }, { value: 'k', label: 'Убийства' }]} value={v.s.km ?? 'd'} onChange={(x) => setCs({ km: x as 'd' | 'k', focus: null })} aria-label="Что на графике" />}{/* v81: «Разница · Убийства» — посередине между командами */}
+      <div className="map-teams__team map-teams__team--dire">{head('b', 'dire')}</div></div>
+    {V >= 82 ? <div className="map-teams__cols cs82__cols"><span className="map-teams__label map-teams__label--hr" />{/* v82: колонки значками цветом стороны команды, между убийствами — черта */}
+      <span className={'map-teams__label cs-' + v.side.a} title="Деньги">{V >= 83 ? <b className="cs83__usd" aria-label="Деньги">$</b> : <Icon name="coin" size={14} label="Деньги" />}</span><span className={'map-teams__label cs-' + v.side.a} title="Убийства"><Icon name="skull" size={14} label="Убийства" /></span>
+      <span className={'map-teams__label cs82__div cs-' + v.side.b} title="Убийства"><Icon name="skull" size={14} label="Убийства" /></span><span className={'map-teams__label cs-' + v.side.b} title="Деньги">{V >= 83 ? <b className="cs83__usd" aria-label="Деньги">$</b> : <Icon name="coin" size={14} label="Деньги" />}</span></div>
+    : <div className="map-teams__cols"><span className="map-teams__label map-teams__label--hr" /><span className="map-teams__label">Money</span><span className="map-teams__label">Kills</span><span className="map-teams__label">Kills</span><span className="map-teams__label">Money</span></div>}
+    <div className="map-teams__row">{ps('a').map(pl)}{A(0)}{K(0)}{K(1)}{A(1)}{ps('b').map(pl).reverse()}</div>
+  </div>
+}
+
+/** v66 — строка игроков под графиком, как MapTeams Доты: сверху команды (лого, название, сторона, счёт карты), по краям по 5 игроков, посередине «Деньги · Убийства · Убийства · Деньги» */
+function Teams66({ v, row }: { v: View; row: (x: Team) => ReactNode }) {
+  const m = useMid(), ld = m.eq[0] === m.eq[1] ? null : m.eq[0] > m.eq[1] ? 0 : 1
+  const hd = (x: Team, r?: boolean) => <span className={'cs66__tm cs-' + v.side[x] + (r ? ' is-r' : '')}><EntityTag kind="team" id={TEAM_OD[x]} label={TEAMS[x].name} size="m" /><i className="cs-side">{UP(v.side[x])}</i><b className="num">{m.score[x === 'a' ? 0 : 1]}</b></span>
+  const cell = (lbl: string, val: ReactNode, cls = '') => <span className={'cs66__c ' + cls}><small>{lbl}</small><b className="num">{val}</b></span>
+  return <div className="cs66">
+    <header className="cs66__hd">{hd('a')}<small className="cs66__rd">{m.fin ? 'Итог' : `Раунд ${m.LV}`}</small>{hd('b', true)}</header>
+    <div className="cs66__row">{row('a')}
+      <div className="cs66__mid">{cell('Деньги', moneyK(m.eq[0]), ld === 0 ? 'is-ld cs-' + v.side.a : '')}{cell('Убийства', m.k[0])}{cell('Убийства', m.k[1])}{cell('Деньги', moneyK(m.eq[1]), ld === 1 ? 'is-ld cs-' + v.side.b : '')}</div>
+      {row('b')}</div>
+  </div>
+}
+
 /** Под центром (на месте строки команд Доты, MapTeams — алиас сборки): v8, v10 — строка игроков; v9 — лента раундов (игроки уже у радара) */
 export function MapTeams() {
   const v = useRoundView()
@@ -403,6 +459,8 @@ export function MapTeams() {
           <div className="csg-pl">{ps.map((p) => <Card key={p.nick} v={v} nick={p.nick} />)}</div>
         </div>
       : <div className={'csg-pl cs-' + v.side[x]}>{ps.map((p) => <Card key={p.nick} v={v} nick={p.nick} />)}</div> }
+  if (V >= 77 || (V >= 67 && v.s.view !== 'map')) return <Teams67 v={v} />
+  if (V >= 66 && v.s.view !== 'map') return <Teams66 v={v} row={row} />
   if (V >= 49 && isTable(v.s)) return null
   if (V >= 46 && v.s.under === 't' && V < 49) return <BottomBoard v={v} />
   if (V >= 46 && v.s.under === 'r') return <div className={'csg-pls csg-under-r' + (V >= 49 ? ' csg-under-r--v49' : '')}><RoundStrip size={V >= 49 ? 22 : 18} /></div>
@@ -431,17 +489,39 @@ function BottomBoard({ v }: { v: View }) {
 }
 
 /** v49: карта или таблица; у сыгранной карты — только таблица */
-const isTable = (s: { view?: string }) => mapNo() !== 3 || s.view === 'table'
+// v65 (созвон 09.12): основной вид — таблица; «Карта» — в переключателе, но карта недоступна (данных позиций нет — EmptyState)
+// v77 (дирижёр 09.12): настройка примера «Карта: доступна / недоступна» (?mp=on|off). Доступна — «Карта» показывает карту на месте графика, строка игроков снизу та же
+export const MPON = V >= 77 && new URLSearchParams(location.search).get('mp') === 'on'
+const isTable = (s: { view?: string }) => (V >= 65 && !(MPON && mapNo() === 3 && s.view === 'map')) || mapNo() !== 3 || s.view === 'table'
+/** v82 (дирижёр 09.12 по v81): «Разница · Убийства» — значками; на «Карте» его нет; ?sw=c — посередине шапки строки команд, r — слева от «Карта · Таблица» */
+export const SW = new URLSearchParams(location.search).get('sw') ?? 'c'
+function KmSeg() {
+  const s = useCs()
+  if (s.view === 'map') return null
+  return <Segment size="sm" className="cs82__km" options={[{ value: 'd', label: <Icon name="wd-chart" size={16} label="Разница убийств" />, tip: 'Разница убийств' }, { value: 'k', label: <Icon name="skull" size={16} label="Убийства команд" />, tip: 'Убийства команд' }]} value={s.km ?? 'd'} onChange={(x) => setCs({ km: x as 'd' | 'k', focus: null })} aria-label="Что на графике" />
+}
 function ViewSeg() {
   const s = useCs()
-  return <Segment options={[{ value: 'map', label: 'Карта' }, { value: 'table', label: 'Таблица' }]} value={s.view ?? 'map'} onChange={(x) => setCs({ view: x })} aria-label="Что в центре" />
+  // v85 (дирижёр 09.12: «показывать, что карта недоступна — по правилам компонента»): карты нет — «Карта» недоступна у самого атома Segment (disabled + tip), вид — всегда таблица
+  const off = V >= 85 && !MPON
+  /* v86 (дирижёр 09.12 по v85: «чтобы прямо в сегменте было видно, что недоступна, не только по клику»): ?mo= — a замок · b «Карта · нет» · c значок «нет данных» · d перечёркнуто */
+  const MO = V >= 86 ? new URLSearchParams(location.search).get('mo') ?? 'a' : ''
+  const offLabel = !off || !MO ? 'Карта' : MO === 'a' ? <span className="cs86__lb"><Icon name="lock" size={12} />Карта</span> : MO === 'b' ? <span className="cs86__lb">Карта<small className="cs86__no">нет</small></span> : MO === 'c' ? <span className="cs86__lb"><Icon name="nodata" size={14} />Карта</span> : <span className="cs86__lb cs86__strike">Карта</span>
+  return <Segment options={[{ value: 'map', label: offLabel, ...(off ? { disabled: true, tip: 'Карта недоступна для этого матча' } : {}) }, { value: 'table', label: 'Таблица' }]} value={off ? 'table' : s.view ?? (V >= 65 ? 'table' : 'map')} onChange={(x) => setCs({ view: x })} aria-label="Что в центре" />
 }
 
+/** v78: «Карта · Таблица» вровень с вкладками карт — как у «Таблицы» (TblView), для вида с картой */
+function ViewSegAt() {
+  const ref = useRef<HTMLDivElement>(null), [et, setEt] = useState(36)
+  useLayoutEffect(() => { const el = ref.current?.parentElement; if (!el) return; const m = () => { const c = (el.closest('.mpage__main') as HTMLElement | null)?.getBoundingClientRect(); if (c) setEt(el.getBoundingClientRect().top - c.top) }; m(); const ro = new ResizeObserver(m); ro.observe(el); return () => ro.disconnect() }, [])
+  return <div ref={ref} className="csg-mode csg-mode--tbl cs78__seg" style={{ top: -et + 12 }}><ViewSeg /></div>
+}
 /** «Таблица» на весь блок; «Карта · Таблица» — вровень с вкладками карт (замер от верха страницы матча, как у карты) */
 function TblView() {
+  const sv = useCs()
   const ref = useRef<HTMLDivElement>(null), [et, setEt] = useState(36)
   useLayoutEffect(() => { const el = ref.current; if (!el || V < 51) return; const m = () => { const c = (el.closest('.mpage__main') as HTMLElement | null)?.getBoundingClientRect(); if (c) setEt(el.getBoundingClientRect().top - c.top) }; m(); const ro = new ResizeObserver(m); ro.observe(el); return () => ro.disconnect() }, [])
-  return <div ref={ref} className={'csg csg--v50 csg--tblv' + (V >= 51 ? ' csg--v51' : '')}>{mapNo() === 3 && <div className="csg-mode csg-mode--tbl" style={V >= 51 ? { top: -et + 12 } : undefined}><ViewSeg /></div>}{V >= 58 ? <CsTable12 /> : V >= 56 ? <CsTable7 /> : V >= 52 ? <CsTable52 /> : V >= 51 ? <CsTable51 /> : <CsTable />}</div>
+  return <div ref={ref} className={'csg csg--v50 csg--tblv' + (V >= 51 ? ' csg--v51' : '')}>{mapNo() === 3 && <div className={'csg-mode csg-mode--tbl' + (V >= 82 ? ' cs82__mode' : '')} style={V >= 51 ? { top: -et + 12 } : undefined}>{V >= 82 && SW === 'r' && <KmSeg />}<ViewSeg /></div>}{V >= 65 && sv.view === 'map' ? <div className={V >= 78 ? 'cs78__nomap' : 'cs65__nomap'}><EmptyState title="Карта недоступна" hint="Позиции игроков для этого матча не приходят — смотрите таблицу" fill size="lg" /></div> : V >= 66 ? <CsTable66 /> : V >= 58 ? <CsTable12 /> : V >= 56 ? <CsTable7 /> : V >= 52 ? <CsTable52 /> : V >= 51 ? <CsTable51 /> : <CsTable />}</div>
 }
 
 /** Полоса счёта — один компонент на «Карту» и «Таблицу» (дирижёр 02.12, cs-table v7): команда, сторона, счёт плашкой; посередине — раунд и время или итог */

@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>v6 · Значки на графиках — 16</title>
+<link rel="stylesheet" href="_tokens.css"><style>body { margin: 0; padding: var(--space-24); background: var(--c-page); color: var(--c-text); font: var(--type-body-2); }
+h1 { margin: 0 0 var(--space-4); font: var(--type-title-3); }
+.lead { margin: 0 0 var(--space-20); color: var(--c-text-3); font: var(--type-caption-1); }
+.ref { display: flex; align-items: center; gap: var(--space-16); margin-bottom: var(--space-20); padding: var(--space-12); border-radius: var(--radius-widget); background: var(--c-surface-2); }
+.ref img { width: 64px; height: 64px; }
+.ref img.sm { width: 14px; height: 14px; filter: grayscale(1); opacity: .5; }
+.ref small, .v small, figcaption { color: var(--c-text-3); font: var(--type-caption-1); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: var(--space-12); }
+.v { display: flex; flex-direction: column; gap: var(--space-12); padding: var(--space-12); border-radius: var(--radius-widget); background: var(--c-surface-2); }
+.v header { display: flex; flex-direction: column; gap: var(--space-2); }
+.sz { display: flex; align-items: flex-end; gap: var(--space-16); }
+.sep { align-self: stretch; width: 1px; background: var(--c-border); }
+figure { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); margin: 0; }
+.ic { display: inline-grid; place-items: center; }
+.ic svg { width: 100%; height: 100%; fill: currentColor; }
+.s10 { width: 10px; height: 10px; } .s12 { width: 12px; height: 12px; }
+.s14 { width: 14px; height: 14px; } .s16 { width: 16px; height: 16px; } .s24 { width: 24px; height: 24px; } .s48 { width: 48px; height: 48px; }
+.grey { color: var(--c-text-2); } .gold { color: var(--c-gold); }
+.ctx { display: flex; align-items: center; gap: var(--space-16); padding: var(--space-8) var(--space-12); border-radius: var(--radius-card); background: var(--c-page); }
+.hd { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); width: 64px; color: var(--w-white-30); }
+.hd i { font-style: normal; color: var(--c-text-3); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); margin-bottom: var(--space-20); }
+.pair img { display: block; width: 100%; border-radius: var(--radius-card); }
+table { width: 100%; border-collapse: collapse; margin-bottom: var(--space-20); font: var(--type-caption-1); }
+th, td { padding: var(--space-8) var(--space-10); border-bottom: 1px solid var(--c-border); text-align: left; vertical-align: middle; }
+th { color: var(--c-text-3); font: var(--type-caption-1-strong); }
+td:first-child { color: var(--c-text-2); }
+.mk { display: inline-flex; align-items: center; gap: var(--space-6); }
+.sq { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: var(--radius-4); background: var(--c-surface); }
+.up { color: var(--w-up); } .dn { color: var(--w-down); } .ro { color: var(--c-gold); } .ra { color: var(--c-radiant); } .di { color: var(--c-dire); }
+.dia { position: relative; display: inline-grid; place-items: center; width: 14px; height: 14px; }
+.dia::before { content: ''; position: absolute; inset: 2px; transform: rotate(45deg); border-radius: var(--radius-2); background: currentColor; }
+.dia b { position: relative; font: var(--num-micro); color: var(--c-surface-2); }
+.dia.grey2 { color: var(--w-hover); } .dia.grey2 b { color: var(--c-text-2); }
+
+.one img { display: block; width: 100%; border-radius: var(--radius-card); }</style></head><body>
+<h1>Значки на графиках — 16 вместо 12 и 10</h1>
+<p class="lead">Дирижёр 09.12: «значки в графике сделать не 12, а 16 — посмотреть, как будет». Примерка на продукте (стиль подставлен при снимке, в коде не меняли): сверху — страница матча (было 12), снизу — две карточки (было 10). Сравнить с v4.</p>
+<figure class="one"><img src="_img/towers-16.png" alt=""><figcaption>16 px: страница матча и карточки</figcaption></figure>
+<p class="lead">fyi: в карточке 16 почти касается подписей минут — если берём 16, значок отходит от минуты дальше (18 → 22) и склеивается в ромб раньше (12 → 16).</p>
+</body></html>

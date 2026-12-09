@@ -7,9 +7,13 @@ import { Segment } from '@/atoms/Segment'
 import { TableWidget, DataTable, type Column, type SortState } from '@/common/DataTable'
 import type { Player } from './csRound'
 import { TeamLogo } from '@/atoms/TeamLogo'
-import { PLAYERS, STATS, ROUNDS, ROUNDS_BY_MAP, TEAMS, LIVE_ROUND, REASON, sideOf, mapNo, type Team, type RoundSum } from './csRound'
-import { TEAM_OD, Ic, Photo, useRoundView, ScoreBar, RoundIc, V } from './CsGraph'
+import { Icon } from '@/atoms/Icon'
+import { Tooltip } from '@/atoms/Tooltip'
+import { PLAYERS, STATS, ROUNDS, ROUNDS_BY_MAP, TEAMS, LIVE_ROUND, REASON, sideOf, mapNo, pastRound, type Team, type RoundSum } from './csRound'
+import { useCs } from './csStore'
+import { TEAM_OD, Ic, Photo, useRoundView, ScoreBar, RoundIc, V, Wpn } from './CsGraph'
 import { setCs } from './csStore'
+import { Flash, useFlash } from '@/atoms/Flash'   // v75+: общий атом (ui, 09.12)
 
 const RICON = { elim: 'icon_skull_default', bomb: 'icon_bomb_explosion_default', defuse: 'icon_defuse_default', time: '' } as const
 const N = 24, HALF = 12
@@ -463,14 +467,232 @@ function FactChart() {
     </section>)
 }
 
+/* ——————————————— v65 — лаба «(A) Матч CS — основной вид» v1 (созвон 09.12, задачи 233–234) ———————————————
+ * Основной вид — таблица: сверху график «Деньги по раундам», как «Перевес по золоту» в Доте — крупнее; по высоте — разница в стоимости экипировки (выше — дороже у FaZe, ниже — у MongolZ).
+ * Цвет — сторона команды в этом раунде, как в игре (CT синий, T жёлтый), без красного и зелёного. Под осью — значок «как взят раунд» и разница в деньгах на каждом раунде.
+ * Полоса счёта посередине — как средняя колонка Доты: убийства и разница в деньгах. Таблицы — плотнее (строка 34). ‼️ Деньги — пример (equip). */
+const fmtK = (v: number) => { const k = Math.round(Math.abs(v) / 1000); return k === 0 ? '0' : (v > 0 ? '+' : '−') + k }
+function MoneyChart() {
+  const { score, RS, LV, fin } = useMapData()
+  const [ref, { w: W0 }] = useSize<HTMLDivElement>()
+  const [hov, setHov] = useState<number | null>(null)
+  const W = Math.max(300, W0), PL = 12, PR = 84, PW = W - PL - PR, TOP = 28, H = V >= 67 ? 355 : V >= 66 ? 330 : 220, AX = 60
+  const X = (n: number) => PL + (n / N) * PW, Xc = (n: number) => PL + ((n - 0.5) / N) * PW
+  const d = (r: RoundSum) => equip(r.n, 'a', RS) - equip(r.n, 'b', RS)
+  const M = Math.max(10000, ...RS.map((r) => Math.abs(d(r)))) * 1.1
+  const Y = (v: number) => TOP + H / 2 - (v / M) * (H / 2), MID = Y(0)
+  const lead = (r: RoundSum): Team => (d(r) >= 0 ? 'a' : 'b')
+  const cum = RS.reduce<[number, number][]>((acc, r) => { const p = acc[acc.length - 1] ?? [0, 0], [ka, kb] = killsOf(r); acc.push([p[0] + ka, p[1] + kb]); return acc }, [])
+  const r = hov != null ? RS[hov - 1] : null
+  const tick = 15000
+  /* v68 (дирижёр 09.12 по v67: «немного разные графики; деньги в CS мало что решают — как раньше; колонки жирные рядом со значками раундов»): ?g=
+   *  kills — убийства за раунд тонкими столбиками (ширина — как значок раунда); line — деньги линией с точкой на раунд; both — убийства столбиками + деньги тонкой линией поверх */
+  const G = V >= 68 ? (new URLSearchParams(location.search).get('g') ?? 'kills') : 'money'
+  const rk = (q: RoundSum) => { const [a, b] = killsOf(q); return a - b }
+  const KM = 6.2, YK = (v: number) => TOP + H / 2 - (v / KM) * (H / 2)
+  const kLead = (q: RoundSum): Team => (rk(q) >= 0 ? 'a' : 'b')
+  const BW = 10
+  const pts = RS.map((q) => [Xc(q.n), Y(d(q))] as const)
+  return (
+    <section className={'cst51 cst12 cs65 cs68--' + G}>
+      {V < 67 && <header className="cst51__hd"><b>Деньги по раундам</b><span className="cst51__sub">стоимость экипировки: выше — дороже у {TEAMS.a.tag}, ниже — у {TEAMS.b.tag}</span></header>}
+      <div className="cst51__plot" ref={ref} onMouseLeave={() => setHov(null)}>
+        {W0 > 0 && <svg width={W} height={TOP + H + AX} className="map-graph cst51__svg">
+          {(G === 'kills' || G === 'both' ? [5, 0, -5].map(YK) : [tick, 0, -tick].map(Y)).map((y, j) => <line key={j} x1={PL} x2={PL + PW} y1={y} y2={y} className={j === 1 ? 'cst12__ref' : 'map-graph__grid'} />)}
+          <line x1={X(HALF)} x2={X(HALF)} y1={TOP - 18} y2={TOP + H} className="cst12__half" />
+          <text x={X(HALF) + 6} y={TOP - 8} className="cst12__htx">Смена сторон · {TEAMS.a.tag} {sideOf(1).a.toUpperCase()} → {sideOf(HALF + 1).a.toUpperCase()}</text>
+          {G === 'money' && RS.map((q) => { const v = d(q), sd = sideOf(q.n)[lead(q)], x0 = X(q.n - 1) + 1, x1 = X(q.n) - 1, y = Y(v)
+            return <g key={q.n} className={'cs65__r cs-' + sd + (hov === q.n ? ' is-on' : '')}>
+              <rect x={x0} y={Math.min(y, MID)} width={x1 - x0} height={Math.max(1, Math.abs(y - MID))} className="cs65__fill" />
+              <line x1={x0} x2={x1} y1={y} y2={y} className="cs65__edge" /></g> })}
+          {(G === 'kills' || G === 'both') && RS.map((q) => { const v = rk(q), sd = sideOf(q.n)[kLead(q)], y = YK(v)
+            return <g key={q.n} className={'cs65__r cs-' + sd + (hov === q.n ? ' is-on' : '')}>
+              <rect x={Xc(q.n) - BW / 2} y={Math.min(y, MID) - (v === 0 ? 1 : 0)} width={BW} height={Math.max(2, Math.abs(y - MID))} rx={3} className="cs68__bar" />
+              {v !== 0 && <text x={Xc(q.n)} y={v > 0 ? y - 6 : y + 14} textAnchor="middle" className="cs68__v">{'+' + Math.abs(v)}</text>}</g> })}
+          {(G === 'line' || G === 'both') && <>
+            {G === 'line' && <path d={`M${pts[0]?.[0] ?? 0},${MID} ` + pts.map(([x, y]) => `L${x},${y}`).join(' ') + ` L${pts[pts.length - 1]?.[0] ?? 0},${MID} Z`} className="cs68__area" />}
+            {pts.slice(1).map(([x, y], i) => { const q = RS[i + 1], sd = sideOf(q.n)[lead(q)]
+              return <line key={'l' + q.n} x1={pts[i][0]} y1={pts[i][1]} x2={x} y2={y} className={'cs68__ln cs-' + sd + (G === 'both' ? ' is-thin' : '')} /> })}
+            {RS.map((q, i) => <circle key={'p' + q.n} cx={pts[i][0]} cy={pts[i][1]} r={hov === q.n ? 5 : G === 'both' ? 2.5 : 3.5} className={'cs68__pt cs-' + sideOf(q.n)[lead(q)]} />)}
+          </>}
+          {hov != null && <line x1={Xc(hov)} x2={Xc(hov)} y1={TOP - 18} y2={TOP + H + AX} className="cst51__guide" />}
+          {Array.from({ length: N }, (_, i) => i + 1).map((n) => <text key={n} x={Xc(n)} y={TOP + H + AX - 4} textAnchor="middle" className={n > (LV ?? RS.length) ? 'cst51__ax is-next' : 'cst51__ax'}>{n}</text>)}
+        </svg>}
+        {W0 > 0 && G !== 'kills' && G !== 'both' && RS.map((q) => <span key={'m' + q.n} className={'cs65__m num cs-' + sideOf(q.n)[lead(q)]} style={{ left: Xc(q.n), top: TOP + H + 26 }}>{fmtK(d(q))}</span>)}
+        {W0 > 0 && RS.map((q) => <span key={q.n} className={'cst51__ic cs-' + sideOf(q.n)[q.win] + (fin && q.win !== (score[0] > score[1] ? 'a' : 'b') ? ' is-dim' : '')} style={{ left: Xc(q.n), top: TOP + H + 6 }} title={REASON[q.reason]}><RoundIc reason={q.reason} s={13} /></span>)}
+        {W0 > 0 && (['a', 'b'] as Team[]).map((t) => { const sd = sideOf(LV ?? RS.length)[t]
+          return G === 'kills' || G === 'both' ? <span key={t} className={'cs65__ax cs-' + sd} style={{ top: YK(t === 'a' ? 5 : -5) }}><small>{TEAMS[t].tag}</small><b className="num">+5</b></span>
+            : <span key={t} className={'cs65__ax cs-' + sd} style={{ top: Y(t === 'a' ? tick : -tick) }}><small>{TEAMS[t].tag}</small><b className="num">+{tick / 1000}к</b></span> })}
+        {W0 > 0 && G === 'both' && <span className="cs68__lg"><i />деньги</span>}
+        {W0 > 0 && RS.map((q) => <button key={'h' + q.n} type="button" className="cst51__hit" style={{ left: X(q.n - 1), width: PW / N, height: TOP + H + AX }} onMouseEnter={() => setHov(q.n)} aria-label={`Раунд ${q.n}`} />)}
+        {r && (() => { const x = Xc(r.n), left = x > W - 300 ? x - 292 : x + 14, i = r.n - 1, [ka, kb] = killsOf(r), ea = equip(r.n, 'a', RS), eb = equip(r.n, 'b', RS), w = r.win
+          return (
+            <div className="cst51__tip tt-b" style={{ left, top: TOP }}>
+              <div className="cst51__tip-hd"><b>Раунд {r.n}</b><small>{REASON[r.reason]}</small><span className={'cs-' + sideOf(r.n)[w]}><RoundIc reason={r.reason} s={14} /></span></div>
+              <table><thead><tr><th /><th className={w === 'a' ? 'is-w' : ''}><TeamLogo team={TEAM_OD.a} size={16} />{TEAMS.a.tag}</th><th className={w === 'b' ? 'is-w' : ''}><TeamLogo team={TEAM_OD.b} size={16} />{TEAMS.b.tag}</th></tr></thead>
+                <tbody>
+                  <tr><td>Экипировка</td><td className="num">{money(ea)}</td><td className="num">{money(eb)}</td></tr>
+                  <tr><td>Закуп</td><td>{buyShort(ea)}</td><td>{buyShort(eb)}</td></tr>
+                  <tr><td>Убийств в раунде</td><td className="num">{ka}</td><td className="num">{kb}</td></tr>
+                  <tr><td>Убийств за карту</td><td className="num">{cum[i][0]}</td><td className="num">{cum[i][1]}</td></tr>
+                  <tr><td>Счёт</td><td className="num">{r.score[0]}</td><td className="num">{r.score[1]}</td></tr>
+                </tbody></table>
+            </div>) })()}
+      </div>
+    </section>)
+}
+/** v66 (дирижёр 09.12: «график как в Доте, внизу игроки, как в Доте, с перевесами и убийствами»): деньги и убийства команд — для средней колонки строки игроков */
+export function useMid() {
+  const md = useMapData(), OTX = V >= 84 && XV === 'ot'   // v84: пример овертайма — и строка команд по нему (счёт 16:14, убийства и деньги на конец)
+  const { RS, LV, fin, score } = OTX ? { RS: OTR, LV: null as number | null, fin: true, score: [16, 14] as [number, number] } : md, last = RS[RS.length - 1]
+  const k = RS.reduce((p, r) => { const [a, b] = killsOf(r); return [p[0] + a, p[1] + b] }, [0, 0])
+  const eq: [number, number] = last ? [equip(last.n, 'a', RS), equip(last.n, 'b', RS)] : [0, 0]
+  return { k, eq, LV, fin, score, n: last?.n ?? 1 }
+}
+export { money as moneyK }
+/** v66: «Таблица» — только график денег крупно, как «Перевес» Доты; игроки — строкой ниже (MapTeams) */
+/* ——— v69 — лаба «(A) Матч CS — основной вид» v7–v9 (дирижёр 09.12 по v4: «главный график — убийства за раунд; справа, кто FaZe, а кто MongolZ, не нужно — явнее показать внизу; номера раундов — сверху; разные версии от v4»).
+ *  Общее: убийства за раунд столбиком шириной со значок раунда (вверх — больше убила левая команда, вниз — правая), цвет — сторона команды в раунде (CT / T); номера раундов — над графиком; деньги — в подсказке.
+ *  ?k=a — внизу под столбиками значок «как взят раунд»; кто вверху, кто внизу — стрелкой у названия команды в строке игроков
+ *  ?k=b — внизу две строки раундов, как история раундов HLTV: у каждой — лого команды, значок стоит в строке команды, взявшей раунд
+ *  ?k=c — внизу две строки чисел — сколько убила каждая команда в раунде, у строки — лого команды; значок «как взят» — у номера раунда сверху */
+export const KK = new URLSearchParams(location.search).get('k') ?? 'a'
+/* v79 — лаба «(A) Матч CS — пистолетки, овертайм, вклад» (задачи 235, 236; дирижёр 09.12): вариант — ?x=
+ *  p1 — пистолетные раунды (1 и 13) колонкой на графике со значком пистолета · p2 — значком пистолета над полосой раундов
+ *  ot — овертайм: ‼️ пример карты 16:14 (два ОТ-полутайма); 24 раунда основного времени стоят на месте, ОТ — узкими колонками в своей зоне справа
+ *  vk — вклад игрока: наведение на игрока в строке снизу — на графике его убийства по раундам */
+const QS = new URLSearchParams(location.search)   // V из CsGraph тут ещё не готов (кольцо импортов) — читаем адрес сами
+export const XV = +(QS.get('v') ?? 0) >= 79 ? QS.get('x') ?? '' : ''
+const sideOfBase = sideOf, N0 = 24
+const sideOT = (n: number) => (n <= 24 ? sideOfBase(n) : ((n - 25) % 6) < 3 ? sideOfBase(13) : sideOfBase(1))   // ОТ: первая половина — стороны конца основного времени, потом смена
+const OTR: RoundSum[] = (() => { const out = ROUNDS.slice(0, 16).map((r) => ({ ...r, score: [...r.score] as [number, number] })), seq: Team[] = ['a', 'b', 'b', 'a', 'b', 'b', 'a', 'b', 'a', 'a', 'b', 'a', 'b', 'a']
+  seq.forEach((w, i) => { const n = 17 + i, p = out[out.length - 1].score, sd = sideOT(n)[w], reason = sd === 't' ? (i % 2 ? 'bomb' : 'elim') : (['defuse', 'time', 'elim'] as const)[i % 3]
+    out.push({ n, win: w, reason: reason as RoundSum['reason'], alive: 1 + (n % 4), score: w === 'a' ? [p[0] + 1, p[1]] : [p[0], p[1] + 1] }) })
+  return out })()
+function KillsChart() {
+  /* v80 (дирижёр 09.12 по v79): пистолетки — значком (один для всех), вклад игрока — оставляем, график — переключателем «Разница · Убийства»; зона овертайма — только когда он есть (?x=ot — пример) */
+  const W80 = V >= 80, [km, setKm] = useState<'d' | 'k'>('d')
+  const md = useMapData(), OT = XV === 'ot', P1 = !W80 && XV === 'p1', P2 = W80 || XV === 'p2', VK = W80 || XV === 'vk'
+  const { score, RS, LV, fin, kills } = OT ? { ...md, RS: OTR, LV: null as number | null, fin: true, score: [16, 14] as [number, number] } : md
+  const sideOf = OT ? sideOT : sideOfBase, N = OT ? 30 : N0, OZ = OT ? 0.7 : 0   // v79 ot: колонка овертайма — 0,7 обычной
+  const cs = useCs(), FP = VK && (V < 81 || cs.km === 'k') ? cs.focus : null, FT = FP ? PLAYERS.find((p) => p.nick === FP)?.team ?? null : null
+  const W81 = V >= 81, KMD = W81 ? cs.km === 'k' : W80 && (km === 'k' || !!FP)   // v81: вид — из шапки строки команд; игрок — только в «Убийствах»   // «Убийства»: у каждой команды свой столбик (вверх — FaZe, вниз — MongolZ); наведён игрок — всегда этот вид
+  const pk = (n: number) => (FP ? (n <= ROUNDS.length ? pastRound(n).ev.filter((e) => e.kind === 'kill' && e.killer === FP).length : 0) : 0)
+  /* v76 (дирижёр 09.12 по v15: «а график не реагирует?»): идущий раунд — столбиком на графике, растёт с каждым убийством; колонка раунда вспыхивает белым (Flash, как в строке команд) */
+  const G = V >= 76 && LV != null
+  const LK = (x: Team) => PLAYERS.filter((p) => p.team === x).reduce((a, p) => a + kills(p.nick), 0), lka = G ? LK('a') : 0, lkb = G ? LK('b') : 0
+  const lf = useFlash(lka + lkb, G)
+  const [ref, { w: W0 }] = useSize<HTMLDivElement>()
+  const [hov, setHov] = useState<number | null>(null)
+  /* v70 (дирижёр 09.12 по v8: «полоса раундов — как v8, но с номерами: в строке проигравшего; столбики в 2 раза шире; сверху ничего; в подсказке — кто взял; смену сторон — явнее»):
+   *  между половинами — промежуток, в нём у каждой строки — сторона команды во второй половине, у начала строки — в первой; черта смены сторон сплошная с плашкой «⇄ Смена сторон» */
+  const D = V >= 70, GAP = D ? 36 : 0
+  /* v72 (дирижёр 09.12 по v11): в промежутке вместо T / CT — значок смены сторон, подпись «Смена сторон» — вниз, под полосу раундов */
+  const E = V >= 72, F = V >= 73   /* v73 (дирижёр 09.12 по v12): подписи «Смена сторон» нет — она по наведению на значок; значок — «перемешивание» (стрелки крест-накрест) */
+  const [swH, setSwH] = useState(false)
+  const AXB = F ? 52 : E ? 76 : KK === 'a' ? 26 : 52, TOPN = D ? 0 : KK === 'c' ? 44 : 30
+  const W = Math.max(300, W0), PL = V >= 71 ? 40 : D ? 72 : KK === 'a' ? 12 : 44, PR = V >= 83 ? PL : 12,   /* v83 (дирижёр 09.12: «всё по центру — все линии»): поля графика слева и справа равны — черта смены сторон ровно посередине блока, над чертой между убийствами */ PW = W - PL - PR, TOP = W81 ? 28 : W80 ? 40 : E ? 12 : TOPN + (D ? 30 : 16), H = 443 - TOP - AXB
+  const OG = OT && V >= 84 ? 12 : 0   // v84: в зоне ОТ — смена сторон после 3 раундов (промежуток и значок, как в основном времени)
+  const COL = (PW - GAP - (OT ? GAP : 0) - OG) / (N0 + 6 * OZ), X = (n: number) => PL + n * COL + (n > HALF ? GAP : 0), XH = PL + HALF * COL + GAP / 2
+  const XO = PL + N0 * COL + GAP + GAP / 2, CW = (n: number) => (n > N0 ? COL * OZ : COL)
+  const XO2 = PL + N0 * COL + 2 * GAP + 3 * COL * OZ + OG / 2
+  const Xc = (n: number) => (n > N0 ? PL + N0 * COL + 2 * GAP + (n - N0 - 0.5) * COL * OZ + (n > N0 + 3 ? OG : 0) : PL + (n - 0.5) * COL + (n > HALF ? GAP : 0))
+  const rk = (q: RoundSum) => { const [a, b] = killsOf(q); return a - b }
+  const KM = 6, Y = (v: number) => TOP + H / 2 - (v / KM) * (H / 2), MID = Y(0)
+  const BW = D ? 20 : 10, won = fin ? (score[0] > score[1] ? 'a' : 'b') : null
+  const r = hov != null ? RS[hov - 1] : null
+  const cum = RS.reduce<[number, number][]>((acc, q) => { const p = acc[acc.length - 1] ?? [0, 0], [ka, kb] = killsOf(q); acc.push([p[0] + ka, p[1] + kb]); return acc }, [])
+  const ic = (q: RoundSum, top: number) => <span key={'i' + q.n + top} className={'cst51__ic cs-' + sideOf(q.n)[q.win] + (won && q.win !== won ? ' is-dim' : '')} style={{ left: Xc(q.n), top }} title={REASON[q.reason]}><RoundIc reason={q.reason} s={13} /></span>
+  const yb = TOP + H + 6
+  return (
+    <section className={'cst51 cst12 cs65 cs69 cs69--' + KK}>
+      <div className="cst51__plot" ref={ref} onMouseLeave={() => setHov(null)}>
+        {W0 > 0 && <svg width={W} height={TOP + H + AXB} className="map-graph cst51__svg">
+          {[5, 0, -5].map((v) => <line key={v} x1={PL} x2={PL + PW} y1={Y(v)} y2={Y(v)} className={v === 0 ? 'cst12__ref' : 'map-graph__grid'} />)}
+          {D ? <line x1={XH} x2={XH} y1={E ? TOP : TOP - 8} y2={TOP + H + AXB} className="cs70__half" /> : <><line x1={X(HALF)} x2={X(HALF)} y1={TOP} y2={TOP + H} className="cst12__half" />
+          <text x={X(HALF) + 6} y={TOP + 12} className="cst12__htx">Смена сторон · {TEAMS.a.tag} {sideOf(1).a.toUpperCase()} → {sideOf(HALF + 1).a.toUpperCase()}</text></>}
+          {P1 && [1, HALF + 1].map((n) => <rect key={'pb' + n} x={Xc(n) - COL / 2} y={TOP} width={COL} height={H} rx={4} className="cs79__pb" />)}
+          {OG > 0 && <line x1={XO2} x2={XO2} y1={TOP} y2={TOP + H + AXB} className="cs70__half cs84__half" />}{OT && <><line x1={XO} x2={XO} y1={TOP} y2={TOP + H + AXB} className="cs70__half" /><text x={XO + 6} y={TOP + 10} className="cst12__htx">ОТ</text></>}
+          {KMD && [...RS, ...(G && LV != null ? [{ n: LV, live: true }] : [])].map((q) => { const live = 'live' in q, [ka, kb] = live ? [lka, lkb] : killsOf(q as RoundSum), bw = Math.min(BW, CW(q.n) - 4), ya = Y(ka), yb2 = Y(-kb)
+            return <g key={'k' + q.n} className={'cs80__k' + (live ? ' cs76__live' : '') + (hov === q.n ? ' is-on' : '') + (FP ? ' cs79__dim' : '')}>
+              <g className={'cs65__r cs-' + sideOf(q.n).a}><rect x={Xc(q.n) - bw / 2} y={ya} width={bw} height={Math.max(2, MID - ya)} rx={3} className="cs68__bar" />{ka > 0 && <text x={Xc(q.n)} y={ya - 6} textAnchor="middle" className="cs68__v">{ka}</text>}</g>
+              <g className={'cs65__r cs-' + sideOf(q.n).b}><rect x={Xc(q.n) - bw / 2} y={MID} width={bw} height={Math.max(2, yb2 - MID)} rx={3} className="cs68__bar" />{kb > 0 && <text x={Xc(q.n)} y={yb2 + 14} textAnchor="middle" className="cs68__v">{kb}</text>}</g></g> })}
+          {!KMD && RS.map((q) => { const v = rk(q), sd = sideOf(q.n)[v >= 0 ? 'a' : 'b'], y = Y(v), bw = Math.min(BW, CW(q.n) - 4)
+            return <g key={q.n} className={'cs65__r cs-' + sd + (hov === q.n ? ' is-on' : '') + (FP ? ' cs79__dim' : '')}>
+              <rect x={Xc(q.n) - bw / 2} y={Math.min(y, MID) - (v === 0 ? 1 : 0)} width={bw} height={Math.max(2, Math.abs(y - MID))} rx={3} className="cs68__bar" />
+              {v !== 0 && <text x={Xc(q.n)} y={v > 0 ? y - 6 : y + 14} textAnchor="middle" className="cs68__v">{'+' + Math.abs(v)}</text>}</g> })}
+          {FP && FT && RS.map((q) => { const k = pk(q.n), y = Y((FT === 'a' ? 1 : -1) * k), bw = BW * 0.7
+            return <g key={'pk' + q.n} className={'cs79__pk cs-' + sideOf(q.n)[FT]}>{k > 0 && <><rect x={Xc(q.n) - bw / 2} y={Math.min(y, MID)} width={bw} height={Math.abs(y - MID)} rx={3} />
+              <text x={Xc(q.n)} y={FT === 'a' ? y - 6 : y + 14} textAnchor="middle" className="cs68__v">{k}</text></>}</g> })}
+          {G && LV != null && !FP && !KMD && (() => { const v = lka - lkb, y = Y(v)
+            return <g className={'cs65__r cs76__live cs-' + sideOf(LV)[v >= 0 ? 'a' : 'b']}>
+              <rect x={Xc(LV) - BW / 2} y={Math.min(y, MID) - (v === 0 ? 1 : 0)} width={BW} height={Math.max(2, Math.abs(y - MID))} rx={3} className="cs68__bar" />
+              {v !== 0 && <text x={Xc(LV)} y={v > 0 ? y - 6 : y + 14} textAnchor="middle" className="cs68__v">{'+' + Math.abs(v)}</text>}</g> })()}
+          {hov != null && <line x1={Xc(hov)} x2={Xc(hov)} y1={0} y2={TOP + H + AXB} className="cst51__guide" />}
+          {!D && Array.from({ length: N }, (_, i) => i + 1).map((n) => <text key={n} x={Xc(n)} y={14} textAnchor="middle" className={'cs69__n ' + (n > (LV ?? RS.length) ? 'cst51__ax is-next' : n === LV ? 'cst51__ax is-now' : 'cst51__ax')}>{n}</text>)}
+        </svg>}
+        {W0 > 0 && G && LV != null && lf > 0 && <span className="cs76__col" style={{ left: Xc(LV) - COL / 2, width: COL, top: TOP, height: H }}><Flash key={lf} tone="up" /></span>}
+        {W0 > 0 && (P1 || P2) && [1, HALF + 1].map((n) => <span key={'pi' + n} className="cs79__pi" style={{ left: Xc(n), top: P1 ? TOP + 6 : yb - 18 }} title="Пистолетный раунд"><Wpn w={W80 ? 'p250' : sideOf(n).a === 't' ? 'glock' : 'usp_silencer'} h={P1 ? 10 : 9} /></span>)}
+        {W0 > 0 && W80 && !W81 && <span className="cs80__seg" style={{ left: PL, top: 0 }}><Segment size="sm" options={[{ value: 'd', label: 'Разница' }, { value: 'k', label: 'Убийства' }]} value={KMD ? 'k' : 'd'} onChange={(x) => setKm(x as 'd' | 'k')} aria-label="Что на графике" /></span>}
+        {W0 > 0 && VK && (!W81 || KMD) && <span className="cs79__cap" style={{ left: W81 ? PL : W80 ? PL + 196 : PL, top: W80 ? 7 : 0 }}>{FP ? <><b>{FP}</b> · убийства по раундам · всего {RS.reduce((a, q) => a + pk(q.n), 0)}</> : 'Наведите на игрока внизу — его убийства по раундам'}</span>}
+        {W0 > 0 && KK === 'c' && RS.map((q) => ic(q, 20))}
+        {W0 > 0 && KK === 'a' && RS.map((q) => ic(q, yb))}
+        {W0 > 0 && D && <>
+          {!F && <span className="cs70__sw" style={{ left: XH, top: E ? yb + 50 : 0 }}>{E ? 'Смена сторон' : '⇄ Смена сторон'}</span>}
+          {E && !F && <span className="cs72__swi" style={{ left: XH, top: yb + 8 }} title="Смена сторон"><Icon name="swap" size={16} /></span>}
+          {V >= 78 && <Tooltip content="Смена сторон" side="bottom"><button type="button" className="cs72__swi cs78__swi" style={{ left: XH, top: yb + 8 }} aria-label="Смена сторон"><Icon name="shuffle" size={16} /></button></Tooltip>}{/* v78: значок — атом Icon (shuffle), подсказка — атом Tooltip */}
+          {OG > 0 && <Tooltip content="Смена сторон в овертайме" side="bottom"><button type="button" className="cs72__swi cs78__swi cs84__swi" style={{ left: XO2, top: yb + 8 }} aria-label="Смена сторон в овертайме"><Icon name="shuffle" size={14} /></button></Tooltip>}
+          {F && V < 78 && <span className={'cs72__swi cs73__swi' + (swH ? ' is-on' : '')} style={{ left: XH, top: yb + 8 }} onMouseEnter={() => setSwH(true)} onMouseLeave={() => setSwH(false)} aria-label="Смена сторон">
+            <svg width={16} height={16} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.59 9.17 5.41 4 4 5.41l5.17 5.17 1.42-1.41ZM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4h-5.5Zm.33 9.41-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04-3.13-3.13Z" /></svg>{/* Material: shuffle — в атоме Icon такого нет, в лабе вписан */}
+            {swH && <span className="cs73__tip"><b>Смена сторон</b>{V < 74 /* v74 (дирижёр 09.12): в подсказке — только «Смена сторон» */ && (['a', 'b'] as Team[]).map((t) => <span key={t}><TeamLogo team={TEAM_OD[t]} size={16} />{TEAMS[t].tag}<i className={'cs-' + sideOf(1)[t]}>{sideOf(1)[t].toUpperCase()}</i>→<i className={'cs-' + sideOf(HALF + 1)[t]}>{sideOf(HALF + 1)[t].toUpperCase()}</i></span>)}</span>}
+          </span>}
+          {(['a', 'b'] as Team[]).map((t, j) => <span key={t}>
+            <span className="cs69__lg" style={{ top: yb + j * 24 }}><TeamLogo team={TEAM_OD[t]} size={16} /></span>
+            {(E ? [] : V >= 71 ? [HALF + 1] : [1, HALF + 1]).map((n) =>   /* v71 (дирижёр 09.12 по v10): сторона в начале строки нелогична — убрана, остаётся только в промежутке смены сторон */ <i key={n} className={'cs70__sd cs-' + sideOf(n)[t]} style={{ left: n === 1 ? PL - 20 : XH, top: yb + j * 24 }}>{sideOf(n)[t].toUpperCase()}</i>)}
+            {Array.from({ length: N }, (_, i) => i + 1).map((n) => { const q = RS[n - 1]; if (q && q.win === t) return ic(q, yb + j * 24)
+              return <span key={'n' + n} className={'cs70__rn num' + (n > (LV ?? RS.length) ? ' is-next' : n === LV ? ' is-now' : '')} style={{ left: Xc(n), top: yb + j * 24 }}>{n}</span> })}
+          </span>)}
+        </>}
+        {W0 > 0 && !D && KK === 'b' && <>{(['a', 'b'] as Team[]).map((t, j) => <span key={t} className="cs69__lg" style={{ top: yb + j * 24 }}><TeamLogo team={TEAM_OD[t]} size={16} /></span>)}{RS.map((q) => ic(q, yb + (q.win === 'a' ? 0 : 24)))}</>}
+        {W0 > 0 && KK === 'c' && (['a', 'b'] as Team[]).map((t, j) => <span key={t}>
+          <span className="cs69__lg" style={{ top: yb + j * 24 }}><TeamLogo team={TEAM_OD[t]} size={16} /></span>
+          {RS.map((q) => { const k = killsOf(q)[j]; return <span key={q.n} className={'cs69__k num cs-' + sideOf(q.n)[t] + (q.win === t ? ' is-w' : '')} style={{ left: Xc(q.n), top: yb + j * 24 }}>{k}</span> })}</span>)}
+        {W0 > 0 && RS.map((q) => <button key={'h' + q.n} type="button" className="cst51__hit" style={{ left: D ? Xc(q.n) - CW(q.n) / 2 : X(q.n - 1), width: D ? CW(q.n) : PW / N, height: TOP + H + AXB }} onMouseEnter={() => setHov(q.n)} aria-label={`Раунд ${q.n}`} />)}
+        {r && (() => { const x = Xc(r.n), left = x > W - 300 ? x - 292 : x + 14, i = r.n - 1, [ka, kb] = killsOf(r), ea = equip(r.n, 'a', RS), eb = equip(r.n, 'b', RS), w = r.win
+          return (
+            <div className="cst51__tip tt-b" style={{ left, top: TOP }}>
+              <div className="cst51__tip-hd"><b>Раунд {r.n}</b><small>{(P1 || P2) && (r.n === 1 || r.n === HALF + 1) ? 'Пистолетный · ' : OT && r.n > N0 ? 'Овертайм · ' : ''}{REASON[r.reason]}</small><span className={'cs-' + sideOf(r.n)[w]}><RoundIc reason={r.reason} s={14} /></span></div>
+              {D && <div className={'cs70__win cs-' + sideOf(r.n)[w]}><TeamLogo team={TEAM_OD[w]} size={16} /><b>{TEAMS[w].name}</b><span>взяли раунд · {sideOf(r.n)[w].toUpperCase()}</span></div>}
+              <table><thead><tr><th /><th className={w === 'a' ? 'is-w' : ''}><TeamLogo team={TEAM_OD.a} size={16} />{TEAMS.a.tag}</th><th className={w === 'b' ? 'is-w' : ''}><TeamLogo team={TEAM_OD.b} size={16} />{TEAMS.b.tag}</th></tr></thead>
+                <tbody>
+                  <tr><td>Убийств в раунде</td><td className="num">{ka}</td><td className="num">{kb}</td></tr>
+                  <tr><td>Убийств за карту</td><td className="num">{cum[i][0]}</td><td className="num">{cum[i][1]}</td></tr>
+                  <tr><td>Экипировка</td><td className="num">{money(ea)}</td><td className="num">{money(eb)}</td></tr>
+                  <tr><td>Закуп</td><td>{buyShort(ea)}</td><td>{buyShort(eb)}</td></tr>
+                  <tr><td>Счёт</td><td className="num">{r.score[0]}</td><td className="num">{r.score[1]}</td></tr>
+                </tbody></table>
+            </div>) })()}
+      </div>
+    </section>)
+}
+export function CsTable66() { return <div className="cst cst--v51 cst--v7 cst--v62 cst--v65 cst--v66">{V >= 69 ? <KillsChart /> : <MoneyChart />}</div> }
+/** середина полосы счёта (v65): карта и раунд, под ними — убийства и разница в деньгах, как средняя колонка Доты */
+function MidStats({ RS, LV, fin }: { RS: RoundSum[]; LV: number | null; fin: boolean }) {
+  const k = RS.reduce((p, r) => { const [a, b] = killsOf(r); return [p[0] + a, p[1] + b] }, [0, 0]), last = RS[RS.length - 1]
+  const dm = last ? equip(last.n, 'a', RS) - equip(last.n, 'b', RS) : 0, ld: Team = dm >= 0 ? 'a' : 'b'
+  return <span className="cs65__mid"><small>{fin ? 'Inferno · Итог' : `Dust2 · Раунд ${LV}`}</small>
+    <span className="cs65__st"><span><small>Убийства</small><b className="num">{k[0]}<i>:</i>{k[1]}</b></span>
+      <span><small>Деньги</small><b className={'num cs-' + sideOf(last?.n ?? 1)[ld]}>{TEAMS[ld].tag} +{Math.round(Math.abs(dm) / 100) / 10}к</b></span></span></span>
+}
+
 export function CsTable12() {
   const { cols, s } = useCols51(), { score, RS, LV, fin, side: live } = useMapData()
   const side = fin ? sideOf(RS.length) : live
-  const half = (x: Team) => <DataTable label={TEAMS[x].name} rows={PLAYERS.filter((p) => p.team === x)} rowKey={(p) => p.nick} columns={cols} sort={DEF51} onRowClick={(p) => setCs({ focus: s.focus === p.nick ? null : p.nick })} />
+  const half = (x: Team) => <DataTable label={TEAMS[x].name} rows={PLAYERS.filter((p) => p.team === x)} rowKey={(p) => p.nick} columns={cols} sort={DEF51} density={V >= 65 ? 'compact' : 'normal'} onRowClick={(p) => setCs({ focus: s.focus === p.nick ? null : p.nick })} />
   return (
-    <div className={'cst cst--v51 cst--v7' + (V >= 62 ? ' cst--v62' : '')}>
-      <FactChart />
-      <ScoreBar score={score} side={side} mid={fin ? <><small>Inferno</small><b className="csb-clk">Итог</b></> : <><small>Dust2</small><b className="csb-clk">Раунд {LV}</b></>} />
+    <div className={'cst cst--v51 cst--v7' + (V >= 62 ? ' cst--v62' : '') + (V >= 65 ? ' cst--v65' : '')}>
+      {V >= 65 ? <MoneyChart /> : <FactChart />}
+      <ScoreBar score={score} side={side} mid={V >= 65 ? <MidStats RS={RS} LV={LV} fin={fin} /> : fin ? <><small>Inferno</small><b className="csb-clk">Итог</b></> : <><small>Dust2</small><b className="csb-clk">Раунд {LV}</b></>} />
       <div className="cst51__boards">{half('a')}{half('b')}</div>
     </div>)
 }

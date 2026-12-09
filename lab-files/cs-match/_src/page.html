@@ -20,7 +20,7 @@
 <script>
   // концепт CS (02.12, дирижёр: «почему в матче CS — International 2026?»): турнир серии — IEM Cologne 2026 (TI — турнир Доты); в шапке сайта игра — Counter-Strike 2
   ;(() => { const t = window.DB.tour('ti-2026'); if (t) Object.assign(t, { name: 'IEM Cologne 2026', short: 'IEM Cologne', aliases: ['IEM Cologne 2026', 'IEM Cologne'], prize: '$1 250 000', logo: null }) })()
-  new MutationObserver(() => document.querySelectorAll('.sh3-game:not(.sh5-lang)').forEach((b) => { for (const n of b.childNodes) if (n.nodeType === 3 && n.textContent === 'Dota 2') { n.textContent = 'Counter-Strike 2'; b.setAttribute('aria-label', 'Игра: Counter-Strike 2') } })).observe(document.documentElement, { childList: true, subtree: true })
+  new MutationObserver(() => document.querySelectorAll('.site-header-game').forEach((b) => { for (const n of b.childNodes) if (n.nodeType === 3 && n.textContent === 'Dota 2') { n.textContent = 'Counter-Strike 2'; b.setAttribute('aria-label', 'Игра: Counter-Strike 2') } })).observe(document.documentElement, { childList: true, subtree: true })
   // лаба cs-match: команды матча в базе — FaZe Clan и The MongolZ (CS2) вместо PARIVISION и Team Spirit (live-матч страницы); страница матча — наша, Dota-данные под ней не трогаем
   ;[[9572001, 'faze-clan'], [7119388, 'the-mongolz']].forEach(([od, cs]) => { const t = window.DB.team(od), c = window.DB.team(cs); if (t && c) Object.assign(t, { name: c.name, mid: c.mid ?? c.tag, tag: c.tag, logo: c.logo, logoSrc: c.logoSrc }) })
 </script>

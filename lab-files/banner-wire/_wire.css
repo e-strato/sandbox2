@@ -1,0 +1,222 @@
+/* Лаба «Баннер топ-матчей — вайрфреймы» (Claude-C, задача 244-12). Серые блоки вместо картинок, круги вместо логотипов; текст — настоящий. */
+html, body { margin: 0; background: var(--w-page); color: var(--c-text); }
+body { font: var(--type-body-2); -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+
+/* место баннера — основная колонка главной (1fr рядом с колонкой 360) */
+.page { width: 1076px; margin: 0 auto; padding: var(--space-20); display: flex; flex-direction: column; gap: var(--layout-widget-gap); }
+.src { display: flex; align-items: baseline; gap: var(--space-8); color: var(--c-text-3); font: var(--type-caption-1); }
+.src b { color: var(--c-text-2); font: var(--type-caption-1-strong); }
+.blk { background: var(--c-surface-widget); border-radius: var(--radius-widget); padding: var(--pad-block); position: relative; overflow: hidden; }
+.hd { height: var(--widget-hd-h); display: flex; align-items: center; justify-content: space-between; margin: calc(-1 * var(--pad-block)) 0 0; }
+.hd h2 { margin: 0; font: var(--type-body-2-strong); }
+.hd .nav { display: flex; gap: var(--space-4); }
+.btn-r { display: grid; place-items: center; padding: 0; width: 28px; height: 28px; border-radius: var(--radius-full); border: 0; background: var(--w-white-6); color: var(--c-text-2); font: var(--type-body-1-strong); cursor: pointer; }
+.btn-r:hover { background: var(--w-white-12); color: var(--c-text); }
+
+/* серые места картинок */
+.pic { background: var(--w-muted); border-radius: var(--radius-card); position: relative; overflow: hidden; }
+.pic.on { background: var(--w-hover); }
+.pic .x { position: absolute; inset: 0; display: grid; place-items: center; color: var(--w-white-18); font: var(--type-caption-2-medium); }
+.shade { position: absolute; inset: 0; background: linear-gradient(0deg, var(--w-black-85), transparent 70%); }
+.shade-l { position: absolute; inset: 0; background: linear-gradient(90deg, var(--w-black-85), transparent 75%); }
+.dot { border-radius: var(--radius-full); background: var(--w-zinc-500); flex: none; }
+
+/* текст карточки */
+.tx { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; }
+.kick { display: flex; align-items: center; gap: var(--space-6); font: var(--type-caption-1-strong); color: var(--c-text-2); }
+.live { display: inline-flex; align-items: center; gap: var(--space-4); padding: 0 var(--space-6); height: 18px; border-radius: var(--radius-4); background: var(--c-live); color: var(--w-white); font: var(--type-tag); }
+.why { color: var(--c-gold); }
+.ttl { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font: var(--type-large-title); }
+.ttl-m { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font: var(--type-title-3); }
+.ttl-s { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font: var(--type-subtitle-2); }
+.sub { font: var(--type-body-1); color: var(--c-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sub-s { font: var(--type-caption-1); color: var(--c-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.when { font: var(--num-body-1); color: var(--c-text); }
+.cta { align-self: flex-start; margin-top: var(--space-8); height: 32px; padding: 0 var(--space-14); border: 0; border-radius: var(--radius-card); background: var(--c-text); color: var(--w-primary-fg); font: var(--type-body-1-strong); }
+
+/* пара команд */
+.vs { display: flex; align-items: center; gap: var(--space-10); min-width: 0; }
+.vs .t { display: flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.vs .n { font: var(--type-title-3); white-space: nowrap; }
+.score { font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); letter-spacing: 0; }
+.score-s { font: 600 var(--fs-title-2)/var(--lh-title-2) var(--font-mono); }
+.mid { color: var(--c-text-3); font: var(--type-body-1-strong); }
+.logos { display: flex; align-items: center; gap: var(--space-16); }
+.logos .c { display: flex; flex-direction: column; align-items: center; gap: var(--space-6); }
+.logos .n { font: var(--type-body-1-strong); }
+.cd { display: flex; gap: var(--space-6); align-items: flex-end; }
+.cd .u { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+.cd .d { font: 600 var(--fs-display)/var(--lh-display) var(--font-mono); }
+.cd .l { font: var(--type-caption-2); color: var(--c-text-3); }
+
+/* полоска-таймер смены */
+.bars { display: flex; gap: var(--space-4); justify-content: center; }
+.bars i { width: 24px; height: 3px; border-radius: var(--radius-full); background: var(--w-white-12); overflow: hidden; position: relative; }
+.bars i.on::after { content: ''; position: absolute; inset: 0; background: var(--c-text); transform-origin: left; animation: fill var(--dur, 6s) linear forwards; }
+.blk:hover .bars i.on::after { animation-play-state: paused; }
+@keyframes fill { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+
+.anim { transition: width .5s cubic-bezier(.3,.7,.2,1), transform .5s cubic-bezier(.3,.7,.2,1), opacity .4s, background .4s; }
+.fade { animation: fadeIn .45s ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+.tx .ttl-m + .ttl-s, .tx .ttl + .ttl-m { -webkit-line-clamp: 1; }   /* строка команд — одна */
+
+/* v13 DAZN: игроки въезжают с краёв к центру */
+.in-l { animation: inL .6s cubic-bezier(.2,.7,.2,1) both; }
+.in-r { animation: inR .6s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes inL { from { opacity: 0; transform: translateX(-40px) } to { opacity: 1; transform: none } }
+@keyframes inR { from { opacity: 0; transform: translateX(40px) } to { opacity: 1; transform: none } }
+
+/* v14 Netflix: рамка фокуса слева, ряд едет, карточка раскрывается, картинка меняется, текст проявляется последним */
+.nf-view { height: 300px; overflow: hidden; position: relative; }
+.nf-track { display: flex; gap: var(--space-12); transition: transform .7s cubic-bezier(.65,0,.35,1); will-change: transform; }
+.nf-card { flex: none; height: 300px; position: relative; overflow: hidden; border-radius: var(--radius-card); background: var(--w-muted); cursor: pointer; transition: width .7s cubic-bezier(.65,0,.35,1); }
+.nf-art { position: absolute; inset: 0; transition: opacity .5s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+.nf-v { background: var(--w-muted); }
+.nf-h { background: var(--w-hover); opacity: 0; transform: scale(1.06); }
+.nf-card.on .nf-v { opacity: 0; transition-delay: .25s; }
+.nf-card.on .nf-h { opacity: 1; transform: none; transition-delay: .25s; }
+.nf-cap { position: absolute; left: var(--space-14); right: var(--space-14); bottom: var(--space-14); transition: opacity .35s ease .55s; }
+.nf-card.on .nf-cap { opacity: 0; transition: opacity .15s ease; }
+.nf-big { position: absolute; left: var(--space-20); bottom: var(--space-20); width: 360px; opacity: 0; transform: translateY(10px); transition: opacity .15s ease, transform .15s ease; }
+.nf-card.on .nf-big { opacity: 1; transform: none; transition: opacity .45s ease .6s, transform .45s cubic-bezier(.2,.7,.2,1) .6s; }
+.nf-card.on .nf-sh { opacity: 0; transition: opacity .4s ease .3s; }
+.nf-card:not(.on):hover { background: var(--w-hover); }
+.nf-still .nf-track, .nf-still .nf-card, .nf-still .nf-art, .nf-still .nf-big, .nf-still .nf-cap { transition: none !important; }
+
+/* v15 Кинопоиск: карточка растёт на месте, остаётся вертикальной; фон наплывом меняется на кадр, название стоит */
+.kp-row { display: flex; gap: var(--space-12); padding: var(--space-16) 0; }
+.kp-card { flex: 1; height: 300px; position: relative; overflow: hidden; border-radius: var(--radius-card); background: var(--w-muted); cursor: pointer; transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s; z-index: 0; }
+.kp-card.on { transform: scale(1.1); z-index: 2; box-shadow: 0 var(--space-16) var(--space-40) var(--w-black-60); }
+.kp-art { position: absolute; inset: 0; transition: opacity .9s ease, transform 6s linear; }
+.kp-poster { background: var(--w-muted); }
+.kp-still { background: var(--w-hover); opacity: 0; }
+.kp-card.on .kp-still { opacity: 1; transform: scale(1.08); transition: opacity .9s ease .5s, transform 6s linear .5s; }
+.kp-logo { position: absolute; left: var(--space-12); right: var(--space-12); top: var(--space-16); text-align: center; font: var(--type-title-3); }
+.kp-base { position: absolute; left: var(--space-12); right: var(--space-12); bottom: var(--space-14); transition: opacity .2s ease .4s; }
+.kp-card.on .kp-base { opacity: 0; transition: opacity .2s ease; }
+.kp-more { position: absolute; left: var(--space-12); right: var(--space-12); bottom: var(--space-12); opacity: 0; transform: translateY(8px); transition: opacity .15s ease, transform .15s ease; }
+.kp-card.on .kp-more { opacity: 1; transform: none; transition: opacity .4s ease .9s, transform .4s cubic-bezier(.2,.7,.2,1) .9s; }
+.kp-more .cta { margin-top: var(--space-4); }
+
+/* v17: матч тегами команд; карточка в фокусе — кнопка целиком */
+.teams { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-6); }
+.teams.L { gap: var(--space-10); }
+.team-tag { display: inline-flex; align-items: center; gap: var(--space-6); padding: var(--space-2) var(--space-8) var(--space-2) var(--space-2); border-radius: var(--radius-full); background: var(--w-white-10); font: var(--type-caption-1-strong); white-space: nowrap; }
+.team-tag.L { gap: var(--space-8); padding: var(--space-4) var(--space-14) var(--space-4) var(--space-4); font: var(--type-title-2); }
+.nf-card.on { cursor: pointer; }
+.nf-card.on:hover .nf-h { background: var(--w-ring); }
+.nf-card.on:hover .nf-big .teams { text-decoration: none; }
+.nf-big .ttl-m.why { color: var(--c-gold); }
+.teams.L { flex-wrap: nowrap; }
+body[data-v="kp4"] .nf-big { width: auto; right: var(--space-20); }
+.date-l { font: var(--type-body-2); color: var(--c-text); display: flex; align-items: center; gap: var(--space-6); }
+
+/* v18: тег команды как EntityTag v3 (ui/src/atoms/EntityTag): без подложки, картинка квадратом со скруглением 4, отступ 6 */
+.etags { display: flex; align-items: center; gap: var(--space-10); white-space: nowrap; }
+.etags.S { gap: var(--space-6); }
+.etag { display: inline-flex; align-items: center; gap: var(--space-6); min-width: 0; }
+.etag-pic { flex: none; width: 22px; height: 22px; border-radius: var(--radius-4); background: var(--w-zinc-500); }
+.etag.L { font: var(--type-title-2); }
+.etag.S { gap: var(--space-4); font: var(--type-body-1-medium); }
+.etag.S .etag-pic { width: 16px; height: 16px; }
+body[data-v="kp5"] .nf-big { width: auto; right: var(--space-20); }
+body[data-v="kp5"] .nf-big .ttl-m.why { color: var(--c-gold); }
+
+/* v19: повод — фиолетовым акцентом портала; подпись сцены в углу картинки */
+body:is([data-v="kp6"], [data-v="kp7"], [data-v="kp8"]) .nf-big { width: auto; right: var(--space-20); }
+body:is([data-v="kp6"], [data-v="kp7"], [data-v="kp8"], [data-v="kp9"], [data-v^="r5"], [data-v^="rw"], [data-v^="x"]) .why, body:is([data-v="kp6"], [data-v="kp7"], [data-v="kp8"], [data-v="kp9"], [data-v^="r5"], [data-v^="rw"], [data-v^="x"]) .nf-big .ttl-m.why { color: var(--c-accent); }
+.scene-cap { position: absolute; right: var(--space-12); top: var(--space-12); font: var(--type-caption-2-medium); color: var(--w-white-30); }
+
+/* v20: всё по центру — сцена посередине, затемнение снизу, текст и подписи по центру */
+body[data-v="kp7"] .nf-h .shade-l { display: none; }
+body[data-v="kp7"] .nf-big, body[data-v="kp7"] .nf-cap { align-items: center; text-align: center; }
+body[data-v="kp7"] .nf-big .etags, body[data-v="kp7"] .nf-cap .etags, body[data-v="kp7"] .date-l { justify-content: center; }
+/* v21: карточки обычного размера — текст на шаг мельче */
+body[data-v="kp8"] .nf-big { left: var(--space-16); right: var(--space-16); bottom: var(--space-16); }
+body[data-v="kp8"] .nf-big .ttl-m { font: var(--type-subtitle-2); }
+body[data-v="kp8"] .etag.L { font: var(--type-subtitle-1); }
+body[data-v="kp8"] .etag.L .etag-pic { width: 18px; height: 18px; }
+body[data-v="kp8"] .etags.L { gap: var(--space-8); }
+body[data-v="kp8"] .date-l { font: var(--type-body-1); }
+body[data-v="kp8"] .nf-cap { left: var(--space-10); right: var(--space-10); bottom: var(--space-10); }
+body[data-v="kp8"] .nf-cap .etags.S { flex-wrap: wrap; row-gap: var(--space-2); }
+body[data-v="kp7"] .nf-h > div:first-child { opacity: .75; }
+body[data-v="kp7"] .nf-h .shade { background: linear-gradient(0deg, var(--w-black-90), var(--w-black-60) 35%, transparent 75%); }
+body[data-v="kp8"] .nf-cap .etags { display: none; }   /* афиша узкая — на ней повод и дата, команды — в раскрытой */
+body[data-v="kp8"] .nf-h .shade-l { background: linear-gradient(90deg, var(--w-black-90), var(--w-black-55) 55%, transparent 90%); }
+
+/* v22: афиши обычного размера; в фокусе растёт с теми же пропорциями — ширина и высота вместе */
+body[data-v="kp9"] .nf-track { align-items: center; height: 100%; }
+body[data-v="kp9"] .nf-card { transition: width .7s cubic-bezier(.65,0,.35,1), height .7s cubic-bezier(.65,0,.35,1); }
+body[data-v="kp9"] .nf-big { width: auto; left: var(--space-14); right: var(--space-14); bottom: var(--space-14); }
+body[data-v="kp9"] .nf-cap { left: var(--space-10); right: var(--space-10); bottom: var(--space-10); }
+body[data-v="kp9"] .nf-cap .etags { display: none; }
+
+/* v23–v26: пять афиш целиком, центральная в фокусе; карточки стоят по местам и переезжают (left/top/width/height) */
+.r5-view { position: relative; overflow-x: clip; overflow-y: visible; }
+.r5-card { position: absolute; transition: left .7s cubic-bezier(.65,0,.35,1), top .7s cubic-bezier(.65,0,.35,1), width .7s cubic-bezier(.65,0,.35,1), height .7s cubic-bezier(.65,0,.35,1), opacity .5s ease; }
+.r5-card.on { z-index: 2; box-shadow: 0 var(--space-16) var(--space-40) var(--w-black-60); }
+.r5-jump, .r5-jump * { transition: none !important; }
+.r5-pic { position: absolute; inset: 0; overflow: hidden; border-radius: var(--radius-card); }
+.r5-card .nf-big { width: auto; left: var(--space-14); right: var(--space-14); bottom: var(--space-14); }
+.r5-card .nf-cap { left: var(--space-12); right: var(--space-12); bottom: var(--space-12); }
+body[data-v="r5wide"] .r5-card .nf-big { left: var(--space-20); right: var(--space-20); bottom: var(--space-20); }
+body[data-v="r5wide"] .nf-big .ttl-m { font: var(--type-subtitle-1); }
+body[data-v="r5wide"] .etag.L { font: var(--type-subtitle-1); } body[data-v="r5wide"] .etag.L .etag-pic { width: 18px; height: 18px; } body[data-v="r5wide"] .etags.L { gap: var(--space-8); }
+/* v26: раскрытие вниз — картинка остаётся 196 × 288, под ней выезжает плашка с текстом */
+body[data-v="r5down"] .r5-card { background: var(--c-surface-2); }
+body[data-v="r5down"] .r5-pic { bottom: auto; height: 288px; }
+body[data-v="r5down"] .r5-card.on .nf-big { bottom: var(--space-14); }
+body[data-v="r5down"] .r5-card.on .nf-sh { opacity: 1; }
+
+/* v27–v29: горизонтальные баннеры с листанием */
+.rw-card .nf-big { left: var(--space-20); right: var(--space-20); bottom: var(--space-20); }
+.rw-card.on .nf-cap { opacity: 0; }
+body[data-v="rw3"] .rw-card .nf-big { left: var(--space-16); right: var(--space-16); bottom: var(--space-16); }
+body[data-v="rw3"] .nf-big .ttl-m { font: var(--type-subtitle-2); }
+body[data-v="rw3"] .etag.L { font: var(--type-subtitle-1); }
+body[data-v="rw3"] .etag.L .etag-pic { width: 18px; height: 18px; }
+body[data-v="rw3"] .etags.L { gap: var(--space-8); }
+body[data-v="rw3"] .date-l { font: var(--type-body-1); }
+
+/* v30–v33: афиши строго 2 : 3 */
+.xh, .xb { position: relative; height: 420px; margin: calc(-1 * var(--pad-block)) calc(-1 * var(--pad-block)) 0; overflow: hidden; border-radius: var(--radius-widget) var(--radius-widget) 0 0; }
+.xh-bg { position: absolute; inset: 0; background: var(--w-muted); opacity: 0; transition: opacity .8s ease; }
+.xh-bg > div:first-child { transform: scale(1.04); transition: transform 6s linear; }
+.xh-bg.on { opacity: 1; } .xh-bg.on > div:first-child { transform: scale(1); }
+.xh-tx { position: absolute; left: var(--space-32); top: var(--space-32); width: 460px; opacity: 0; transform: translateY(8px); transition: opacity .25s ease, transform .25s ease; }
+.xh-tx.on { opacity: 1; transform: none; transition: opacity .5s ease .35s, transform .5s cubic-bezier(.2,.7,.2,1) .35s; }
+.xh-row { position: absolute; right: var(--space-24); bottom: var(--space-24); display: flex; gap: var(--space-10); align-items: flex-end; }
+.xh-p { width: 96px; height: 144px; border-radius: var(--radius-card); outline: 2px solid transparent; outline-offset: 2px; transition: transform .5s cubic-bezier(.2,.7,.2,1), outline-color .3s; }
+.xh-p.on { transform: translateY(-8px); outline-color: var(--c-text); }
+.xh-nav { position: absolute; right: var(--space-24); top: var(--space-20); display: flex; gap: var(--space-4); }
+/* v31: фон блока — сцена афиши в фокусе */
+.xb-tx { position: absolute; left: var(--space-32); top: var(--space-24); width: 560px; opacity: 0; transition: opacity .25s ease; }
+.xb-tx.on { opacity: 1; transition: opacity .5s ease .35s; }
+.xb-row { position: absolute; left: var(--space-24); right: var(--space-24); bottom: var(--space-20); display: flex; gap: var(--space-12); align-items: flex-end; }
+.xb-p { flex: none; width: 160px; height: 240px; transition: width .6s cubic-bezier(.65,0,.35,1), height .6s cubic-bezier(.65,0,.35,1); }
+.xb-p.on { width: 200px; height: 300px; box-shadow: 0 var(--space-16) var(--space-40) var(--w-black-60); }
+.xb-p .nf-cap { left: var(--space-10); right: var(--space-10); bottom: var(--space-10); }
+.xb-p.on .nf-cap { opacity: 1; }
+/* v32: колода веером */
+.xf { position: relative; height: 400px; }
+.xf-tx { left: var(--space-8); top: auto; bottom: var(--space-32); width: 380px; }
+body[data-v="xfan"] .etag.L { font: var(--type-title-3); }
+body[data-v="xfan"] .etags.L { flex-wrap: wrap; row-gap: var(--space-4); }
+.xf-p { position: absolute; transform-origin: 50% 100%; transition: left .7s cubic-bezier(.65,0,.35,1), top .7s cubic-bezier(.65,0,.35,1), width .7s cubic-bezier(.65,0,.35,1), height .7s cubic-bezier(.65,0,.35,1), transform .7s cubic-bezier(.65,0,.35,1), opacity .5s ease; box-shadow: 0 var(--space-16) var(--space-40) var(--w-black-60); }
+/* v33: переворот */
+.xl { display: flex; gap: var(--space-12); align-items: center; height: 310px; perspective: 1200px; }
+.xl-p { flex: none; width: 184px; height: 276px; cursor: pointer; transition: width .6s cubic-bezier(.65,0,.35,1), height .6s cubic-bezier(.65,0,.35,1); }
+.xl-p.on { width: 200px; height: 300px; }
+.xl-in { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .8s cubic-bezier(.65,0,.35,1) .15s; }
+.xl-p.on .xl-in { transform: rotateY(180deg); }
+.xl-f, .xl-b { position: absolute; inset: 0; backface-visibility: hidden; border-radius: var(--radius-card); overflow: hidden; }
+.xl-b { transform: rotateY(180deg); background: var(--c-surface-2); }
+.xl-f .nf-cap { left: var(--space-10); right: var(--space-10); bottom: var(--space-10); opacity: 1; }
+.xl-tx { position: absolute; left: var(--space-14); right: var(--space-14); bottom: var(--space-14); }
+.nf-still .xh-bg, .nf-still .xh-tx, .nf-still .xh-p, .nf-still .xb-p, .nf-still .xf-p, .nf-still .xl-p, .nf-still .xl-in { transition: none !important; }
+
+/* v34–v35: ряд до краёв блока — без боковых полей, крайние афиши срезаны краем блока */
+body[data-bleed] .nf-view { margin: 0 calc(-1 * var(--pad-block)); }

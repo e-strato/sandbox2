@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Лаба «(A) Показатели виджетов» v2 (дирижёр 09.12 по v1: «как это будет выглядеть на странице — её виджеты и как в них показываются эти поля»):
+     слева — настоящая страница «Один матч Dota» (ui-pages/match-engine.html), справа — её виджеты; выбрал виджет — на странице он обведён,
+     каждое поле — рамкой с номером, номер — строка справа: показатель · что это · откуда. Наведение на строку — подсветка поля. -->
+<title>v2 · Матч Dota — поля прямо на странице</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+<link rel="stylesheet" href="_tokens.css" />
+<style>
+  html, body { height: 100%; margin: 0; }
+  body { display: flex; background: var(--c-page); color: var(--c-text); font: var(--type-body-2); }
+  .wm-page { flex: 1; min-width: 0; border: 0; height: 100%; }
+  .wm-side { flex: none; width: 380px; height: 100%; overflow-y: auto; box-sizing: border-box; padding: var(--pad-block); border-left: 1px solid var(--c-border); background: var(--c-surface-widget); }
+  .wm-side h1 { margin: 0; font: var(--type-subtitle-1); }
+  .wm-side > p { margin: var(--space-4) 0 var(--space-12); font: var(--type-caption-2); color: var(--c-text-3); }
+  .wm-st { display: flex; gap: var(--space-4); margin-bottom: var(--space-12); }
+  .wm-st button, .wm-w { border: 0; cursor: pointer; font: var(--type-caption-1-medium); color: var(--c-text-2); background: var(--w-white-5); border-radius: var(--radius-6); }
+  .wm-st button { padding: var(--space-6) var(--space-10); }
+  .wm-st button[aria-pressed="true"], .wm-w[aria-pressed="true"] { color: var(--c-text); background: var(--w-white-12); }
+  .wm-ws { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .wm-w { padding: var(--space-6) var(--space-8); }
+  .wm-cur { margin-top: var(--space-16); }
+  .wm-cur h2 { margin: 0; font: var(--type-subtitle-2); }
+  .wm-cur small { display: block; margin: var(--space-2) 0 var(--space-10); font: var(--type-caption-2); color: var(--c-text-3); }
+  .wm-row { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: var(--space-8); align-items: start; padding: var(--space-6) var(--space-4); border-top: 1px solid var(--c-border); border-radius: var(--radius-4); }
+  .wm-row:hover { background: var(--w-white-5); }
+  .wm-row b { font: var(--type-caption-1-medium); color: var(--c-text); }
+  .wm-row span { display: block; font: var(--type-caption-2); color: var(--c-text-3); }
+  .wm-n { display: grid; place-items: center; width: 20px; height: 20px; border-radius: var(--radius-full); font: var(--num-caption-2-strong); color: var(--c-page); }
+  .wm-n.is-none { background: var(--w-white-12); color: var(--c-text-3); }
+  .src { padding: 0 var(--space-6); border-radius: var(--radius-4); font: var(--type-caption-2-strong); white-space: nowrap; }
+  .src--prov, .wm-n--prov { background: var(--c-success); } .src--prov { color: var(--c-success); background: color-mix(in srgb, var(--c-success) 14%, transparent); }
+  .src--db, .wm-n--db { background: var(--c-side-cs-ct); } .src--db { color: var(--c-side-cs-ct); background: color-mix(in srgb, var(--c-side-cs-ct) 16%, transparent); }
+  .src--calc, .wm-n--calc { background: var(--c-text-2); } .src--calc { color: var(--c-text-2); background: var(--w-white-8); }
+  .src--ex, .wm-n--ex { background: var(--c-gold); } .src--ex { color: var(--c-gold); background: color-mix(in srgb, var(--c-gold) 14%, transparent); }
+  .wm-leg { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-top: var(--space-16); }
+  .wm-note { margin-top: var(--space-8); font: var(--type-caption-2); color: var(--c-text-3); }
+</style>
+</head>
+<body>
+<iframe class="wm-page" id="pg" title="Страница матча"></iframe>
+<aside class="wm-side">
+  <h1>Один матч Dota · виджеты</h1>
+  <p>Выбери виджет — на странице он обведён, поля — рамками с номерами. Наведи на строку — поле подсветится.</p>
+  <div class="wm-st" id="st"></div>
+  <div class="wm-ws" id="ws"></div>
+  <div class="wm-cur" id="cur"></div>
+  <div class="wm-leg"><span class="src src--prov">Провайдер</span><span class="src src--db">База</span><span class="src src--calc">Считаем</span><span class="src src--ex">Пример</span></div>
+  <div class="wm-note">Провайдер — данные карты (сейчас OpenDota) · База — команды, игроки, турниры, матчи · Считаем — сами из других цифр · Пример — данных пока нет</div>
+</aside>
+<script>
+// виджет: n — название, c — компонент, st — состояние страницы, tab — 'map' (Map 3) или 'series' («О серии»), root — где виджет, m — [показатель, что это, источник, селектор поля (внутри root) или null]
+const SRC = { prov: 'Провайдер', db: 'База', calc: 'Считаем', ex: 'Пример' }
+const ST = [['live', 'Идёт'], ['draft', 'Драфт'], ['post', 'После']]
+const W = [
+  { n: 'Обложка матча', c: 'MatchCover v3', st: 'live', tab: 'series', root: '.match-cover', m: [
+    ['Команды', 'Название и лого', 'db', '.match-cover-name'], ['Счёт серии', 'Сколько карт взяла каждая', 'db', '.match-cover-score'],
+    ['Формат, стадия, турнир', 'Bo3 · полуфинал · турнир', 'db', '.page-cover-chips'], ['Идущая карта', 'Минута, перевес, убийства', 'ex', '.match-cover-subtitle'],
+    ['Схема серии', 'Карты по порядку', 'db', '.match-cover-scheme'], ['Трансляции', 'Ссылки на эфиры', 'ex', '.streams-button'], ['Время начала, очные встречи', 'До матча', 'ex', null] ] },
+  { n: 'Вкладки серии', c: 'Header v4', st: 'live', tab: 'map', root: '.match-header', m: [
+    ['Число карт', 'По формату серии', 'db', '.match-header__tabs'], ['Победитель карты', 'Лого взявшей', 'db', '.match-header__won'], ['Минута идущей карты', 'Рядом с «Map N»', 'ex', '.match-header__min'] ] },
+  { n: 'Превью серии', c: 'SeriesPreview v1', st: 'live', tab: 'series', root: '.series-preview', m: [
+    ['Очные встречи, результат на турнире, счёт серии', 'Плашки с цифрами', 'db', '.series-preview__chips > *'], ['Текст превью', 'Собран из этих цифр', 'calc', '.series-preview p'] ] },
+  { n: 'Игроки', c: 'SeriesStats v2', st: 'live', tab: 'series', root: '.series-stats__grid', m: [
+    ['Игрок', 'Ник, позиция, роль', 'db', '.series-stats__p'], ['Лучшие герои игрока', 'Игр и % побед', 'ex', '.series-stats__h'],
+    ['Сравнение пары на позиции', 'Победы %, карты, K/D/A, участие %, GPM, XPM, урон', 'ex', '.stat-compare__row'] ] },
+  { n: 'Команды', c: 'SeriesStats v2', st: 'live', tab: 'series', root: '.series-stats__grid:last-of-type', m: [
+    ['Форма', '5 последних серий', 'ex', '.series-stats__form'], ['Лучшие герои команды', 'Карт и % побед', 'ex', '.series-stats__hero'],
+    ['Показатели команды', 'Победы %, первая кровь %, первая башня %, Рошан %, длительность…', 'ex', '.stat-compare__row'] ] },
+  { n: 'Драфт', c: 'MapDraft v1', st: 'draft', tab: 'map', root: '.map__draft', m: [
+    ['Порядок ходов и баны', '24 хода, кто кого забанил', 'prov', '[class*="map-draft__ban"], [class*="draft-slot"]'], ['Пики', 'Кто кого взял', 'ex', '[class*="map-draft__pick"]'],
+    ['Таймер', '30 с на ход и резерв', 'ex', '[class*="clock"], [class*="timer"]'], ['Перевес по драфту', '% и ± за пик', 'calc', '[class*="chance"], [class*="adv"]'] ] },
+  { n: 'График перевеса', c: 'MapGraph v1', st: 'live', tab: 'map', root: '.map-graph', m: [
+    ['Перевес по золоту', 'Radiant − Dire по минутам', 'prov', '.map-graph__ln'], ['Драки', 'Где, сколько убийств, погибшие', 'prov', '.map-graph__dm'],
+    ['Башни, казармы, Рошан', 'Значки на линии', 'prov', '.map-graph__ob'], ['Время карты', 'Шкала, сейчас', 'prov', '.map-graph__tag'], ['Прогноз к 12′', 'Ожидаемое золото и линии', 'ex', null] ] },
+  { n: 'Строка команд', c: 'MapTeams v3', st: 'live', tab: 'map', root: '.map-teams', m: [
+    ['Герои и позиции', 'Пять героев, позиция в углу', 'prov', '.map-teams__icon'], ['Ник игрока', 'По Steam id', 'db', '.map-teams__hx .entity-tag__name'],
+    ['K/D/A', 'Помощь — после карты', 'prov', '.map-teams__k'], ['Линия игрока', 'Easy / Mid / Hard и %', 'ex', '.map-teams__lane'],
+    ['Ульта готова', 'Значок «U»', 'ex', '.map-teams__ult'], ['Золото команды · перевес', 'Сумма нетворсов, разница', 'prov', '.map-teams__advantage'],
+    ['Убийства команды', 'По смертям соперника', 'prov', '.map-teams__num'], ['Форма команды', '5 точек', 'ex', '.map-teams__form'], ['Сторона', 'Radiant / Dire', 'prov', '.map-teams__side'] ] },
+  { n: 'Прогнозы', c: 'EnginePredictions v10', st: 'live', tab: 'map', root: '.engine-predictions', m: [
+    ['Вопрос', 'Текст, срок, правило', 'ex', '.engine-predictions__q'], ['Доли и баллы', '% исхода и +баллы', 'ex', '.engine-predictions__op'],
+    ['Счётчик вопросов', 'Сколько осталось', 'calc', '.engine-predictions__count'] ] },
+  { n: 'Медиа', c: 'MatchMedia v1', st: 'live', tab: 'map', root: '.match-media', m: [
+    ['Карточки моментов', 'Момент карты, время, факт', 'ex', '.match-media-card__w'], ['Счётчик', '«01 / 04»', 'calc', '.match-media__count'] ] },
+  { n: 'MVP матча', c: 'Mvp v3', st: 'post', tab: 'map', root: '[class*="mvp"]', m: [
+    ['Игрок', 'Ник, фото, команда, K/D/A', 'db', '[class*="mvp"] [class*="name"], [class*="mvp"] .entity-tag'], ['Цена в фэнтези', 'Очки × 1,25', 'calc', '[class*="price"]'] ] },
+]
+const pg = document.getElementById('pg')
+let cur = W.findIndex((w) => w.n === 'Строка команд'), st = 'live', hot = -1
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+function load() { pg.src = '../../ui-pages/match-engine.html?state=' + st }
+const doc = () => { try { return pg.contentDocument } catch { return null } }
+function tab(want) { const d = doc(); if (!d) return; const t = [...d.querySelectorAll('[role=tab]')]; const el = want === 'series' ? t.find((x) => /О серии/.test(x.textContent)) : t.filter((x) => /Map/.test(x.textContent)).pop(); if (el && el.getAttribute('aria-selected') !== 'true') el.click() }
+// разметка поверх страницы — свой слой в документе страницы (тот же адрес — доступ есть)
+function layer() { const d = doc(); if (!d || !d.body) return null; let L = d.getElementById('wm-layer')
+  if (!L) { L = d.createElement('div'); L.id = 'wm-layer'; L.style.cssText = 'position:absolute;left:0;top:0;width:0;height:0;z-index:99999;pointer-events:none'; d.body.appendChild(L)
+    const s = d.createElement('style'); s.textContent = `
+      .wm-box { position: absolute; box-sizing: border-box; border: 2px solid var(--b); border-radius: var(--radius-4); background: color-mix(in srgb, var(--b) 10%, transparent); transition: opacity var(--dur-150); }
+      .wm-box.is-dim { opacity: .25; } .wm-box.is-hot { background: color-mix(in srgb, var(--b) 28%, transparent); }
+      .wm-tag { position: absolute; left: -2px; top: -18px; min-width: 16px; height: 16px; padding: 0 var(--space-4); box-sizing: border-box; border-radius: var(--radius-4); background: var(--b); color: var(--c-page); font: var(--num-micro); text-align: center; display: grid; place-items: center; }
+      .wm-root { position: absolute; box-sizing: border-box; border: 1px dashed var(--c-text-2); border-radius: var(--radius-widget); }`; d.head.appendChild(s) }
+  return L }
+const COL = { prov: 'var(--c-success)', db: 'var(--c-side-cs-ct)', calc: 'var(--c-text-2)', ex: 'var(--c-gold)' }
+function draw() { const d = doc(), L = layer(); if (!d || !L) return; const w = W[cur], R = d.querySelector(w.root), sx = d.defaultView.scrollX, sy = d.defaultView.scrollY
+  let h = ''
+  if (R) { const r = R.getBoundingClientRect(); h += `<div class="wm-root" style="left:${r.left + sx - 4}px;top:${r.top + sy - 4}px;width:${r.width + 8}px;height:${r.height + 8}px"></div>` }
+  let n = 0
+  w.m.forEach(([, , s, sel], i) => { if (!sel || !R) return; n++; const els = [...R.querySelectorAll(sel)].slice(0, 8)
+    els.forEach((e, j) => { const r = e.getBoundingClientRect(); if (!r.width) return
+      h += `<div class="wm-box${hot >= 0 && hot !== i ? ' is-dim' : ''}${hot === i ? ' is-hot' : ''}" style="--b:${COL[s]};left:${r.left + sx - 2}px;top:${r.top + sy - 2}px;width:${r.width + 4}px;height:${r.height + 4}px">${j === 0 ? `<i class="wm-tag" style="font-style:normal">${num(i)}</i>` : ''}</div>` }) })
+  L.innerHTML = h }
+// номер поля — только у тех, что видны на экране (без селектора — «не на экране»)
+const num = (i) => W[cur].m.slice(0, i + 1).filter((x) => x[3]).length
+function side() {
+  document.getElementById('st').innerHTML = ST.map(([v, l]) => `<button type="button" data-s="${v}" aria-pressed="${v === st}">${l}</button>`).join('')
+  document.getElementById('ws').innerHTML = W.map((w, i) => `<button type="button" class="wm-w" data-w="${i}" aria-pressed="${i === cur}">${w.n}</button>`).join('')
+  const w = W[cur]
+  document.getElementById('cur').innerHTML = `<h2>${w.n}</h2><small>${w.c} · ${w.tab === 'series' ? 'вкладка «О серии»' : 'вкладка карты'} · ${ST.find((x) => x[0] === w.st)[1].toLowerCase()}</small>`
+    + w.m.map(([a, b, s, sel], i) => `<div class="wm-row" data-i="${i}"><i class="wm-n ${sel ? 'wm-n--' + s : 'is-none'}" style="font-style:normal">${sel ? num(i) : '–'}</i><div><b>${esc(a)}</b><span>${esc(b)}${sel ? '' : ' · в этом состоянии не на экране'}</span></div><span class="src src--${s}">${SRC[s]}</span></div>`).join('')
+  document.querySelectorAll('[data-s]').forEach((b) => (b.onclick = () => { st = b.dataset.s; load(); side() }))
+  document.querySelectorAll('[data-w]').forEach((b) => (b.onclick = () => { cur = +b.dataset.w; hot = -1; if (W[cur].st !== st) { st = W[cur].st; load() } else go(); side() }))
+  document.querySelectorAll('.wm-row').forEach((r) => { r.onmouseenter = () => { hot = +r.dataset.i; draw() }; r.onmouseleave = () => { hot = -1; draw() } })
+}
+function go() { tab(W[cur].tab); setTimeout(() => { const R = doc()?.querySelector(W[cur].root); R?.scrollIntoView({ block: 'center' }); draw() }, 400) }
+pg.addEventListener('load', () => setTimeout(go, 1200))
+setInterval(draw, 300)   // страница живая (время идёт) — рамки за полями
+load(); side()
+</script>
+</body></html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Лаба «(A) Показатели виджетов» v1 (задача 245-13, созвон 09.12): страница «Один матч Dota» (MatchPage v36) — какие виджеты стоят и какие цифры получает каждый.
+     Собрано из кода ui/src 09.12 (текущие версии компонентов). Источник у каждой цифры: провайдер (данные карты, сейчас — OpenDota), база (команды, игроки, турниры, матчи), считаем сами, пример (данных пока нет). -->
+<title>v1 · Матч Dota — виджеты и показатели</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+<link rel="stylesheet" href="_tokens.css" />
+<style>
+  body { margin: 0; background: var(--c-page); color: var(--c-text); font: var(--type-body-2); }
+  .wm { max-width: 1280px; margin: 0 auto; padding: var(--space-24) var(--space-24) var(--space-64); }
+  .wm-hd h1 { margin: 0; font: var(--type-title-2); }
+  .wm-hd p { margin: var(--space-6) 0 0; font: var(--type-caption-1); color: var(--c-text-2); }
+  .wm-leg { display: flex; flex-wrap: wrap; gap: var(--space-8); margin: var(--space-16) 0 var(--space-24); }
+  .src { display: inline-flex; align-items: center; gap: var(--space-4); padding: 0 var(--space-6); border-radius: var(--radius-4); font: var(--type-caption-2-strong); line-height: var(--lh-caption-2); white-space: nowrap; }
+  .src b { font: var(--num-caption-2-strong); }
+  .src--prov { color: var(--c-success); background: color-mix(in srgb, var(--c-success) 14%, transparent); }
+  .src--db { color: var(--c-side-cs-ct); background: color-mix(in srgb, var(--c-side-cs-ct) 16%, transparent); }
+  .src--calc { color: var(--c-text-2); background: var(--w-white-8); }
+  .src--ex { color: var(--c-gold); background: color-mix(in srgb, var(--c-gold) 14%, transparent); }
+  .wm-sec { margin: var(--space-32) 0 var(--space-12); font: var(--type-title-3); }
+  .wm-sec small { margin-left: var(--space-8); font: var(--type-caption-1); color: var(--c-text-3); }
+  .wm-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--layout-widget-gap); align-items: start; }
+  .wg { border-radius: var(--radius-widget); background: var(--c-surface-widget); padding: var(--pad-block); }
+  .wg-hd { display: flex; align-items: baseline; gap: var(--space-8); }
+  .wg-hd h3 { margin: 0; font: var(--type-subtitle-2); }
+  .wg-hd code { font: var(--num-caption-2); color: var(--c-text-3); }
+  .wg-when { margin: var(--space-4) 0 var(--space-10); font: var(--type-caption-2); color: var(--c-text-3); }
+  .wg table { width: 100%; border-collapse: collapse; }
+  .wg td { padding: var(--space-6) 0; border-top: 1px solid var(--c-border); vertical-align: top; font: var(--type-caption-1); color: var(--c-text-2); }
+  .wg td:first-child { width: 34%; padding-right: var(--space-8); font: var(--type-caption-1-medium); color: var(--c-text); }
+  .wg td:last-child { width: 1%; padding-left: var(--space-8); text-align: right; }
+  .wg-sum { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-top: var(--space-10); }
+  .wm-total { margin-top: var(--space-32); padding: var(--pad-block); border-radius: var(--radius-widget); background: var(--c-surface-widget); }
+  .wm-total h2 { margin: 0 0 var(--space-6); font: var(--type-title-3); }
+  .wm-total p { margin: 0 0 var(--space-12); font: var(--type-caption-1); color: var(--c-text-2); }
+  .wm-cols { columns: 3; column-gap: var(--space-24); }
+  .wm-cols div { break-inside: avoid; padding: var(--space-4) 0; font: var(--type-caption-1); color: var(--c-text-2); }
+  .wm-cols div b { font: var(--type-caption-1-medium); color: var(--c-text); }
+</style>
+</head>
+<body>
+<div class="wm">
+  <header class="wm-hd">
+    <h1>Один матч Dota — виджеты и показатели</h1>
+    <p>Страница движка v36 · собрано из кода 09.12 · у каждой цифры — откуда она берётся</p>
+  </header>
+  <div class="wm-leg" id="leg"></div>
+  <div id="list"></div>
+  <section class="wm-total" id="total"></section>
+</div>
+<script>
+// src: prov — провайдер (данные карты; сейчас OpenDota) · db — наша база (команды, игроки, турниры, матчи) · calc — считаем сами из других цифр · ex — пример (данных пока нет)
+const SRC = { prov: 'Провайдер', db: 'База', calc: 'Считаем', ex: 'Пример' }
+const W = [
+  { sec: 'Шапка', items: [
+    { n: 'Обложка матча', c: 'MatchCover v3', when: 'Все состояния, над главной колонкой; на вкладке карты — сжата', m: [
+      ['Команды', 'Название и лого обеих команд', 'db'], ['Счёт серии', 'Сколько карт взяла каждая', 'db'], ['Формат', 'Bo1 / Bo3 / Bo5', 'db'],
+      ['Стадия', 'Полуфинал верхней сетки и т. п.', 'db'], ['Турнир', 'Название, даты, число команд, организатор, формат', 'db'],
+      ['Время начала', 'Когда старт и «через N ч N мин»', 'ex'], ['Идущая карта', 'Минута и перевес по золоту (33′ · +6,2k), убийства 21 : 14', 'ex'],
+      ['Драфт', '«Ход 14 из 24», сколько пиков у каждой', 'ex'], ['Очные встречи', 'Счёт личных встреч', 'ex'],
+      ['Особые случаи', 'Задержка, перенос, отмена, замена игрока — время и причина', 'ex'], ['Трансляции', 'Ссылки на эфиры', 'ex'],
+      ['Номер идущей карты', 'Сумма сыгранных + 1', 'calc'] ] },
+    { n: 'Вкладки серии', c: 'Header v4', when: 'Все состояния: «О серии» · Map 1 … Map N', m: [
+      ['Число карт', 'По формату серии', 'db'], ['Победитель карты', 'Лого взявшей у сыгранной', 'db'], ['Минута идущей карты', 'Рядом с «Map N»', 'ex'] ] } ] },
+  { sec: 'Вкладка «О серии»', items: [
+    { n: 'Превью серии', c: 'SeriesPreview v1', when: 'Все состояния', m: [
+      ['Очные встречи', 'Сколько раз играли и счёт', 'db'], ['Результат на турнире', 'Серий взято из сыгранных у каждой', 'db'], ['Счёт серии', 'Сейчас или итог', 'db'] ] },
+    { n: 'Игроки', c: 'SeriesStats v2', when: 'Все состояния; период — турнир, патч, месяц, 3 и 6 мес., год', m: [
+      ['Игрок', 'Ник, позиция, роль', 'db'], ['Лучшие герои игрока', '4 героя: игр и % побед', 'ex'],
+      ['Сравнение пары на позиции', 'Победы %, карты, убийства, смерти, помощь, участие в убийствах %, GPM, XPM, урон', 'ex'] ] },
+    { n: 'Команды', c: 'SeriesStats v2', when: 'Все состояния', m: [
+      ['Форма', 'Последние 5 серий точками', 'ex'], ['Лучшие герои команды', '6 героев: карт и % побед', 'ex'],
+      ['Показатели команды', 'Победы %, карты, убийства, смерти, первая кровь %, гонка до 10 %, первая башня %, первый Рошан %, победа после первой крови %, после 10 убийств %, длительность', 'ex'] ] } ] },
+  { sec: 'Вкладка «Map N»', items: [
+    { n: 'Драфт', c: 'MapDraft v1', when: 'Драфт и «Пики готовы» — на месте графика', m: [
+      ['Порядок ходов', '24 хода: пик или бан, чей', 'prov'], ['Баны', 'Кто кого забанил', 'prov'], ['Пики', 'Кто кого взял', 'ex'],
+      ['Таймер', '30 с на ход и резерв команды', 'ex'], ['Все герои', 'Список для поиска', 'db'],
+      ['Перевес по драфту', '% и ± за каждый пик', 'calc'], ['Позиции после пиков', 'Кто куда скорее всего встанет', 'calc'], ['Чей ход', '«Ход N из 24»', 'calc'] ] },
+    { n: 'График перевеса', c: 'MapGraph v1', when: 'Первые 12′, идёт, после, сыгранные карты', m: [
+      ['Перевес по золоту', 'Radiant − Dire по минутам', 'prov'], ['Драки', 'Смерти рядом по времени, убийства каждой, погибшие', 'prov'],
+      ['Башни, казармы, Рошан', 'Когда и чьи', 'prov'], ['Длительность карты', 'Шкала времени', 'prov'],
+      ['Сдвиг золота за драку', 'Золото после − до драки', 'calc'], ['Прогноз к 12′', 'Ожидаемое золото и линии Hard / Mid / Easy: % победы, ничьи, поражения', 'ex'] ] },
+    { n: 'Строка команд', c: 'MapTeams v3', when: 'Под графиком или драфтом', m: [
+      ['Герои и позиции', 'Пять героев команды, позиция по нетворсу', 'prov'], ['Ник игрока', 'По Steam id', 'db'],
+      ['Золото команды', 'Сумма нетворсов игроков', 'prov'], ['Убийства команды', 'По смертям соперника', 'prov'],
+      ['K/D/A игрока', 'Помощь — только после карты', 'prov'], ['Погиб · возрождение', 'Смерть настоящая, секунды до возрождения — формулой', 'ex'],
+      ['Форма команды', '5 точек', 'ex'], ['Линия игрока', 'Easy / Mid / Hard и %', 'ex'], ['Позиция светофором', 'Попал ли игрок в свою роль', 'ex'],
+      ['Ульта готова', 'Значок «U»', 'ex'], ['До карты: MMR и место Valve', 'Вместо K/D/A', 'ex'],
+      ['Перевес', '|золото R − золото D|, меньше 50 — нет лидера', 'calc'] ] },
+    { n: 'Лог событий', c: 'EventLog v4', when: 'Справа от графика по кнопке', m: [
+      ['Смерти', 'Кто погиб и когда', 'prov'], ['Драки', 'Счёт убийств в драке', 'prov'], ['Башни и казармы', 'Что разрушено', 'prov'],
+      ['Рошан', 'Кто убил', 'prov'], ['Перевес в момент события', 'Колонка Gold', 'prov'] ] } ] },
+  { sec: 'Правая колонка', items: [
+    { n: 'Прогнозы', c: 'EnginePredictions v10', when: 'До матча, драфт, идёт (после — нет)', m: [
+      ['Вопросы', 'Текст, срок «до 36:30», правило', 'ex'], ['Доли ответов', '% за каждый исход', 'ex'],
+      ['Команды и герои в вопросе', 'Лого, иконка героя игрока', 'db'], ['Баллы', 'max(2, 500 / %)', 'calc'], ['Мои ответы', 'Статус: ждём, +N, 0, пропущен', 'ex'] ] },
+    { n: 'MVP матча', c: 'Mvp v3', when: 'Только после матча', m: [
+      ['Игрок', 'Ник, фото, команда, K/D/A', 'db'], ['Лучший в серии', 'Кто MVP матча', 'db'],
+      ['MVP турнира, «в твоём составе»', 'Вкладка «Турнир»', 'ex'], ['Цена в фэнтези', 'Очки × 1,25, до десятков', 'calc'] ] },
+    { n: 'Медиа', c: 'MatchMedia v1', when: 'Все состояния', m: [
+      ['Карточки моментов', 'Момент карты, время, факт', 'ex'], ['Счётчик', '«02 / 04»', 'calc'] ] },
+    { n: 'Разбор игрока / команды', c: 'Razbor v1', when: 'По клику на игрока или команду в строке команд — вместо правой колонки', m: [
+      ['K/D/A игрока', 'На текущую секунду карты', 'prov'], ['Net Worth', 'Нетворс игрока на минуту', 'prov'], ['GPM', 'Нетворс / минуты', 'calc'],
+      ['Линия, светофор, ульта, возрождение', 'Как в строке команд', 'ex'], ['Убийства команд', 'x : y', 'prov'],
+      ['Gold Adv', 'Своё золото − чужое', 'calc'], ['Форма, состав подтверждён', 'W–L, отметка', 'ex'] ] } ] },
+]
+const chip = (s, n) => `<span class="src src--${s}">${SRC[s]}${n != null ? ` <b>${n}</b>` : ''}</span>`
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+const all = W.flatMap((g) => g.items.flatMap((w) => w.m.map((r) => ({ w: w.n, r }))))
+const cnt = (arr) => Object.fromEntries(Object.keys(SRC).map((k) => [k, arr.filter((x) => x[2] === k).length]))
+const c0 = cnt(all.map((x) => x.r))
+document.getElementById('leg').innerHTML = Object.keys(SRC).map((k) => chip(k, c0[k])).join('')
+document.getElementById('list').innerHTML = W.map((g) => `<h2 class="wm-sec">${g.sec}<small>${g.items.length} ${g.items.length === 1 ? 'виджет' : g.items.length < 5 ? 'виджета' : 'виджетов'}</small></h2><div class="wm-grid">${g.items.map((w) => { const c = cnt(w.m)
+  return `<article class="wg"><div class="wg-hd"><h3>${w.n}</h3><code>${w.c}</code></div><div class="wg-when">${w.when}</div><table>${w.m.map(([a, b, s]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td>${chip(s)}</td></tr>`).join('')}</table><div class="wg-sum">${Object.keys(SRC).filter((k) => c[k]).map((k) => chip(k, c[k])).join('')}</div></article>` }).join('')}</div>`).join('')
+const nW = W.reduce((a, g) => a + g.items.length, 0)
+const pl = (n, f) => f[n % 10 === 1 && n % 100 !== 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 1 : 2]
+document.getElementById('total').innerHTML = `<h2>Вся страница — ${all.length} ${pl(all.length, ['показатель', 'показателя', 'показателей'])} в ${nW} виджетах</h2><p>${Object.keys(SRC).map((k) => SRC[k].toLowerCase() + ' — ' + c0[k]).join(' · ')}. Это и уходит в спеку страницы: что брать у провайдера, что из нашей базы, что считать самим, чего пока нет.</p>`
+  + `<div class="wm-cols">${Object.keys(SRC).map((k) => all.filter((x) => x.r[2] === k).map((x) => `<div>${chip(k)} <b>${esc(x.r[0])}</b> · ${esc(x.w)}</div>`).join('')).join('')}</div>`
+</script>
+</body></html>

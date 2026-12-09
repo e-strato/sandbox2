@@ -1,0 +1,113 @@
+/* Лаба «(B) Окно игрока» (задача 242): окно поверх карточки «Матчи». Только токены. */
+.pw { position: fixed; z-index: 50; width: 280px; border: 1px solid var(--c-border); border-radius: var(--radius-card); background: var(--c-surface-2); box-shadow: var(--shadow-pop); color: var(--c-text); font: var(--type-caption-1); }
+.pw__hd { display: flex; align-items: center; gap: var(--space-8); padding: var(--space-8) var(--space-8) var(--space-8) var(--space-12); border-bottom: 1px solid var(--c-border); }
+.pw--drag .pw__hd { cursor: grab; }
+.pw--drag .pw__hd:active { cursor: grabbing; }
+.pw__who { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.pw__nick { font: var(--type-body-2-strong); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pw__sub { color: var(--c-text-3); font: var(--type-caption-2); }
+.pw__sub .is-a { color: var(--c-radiant); }
+.pw__sub .is-b { color: var(--c-dire); }
+.pw__x { display: grid; place-items: center; width: 24px; height: 24px; border: 0; border-radius: var(--radius-6); background: none; color: var(--c-text-3); cursor: pointer; font: var(--type-body-2); }
+.pw__x:hover { background: var(--c-control); color: var(--c-text); }
+.pw__pic { width: 32px; height: 32px; border-radius: var(--radius-6); object-fit: cover; }
+.pw__bd { display: flex; flex-direction: column; gap: var(--space-8); padding: var(--space-12); }
+.pw__hero { display: flex; align-items: center; gap: var(--space-8); }
+.pw__hero img { width: 48px; height: 27px; border-radius: var(--radius-4); object-fit: cover; }
+.pw__hero b { font: var(--type-caption-1-strong); }
+.pw__hero small { display: block; color: var(--c-text-3); font: var(--type-caption-2); }
+.pw__dead { margin-left: auto; color: var(--c-dire); font: var(--num-caption-2); }
+.pw__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+.pw__st { display: flex; flex-direction: column; align-items: center; padding: var(--space-6) var(--space-4); border-radius: var(--radius-6); background: var(--c-surface); }
+.pw__st b { font: var(--num-body-2-strong); }
+.pw__st small { color: var(--c-text-3); font: var(--type-caption-2); }
+.pw__st .is-k { color: var(--c-success); }
+.pw__st .is-d { color: var(--c-danger); }
+.pw__st.is-hi b::after { content: ' ▲'; font: var(--num-micro); }
+.pw__st.is-lo b::after { content: ' ▼'; font: var(--num-micro); }
+.pw__st.is-good b::after { color: var(--c-success); }
+.pw__st.is-bad b::after { color: var(--c-danger); }
+.pw__row { display: flex; justify-content: space-between; color: var(--c-text-2); }
+.pw__row b { color: var(--c-text); font: var(--num-caption-1-strong); }
+.pw__go { display: block; padding: var(--space-6); border-radius: var(--radius-6); background: var(--c-control); color: var(--c-text); font: var(--type-caption-1-medium); text-align: center; text-decoration: none; }
+.pw__go:hover { background: var(--c-border); }
+.pw__pl { display: grid; grid-template-columns: 28px 1fr auto auto; align-items: center; gap: var(--space-8); }
+.pw__pl img { width: 28px; height: 16px; border-radius: var(--radius-2); object-fit: cover; }
+.pw__pl span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pw__pl .num { color: var(--c-text-2); font: var(--num-caption-1); }
+.pw__arrow { position: absolute; top: -5px; left: var(--ax, 24px); width: 8px; height: 8px; transform: rotate(45deg); border-top: 1px solid var(--c-border); border-left: 1px solid var(--c-border); background: var(--c-surface-2); }
+.pw--up .pw__arrow { top: auto; bottom: -5px; transform: rotate(225deg); }
+.pw-dock { position: fixed; right: var(--space-16); bottom: var(--space-16); z-index: 50; display: flex; flex-direction: column; width: 300px; border: 1px solid var(--c-border); border-radius: var(--radius-card); background: var(--c-surface-2); box-shadow: var(--shadow-pop); }
+.pw-dock .pw { position: static; width: auto; border: 0; box-shadow: none; background: none; }
+.pw-dock__tabs { display: flex; gap: var(--space-4); padding: var(--space-6) var(--space-8); border-bottom: 1px solid var(--c-border); overflow-x: auto; }
+.pw-dock__tab { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-2) var(--space-8); border: 0; border-radius: var(--radius-full); background: var(--c-surface); color: var(--c-text-2); cursor: pointer; font: var(--type-caption-2-medium); white-space: nowrap; }
+.pw-dock__tab.is-on { background: var(--c-control); color: var(--c-text); }
+.pw-dock__tab i { font-style: normal; color: var(--c-text-3); }
+.pw-hint { position: fixed; left: 50%; bottom: var(--space-16); z-index: 49; transform: translateX(-50%); padding: var(--space-6) var(--space-12); border-radius: var(--radius-full); background: var(--c-surface-2); color: var(--c-text-2); font: var(--type-caption-1); box-shadow: var(--shadow-pop); }
+.live-card .entity-tag.pw-on { outline: 1px solid var(--c-brand); outline-offset: 1px; border-radius: var(--radius-4); }
+/* v5 — окно как видео: широкое и низкое, одна шапка, кольцо-таймер у крестика */
+.pv { position: fixed; z-index: 50; display: flex; flex-direction: column; gap: var(--space-8); width: 360px; padding: var(--space-8) var(--space-8) var(--space-8) var(--space-12); border: 1px solid var(--c-border); border-radius: var(--radius-card); background: var(--c-surface-2); box-shadow: var(--shadow-pop); color: var(--c-text); font: var(--type-caption-1); }
+.pv__hd { display: flex; align-items: center; gap: var(--space-8); cursor: grab; }
+.pv__hd:active { cursor: grabbing; }
+.pv__hero { width: 48px; height: 27px; border-radius: var(--radius-4); object-fit: cover; }
+.pv__who { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.pv__nick { font: var(--type-body-2-strong); }
+.pv__sub { overflow: hidden; color: var(--c-text-3); font: var(--type-caption-2); text-overflow: ellipsis; white-space: nowrap; }
+.pv__sub .is-a { color: var(--c-radiant); }
+.pv__sub .is-b { color: var(--c-dire); }
+.pv__x { position: relative; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: var(--radius-full); background: none; color: var(--c-text-3); cursor: pointer; font: var(--type-caption-1); }
+.pv__x:hover { background: var(--c-control); color: var(--c-text); }
+.pv__x svg { position: absolute; inset: 0; transform: rotate(-90deg); fill: none; stroke-width: 2; }
+.pv__ring-bg { stroke: var(--c-border); }
+.pv__ring { stroke: var(--c-text-2); stroke-linecap: round; }
+.pv__stats { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-4); margin-right: var(--space-4); }
+.pv__st { display: flex; flex-direction: column; align-items: center; padding: var(--space-4) var(--space-2); border-radius: var(--radius-6); background: var(--c-surface); }
+.pv__st b { font: var(--num-caption-1-strong); }
+.pv__st small { color: var(--c-text-3); font: var(--type-micro); }
+.pv__st .is-k, .pv__ft .is-k { color: var(--c-success); }
+.pv__st .is-d, .pv__ft .is-d { color: var(--c-danger); }
+.pv__ft { display: flex; align-items: center; justify-content: space-between; margin-right: var(--space-4); color: var(--c-text-3); }
+.pv__ft b { margin-left: var(--space-4); color: var(--c-text); font: var(--num-caption-1-strong); }
+.pv__go { color: var(--c-text-2); font: var(--type-caption-1-medium); text-decoration: none; }
+.pv__go:hover { color: var(--c-text); }
+/* v6 — ярлычок сверху: широкая ручка (тащить) + маленький крестик с таймером; большая кнопка «Страница игрока» */
+.pv--tab { margin-top: var(--space-20); padding-top: var(--space-12); }
+.pv__tab { position: absolute; top: -21px; left: 50%; display: flex; align-items: center; gap: var(--space-4); height: 22px; padding: 0 var(--space-2) 0 var(--space-8); transform: translateX(-50%); border: 1px solid var(--c-border); border-bottom: 0; border-radius: var(--radius-8) var(--radius-8) 0 0; background: var(--c-surface-2); }
+.pv__grip { display: grid; place-items: center; width: 120px; height: 100%; cursor: grab; touch-action: none; }
+.pv__grip:active { cursor: grabbing; }
+.pv__grip i { width: 40px; height: 4px; border-radius: var(--radius-full); background: var(--c-text-3); }
+.pv__grip:hover i { background: var(--c-text-2); }
+.pv--tab .pv__hd { cursor: default; }
+.pv__x--s { width: 20px; height: 20px; font: var(--type-micro); }
+.pv__vs { color: var(--c-text-3); font: var(--type-caption-2); white-space: nowrap; }
+.pv__st.is-hi b::after { content: ' ▲'; font: var(--num-micro); }
+.pv__st.is-lo b::after { content: ' ▼'; font: var(--num-micro); }
+.pv__st.is-good b::after { color: var(--c-success); }
+.pv__st.is-bad b::after { color: var(--c-danger); }
+.pv__btn { display: block; margin-right: var(--space-4); padding: var(--space-8); border-radius: var(--radius-6); background: var(--c-control); color: var(--c-text); font: var(--type-caption-1-strong); text-align: center; text-decoration: none; }
+.pv__btn:hover { background: var(--c-border); }
+/* v7 — 6 точек (Material drag_indicator), квадратные картинка и показатели, крестик крупнее, линия цветом у ника; окна поверх шапки не уходят */
+.pv--sq { z-index: 1000; }
+.pv--sq .pv__tab { gap: var(--space-2); height: 28px; top: -27px; padding: 0 var(--space-2) 0 var(--space-6); }
+.pv__grip svg { width: 20px; height: 20px; transform: rotate(90deg); fill: var(--c-text-3); }
+.pv__grip:hover svg { fill: var(--c-text-2); }
+.pv--sq .pv__grip { width: 96px; border-radius: var(--radius-6); }
+.pv--sq .pv__grip:hover { background: var(--c-control); }
+.pv--sq .pv__x--s { width: 24px; height: 24px; font: var(--type-caption-1); }
+.pv--sq { margin-top: var(--space-28); }
+.pv__hero--sq { width: 40px; height: 40px; border-radius: var(--radius-6); }
+.pv__line { margin-left: var(--space-8); font: var(--num-caption-1-strong); }
+.pv__line.is-k { color: var(--c-success); }
+.pv__line.is-d { color: var(--c-danger); }
+.pv__line:not(.is-k):not(.is-d) { color: var(--c-gold); }
+.pv--sq .pv__st { justify-content: center; aspect-ratio: 1; padding: var(--space-2); }
+.pv__st .is-g { color: var(--c-gold); }
+.pv--sq .pv__st small { text-align: center; }
+.pv__heroes { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-4); margin-right: var(--space-4); }
+.pv__heroes span { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); min-width: 0; }
+.pv__heroes img { width: 100%; aspect-ratio: 1; border-radius: var(--radius-6); object-fit: cover; }
+.pv__heroes small { max-width: 100%; overflow: hidden; color: var(--c-text-2); font: var(--type-caption-2); text-overflow: ellipsis; white-space: nowrap; }
+/* v8 — крестик внутри окна, снаружи только ручка */
+.pv--grid .pv__tab { padding: 0 var(--space-6); }
+.pv--grid .pv__grip { width: 120px; }
+.pv--grid .pv__hd > .pv__x { flex: none; align-self: flex-start; }

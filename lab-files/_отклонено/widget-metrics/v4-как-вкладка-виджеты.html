@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Лаба «(A) Показатели виджетов» v4 (дирижёр 09.12 по v3: «посмотри, как сейчас сделано»): вкладка «Виджеты» песочницы (_sandbox-map/widgets.html) как есть —
+     карточка: название · версия · снимок виджета; добавлено одно — справа от снимка список показателей, которые виджет получает.
+     Список виджетов — текущий, с вкладками карты (MatchPage v36, 09.12). Снимки — из _widget-snaps; MapGraph, MapTeams v3, Mvp — сняты со страницы (_snaps/). -->
+<title>v4 · Как вкладка «Виджеты» + показатели</title>
+<link rel="stylesheet" href="../../site-map/_t.css" />
+<style>
+  html, body { margin: 0; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); }
+  /* как в _sandbox-map/widgets.html */
+  .w7in { display: grid; gap: var(--layout-widget-gap); padding: var(--space-16); }
+  .wc { display: grid; gap: var(--space-8); padding: var(--pad-card); border-radius: var(--radius-widget); background: var(--w-mid-bg); }
+  .wch { display: flex; align-items: baseline; gap: var(--space-8); font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); }
+  .wch b { font-weight: 600; }
+  .cap3 { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  /* новое: снимок слева, показатели справа */
+  .wbody { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: var(--space-16); align-items: start; }
+  .wbody img { display: block; max-width: 100%; border-radius: var(--radius-card); }
+  .met { display: grid; gap: var(--space-4); }
+  .met h4 { margin: 0 0 var(--space-4); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); font-weight: 600; color: var(--w-muted-fg); }
+  .met div { padding: var(--space-4) 0; border-top: 1px solid var(--w-border); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+</style></head>
+<body><div class="w7in" id="list"></div>
+<script>
+  const S = '../../_widget-snaps/', M = '_snaps/'
+  const W = [
+    ['Обложка матча', 'v3', S + 'match/MatchCover/v3/идёт.jpg', ['Команды', 'Счёт серии', 'Формат (Bo)', 'Стадия', 'Турнир', 'Время начала', 'Минута и перевес идущей карты', 'Убийства идущей карты', 'Очные встречи', 'Трансляции']],
+    ['Вкладки серии', 'v4', S + 'match/Header/v4/до-матча.jpg', ['Число карт', 'Победитель карты', 'Минута идущей карты']],
+    ['Превью серии', 'v1', S + 'match/SeriesPreview/v1/доматча.jpg', ['Очные встречи', 'Результат на турнире', 'Счёт серии']],
+    ['Статистика серии: игроки и команды', 'v2', S + 'match/SeriesStats/v2/доматча.jpg', ['Игрок, позиция, роль', 'Лучшие герои: игр, % побед', 'Победы %', 'Карты', 'Убийства', 'Смерти', 'Помощь', 'Участие в убийствах %', 'GPM', 'XPM', 'Урон', 'Форма команды', 'Первая кровь %', 'Гонка до 10 %', 'Первая башня %', 'Первый Рошан %', 'Длительность']],
+    ['Драфт', 'v1', S + 'match/MapDraft/v1/идёт-сам.jpg', ['Порядок ходов', 'Баны', 'Пики', 'Таймер хода и резерв', 'Перевес по драфту %', 'Позиции после пиков']],
+    ['График', 'v1', M + 'MapGraph-v1.jpg', ['Перевес по золоту по минутам', 'Драки: убийства, погибшие', 'Башни', 'Казармы', 'Рошан', 'Время карты', 'Прогноз к 12′ по линиям']],
+    ['Команды', 'v3', M + 'MapTeams-v3.jpg', ['Герои и позиции', 'Ник игрока', 'K/D/A', 'Линия игрока %', 'Ульта готова', 'Возрождение', 'Золото команды', 'Перевес по золоту', 'Убийства команды', 'Форма команды', 'Сторона', 'До карты: MMR и место Valve']],
+    ['Лог событий', 'v4', S + 'match/EventLog/v4/live-33.jpg', ['Смерти', 'Драки', 'Башни и казармы', 'Рошан', 'Перевес в момент события']],
+    ['Разбор', 'v1', S + 'match/Razbor/v1/игрок.jpg', ['K/D/A', 'Net Worth', 'GPM', 'Линия, ульта, возрождение', 'Убийства команд', 'Gold Adv', 'Форма, состав']],
+    ['Прогнозы', 'v10', S + 'match/Predictions/v10/live-один-прогноз-за-раз.jpg', ['Вопрос и срок', 'Доли ответов %', 'Баллы', 'Мои ответы']],
+    ['Медиа', 'v1', S + 'match/MatchMedia/v1/идёт.jpg', ['Моменты карт: время, факт', 'Счётчик карточек']],
+    ['MVP', 'v3', M + 'Mvp-v3.jpg', ['Игрок: ник, фото, команда', 'K/D/A', 'MVP турнира', 'Цена в фэнтези']],
+  ]
+  document.getElementById('list').innerHTML = W.map(([n, v, img, m]) => `<div class="wc"><div class="wch"><b>${n}</b><span class="cap3">${v}</span></div>
+    <div class="wbody"><img src="${img}" alt=""><div class="met"><h4>Показатели · ${m.length}</h4>${m.map((x) => `<div>${x}</div>`).join('')}</div></div></div>`).join('')
+</script></body></html>

@@ -28,6 +28,9 @@
 </style></head>
 <body><div class="w7in" id="one"></div>
 <script src="../site-map/_data.js"></script>
+<!-- 09.12 (задача 245-13): у страниц с показателями — текущая версия живьём + показатели; у прошлой — снимок, показателей нет -->
+<script src="../widget-metrics/_data.js"></script>
+<script src="../widget-metrics/_wm.js"></script>
 <script>
   // Виджет для песочницы (#/виджеты/<страница>/<виджет>): версии сегментом, снимок выбранной с точками комментариев;
   // выбранную версию сообщаем песочнице — её комментарии она показывает в правой панели
@@ -42,7 +45,9 @@
   const verMap = (IDX, w) => (IDX[ckey(w)] || {}).versions || {}
   const versOf = (IDX, w) => [...new Set([...Object.keys(verMap(IDX, w)), w.ver])].sort((a, b) => vnum(a) - vnum(b))
   const go = h => { if (parent !== window) parent.location.hash = h; else location.hash = h }
-  const q = new URLSearchParams(location.search), p = byGs(q.get('page')), w = p && p.widgets.find(z => z.id === q.get('w'))
+  const q = new URLSearchParams(location.search), M = WM.page(q.get('page')), mw = M && M.widgets.find(z => z.id === q.get('w'))
+  // страница с показателями: виджет — из widget-metrics/_data.js (текущая версия; ключ снимков — snap)
+  const p = byGs(q.get('page')), w = mw ? { id: mw.id, name: mw.name, ver: mw.ver, file: 'ui/src/engine/' + mw.snap + '/', snapKey: mw.snap } : p && p.widgets.find(z => z.id === q.get('w'))
   DATA.then(([IDX, CM]) => {
     const root = document.getElementById('one')
     if (!w) { root.innerHTML = '<div class="cap3">Нет такого виджета</div>'; return }
@@ -54,13 +59,14 @@
       root.innerHTML = `<h2>${esc(w.name)}</h2>
         <div class="vrow"><div class="ps">${vs.map(v => `<button data-v="${v}" class="${v === view ? 'on' : ''}">${v}${v === w.ver ? ' · сейчас' : ''}</button>`).join('')}</div>
           <span class="cap3">${vs.length > 1 ? (view === w.ver ? 'сейчас' : 'прошлая версия · снимок') : 'прошлых версий пока нет — снимок появится, когда выйдет новая'}</span></div>
-        ${s ? `<div class="img"><img src="../_widget-snaps/${s.file}" alt="">${cm.filter(c => c.x != null).map((c, i) => `<span class="dot" style="left: ${c.x}%; top: ${c.y}%">${i + 1}</span>`).join('')}</div>`
+        ${mw ? `<div class="wm-body">${view === w.ver ? WM.live(mw) : s ? `<div class="img"><img src="../_widget-snaps/${s.file}" alt=""></div>` : '<div class="nosnap"><span>Нет снимка</span></div>'}${WM.metrics(mw, view)}</div>` : ''}
+        ${mw ? '' : s ? `<div class="img"><img src="../_widget-snaps/${s.file}" alt="">${cm.filter(c => c.x != null).map((c, i) => `<span class="dot" style="left: ${c.x}%; top: ${c.y}%">${i + 1}</span>`).join('')}</div>`
           : '<div class="nosnap"><span>Нет снимка — виджета нет в Storybook</span></div>'}`
       // что открыто — песочнице (панель комментариев) и слою комментариев песочницы 2 (comments.ts читает window.WIDGET)
       window.WIDGET = { страница: p.id, виджет: ckey(w) || w.id, имя: w.name, версия: view, сейчас: w.ver }
       parent.postMessage({ виджет: window.WIDGET }, '*')
     }
     root.onclick = e => { const b = e.target.closest('[data-v]'); if (b && b.dataset.v !== view) { q.set('v', b.dataset.v); location.replace('?' + q) } }
-    draw()
+    draw(); WM.queue()
   })
 </script></body></html>

@@ -1,0 +1,51 @@
+/* Лента событий — нижняя строка карточки. Один шрифт — caption-1, цифры — моноширинным той же строки шкалы. Высота строки — 16, как прежняя бегущая. Подсказка и список — атомами Tooltip / Popover (порталом, не обрезаются карточкой) */
+.event-feed { display: flex; align-items: center; min-width: 0; height: var(--lh-caption-1); font: var(--type-caption-1); }
+.event-feed .num { font: var(--num-caption-1); }
+.event-feed__strip { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--space-6); margin-right: var(--space-6); overflow-x: auto; scrollbar-width: none; overscroll-behavior: contain; mask-image: linear-gradient(90deg, var(--w-black) 90%, var(--w-white-0)); }
+.event-feed__strip::-webkit-scrollbar { display: none; }
+
+/* плашка: важное ярче, проходное тише; значок — цветом стороны */
+.event-feed__tag { flex: none; display: inline-flex; align-items: center; gap: var(--space-4); min-height: var(--lh-caption-1); padding: 0 var(--space-8); border: 0; border-radius: var(--radius-6); background: var(--w-white-6); color: var(--c-text-2); font: inherit; white-space: nowrap; cursor: default; animation: event-feed-in var(--dur-500) var(--ease-soft); transition: background var(--dur-200) var(--ease-soft); }
+.event-feed__tag:hover { background: var(--w-white-12); color: var(--c-text); }
+.event-feed__tag svg { flex: none; color: var(--c-text-3); }
+.event-feed__tag.is-a svg { color: var(--c-radiant); }
+.event-feed__tag.is-b svg { color: var(--c-dire); }
+.event-feed__tag.is-imp3 { background: var(--w-white-10); color: var(--c-text); }
+.event-feed__tag.is-imp1 { background: var(--w-white-3); color: var(--c-text-3); }
+.event-feed__tx { display: inline-flex; align-items: center; }
+.event-feed__tx > span { white-space: pre; }
+.event-feed__team.has-gap { margin-left: var(--space-4); }   /* у тега справа своё поле 7 — пробела не нужно; слева 4 + поле 2 */
+.event-feed__tag .entity-tag--s { max-height: var(--lh-caption-1); }
+.event-feed__ago { display: inline-flex; align-items: center; gap: var(--space-2); margin-left: var(--space-6); color: var(--c-text-3); white-space: pre; }
+.event-feed__ago svg, .event-feed__tag.is-a .event-feed__ago svg, .event-feed__tag.is-b .event-feed__ago svg { color: var(--c-text-3); }
+.event-feed__none { color: var(--c-text-3); white-space: nowrap; }
+
+/* «Все · N» — у правого края; открыт — стрелка вверх (Radix ставит data-state у кнопки) */
+.event-feed__all { margin-left: auto; cursor: pointer; }
+.event-feed__all[data-state='open'] { background: var(--w-white-12); color: var(--c-text); }
+.event-feed__chev { transition: transform var(--dur-200) var(--ease-soft); }
+.event-feed__all[data-state='open'] .event-feed__chev { transform: rotate(180deg); }
+
+/* подсказка плашки (атом Tooltip) — в несколько строк */
+.event-feed__tip { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); max-width: 320px; white-space: normal; font: var(--type-caption-1); color: var(--c-text-2); }
+.event-feed__tip .num, .event-feed__list .num { font: var(--num-caption-1); }
+.event-feed__h { font: var(--type-caption-1-strong); color: var(--c-text); }
+.event-feed__h .num { font: var(--num-caption-1-strong); }
+.event-feed__sub { color: var(--c-text-3); }
+
+/* весь список (атом Popover) — по времени, прокрутка внутри */
+.event-feed__list { width: 360px; }
+.event-feed__scroll { display: flex; flex-direction: column; gap: var(--space-2); max-height: 240px; overflow-y: auto; }
+.event-feed__row { display: flex; align-items: flex-start; gap: var(--space-8); padding: var(--space-4) var(--space-6); border-radius: var(--radius-6); color: var(--c-text-2); }
+.event-feed__row:hover { background: var(--w-white-5); }
+.event-feed__row svg { flex: none; margin-top: var(--space-2); color: var(--c-text-3); }
+.event-feed__row.is-a svg { color: var(--c-radiant); }
+.event-feed__row.is-b svg { color: var(--c-dire); }
+.event-feed__row.is-imp1 { color: var(--c-text-3); }
+.event-feed__row.is-imp3 .event-feed__rtx > span { color: var(--c-text); }
+.event-feed__rtx { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.event-feed__rtx small { font: inherit; color: var(--c-text-3); }
+.event-feed__row i { flex: none; font-style: normal; color: var(--c-text-3); }
+
+@keyframes event-feed-in { from { opacity: 0; transform: translateX(calc(var(--space-8) * -1)); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .event-feed__tag { animation: none; } }

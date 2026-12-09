@@ -1,0 +1,1 @@
+.pos-candidates{display:flex;align-items:center;justify-content:center;gap:var(--space-4);height:20px;border-radius:var(--radius-4);background:var(--w-white-4);color:var(--c-text-3)}.pos-candidates__i{display:inline-flex;align-items:center;opacity:.55}.pos-candidates__i.is-top{opacity:1}

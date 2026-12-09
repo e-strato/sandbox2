@@ -1,0 +1,69 @@
+/* v18–v21 · нижняя строка — лента событий плашками. Один шрифт на всю строку — caption-1. Справа 128 — место под «Комментарии» / Twitch */
+.lcf2 { position: relative; display: flex; align-items: center; padding-top: var(--space-8); font: var(--type-caption-1); }   /* v23: кнопок пока нет — места под них не держим, «Все · N» у правого края */
+.lcf2__area { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--space-6); overflow: hidden; mask-image: linear-gradient(90deg, var(--w-black) 90%, var(--w-white-0)); }
+.lcf2-tag { flex: none; display: inline-flex; align-items: center; gap: var(--space-4); padding: var(--space-2) var(--space-8); border-radius: var(--radius-6); background: var(--w-white-6); color: var(--c-text-2); white-space: nowrap; cursor: default; animation: lcf2-in var(--dur-500) var(--ease-soft); transition: background var(--dur-200); }
+.lcf2-tag:hover { background: var(--w-white-12); color: var(--c-text); }
+.lcf2-tag svg { flex: none; color: var(--c-text-3); }
+.lcf2-tag.is-a svg { color: var(--c-radiant); }
+.lcf2-tag.is-b svg { color: var(--c-dire); }
+.lcf2-tag.is-imp3 { background: var(--w-white-10); color: var(--c-text); }
+.lcf2-tag.is-imp1 { background: var(--w-white-3); color: var(--c-text-3); }
+.lcf2-tag.is-big { padding: var(--space-4) var(--space-10); }
+.lcf2-tag__ago { color: var(--c-text-3); }
+.lcf2-more { color: var(--c-text-2); }
+/* подробности — над строкой */
+.lcf2-tip { position: absolute; bottom: calc(100% + var(--space-6)); z-index: 5; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); min-width: 200px; max-width: 320px; padding: var(--space-8) var(--space-10); border-radius: var(--radius-card); background: var(--c-surface-2); box-shadow: 0 0 0 1px var(--w-border); color: var(--c-text-2); pointer-events: none; }
+.lcf2-tip__h { font: var(--type-caption-1-strong); color: var(--c-text); }
+.lcf2-tip__sub { color: var(--c-text-3); }
+.lcf2-tip__row { display: flex; align-items: center; gap: var(--space-6); width: 100%; white-space: nowrap; }
+.lcf2-tip__row svg { flex: none; color: var(--c-text-3); }
+.lcf2-tip__row.is-a svg { color: var(--c-radiant); }
+.lcf2-tip__row.is-b svg { color: var(--c-dire); }
+.lcf2-tip__row.is-imp1 { color: var(--c-text-3); }
+.lcf2-tip__row i { margin-left: auto; font-style: normal; color: var(--c-text-3); }
+/* вариант 3 — плашки на шкале минут карты */
+.lcf2-line { position: relative; flex: 1; height: var(--space-20); }
+.lcf2-line::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--w-border); }
+.lcf2-line__t { position: absolute; top: 50%; transform: translate(-50%, -50%); padding: 0 var(--space-4); background: var(--c-page); color: var(--c-text-3); }
+.lcf2-line__t:first-child { transform: translate(0, -50%); padding-left: 0; }
+.lcf2-line__t:last-child { transform: translate(-100%, -50%); padding-right: 0; }
+.lcf2-line .lcf2-tag { position: absolute; top: 50%; transform: translate(-50%, -50%); padding: var(--space-4); animation: none; }
+.lcf2--v3 .lcf2__area { overflow: visible; mask-image: none; }
+@keyframes lcf2-in { from { opacity: 0; transform: translateX(calc(var(--space-8) * -1)); } to { opacity: 1; transform: none; } }
+/* v22 · ряд прокручивается колесом, «Все · N» — справа от ряда, полный список — окно с прокруткой */
+.lcf2--v5 .lcf2__area { overflow-x: auto; scrollbar-width: none; overscroll-behavior: contain; }
+.lcf2--v5 .lcf2__area::-webkit-scrollbar { display: none; }
+.lcf2-all { margin-left: var(--space-6); border: 0; font: inherit; cursor: pointer; }
+.lcf2-all.is-on { background: var(--w-white-12); color: var(--c-text); }
+.lcf2-list { right: calc(var(--space-64) * 2); width: 360px; max-width: none; pointer-events: auto; }
+.lcf2-list__sc { display: flex; flex-direction: column; gap: var(--space-2); width: 100%; max-height: 140px; overflow-y: auto;   /* окно целиком внутри карточки (у неё overflow: hidden) */ }
+.lcf2-list__it { display: flex; align-items: flex-start; gap: var(--space-8); padding: var(--space-4) var(--space-6); border-radius: var(--radius-6); }
+.lcf2-list__it:hover { background: var(--w-white-5); }
+.lcf2-list__it svg { flex: none; margin-top: var(--space-2); color: var(--c-text-3); }
+.lcf2-list__it.is-a svg { color: var(--c-radiant); }
+.lcf2-list__it.is-b svg { color: var(--c-dire); }
+.lcf2-list__it.is-imp3 .lcf2-list__tx > span { color: var(--c-text); }
+.lcf2-list__tx { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.lcf2-list__tx small { font: inherit; color: var(--c-text-3); }
+.lcf2-list__it i { flex: none; font-style: normal; color: var(--c-text-3); }
+/* v23 · цифры — моноширинным; v24 — вся строка моноширинным */
+.lcf2 .num, .lcf2-tip .num { font: var(--num-caption-1); }
+.lcf2-tip__h .num { font: var(--num-caption-1-strong); }
+.lcf2--mono, .lcf2--mono .lcf2-tip__h { font: var(--num-caption-1); }
+.lcf2--mono .lcf2-tip__h { font: var(--num-caption-1-strong); }
+.lcf2-all { margin-left: auto; }
+.lcf2--v5 .lcf2__area { margin-right: var(--space-6); }
+.lcf2-list { right: 0; }
+/* v27 · команды — самым мелким тегом, время — часы + ступенька */
+.lcf2-tag__tx { display: inline-flex; align-items: center; }   /* между тегом команды и словами — обычный пробел текста */
+.lcf2-tag__tx > span { white-space: pre; }
+.lcf2-team { vertical-align: middle; }
+.lcf2-tag__ago { display: inline-flex; align-items: center; gap: var(--space-2); margin-left: var(--space-2); }
+.lcf2-team.has-l { margin-left: var(--space-4); }
+.lcf2-team.has-r { margin-right: 0; }   /* справа у тега своё поле 7 — его хватает; слева 4 + поле 2 */
+.lcf2-tag .lcf2-tag__ago svg { color: var(--c-text-3); }
+.lcf2-tag__ago { margin-left: var(--space-6); white-space: pre; }
+/* v29 · строка не выше прежней бегущей (18): карточка 242, иначе низ выезжал и прятал обводку наведения */
+.lcf2 { padding-top: 0; height: var(--lh-caption-1); }   /* ровно как прежняя строка: тег команды S (20) выступает на 1 сверху и снизу */
+.lcf2-tag, .lcf2-tag.is-big { padding-block: 0; min-height: var(--lh-caption-1); }
+.lcf2-tag .entity-tag--s { max-height: var(--lh-caption-1); }

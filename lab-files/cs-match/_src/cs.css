@@ -311,7 +311,7 @@
 .csbd td { padding: 2px 4px; text-align: right; border-top: 1px solid var(--c-border); }
 .csbd tbody tr { cursor: pointer; } .csbd tbody tr:hover td, .csbd tr.is-hot td { background: color-mix(in srgb, var(--s) 12%, transparent); }
 .csbd tr.is-dead td { opacity: .45; } .csbd tr.is-dead img { filter: grayscale(1); }
-.csbd__p { display: inline-flex; align-items: center; gap: 6px; } .csbd__p b { font-weight: 600; }
+.csbd__p { display: inline-flex; align-items: center; gap: var(--space-6); } .csbd__p b { font-weight: 600; }
 .csbd__m { color: var(--c-text-3); }
 
 /* ——— v46: сегмент над картой по центру — полупрозрачный, при наведении обычный; раунды под картой крупно ——— */
@@ -489,7 +489,7 @@
 .cst--v62 > .csb { border-top: 1px solid var(--c-border); border-radius: 0; }
 
 /* ——— cs-series: «О серии» для CS (каркас — sst Доты) ——— */
-.css-s .sst__h3 .sst__per { margin-left: auto; }
+.css-s .series-stats__h3 .series-stats__per { margin-left: auto; }
 .css-prv { display: flex; flex-direction: column; gap: 10px; padding: 16px 12px; border-radius: 12px; background: var(--w-surface); }
 .css-prv p { margin: 0; color: var(--c-text-2); font: 500 15px/22px var(--font-sans); } .css-prv b { color: var(--c-text); }
 .css-chips { display: flex; flex-wrap: wrap; gap: 6px; } .css-chips > span { padding: 4px 10px; border-radius: 8px; background: var(--c-control, #202023); color: var(--c-text-3); font: 500 12px/16px var(--font-sans); } .css-chips b { color: var(--c-text); }
@@ -517,7 +517,7 @@
 .css-kd { color: var(--c-text-2); font: 500 13px/16px var(--font-mono); }
 .css-rt { padding: 2px 6px; border-radius: 6px; text-align: center; background: color-mix(in srgb, var(--c-text) 7%, transparent); font: 700 12px/16px var(--font-mono); }
 .css-rt.is-up { background: var(--w-up-bg); color: var(--w-up); } .css-rt.is-dn { background: var(--w-down-bg); color: var(--w-down); }
-.css-pool { display: grid !important; grid-template-columns: 1fr 48px 48px; align-items: center; } .css-pool > span { display: inline-flex; align-items: center; gap: 6px; } .css-pool.is-ban { opacity: .5; }
+.css-pool { display: grid !important; grid-template-columns: 1fr 48px 48px; align-items: center; } .css-pool > span { display: inline-flex; align-items: center; gap: var(--space-6); } .css-pool.is-ban { opacity: .5; }
 .css-pool b, .css-mx b { font-weight: 600; } .css-s .is-up { color: var(--w-up); } .css-s .is-dn { color: var(--w-down); }
 .css-tag { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; border-radius: 6px; background: color-mix(in srgb, var(--c-text) 8%, transparent); color: var(--c-text-3); font: 500 10px/14px var(--font-sans); }
 .css-tag.is-pick { color: var(--c-text); } .css-tag.is-left { background: color-mix(in srgb, var(--c-danger) 16%, transparent); color: var(--c-text); }
@@ -526,17 +526,17 @@
 .css-h2h__sc { display: inline-flex; align-items: center; gap: 6px; font: 700 14px/18px var(--font-mono); } .css-h2h__sc .is-lose { opacity: .45; }
 .css-c2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; } .css-c2 .css-maps { grid-template-columns: 1fr; } .css-c2 .css-h2h__r { grid-template-columns: 44px 1fr auto; } .css-c2 .css-h2h__m { grid-column: 2 / -1; }
 .css-mx { padding: 6px 0; } .css-mx__hd, .css-mx__r { display: grid; grid-template-columns: 110px 1fr 150px 1fr; align-items: center; gap: 14px; padding: 8px 14px; }
-.css-mx__hd { color: var(--c-text-3); font: 500 11px/14px var(--font-sans); } .css-mx__hd > span { display: inline-flex; align-items: center; gap: 6px; } .css-mx__hd > span:nth-child(3) { justify-content: center; }
+.css-mx__hd { color: var(--c-text-3); font: 500 11px/14px var(--font-sans); } .css-mx__hd > span { display: inline-flex; align-items: center; gap: var(--space-6); } .css-mx__hd > span:nth-child(3) { justify-content: center; }
 .css-mx__r { border-top: 1px solid var(--c-border); } .css-mx__r.is-ban { opacity: .55; } .css-mx__r > .css-tag { justify-self: center; }
 .css-mx__bar { position: relative; height: 22px; border-radius: 6px; background: #ffffff08; overflow: hidden; } .css-mx__bar i { position: absolute; inset: 0 auto 0 0; border-radius: 6px; }
 .css-mx__bar.is-a i { background: color-mix(in srgb, var(--w-up) 35%, transparent); } .css-mx__bar.is-b i { background: color-mix(in srgb, var(--w-down) 35%, transparent); }
 .css-mx__bar em { position: absolute; left: 8px; top: 3px; font: 600 11px/16px var(--font-mono); font-style: normal; }
 
-.sst .sst__card .css-best__cap, .sst .sst__card .css-best { display: grid !important; grid-template-columns: minmax(0, 1fr) 40px 48px 52px !important; align-items: center; gap: 6px; } .css-best { padding-top: 6px; padding-bottom: 6px; } .css-best .css-rt { justify-self: end; }
-.css-best__cap small:not(:first-child), .css-best > b { text-align: right; } .sst .css-best .css-p b { font: 600 13px/18px var(--font-sans); } .sst .css-best > b { font: 500 13px/18px var(--font-mono); color: var(--c-text-2); }
+.series-stats .series-stats__card .css-best__cap, .series-stats .series-stats__card .css-best { display: grid !important; grid-template-columns: minmax(0, 1fr) 40px 48px 52px !important; align-items: center; gap: var(--space-6); } .css-best { padding-top: var(--space-6); padding-bottom: var(--space-6); } .css-best .css-rt { justify-self: end; }
+.css-best__cap small:not(:first-child), .css-best > b { text-align: right; } .series-stats .css-best .css-p b { font: var(--type-body-1-strong); } .series-stats .css-best > b { font: var(--num-body-1); color: var(--c-text-2); }
 
 /* v64: рейтинг плашкой одной ширины, K–D колонкой вровень — строки игроков ровные */
-.sst .css-prow { grid-template-columns: minmax(0, 1fr) 52px 48px !important; }
+.series-stats .css-prow { grid-template-columns: minmax(0, 1fr) 52px 48px !important; }
 .css-kd { text-align: right; }
 .css-rt { display: inline-block; min-width: 44px; justify-self: end; box-sizing: border-box; }
 
@@ -556,3 +556,156 @@
   .csg--v11 .csg-body { grid-template-columns: minmax(0, 1fr); } .csg--v11 .csg-map { width: auto; height: auto; justify-self: stretch; margin: 0 var(--space-12) !important; }
   .csg-hd__mid { min-width: 0; padding: 0 8px; } .csg-hd__t { gap: 4px; font-size: 13px; }
 }
+
+/* ——— v65 — лаба «(A) Матч CS — основной вид» v1 (09.12): деньги по раундам цветом сторон, середина полосы — убийства и деньги, «Карта недоступна» ——— */
+.cs65 .cst51__plot { position: relative; }
+.cs65__r.cs-ct { color: var(--c-side-cs-ct); } .cs65__r.cs-t { color: var(--c-side-cs-t); }
+.cs65__fill { fill: currentColor; opacity: .28; transition: opacity var(--dur-200) var(--ease-soft); }
+.cs65__r.is-on .cs65__fill { opacity: .5; }
+.cs65__edge { stroke: currentColor; stroke-width: 2; }
+.cs65__m { position: absolute; transform: translateX(-50%); font: var(--num-micro); white-space: nowrap; }
+.cs65__m.cs-ct, .cs65__ax.cs-ct, .cs65__st b.cs-ct { color: var(--c-side-cs-ct); } .cs65__m.cs-t, .cs65__ax.cs-t, .cs65__st b.cs-t { color: var(--c-side-cs-t); }
+.cs65__ax { position: absolute; right: 0; display: flex; align-items: center; gap: var(--space-4); transform: translateY(-50%); }
+.cs65__ax small { font: var(--type-caption-2-medium); } .cs65__ax b { font: var(--num-caption-2); }
+.cs65__mid { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+.cs65__mid > small { font: var(--type-caption-2-medium); color: var(--c-text-3); }
+.cs65__st { display: flex; gap: var(--space-16); }
+.cs65__st > span { display: flex; flex-direction: column; align-items: center; }
+.cs65__st small { font: var(--type-micro); color: var(--c-text-3); }
+.cs65__st b { font: var(--num-body-1-strong); } .cs65__st i { font-style: normal; color: var(--c-text-3); padding: 0 var(--space-2); }
+.cs65__nomap { position: relative; min-height: 480px; border-radius: var(--radius-card); background: var(--c-surface-2); }
+
+/* ——— v66 — лаба «(A) Матч CS — основной вид» v2 (09.12): график денег как «Перевес» Доты, под ним игроки строкой с серединой «Деньги · Убийства» ——— */
+.cst--v66 .cst51 { padding-bottom: 0; }
+.cs66 { display: flex; flex-direction: column; gap: var(--space-8); padding: var(--space-12); border-top: 1px solid var(--c-border); }
+.cs66__hd { display: flex; align-items: center; justify-content: space-between; gap: var(--space-12); }
+.cs66__tm { display: flex; align-items: center; gap: var(--space-8); } .cs66__tm.is-r { flex-direction: row-reverse; }
+.cs66__tm b { font: var(--num-body-2-strong); } .cs66__tm.cs-ct b { color: var(--c-side-cs-ct); } .cs66__tm.cs-t b { color: var(--c-side-cs-t); }
+.cs66__rd { font: var(--type-caption-2-medium); color: var(--c-text-3); }
+.cs66__row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: var(--space-8); align-items: stretch; }
+.cs66__row > .csg-dt { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-4); }
+.cs66__mid { display: grid; grid-template-columns: repeat(4, auto); border-left: 1px solid var(--c-border); border-right: 1px solid var(--c-border); }
+.cs66__c { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-4); padding: 0 var(--space-12); border-radius: var(--radius-6); }
+.cs66__c small { font: var(--type-micro); color: var(--c-text-3); } .cs66__c b { font: var(--num-body-1-strong); }
+.cs66__c.is-ld.cs-ct { background: color-mix(in srgb, var(--c-side-cs-ct) 16%, transparent); color: var(--c-side-cs-ct); }
+.cs66__c.is-ld.cs-t { background: color-mix(in srgb, var(--c-side-cs-t) 16%, transparent); color: var(--c-side-cs-t); }
+
+/* ——— v67 — лаба «(A) Матч CS — основной вид» v3 (09.12): строка игроков — стилями блока команд Доты (map-teams), сторона CT / T цветом игры, деньги без подсветки ——— */
+.cs67 .map-teams__side.cs-ct { color: var(--c-side-cs-ct); } .cs67 .map-teams__side.cs-t { color: var(--c-side-cs-t); }
+.cs67__sc { margin-left: var(--space-6); color: var(--c-text-2); }
+.cs67__money { color: var(--c-text-3); }
+.cs67 .map-teams__icon { position: relative; }
+.cs67 .map-teams__icon .csi { position: absolute; inset: 0; margin: auto; }
+.cs67 .map-teams__player.is-dead .map-teams__icon img { opacity: .35; filter: grayscale(1); }
+.cst--v66 .cs65 { padding-top: 0; }
+.cst--v66 .cs65 .cst51__plot { margin: 0 calc(var(--space-12) * -1); }
+.razbor .razbor-li > span { align-items: flex-start; text-align: left; }   /* лаба v67: список игроков команды — текст влево, как у Доты */
+.razbor .razbor-li > span:first-child { flex: none; }   /* лаба v67: фото игрока — атом span, не растягивать */
+
+/* ——— v68 — лаба «(A) Матч CS — основной вид» v4–v6 (09.12): графики тоньше — столбик шириной со значок раунда; убийства / деньги линией / оба ——— */
+.cs68__bar { fill: currentColor; opacity: .85; }
+.cs65__r.is-on .cs68__bar { opacity: 1; }
+.cs68__v { fill: currentColor; font: var(--num-micro); }
+.cs68__area { fill: var(--w-white-5); }
+.cs68__ln { stroke-width: 2; } .cs68__ln.is-thin { stroke-width: 1.5; opacity: .7; }
+.cs68__ln.cs-ct, .cs68__pt.cs-ct { stroke: var(--c-side-cs-ct); } .cs68__ln.cs-t, .cs68__pt.cs-t { stroke: var(--c-side-cs-t); }
+.cs68__pt { fill: var(--c-surface-2); stroke-width: 2; }
+.cs68__lg { position: absolute; left: var(--space-12); top: 0; display: flex; align-items: center; gap: var(--space-6); font: var(--type-caption-2); color: var(--c-text-3); }
+.cs68__lg i { width: var(--space-16); height: 2px; border-radius: 1px; background: var(--c-text-3); }
+
+/* ——— v69 — лаба «(A) Матч CS — основной вид» v7–v9 (09.12): убийства за раунд, номера раундов сверху, команды — внизу ——— */
+.cs69__n.is-now { fill: var(--c-text); font-weight: 600; }
+.cs69__lg { position: absolute; left: var(--space-12); display: flex; align-items: center; height: var(--space-16); }
+.cs69__k { position: absolute; transform: translateX(-50%); width: var(--space-20); text-align: center; font: var(--num-caption-2); color: var(--c-text-3); }
+.cs69__k.is-w.cs-ct { color: var(--c-side-cs-ct); } .cs69__k.is-w.cs-t { color: var(--c-side-cs-t); } .cs69__k.is-w { font: var(--num-caption-2-strong); }
+.cs69__dir { margin-right: var(--space-6); } .cs69__dir.cs-ct { color: var(--c-side-cs-ct); } .cs69__dir.cs-t { color: var(--c-side-cs-t); }
+
+/* ——— v70 — лаба «(A) Матч CS — основной вид» v10 (09.12): полоса раундов с номерами у проигравшего, столбики 20, смена сторон явно ——— */
+.cs70__half { stroke: var(--w-white-20); stroke-width: 1; }
+.cs70__sw { position: absolute; transform: translateX(-50%); padding: 0 var(--space-8); border-radius: var(--radius-full); background: var(--c-control); font: var(--type-caption-2-medium); line-height: var(--space-20); color: var(--c-text-2); white-space: nowrap; }
+.cs70__sd { position: absolute; transform: translateX(-50%); height: var(--space-16); padding: 0 var(--space-4); border-radius: var(--radius-4); font: var(--num-micro); font-style: normal; line-height: var(--space-16); }
+.cs70__sd.cs-ct { color: var(--c-side-cs-ct); background: color-mix(in srgb, var(--c-side-cs-ct) 16%, transparent); }
+.cs70__sd.cs-t { color: var(--c-side-cs-t); background: color-mix(in srgb, var(--c-side-cs-t) 16%, transparent); }
+.cs70__rn { position: absolute; transform: translateX(-50%); width: var(--space-20); height: var(--space-16); text-align: center; font: var(--num-micro); line-height: var(--space-16); color: var(--c-text-3); opacity: .6; }
+.cs70__rn.is-now { color: var(--c-text); opacity: 1; } .cs70__rn.is-next { opacity: .3; }
+.cs70__win { display: flex; align-items: center; gap: var(--space-6); margin: var(--space-6) 0; padding: var(--space-4) var(--space-6); border-radius: var(--radius-6); font: var(--type-caption-1); }
+.cs70__win b { font: var(--type-caption-1-strong); } .cs70__win span { color: var(--c-text-3); }
+.cs70__win.cs-ct { background: color-mix(in srgb, var(--c-side-cs-ct) 16%, transparent); } .cs70__win.cs-t { background: color-mix(in srgb, var(--c-side-cs-t) 16%, transparent); }
+
+/* ——— v71 — лаба «(A) Матч CS — основной вид» v11 (09.12 по v10): без стороны в начале полосы; сторона и счёт карты у команды — крупнее ——— */
+.cs67 .map-teams__side.cs71__sd { height: var(--space-20); padding: 0 var(--space-6); border-radius: var(--radius-4); font: var(--num-caption-1-strong); line-height: var(--space-20); }
+.cs67 .map-teams__side.cs71__sd.cs-ct { background: color-mix(in srgb, var(--c-side-cs-ct) 16%, transparent); }
+.cs67 .map-teams__side.cs71__sd.cs-t { background: color-mix(in srgb, var(--c-side-cs-t) 16%, transparent); }
+.cs67__sc.cs71__sc { margin-left: 0; font: var(--num-body-2-strong); color: var(--c-text); }
+
+/* ——— v72 — лаба «(A) Матч CS — основной вид» v12 (09.12 по v11): смена сторон — значком в промежутке, подпись — под полосой; оружие у денег, деньги мельче ——— */
+.cs72__swi { position: absolute; transform: translateX(-50%); display: flex; align-items: center; justify-content: center; width: var(--space-24); height: var(--space-24); border-radius: var(--radius-full); background: var(--c-control); color: var(--c-text-2); }
+.cs67__money.cs72__eq { display: flex; align-items: center; gap: var(--space-4); font: var(--num-tag); }
+.cs67__money.cs72__eq .csi--w { opacity: .8; }
+
+/* ——— v73 — лаба «(A) Матч CS — основной вид» v13 (09.12 по v12): смена сторон — значком «перемешивание», подпись по наведению ——— */
+.cs73__swi { z-index: 2; cursor: default; }
+.cs73__swi.is-on { color: var(--c-text); }
+.cs73__tip { position: absolute; width: max-content; top: calc(100% + var(--space-6)); left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; gap: var(--space-4); padding: var(--space-8) var(--space-10); border-radius: var(--radius-8); background: var(--c-surface-2); box-shadow: 0 0 0 1px var(--c-border); font: var(--type-caption-1); color: var(--c-text-2); white-space: nowrap; pointer-events: none; }
+.cs73__tip b { font: var(--type-caption-1-strong); color: var(--c-text); }
+.cs73__tip > span { display: flex; align-items: center; gap: var(--space-6); }
+.cs73__tip i { font: var(--num-caption-2-strong); font-style: normal; }
+.cs73__tip i.cs-ct { color: var(--c-side-cs-ct); } .cs73__tip i.cs-t { color: var(--c-side-cs-t); }
+.cs74__empty { padding: var(--space-16); font: var(--type-caption-1); color: var(--c-text-3); }   /* v74: «Мои ответы» пусто — без инлайн-стилей */
+
+/* ——— v75 — лаба «(A) Матч CS — основной вид» v15 (09.12): одна вспышка, как в лабе «Матч Доты — мёртвые игроки» v8: деньги — золотом, убийства — белым, гибель — красным ——— */
+/* вспышка — атом ui Flash (@/atoms/Flash, свои стили) */
+.cs67 .map-teams__player.cs75__pl { position: relative; }
+.cs67 .map-teams__player.cs75__pl.is-dead { align-self: stretch; border-radius: 0; box-shadow: none; background: none; }
+.cs67 .cs75__pl.is-dead .map-teams__hx { opacity: .4; }
+.cs67 .map-teams__row > .map-teams__num.cs75__k { position: relative; align-self: stretch; display: flex; align-items: center; justify-content: center; }
+
+/* ——— v76 — лаба «(A) Матч CS — основной вид» v16 (09.12 по v15): идущий раунд на графике — столбиком, колонка вспыхивает на убийстве ——— */
+.cs76__live .cs68__bar { opacity: .55; }
+.cs76__col { position: absolute; pointer-events: none; border-radius: var(--radius-4); overflow: hidden; }
+
+/* ——— v77 — лаба «(A) Матч CS — основной вид» v17 (09.12): «Карта: доступна» — карта на месте графика той же высоты, без своей полосы счёта и «Игроки | Раунды»; строка игроков снизу не меняется ——— */
+.csg.cs77 { height: 100%; }   /* высота — как у «Таблицы» (.csg--tblv: на всю область над строкой игроков), чтобы строка не сдвигалась */
+.csg.cs77 .csg-body { height: 100%; }
+.csg.cs77 { clip-path: inset(-100vh -100vw 0 -100vw); }   /* карта может уходить вверх и вбок (до вкладок и края блока), но не вниз — под строку игроков не заходит */
+
+/* ——— v78 — лаба «(A) Матч CS — основной вид» v18 (09.12): на компонентах; «Карта недоступна» и карта — с полями блока, не впритык ——— */
+.cs78__nomap { flex: 1; min-height: 0; margin: var(--space-12) var(--pad-block); border-radius: var(--radius-card); background: var(--c-surface-2); }
+.csg.cs78 { padding: var(--space-12) var(--pad-block); box-sizing: border-box; clip-path: none; }
+.csg.cs78 .csg-body { position: relative; border-radius: var(--radius-card); overflow: hidden; }
+.cs78__swi { border: 0; padding: 0; cursor: default; }
+.cs78__swi:hover, .cs78__swi:focus-visible { color: var(--c-text); }
+.csg.cs78 > .cs78__seg { position: absolute; right: var(--space-12); z-index: 4; }
+
+/* ——— v79 — лаба «(A) Матч CS — пистолетки, овертайм, вклад» (09.12, задачи 235–236) ——— */
+.cs79__pb { fill: var(--w-white-5); }
+.cs79__pi { position: absolute; transform: translateX(-50%); display: flex; color: var(--c-text-2); pointer-events: none; }
+.cs79__dim .cs68__bar, .cs79__dim .cs68__v { opacity: .18; }
+.cs79__pk { fill: currentColor; } .cs79__pk.cs-ct { color: var(--c-side-cs-ct); } .cs79__pk.cs-t { color: var(--c-side-cs-t); }
+.cs79__cap { position: absolute; font: var(--type-caption-2); color: var(--c-text-3); white-space: nowrap; pointer-events: none; }
+.cs79__cap b { font: var(--type-caption-2-strong); color: var(--c-text); }
+
+/* ——— v80 — лаба «(A) Матч CS — пистолетки, овертайм, вклад» v5–v6 (09.12): «Разница · Убийства», пистолет один ——— */
+.cs80__seg { position: absolute; z-index: 3; }
+
+/* ——— v81 — лаба «(A) Матч CS — пистолетки, вклад» v7 (09.12): «Разница · Убийства» — посередине шапки строки команд; игрок на графике — только в «Убийствах» ——— */
+.cs67 .map-teams__header.cs81__hd { grid-template-columns: 1fr auto 1fr; align-items: center; }
+
+/* ——— v82 — лаба «(A) Матч CS — пистолетки, вклад» v8–v9 (09.12): «Разница · Убийства» значками; колонки Money · Kills значками цветом стороны, черта между убийствами ——— */
+.cs82__mode { display: flex; align-items: center; gap: var(--space-8); }
+.cs82__cols .map-teams__label { display: flex; align-items: center; justify-content: center; }
+.cs82__cols .map-teams__label.cs-ct { color: var(--c-side-cs-ct); } .cs82__cols .map-teams__label.cs-t { color: var(--c-side-cs-t); }
+.cs82 .map-teams__row > .map-teams__num + .map-teams__num, .cs82__cols .cs82__div { border-left: 1px solid var(--c-border); }
+
+/* ——— v83 — лаба «(A) Матч CS — пистолетки, вклад» v10–v11 (09.12): всё по центру; деньги — знаком доллара ——— */
+.cs83__usd { font: var(--num-caption-1-strong); }
+.cs67 .map-teams__cols.cs82__cols { column-gap: 0; }   /* v83: шапка колонок — той же сеткой, что строка (там без зазоров): значки ровно над своими числами, черта — над чертой */
+
+/* ——— v84 — лаба «(A) Матч CS — овертайм» v3 (09.12): на продуктовом виде; в зоне ОТ — смена сторон после 3 раундов ——— */
+.cs84__half { stroke-dasharray: 3 3; }
+.cs72__swi.cs84__swi { width: var(--space-20); height: var(--space-20); }
+
+/* ——— v86 — лаба «(A) Матч CS — пистолетки, вклад» v13–v16 (09.12): «Карта» недоступна видно в самом переключателе ——— */
+.cs86__lb { display: inline-flex; align-items: center; gap: var(--space-4); }
+.cs86__no { padding: 0 var(--space-4); border-radius: var(--radius-4); background: var(--w-white-8); font: var(--type-micro); color: var(--c-text-2); }
+.cs86__strike { text-decoration: line-through; text-decoration-thickness: 1px; }

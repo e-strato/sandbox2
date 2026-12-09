@@ -1,0 +1,12 @@
+/* Flash — одна вспышка для блока команд (лаба dota-dead v8): золото — золотом, убийство — белым, смерть — красным. Тот же ход, что у тика золота: 9% → 0 за 1,1 с */
+.flash { position: absolute; inset: 0; opacity: 0; pointer-events: none; animation: flash-pulse 1.1s ease-out; }
+.flash--gold { background: color-mix(in srgb, var(--c-gold) 9%, transparent); }
+.flash--up { background: color-mix(in srgb, var(--c-text) 9%, transparent); }
+.flash--down { background: color-mix(in srgb, var(--c-danger) 16%, transparent); }
+@keyframes flash-pulse { 0% { opacity: 0; } 20% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .flash { animation: none; } }
+.dd--v8 .map-teams__player, .dd--v8 .map-teams__row > .map-teams__num { position: relative; }
+.dd--v8 .map-teams__player.is-dead { align-self: stretch; border-radius: 0; box-shadow: none; background: none; }
+.dd--v8 .is-dead .map-teams__hx { opacity: .4; }
+.dd--v8 .is-dead .map-teams__icon img { filter: grayscale(1); }
+.dd--v8 .map-teams__row > .map-teams__num { align-self: stretch; display: flex; align-items: center; justify-content: center; }

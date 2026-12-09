@@ -19,6 +19,9 @@
 </style></head>
 <body><div class="w7in" id="list"></div>
 <script src="../site-map/_data.js"></script>
+<!-- 09.12 (задача 245-13, лаба «(A) Показатели виджетов» v6): у страниц с показателями — живой виджет текущей версии и его показатели с источниками -->
+<script src="../widget-metrics/_data.js"></script>
+<script src="../widget-metrics/_wm.js"></script>
 <script>
   // Виджеты страницы движка для песочницы (#/страница/<id> → «Виджеты»): карточка — снимок текущей версии; клик — вкладка виджета
 
@@ -35,6 +38,15 @@
   const gs = new URLSearchParams(location.search).get('page'), p = byGs(gs)
   const inner = w => !['SiteHeader', 'SiteFooter'].includes(w.id)
   DATA.then(([IDX, CM]) => {
+    // страница с показателями: список виджетов — текущий (widget-metrics/_data.js), виджет живой (Storybook), справа показатели; клик по шапке — вкладка виджета
+    const M = WM.page(gs)
+    if (M) {
+      document.getElementById('list').innerHTML = M.widgets.map(w => { const vs = (IDX[w.snap] || {}).versions || {}, past = Object.keys(vs).filter(v => v !== w.ver && vs[v].length).length, n = CM.filter(c => c.widget === w.snap).length, s = (vs[w.ver] || [])[0]
+        return `<div class="wc"><button class="wch" data-w="${w.id}"><b>${esc(w.name)}</b><span class="cap3">${w.ver}${past ? ` · прошлых версий: ${past}` : ''}</span>${n ? `<em>● ${n}</em>` : ''}</button>
+          <div class="wm-body">${WM.live(w)}${WM.metrics(w)}</div></div>` }).join('')
+      document.getElementById('list').onclick = e => { const b = e.target.closest('[data-w]'); if (b) go(`#/виджеты/${gs}/${b.dataset.w}`) }
+      WM.queue(); return
+    }
     const ws = p ? p.widgets.filter(inner) : []
     document.getElementById('list').innerHTML = ws.length ? ws.map(w => { const vs = verMap(IDX, w), s = (vs[w.ver] || [])[0], past = versOf(IDX, w).filter(v => v !== w.ver && (vs[v] || []).length).length, n = CM.filter(c => c.widget === ckey(w)).length
       return `<button class="wc" data-w="${w.id}"><div class="wch"><b>${esc(w.name)}</b><span class="cap3">${w.ver}${past ? ` · прошлых версий: ${past}` : ''}</span>${n ? `<em>● ${n}</em>` : ''}</div>
