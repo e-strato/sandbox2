@@ -2,11 +2,13 @@
 <html lang="ru"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Карта сайта</title>
 <link rel="stylesheet" href="../site-map/_t.css" />
+<link rel="stylesheet" href="../discipline-map/_markers.css" />
 <style>
   html, body { margin: 0; height: 100%; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); }
   button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
   /* Карта сайта — как в лабе «(C) Карта сайта» v15 */
   .smap { position: relative; overflow: hidden; background-color: var(--w-page); background-image: radial-gradient(var(--w-white-18) 1px, transparent 1px); background-size: 24px 24px; cursor: grab;  }
+  .smap.full { background-image: radial-gradient(var(--w-white-18) var(--grid-dot), transparent var(--grid-dot)); }
   .smap.drag { cursor: grabbing; }
   .smap .world { position: absolute; top: 0; left: 0; transform-origin: 0 0; display: flex; gap: 160px; /* вне-токенов: расстояние колонок холста под линии */ align-items: center; padding: var(--space-40); }
   .smap .stack { display: grid; gap: var(--space-64); }
@@ -21,14 +23,52 @@
   .smap .wl { display: flex; flex-wrap: wrap; gap: var(--space-4); }
   .smap .chip, .swid .chip { font-size: var(--fs-tag); line-height: var(--lh-tag); padding: var(--space-2) var(--space-6); border-radius: var(--radius-4); background: var(--w-muted); color: var(--w-muted-fg); }
   .smap .chip.sub { background: var(--w-a-bg); color: var(--w-a-fg); }
-  .smap svg { position: absolute; top: 0; left: 0; width: 1px; height: 1px; z-index: 2; pointer-events: none; overflow: visible; }
-  .smap path { fill: none; stroke: var(--w-white-30); stroke-width: 2; }
-  .smap path.x { stroke-dasharray: 6 6; opacity: 0; }
-  .smap svg.hi path { opacity: .2; }
-  .smap svg.hi path.on { opacity: 1; stroke: var(--w-star); }
+  .smap .world > svg { position: absolute; top: 0; left: 0; width: 1px; height: 1px; z-index: 2; pointer-events: none; overflow: visible; }
+  .smap .world > svg path { fill: none; stroke: var(--w-white-30); stroke-width: 2; }
+  .smap .world > svg path.x { stroke-dasharray: 6 6; opacity: 0; }
+  .smap .world > svg.hi path { opacity: .2; }
+  .smap .world > svg.hi path.on { opacity: 1; stroke: var(--w-star); }
   .smap .tb { position: absolute; left: var(--space-16); top: var(--space-16); z-index: 3; display: flex; gap: var(--space-4); align-items: center; background: var(--w-bg); border-radius: var(--radius-8); padding: var(--space-4); color: var(--w-fg); }
-  .smap .tb button { background: var(--w-control); border-radius: var(--radius-6); padding: var(--space-4) var(--space-10); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
-  .smap .tb span { min-width: 48px; text-align: center; font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  .smap .tb > button, .smap .views button { background: var(--w-control); border-radius: var(--radius-6); padding: var(--space-4) var(--space-10); font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+  .smap .tb > span { min-width: 48px; text-align: center; font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); color: var(--w-muted-fg); }
+  .smap .map-zoom { display: flex; align-items: center; border-radius: var(--radius-8); background: var(--w-surface-2-87); }
+  .smap .map-zoom.corner { position: absolute; right: var(--space-16); bottom: var(--space-16); z-index: 3; }
+  .smap .map-zoom button + button { border-left: 1px solid var(--w-white-8); }
+  .smap .views { display: flex; align-items: center; gap: var(--space-4); border-right: 1px solid var(--w-border); padding-right: var(--space-4); }
+  .smap .views button[aria-pressed="true"] { background: var(--w-primary); color: var(--w-primary-fg); }
+  .smap .world.disciplines { gap: var(--space-64); }
+  .smap .disciplines .area { z-index: auto; }
+  .smap .disciplines .node { position: relative; z-index: 3; }
+  .smap .disciplines .stack { display: flex; align-items: flex-start; gap: var(--space-40); }
+  .smap .lane { display: grid; gap: var(--space-20); }
+  .smap .lane[hidden] { display: none; }
+  .smap .group { display: grid; gap: var(--space-12); }
+  .smap .group[hidden] { display: none; }
+  .smap .group h2 { margin: 0; color: var(--w-fg); font: var(--type-title-3); }
+  .smap .planned { cursor: default; color: var(--w-muted-fg); }
+  .smap .planned:hover { outline: none; }
+  .smap .planned-cover { display: block; aspect-ratio: 16 / 9; background: var(--w-control); border-radius: var(--radius-card); }
+  .smap .planned-cover[data-planned-icon] { display: grid; place-items: center; color: var(--w-muted-fg); }
+  .smap .planned small { font: var(--type-caption-1); }
+  .smap.list { overflow: auto; cursor: auto; background-image: none; }
+  .smap.list .tb { position: sticky; top: 0; width: max-content; margin: var(--space-12) var(--space-16); }
+  .smap.list .views { border: 0; padding: 0; }
+  .smap.list .world { position: static; display: grid; gap: var(--space-24); padding: var(--space-16); }
+  .smap.list .group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .smap.list .group[hidden] { display: none; }
+  .smap.list h2 { grid-column: 1 / -1; }
+  .smap.list .area { padding: var(--pad-block); }
+  .smap.list .nodes { display: grid; gap: var(--space-8); }
+  .smap.list .node { width: auto; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: center; gap: var(--space-12); text-align: start; }
+  .smap.list .wl, .smap.list .planned small { grid-column: 2; }
+  .smap.list .planned-cover, .smap.list .node img { grid-row: span 2; }
+  @media (max-width: 680px) {
+    .smap.list .group { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 480px) {
+    .smap .tb { flex-wrap: wrap; right: var(--space-16); width: max-content; max-width: calc(100% - var(--space-32)); }
+    .smap .views { flex-basis: 100%; border-right: 0; padding-right: 0; }
+  }
   #ws.smap { position: absolute; inset: 0; }
 </style></head>
 <body><div class="smap" id="ws"></div>
@@ -45,6 +85,16 @@
   const DATA = Promise.all([load('../_widget-snaps/index.json', {}), load('../_widget-snaps/comments.json', [])])
   const verMap = (IDX, w) => (IDX[ckey(w)] || {}).versions || {}
   const versOf = (IDX, w) => [...new Set([...Object.keys(verMap(IDX, w)), w.ver])].sort((a, b) => vnum(a) - vnum(b))
+  const params = new URLSearchParams(location.search)
+  const demoPages = params.has('pages') ? new Set(params.get('pages').split(',')) : null
+  const disciplineViews = params.has('disciplines')
+  const listView = disciplineViews && params.get('view') === 'list'
+  const groupedShared = disciplineViews && params.get('shared') === 'group'
+  const fullCanvas = groupedShared && params.get('canvas') === 'full'
+  const adaptiveGrid = fullCanvas && params.get('grid') === 'adaptive'
+  const graphZoom = fullCanvas && params.get('zoom') === 'graph'
+  const zoomInCorner = graphZoom && params.get('zoom-position') === 'corner'
+  const componentSegment = graphZoom && params.get('controls') === 'segment'
   const go = h => { if (parent !== window) parent.location.hash = h; else location.hash = h }
   const PAGE = {
     match: { states: [['state', 'Матч', [['pre0', 'До матча'], ['draft', 'Драфт'], ['pre', 'Пики готовы'], ['live12', 'Первые 12′'], ['live', 'Live'], ['post', 'После']], 'live'],
@@ -55,28 +105,147 @@
     player: { states: [['who', 'Игрок', [['pro', 'Про'], ['pub', 'Паблик']], 'pro']] },
   }
   const AREAS = [['Матч', ['match']], ['Турниры', ['tournaments', 'tournament']], ['Команды', ['teams', 'team']], ['Игроки', ['players', 'player']], ['Герои', ['heroes', 'hero']], ['Профиль', ['profile']]]
+  const CS_MATCH = { id: 'match-cs', file: 'match-cs-engine', name: 'Матч Counter-Strike', ver: 'v86', cover: '../_covers/gs-match-cs-engine.jpg' }
+  const VIEWS = [['dota', 'Dota 2'], ['cs', 'CS2'], ['lol', 'LoL']]
+  const sharedAreas = [['Вход', ['login']], ['Главная', ['schedule']], ['Турниры', ['tournaments']], ['Профиль', ['profile']]]
+  const dotaAreas = [['Матч и турнир', ['match', 'tournament']], ...AREAS.slice(2, 5)]
+  const plannedAreas = availableMatch => [
+    ['Матч и турнир', [availableMatch || 'planned-match', 'planned-tournament']],
+    ['Команды', ['planned-teams', 'planned-team']],
+    ['Игроки', ['planned-players', 'planned-player']],
+  ]
+  const planned = {
+    'planned-match': 'Матч', 'planned-tournament': 'Турнир',
+    'planned-teams': 'Все команды', 'planned-team': 'Команда',
+    'planned-players': 'Все игроки', 'planned-player': 'Игрок',
+    'planned-champions': 'Чемпионы', 'planned-champion': 'Чемпион',
+  }
+  const markerVariant = params.get('markers')?.match(/^(1[5-9]|2[0-9]|3[01])$/)?.[1]
+  const selectionKey = markerVariant ? 'sandbox-map-discipline-' + markerVariant : 'sandbox-map-discipline'
+  const savedView = disciplineViews && sessionStorage.getItem(selectionKey)
+  const activeView = VIEWS.some(([id]) => id === savedView) ? savedView : markerVariant && Number(markerVariant) < 30 ? 'lol' : 'dota'
+  const colorMarkers = ['19', '20', '21'].includes(markerVariant)
+  const statusTags = Number(markerVariant) >= 22
+  const inlineStatus = markerVariant === '22' || markerVariant === '23' || Number(markerVariant) >= 26
+  const markerStatus = { '15': 'Запланирована', '16': 'Нет макета', '17': 'Экран запланирован', '18': 'Не готова', '26': 'В планах', '27': 'Нет страницы', '28': 'В плане', '30': 'Нет страницы', '31': 'Нет страницы' }
+  const tagIcons = { '26': ['schedule', 'language'], '27': ['remove_circle_outline', 'layers'], '30': ['remove_circle_outline', 'layers'], '31': ['remove_circle_outline', 'layers'] }
+  const markerSymbol = name => `<span class="marker-symbol" aria-hidden="true">${name}</span>`
+  const statusTag = isPlanned => {
+    const icon = markerVariant === '18' ? 'radio_button_unchecked' : tagIcons[markerVariant]?.[isPlanned ? 0 : 1]
+    const text = isPlanned ? markerStatus[markerVariant] ?? 'Запланирована' : ['27', '30', '31'].includes(markerVariant) ? 'Для всех игр' : 'Общая'
+    return `<span class="marker-status">${icon ? markerSymbol(icon) : ''}${text}</span>`
+  }
   const MAIN = [['login', 'schedule'], ...AREAS.map(a => ['schedule', a[1][0]]), ...AREAS.filter(a => a[1][1]).map(a => [a[1][0], a[1][1]])]
   const CROSS = [['match', 'tournament'], ['match', 'team'], ['match', 'player'], ['match', 'hero'], ['tournament', 'match'], ['tournament', 'team'], ['team', 'player'], ['team', 'match'], ['player', 'team'], ['player', 'hero'], ['hero', 'player']]
 
   function map(ws) {
-    const node = id => { const p = by(id), x = PAGE[id] || {}
-      return `<div class="node" id="n-${id}" data-id="${id}"><img src="${p.cover}" alt="" draggable="false"><b>${p.name} <span class="v">${p.ver}</span></b>
-        ${x.subs ? `<div class="wl">${x.subs.map(s => `<span class="chip sub">${s}</span>`).join('')}</div>` : ''}</div>` }
-    ws.innerHTML = `<div class="world"><svg></svg>
-      <div class="area"><span>Вход</span><div class="nodes">${node('login')}</div></div>
-      <div class="area"><span>Главная</span><div class="nodes">${node('schedule')}</div></div>
-      <div class="stack">${AREAS.map(([t, ids]) => `<div class="area"><span>${t}</span><div class="nodes">${ids.map(node).join('')}</div></div>`).join('')}</div></div>
-      <div class="tb"><button data-z="out">−</button><span>100%</span><button data-z="in">+</button><button data-z="fit">Показать всё</button></div>`
+    if (fullCanvas) ws.classList.add('full')
+    if (markerVariant) ws.dataset.markerVariant = markerVariant
+    const node = id => {
+      if (planned[id]) {
+        const cover = `<span class="planned-cover"${componentSegment ? ' data-planned-icon' : ''} aria-hidden="true"></span>`
+        if (!markerVariant) return `<div class="node planned">${cover}<b>${planned[id]}</b><small>Ожидает спецификации</small></div>`
+        const status = statusTag(true)
+        const inline = markerVariant === '15' || markerVariant === '18' || colorMarkers || inlineStatus
+        return `<div class="node planned" data-marker-kind="planned">${cover}
+          <b class="marker-name"><span>${planned[id]}</span>${inline ? status : ''}</b>${inline ? '' : status}</div>`
+      }
+      const p = id === CS_MATCH.id ? CS_MATCH : by(id), x = PAGE[id] || {}
+      if (demoPages && !demoPages.has('gs-' + p.file)) return ''
+      const tag = listView ? 'button' : 'div'
+      const name = fullCanvas && id === 'schedule' ? 'Главная' : p.name
+      const common = markerVariant && sharedAreas.some(([, ids]) => ids.includes(id))
+      const mark = common && (markerVariant === '16' || statusTags) ? statusTag(false) : ''
+      const prefix = common && markerVariant === '18' ? markerSymbol('language') + ' ' : ''
+      const title = common && inlineStatus
+        ? `<b class="marker-name"><span>${name} <span class="v">${p.ver}</span></span>${mark}</b>`
+        : `<b>${prefix}${name} <span class="v">${p.ver}</span></b>`
+      return `<${tag} class="node" id="n-${id}" data-id="${id}"${common ? ' data-marker-kind="shared"' : ''}><img src="${p.cover}" alt="" draggable="false">${title}${inlineStatus ? '' : mark}
+        ${x.subs ? `<div class="wl">${x.subs.map(s => `<span class="chip sub">${s}</span>`).join('')}</div>` : ''}
+        ${Number(markerVariant) >= 30 && ['tournament', 'player', 'hero'].includes(id) ? `<div class="wl" data-map-subpages="gs-${p.file}"></div>` : ''}</${tag}>`
+    }
+    const area = (title, ids) => {
+      const nodes = ids.map(node).join('')
+      return nodes ? `<div class="area"><span>${title}</span><div class="nodes">${nodes}</div></div>` : ''
+    }
+    const areasHtml = areas => areas.map(([title, ids]) => area(title, ids)).join('')
+    const group = (id, title, areas) => {
+      const icon = id === 'shared' && (markerVariant === '15' || markerVariant === '17' || colorMarkers)
+        ? markerSymbol(markerVariant === '17' ? 'hub' : 'language') : ''
+      return `<section class="group" data-group="${id}"${id === 'shared' && ['17', '21'].includes(markerVariant) ? ' data-shared-marker-group' : ''}${id !== 'shared' && id !== activeView ? ' hidden' : ''}><h2${icon ? ' class="marker-heading"' : ''}>${icon}${title}</h2>${areasHtml(areas)}</section>`
+    }
+    const gameAreas = [
+      group('dota', 'Dota 2', dotaAreas),
+      group('cs', 'CS2', plannedAreas('match-cs')),
+      group('lol', 'LoL', [...plannedAreas(), ['Чемпионы', ['planned-champions', 'planned-champion']]]),
+    ].join('')
+    const views = componentSegment
+      ? `<div data-map-segment="${activeView}"></div>`
+      : disciplineViews
+        ? `<div class="views" role="group" aria-label="Дисциплина">${VIEWS.map(([id, label]) => `<button type="button" data-view="${id}" aria-pressed="${id === activeView}">${label}</button>`).join('')}</div>`
+        : ''
+    const chooseView = view => {
+      sessionStorage.setItem(selectionKey, view)
+      ws.querySelectorAll('[data-view]').forEach(item => item.setAttribute('aria-pressed', String(item.dataset.view === view)))
+      ws.querySelectorAll('[data-group]').forEach(section => { section.hidden = section.dataset.group !== 'shared' && section.dataset.group !== view })
+    }
+    const openPage = id => go(`#/страница/gs-${(id === CS_MATCH.id ? CS_MATCH : by(id)).file}`)
+    if (listView) {
+      ws.classList.add('list')
+      ws.innerHTML = `<div class="tb">${views}</div><div class="world">${group('shared', 'Общие страницы', sharedAreas)}${gameAreas}</div>`
+      ws.onclick = e => {
+        const button = e.target.closest('button')
+        if (button?.dataset.view) chooseView(button.dataset.view)
+        if (button?.dataset.id) openPage(button.dataset.id)
+      }
+      return
+    }
+
+    const commonMapAreas = groupedShared
+      ? [['Аккаунт', ['login', 'profile']], [fullCanvas ? 'Главная и турниры' : 'Расписание', ['schedule', 'tournaments']]]
+      : sharedAreas.slice(2)
+    const areas = disciplineViews
+      ? `<div class="lane">${group('shared', 'Общие страницы', commonMapAreas)}</div><div class="lane">${gameAreas}</div>`
+      : areasHtml(AREAS)
+    const zoomControls = graphZoom
+      ? `<div class="map-zoom${zoomInCorner ? ' corner' : ''}" data-map-zoom role="group" aria-label="Масштаб карты"></div>`
+      : '<button data-z="out">−</button><span>100%</span><button data-z="in">+</button><button data-z="fit">Показать всё</button>'
+    ws.innerHTML = `<div class="world${disciplineViews ? ' disciplines' : ''}"><svg></svg>
+      ${groupedShared ? '' : areasHtml(sharedAreas.slice(0, 2))}
+      <div class="stack">${areas}</div></div>
+      <div class="tb">${views}${zoomInCorner ? '' : zoomControls}</div>${zoomInCorner ? zoomControls : ''}`
     const world = ws.querySelector('.world'), sv = ws.querySelector('svg'), V = { x: 0, y: 0, k: 1 }
-    const apply = () => { world.style.transform = `translate(${V.x}px,${V.y}px) scale(${V.k})`; ws.querySelector('.tb span').textContent = Math.round(V.k * 100) + '%' }
-    const fit = () => { const r = ws.getBoundingClientRect(), W = world.scrollWidth + 260, H = world.scrollHeight; V.k = Math.min((r.width - 32) / W, (r.height - 72) / H, 1); V.x = (r.width - W * V.k) / 2; V.y = (r.height - 56 - H * V.k) / 2; apply() }
+    const apply = () => {
+      world.style.transform = `translate(${V.x}px,${V.y}px) scale(${V.k})`
+      if (!graphZoom) ws.querySelector('.tb > span').textContent = Math.round(V.k * 100) + '%'
+      if (fullCanvas) {
+        const базовыйШаг = 24 * V.k
+        // Удвоение шага сохраняет одни и те же узлы сетки при отдалении.
+        const уровень = adaptiveGrid ? Math.max(0, Math.ceil(Math.log2(16 / базовыйШаг))) : 0
+        const шаг = базовыйШаг * 2 ** уровень
+        const началоПлитки = adaptiveGrid ? шаг / 2 : 0
+        ws.style.backgroundSize = `${шаг}px ${шаг}px`
+        ws.style.backgroundPosition = `${V.x - началоПлитки}px ${V.y - началоПлитки}px`
+        ws.style.setProperty('--grid-dot', `${adaptiveGrid ? 0.85 : Math.max(0.6, V.k)}px`)
+      }
+    }
+    const fit = () => { const r = ws.getBoundingClientRect(), W = world.scrollWidth + (disciplineViews ? 0 : 260), H = world.scrollHeight
+      const toolbar = disciplineViews ? ws.querySelector('.tb').offsetHeight + 32 : 0
+      V.k = Math.min((r.width - 32) / W, (r.height - 72 - toolbar) / H, 1); V.x = (r.width - W * V.k) / 2; V.y = (r.height - 56 - H * V.k + toolbar) / 2; apply() }
     const zoomAt = (f, cx, cy) => { const r = ws.getBoundingClientRect(); cx = (cx ?? r.left + r.width / 2) - r.left; cy = (cy ?? r.top + r.height / 2) - r.top; const k = Math.min(3, Math.max(.1, V.k * f)); V.x = cx - (cx - V.x) * k / V.k; V.y = cy - (cy - V.y) * k / V.k; V.k = k; apply() }
     const bx = el => { const w = world.getBoundingClientRect(), r = el.getBoundingClientRect(); return { x: (r.left - w.left) / V.k, y: (r.top - w.top) / V.k, w: r.width / V.k, h: r.height / V.k } }
     const nb = id => bx(ws.querySelector('#n-' + id))
     const draw = () => {
-      const main = MAIN.map(([a, b]) => { const A = nb(a), B = nb(b), x1 = A.x + A.w, y1 = A.y + 80, x2 = B.x, y2 = B.y + 80, xm = x1 + Math.min(60, (x2 - x1) / 2); return `<path data-a="${a}" data-b="${b}" d="M${x1},${y1} H${xm} V${y2} H${x2}"/>` })
+      const visible = ([a, b]) => [a, b].every(id => {
+        const element = ws.querySelector('#n-' + id)
+        return element && !element.closest('[hidden]')
+      })
+      const edges = groupedShared
+        ? [['login', 'profile'], ['schedule', 'tournaments'], ['schedule', 'match'], ['schedule', 'match-cs'], ['tournaments', 'tournament'], ['teams', 'team'], ['players', 'player'], ['heroes', 'hero']]
+        : disciplineViews ? [...MAIN, ['schedule', 'match-cs']] : MAIN
+      const main = (disciplineViews ? edges.filter(visible) : edges).map(([a, b]) => { const A = nb(a), B = nb(b), x1 = A.x + A.w, y1 = A.y + 80, x2 = B.x, y2 = B.y + 80, xm = x1 + Math.min(60, (x2 - x1) / 2); return `<path data-a="${a}" data-b="${b}" d="M${x1},${y1} H${xm} V${y2} H${x2}"/>` })
       const S = bx(ws.querySelector('.stack')), right = S.x + S.w, o = {}, n = {}
-      const cross = CROSS.map(([a, b], i) => { const A = nb(a), B = nb(b), lane = right + 24 + i * 16, ya = A.y + 40 + (o[a] = (o[a] || 0) + 1) * 14, yb = B.y + 46 + (n[b] = (n[b] || 0) + 1) * 14
+      const cross = (disciplineViews ? CROSS.filter(visible) : CROSS).map(([a, b], i) => { const A = nb(a), B = nb(b), lane = right + 24 + i * 16, ya = A.y + 40 + (o[a] = (o[a] || 0) + 1) * 14, yb = B.y + 46 + (n[b] = (n[b] || 0) + 1) * 14
         return `<path class="x" data-a="${a}" data-b="${b}" d="M${A.x + A.w},${ya} H${lane} V${yb} H${B.x + B.w}"/>` })
       sv.innerHTML = main.join('') + cross.join('')
     }
@@ -84,11 +253,32 @@
     ws.querySelectorAll('.node').forEach(n => { n.onmouseenter = () => hl(n.dataset.id); n.onmouseleave = () => hl(null) })
     ws.addEventListener('wheel', e => { e.preventDefault(); if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * .01), e.clientX, e.clientY); else { V.x -= e.deltaX; V.y -= e.deltaY; apply() } }, { passive: false })
     let drag = null, moved = false
-    ws.onpointerdown = e => { if (e.target.closest('.tb')) return; drag = { x: e.clientX - V.x, y: e.clientY - V.y, sx: e.clientX, sy: e.clientY }; moved = false; ws.classList.add('drag') }
+    ws.onpointerdown = e => { if (e.target.closest('.tb, [data-map-zoom]')) return; drag = { x: e.clientX - V.x, y: e.clientY - V.y, sx: e.clientX, sy: e.clientY }; moved = false; ws.classList.add('drag') }
     onpointermove = e => { if (!drag) return; if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 3) moved = true; if (moved) { V.x = e.clientX - drag.x; V.y = e.clientY - drag.y; apply() } }
-    onpointerup = e => { ws.classList.remove('drag'); const was = drag; drag = null; if (was && !moved) { const n = e.target.closest('.node'); if (n) go(`#/страница/gs-${by(n.dataset.id).file}`) } }
-    ws.querySelector('.tb').onclick = e => { const z = e.target.dataset.z; if (z === 'in') zoomAt(1.25); if (z === 'out') zoomAt(.8); if (z === 'fit') fit() }
+    onpointerup = e => { ws.classList.remove('drag'); const was = drag; drag = null; if (was && !moved) { const n = e.target.closest('[data-id]'); if (n) openPage(n.dataset.id) } }
+    ws.querySelector('.tb').onclick = e => {
+      const view = e.target.dataset.view
+      if (view) {
+        chooseView(view)
+        hl(null); fit(); draw()
+        return
+      }
+      const z = e.target.dataset.z; if (z === 'in') zoomAt(1.25); if (z === 'out') zoomAt(.8); if (z === 'fit') fit() }
+    if (componentSegment) {
+      ws.querySelector('[data-map-segment]').addEventListener('map-discipline', event => {
+        chooseView(event.detail)
+        hl(null); fit(); draw()
+      })
+    }
+    if (graphZoom) {
+      ws.querySelector('[data-map-zoom]').addEventListener('map-zoom', event => {
+        if (event.detail === 'in') zoomAt(1.25)
+        if (event.detail === 'out') zoomAt(.8)
+        if (event.detail === 'reset') { fit(); draw() }
+      })
+    }
     onkeydown = e => { if ('fFаА'.includes(e.key) && document.querySelector('.smap')) fit() }
+    if (disciplineViews) addEventListener('resize', () => { fit(); draw() })
     fit(); draw()
   }
 
