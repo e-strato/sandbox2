@@ -220,3 +220,6 @@ body[data-v="xfan"] .etags.L { flex-wrap: wrap; row-gap: var(--space-4); }
 
 /* v34–v35: ряд до краёв блока — без боковых полей, крайние афиши срезаны краем блока */
 body[data-bleed] .nf-view { margin: 0 calc(-1 * var(--pad-block)); }
+
+/* v36–v37 (Claude-D): генерация поверх серой сцены / афиши; нет файла — фона нет, видна сцена */
+.gen-img { position: absolute; inset: 0; z-index: 0; background: center / cover no-repeat; }

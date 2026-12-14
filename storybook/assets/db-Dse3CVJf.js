@@ -1,0 +1,1 @@
+const o={data:{now:"",teams:{},players:{},tours:{},heroes:{}},fake:{},url:()=>null,now:()=>Date.now(),team:()=>null,player:()=>null,hero:()=>null,tour:()=>null,teamStats:()=>null},n=()=>window.DB??o,t=l=>l?n().url(l)??void 0:void 0;export{n as D,t as i};

@@ -1,0 +1,90 @@
+/* Лаба account-menu v1 — меню аватара (кто вошёл, язык, «Выйти»), меню гостя, юридическая страница. Поверх SiteHeader v6 / SiteFooter v2. */
+
+/* кто вошёл — над группами меню */
+.site-header-account__me { display: flex; align-items: center; gap: var(--space-10); padding: var(--space-4) var(--space-4) var(--space-8); }
+.site-header-account__who { display: flex; flex-direction: column; min-width: 0; }
+.site-header-account__who b { overflow: hidden; color: var(--c-text); font: var(--type-body-2-strong); text-overflow: ellipsis; white-space: nowrap; }
+.site-header-account__who small { display: inline-flex; align-items: center; gap: var(--space-4); color: var(--c-text-3); font: var(--type-caption-1); }
+
+/* язык — строками меню: флаг, название, галочка у текущего */
+button.site-header-account__row { width: 100%; border: 0; background: none; text-align: left; }
+.site-header-account__row .flag { flex: none; }
+.site-header-account__row[aria-current] { cursor: default; }
+.site-header-account__row[aria-current] > .icon { color: var(--c-brand); }
+
+/* «Выйти» — отдельной плашкой, красным текстом, как в iOS */
+.site-header-account__g--out { margin-top: var(--space-8); }
+.site-header-account__row.site-header-account__out { color: var(--c-danger); }
+
+/* гость: серый аватар 32 на месте аватара */
+.site-header .site-header__me button.site-header-avatar.site-header-avatar--guest { display: inline-grid; place-items: center; width: 32px; height: 32px; background: var(--w-muted); color: var(--c-text-3); }
+.site-header button.site-header-avatar--guest:hover { color: var(--c-text); }
+.popover.site-header-account--guest { display: flex; flex-direction: column; gap: var(--space-8); width: 248px; }
+.site-header-account__hi { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4) var(--space-4) 0; }
+.site-header-account__hi b { color: var(--c-text); font: var(--type-body-2-strong); }
+.site-header-account__hi span { color: var(--c-text-3); font: var(--type-caption-1); }
+.site-header-account__alt { padding: var(--space-4) 0 var(--space-2); color: var(--c-text-2); font: var(--type-caption-1); text-align: center; text-decoration: none; }
+.site-header-account__alt:hover { color: var(--c-text); }
+
+/* юридическая страница: шаблон «заголовок + текст», колонка текста по центру */
+.legal-page__in { box-sizing: border-box; max-width: 720px; margin: 0 auto; padding: var(--space-40) var(--space-32) var(--space-64); }
+.legal-page__h { margin: 0; color: var(--c-text); font: var(--type-large-title); }
+.legal-page__date { margin: var(--space-8) 0 0; color: var(--c-text-3); font: var(--type-body-2); }
+.legal-page__s { margin-top: var(--space-32); }
+.legal-page__s h2 { margin: 0 0 var(--space-8); color: var(--c-text); font: var(--type-title-3); }
+.legal-page__s p { margin: 0 0 var(--space-12); color: var(--c-text-2); font: var(--type-body-1); }
+
+/* гость: место под кнопку «Войти» (188) больше не нужно — аватар встаёт вплотную, как у вошедшего */
+.site-header--engine .site-header__me.site-header__me--guest { width: auto; min-width: 0; }
+
+/* v3–v5: язык и аватар */
+.site-header-account__me .lab-change { margin-left: auto; padding: var(--space-4) var(--space-6); border: 0; border-radius: var(--radius-6); background: none; color: var(--c-brand-glow); font: var(--type-caption-1-medium); cursor: pointer; }
+.site-header-account__me .lab-change:hover { background: color-mix(in srgb, var(--c-text) 6%, transparent); }
+.site-header-account__row .lab-val { flex: none; color: var(--c-text-3); font: var(--type-body-2); }
+.site-header-account__row .lab-val + .icon { margin-left: calc(-1 * var(--space-2)); }
+.lab-gap { margin-top: var(--space-8); }
+.lab-seg { cursor: default; }
+.lab-seg:hover { background: none; }
+.lab-sub { padding-left: var(--space-24); }
+.lab-back { display: flex; align-items: center; gap: var(--space-4); width: 100%; margin-bottom: var(--space-8); padding: var(--space-4) var(--space-2); border: 0; background: none; color: var(--c-text); font: var(--type-body-2-strong); cursor: pointer; }
+.lab-back .icon { color: var(--c-text-3); }
+
+/* сетка аватаров 5×2 */
+.lab-av-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-6); margin-bottom: var(--space-8); }
+.lab-av { display: grid; place-items: center; aspect-ratio: 1; padding: 0; overflow: hidden; border: 0; border-radius: var(--radius-8); background: var(--w-muted); cursor: pointer; box-shadow: inset 0 0 0 1px transparent; }
+.lab-av img { width: 100%; height: 100%; object-fit: cover; }
+.lab-av:hover { box-shadow: 0 0 0 2px var(--w-ring); }
+.lab-av.is-on { box-shadow: 0 0 0 2px var(--c-brand); }
+.lab-av:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+
+/* v5: окно выбора аватара */
+.lab-av-dlg { position: fixed; inset: 0; z-index: var(--z-top); display: grid; place-items: center; background: var(--w-black-60); }
+.lab-av-dlg__box { display: flex; flex-direction: column; gap: var(--space-16); width: 360px; padding: var(--space-20); border-radius: var(--radius-widget); background: var(--c-surface-2); box-shadow: var(--shadow-pop); }
+.lab-av-dlg__box .lab-av-grid { gap: var(--space-10); margin: 0; }
+.lab-av-dlg__hd { display: flex; align-items: center; justify-content: space-between; color: var(--c-text); font: var(--type-title-3); }
+.lab-av-dlg__x { display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: var(--radius-8); background: none; color: var(--c-text-3); cursor: pointer; }
+.lab-av-dlg__x:hover { background: var(--w-muted); color: var(--c-text); }
+
+/* v6: аватар в меню — кнопка, при наведении темнеет и показывает значок смены; окна — кнопки атомом Button */
+.lab-av-btn { position: relative; display: grid; flex: none; padding: 0; border: 0; border-radius: var(--radius-8); background: none; cursor: pointer; }
+.lab-av-btn i { position: absolute; inset: 0; display: grid; place-items: center; border-radius: var(--radius-8); background: var(--w-black-60); color: var(--c-text); opacity: 0; transition: opacity var(--dur-150, .15s); }
+.lab-av-btn:hover i, .lab-av-btn:focus-visible i { opacity: 1; }
+.lab-av-btn:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+.lab-dlg6 { gap: var(--space-12); }
+.lab-dlg6 .lab-av-dlg__hd { margin-right: calc(-1 * var(--space-6)); }
+.lab-dlg6__ft { display: flex; justify-content: flex-end; }
+
+/* v8: флаг в сегменте языка */
+.lab-lf { display: inline-flex; align-items: center; gap: var(--space-6); }
+.lab-lf .flag { flex: none; }
+.lab-seg-full { width: 100%; }
+
+/* v9–v10: язык списком на 8+ */
+.site-header-account__row:disabled { cursor: default; color: var(--c-text-3); }
+.site-header-account__row:disabled:hover { background: none; }
+.site-header-account__row:disabled .flag { opacity: .5; }
+.lab-soon { flex: none; color: var(--c-text-3); font: var(--type-caption-1); }
+.lab-langs { max-height: 324px; overflow-y: auto; }
+.popover.lab-lang-pop { box-sizing: border-box; width: 216px; padding: var(--space-4); }
+.lab-lang-pop .lab-langs { max-height: 216px; }
+.popover.lab-lang-pop { z-index: var(--z-top); }

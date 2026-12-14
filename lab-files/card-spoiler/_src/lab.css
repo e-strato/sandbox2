@@ -1,0 +1,9 @@
+/* Страница лабы: карточки подряд, короткая подпись над каждой */
+body { margin: 0; background: var(--c-page); }
+.lab-gs { display: flex; flex-direction: column; gap: var(--space-24); padding: var(--space-24); }
+.lab-gs__case { display: flex; flex-direction: column; gap: var(--space-8); }
+.lab-gs__cap { margin: 0; font: var(--type-body-2); color: var(--c-text-2); }
+.lab-gs__group { display: flex; flex-direction: column; gap: var(--space-24); }
+.lab-gs__group + .lab-gs__group { padding-top: var(--space-24); border-top: 1px solid var(--c-border); }
+.lab-gs__gh { margin: 0; font: var(--type-title-1); color: var(--c-text); }
+.lab-gs__gh .num { color: var(--c-text-3); }

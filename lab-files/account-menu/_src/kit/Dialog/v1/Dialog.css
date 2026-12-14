@@ -1,0 +1,10 @@
+/* ЧЕРНОВИК для ui/ — Dialog v1: окно по центру (лаба account-menu v11), на Radix Dialog: затемнение (Overlay) и окно (Content) — соседи */
+.dialog { position: fixed; inset: 0; z-index: var(--z-top); background: var(--w-black-60); animation: dialog-fade var(--dur-150) var(--ease-soft); }
+.dialog__box { position: fixed; top: 50%; left: 50%; z-index: var(--z-top); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--space-12); width: 360px; max-width: calc(100vw - var(--space-32));
+  padding: var(--space-20); border-radius: var(--radius-widget); background: var(--c-surface-2); box-shadow: var(--shadow-pop); transform: translate(-50%, -50%); animation: dialog-in var(--dur-150) var(--ease-soft); }
+.dialog__box:focus { outline: none; }
+.dialog__hd { display: flex; align-items: center; justify-content: space-between; margin-right: calc(-1 * var(--space-6)); color: var(--c-text); font: var(--type-title-3); }
+.dialog__ft { display: flex; justify-content: flex-end; gap: var(--space-8); }
+@keyframes dialog-fade { from { opacity: 0; } }
+@keyframes dialog-in { from { opacity: 0; transform: translate(-50%, -48%); } }
+@media (prefers-reduced-motion: reduce) { .dialog, .dialog__box { animation: none; } }

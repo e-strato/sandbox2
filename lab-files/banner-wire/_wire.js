@@ -13,6 +13,12 @@
     { v: 'why', label: 'Повод' }, { v: 'score', label: 'Счёт' }, { v: 'logos', label: 'Логотипы' }, { v: 'time', label: 'Время' },
   ]
   const V = document.body.dataset.v
+  // v36–v37 (Claude-D, дирижёр 14.12): на месте серых сцен и афиш — генерации Codex. Файлы: _img/<сцена>/<N>.jpg (16 : 9) и _img/<сцена>/<N>-poster.jpg (2 : 3).
+  // Нет файла — под ним остаётся серый вайрфрейм. N — стиль генерации (панель «Генерация»); 0 — без картинок.
+  const GEN = [{ v: '1', label: 'Фото' }, { v: '2', label: 'Иллюстрация' }, { v: '3', label: 'Графика' }, { v: '4', label: '3D' }, { v: '0', label: 'Вайрфрейм' }]
+  let gen = document.body.dataset.gen ?? '0'
+  const SLUG = { 'Решающая карта': 'duel', 'Финал': 'final', 'Андердог': 'underdog', 'Фаворит': 'favorite', 'Против бывших': 'ex-team', 'Игрок в фокусе': 'player' }
+  const genImg = (m, poster) => gen === '0' ? '' : `<div class="gen-img" style="background-image:url('_img/${SLUG[m.why]}/${gen}${poster ? '-poster' : ''}.jpg')"></div>`
   const SRC = {
     kp: ['Кинопоиск', 'ряд афиш, карточка в фокусе шире остальных, ряд едет к ней'],
     nf: ['Netflix, главная 2025', 'рамка фокуса стоит слева, ряд едет под неё, вертикальная афиша раскрывается в широкую'],
@@ -259,7 +265,7 @@
 
 
   // ── v30–v33: новые раскрытия; афиши строго 2 : 3 (дирижёр 09.12)
-  const poster = (m) => `<div class="nf-art nf-v">${PERSON(1, 'var(--w-hover)').replace('width:100%;height:92%', 'width:100%;height:58%')}</div>`
+  const poster = (m) => `<div class="nf-art nf-v">${PERSON(1, 'var(--w-hover)').replace('width:100%;height:92%', 'width:100%;height:58%')}${genImg(m, true)}</div>`
   const sceneV = (m) => `<div style="position:absolute;top:0;bottom:0;left:-62%;width:162%">${sceneArt(m).replace(/<span class="scene-cap">.*<\/span>/, '')}</div>`
   const sceneW = (m, sc = 1, origin = 'right bottom') => `<div style="position:absolute;inset:0;transform:scale(${sc});transform-origin:${origin}">${sceneArt(m).replace(/<span class="scene-cap">.*<\/span>/, '')}</div>`
   const capS = (m) => `<div class="ttl-s why">${m.hook}</div><div class="sub-s">${m.live ? `Идёт · ${m.map} · ${m.clock}` : m.when}</div>`
@@ -395,7 +401,7 @@
     'Против бывших': ['Против бывшей команды', () => fig(46, 28, 98, 1, 'var(--w-zinc-300)') + fig(70, 20, 70, -1) + fig(82, 20, 70, -1)],
     'Игрок в фокусе': ['Игрок в фокусе', () => fig(54, 42, 104, -1, 'var(--w-zinc-300)')],
   }
-  const sceneArt = (m) => `${SCENE[m.why][1]()}<span class="scene-cap">${SCENE[m.why][0]}</span>`
+  const sceneArt = (m) => `${SCENE[m.why][1]()}${genImg(m)}<span class="scene-cap">${SCENE[m.why][0]}</span>`
   const textV19 = (m, sz) => `<div class="${sz === 'L' ? 'ttl-m' : 'ttl-s'} why">${m.hook}</div>
     <div class="etags ${sz}">${etag(sz === 'L' ? m.a : m.sa, sz)}<span class="mid">vs</span>${etag(sz === 'L' ? m.b : m.sb, sz)}</div>
     <div class="${sz === 'L' ? 'date-l' : 'sub-s'}">${m.live ? `Идёт · ${m.map} · ${m.clock}` : m.when}</div>`
@@ -466,8 +472,8 @@
   window.LAB = {
     view: 'toolbar', flows: () => [], go() {}, cur: () => ({ f: 0, i: 0 }), toggles: () => [], toggle() {},
     caption: () => `${SRC[0]}: ${SRC[1]}`,
-    axes: () => V === 'kp4' || V === 'kp5' || V === 'kp6' || V === 'kp7' || V === 'kp8' || V === 'kp9' || V.startsWith('r5') || V.startsWith('rw') || V.startsWith('x') ? [] : [{ key: 'main', name: 'Главное', value: mode, options: MODES }],
-    set(k, x) { if (k === 'main') { mode = x; render(); subs.forEach((f) => f()) } },
+    axes: () => document.body.dataset.gen != null ? [{ key: 'gen', name: 'Генерация', value: gen, options: GEN }] : V === 'kp4' || V === 'kp5' || V === 'kp6' || V === 'kp7' || V === 'kp8' || V === 'kp9' || V.startsWith('r5') || V.startsWith('rw') || V.startsWith('x') ? [] : [{ key: 'main', name: 'Главное', value: mode, options: MODES }],
+    set(k, x) { if (k === 'main') { mode = x; render(); subs.forEach((f) => f()) } if (k === 'gen') { gen = x; render(); subs.forEach((f) => f()) } },
   }
   render(); tick()
 })()

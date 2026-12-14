@@ -1,0 +1,237 @@
+/* (D) Цикл серии и шапка матча — лаба. Значения — токенами (канон ДС, режим 2). */
+
+/* ── раскладка ── */
+.dc-page .mpage__body { display: flex; flex-direction: column; gap: var(--layout-crumbs-gap); }
+.dc-cols { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: var(--layout-col-gap); align-items: start; }
+.dc-page--wide .dc-cols { grid-template-columns: minmax(0, 1fr); }
+.dc-main { display: flex; flex-direction: column; gap: var(--layout-widget-gap); min-width: 0; }
+.dc-side { display: flex; flex-direction: column; gap: var(--layout-widget-gap); position: sticky; top: 68px; }
+.dc-side.dc-side--product { top: auto; }   /* v41: верх ставит useSideSticky продукта */
+@media (max-width: 1100px) { .dc-cols { grid-template-columns: minmax(0, 1fr); } .dc-side { position: static; } }
+
+/* ── виджет ── */
+.dc-w { display: flex; flex-direction: column; border-radius: var(--radius-widget); background: var(--c-surface-widget); min-width: 0; }
+.dc-w__hd { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); min-height: var(--widget-hd-h); padding: 0 var(--pad-block); }
+.dc-w__hd h2 { margin: 0; color: var(--c-text); font: var(--type-subtitle-1); }
+.dc-w__note { color: var(--c-text-3); font: var(--type-caption-2); }
+.dc-w > :not(.dc-w__hd) { margin: 0 var(--pad-block) var(--pad-block); }
+.dc-w--flush > :not(.dc-w__hd) { margin: 0; }
+.dc-empty { margin: 0; color: var(--c-text-3); font: var(--type-body-2); }
+.dc-num { color: var(--c-text); font: var(--num-body-2); white-space: nowrap; }
+.dc-muted { color: var(--c-text-3); }
+
+.dc-tabs { flex: none; }
+.dc-tab-live { display: inline-flex; align-items: center; gap: var(--space-6); }
+.dc-tab-live i { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--c-live); }
+
+/* ── сцена ── */
+.dc-stage { position: relative; min-width: 0; }
+.dc-stage > .map { border-radius: var(--radius-widget); }
+/* дирижёр 14.12: на драфте блок карты — по содержимому (в продукте он до низа окна под график — под драфтом оставалась пустота) */
+.dc-stage--draft > .map { height: auto !important; min-height: 0 !important; }
+
+/* победитель поверх графика */
+.dc-win { position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center; gap: var(--space-32); border-radius: var(--radius-widget); background: radial-gradient(60% 70% at 50% 50%, var(--w-black-80), var(--w-black-50)); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); animation: dc-fade var(--dur-500) var(--ease-soft) both; }
+.dc-win__goat { width: 160px; height: auto; animation: dc-stamp var(--dur-1100) var(--ease-back) both; filter: drop-shadow(0 0 24px var(--w-violet-glow)); }
+.dc-win__txt { display: flex; flex-direction: column; gap: var(--space-8); animation: dc-up var(--dur-500) var(--ease-soft) .5s both; }
+.dc-win__map { color: var(--c-text-2); font: var(--type-caption-1-medium); }
+.dc-win__team { display: flex; align-items: center; gap: var(--space-12); }
+.dc-win__team b { color: var(--c-text); font: var(--type-title-1); }
+.dc-win__big { color: var(--w-gold); font: var(--type-hero); }
+.dc-win__kills { display: flex; align-items: center; gap: var(--space-8); color: var(--c-text-2); font: var(--num-body-1-strong); }
+@keyframes dc-fade { from { opacity: 0; } }
+@keyframes dc-up { from { opacity: 0; transform: translateY(12px); } }
+@keyframes dc-stamp { 0% { opacity: 0; transform: scale(1.6) rotate(-8deg); } 60% { opacity: 1; transform: scale(.94) rotate(2deg); } 100% { transform: none; } }
+
+/* пауза: MVP + 10 игроков */
+.dc-pause { display: flex; flex-direction: column; gap: var(--space-12); padding: var(--pad-block); }
+.dc-pause__hd { display: flex; align-items: center; justify-content: space-between; color: var(--c-text); font: var(--type-subtitle-1); }
+.dc-pause__next { color: var(--c-text-3); font: var(--type-caption-1-medium); }
+.dc-pause__next b { color: var(--c-text); font: var(--num-caption-1-strong); }
+.dc-pause__body { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: var(--space-12); }
+.dc-mvp { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius-card); background: var(--w-white-4); }
+.dc-mvp__hero { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.dc-mvp__info { display: flex; flex-direction: column; gap: var(--space-4); padding: var(--pad-card); }
+.dc-mvp__tag { color: var(--w-gold); font: var(--type-caption-1-strong); }
+.dc-mvp__tag small { color: var(--c-text-3); font: var(--type-caption-2); }
+.dc-mvp__nick { color: var(--c-text); font: var(--type-title-3); }
+.dc-mvp__sub { display: flex; align-items: center; gap: var(--space-6); color: var(--c-text-2); font: var(--type-body-2); }
+.dc-mvp__nums { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); margin: var(--space-8) 0 0; }
+.dc-mvp__nums div { display: flex; flex-direction: column; gap: var(--space-2); }
+.dc-mvp__nums dt { color: var(--c-text-3); font: var(--type-caption-2); }
+.dc-mvp__nums dd { margin: 0; color: var(--c-text); font: var(--num-body-1-strong); }
+.dc-ladder { display: flex; flex-direction: column; min-width: 0; }
+.dc-ladder__row { display: grid; grid-template-columns: minmax(0, 1fr) 64px 80px 24px 80px 64px minmax(0, 1fr); align-items: center; gap: var(--space-8); min-height: 44px; border-bottom: 1px solid var(--w-white-5); }
+.dc-ladder__row:last-child { border-bottom: 0; }
+.dc-ladder__row > :nth-child(2), .dc-ladder__row > :nth-child(3) { text-align: right; }
+.dc-ladder__row--hd { min-height: 32px; color: var(--c-text-3); font: var(--type-caption-2); }
+.dc-ladder__tm { display: flex; align-items: center; gap: var(--space-6); color: var(--c-text-2); font: var(--type-caption-1-strong); }
+.dc-ladder__tm--end { justify-content: flex-end; }
+.dc-ladder__tm.is-win { color: var(--c-text); }
+.dc-ladder__pl { display: flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.dc-ladder__pl b { overflow: hidden; color: var(--c-text); font: var(--type-body-2-strong); white-space: nowrap; text-overflow: ellipsis; }
+.dc-ladder__pl b.is-mvp { color: var(--w-gold); }
+.dc-ladder__pl--end { justify-content: flex-end; }
+.dc-ladder__pos { color: var(--c-text-3); font: var(--num-caption-2); text-align: center; }
+.dc-nw { position: relative; padding-right: var(--space-4); }
+.dc-nw i { position: absolute; right: 0; top: 50%; height: 4px; margin-top: var(--space-8); border-radius: var(--radius-2); background: var(--w-white-18); }
+.dc-nw--end { padding: 0 0 0 var(--space-4); }
+.dc-nw--end i { left: 0; right: auto; }
+.dc-pause--compact { padding: 0; }
+.dc-pause--compact .dc-pause__hd { display: none; }
+.dc-pause--compact .dc-pause__body { grid-template-columns: 220px minmax(0, 1fr); }
+.dc-pause--compact .dc-mvp__hero { aspect-ratio: 2 / 1; }
+
+/* история драфта */
+.dc-dh { display: flex; flex-direction: column; gap: var(--space-8); }
+.dc-dh__map { display: flex; flex-direction: column; gap: var(--space-4); }
+.dc-dh__n { color: var(--c-text-3); font: var(--type-caption-2-medium); }
+.dc-dh__side { display: flex; align-items: center; gap: var(--space-4); }
+.dc-dh__side > :first-child { margin-right: var(--space-4); }
+.dc-dh__side.is-lose { opacity: .5; }
+
+/* факты серии */
+.dc-facts { display: flex; flex-direction: column; gap: var(--space-10); margin: 0; padding: 0; list-style: none; }
+.dc-facts li { display: flex; flex-direction: column; gap: var(--space-2); color: var(--c-text); font: var(--type-body-2); }
+.dc-facts li span { color: var(--c-text-3); font: var(--type-caption-2); }
+.dc-facts li.is-fresh span { color: var(--c-live); }
+
+/* итоги карт */
+.dc-recap { display: grid; grid-template-columns: 64px minmax(0, 1fr) 72px 56px minmax(0, 1fr); align-items: center; gap: var(--space-12); min-height: 44px; border-bottom: 1px solid var(--w-white-5); }
+.dc-recap:last-child { border-bottom: 0; }
+.dc-recap__map { padding: 0; border: 0; background: none; color: var(--c-text-2); font: var(--type-body-2-strong); text-align: left; cursor: pointer; }
+.dc-recap__map:hover { color: var(--c-text); }
+.dc-recap__win { display: flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.dc-recap__win b { overflow: hidden; color: var(--c-text); font: var(--type-body-2-strong); white-space: nowrap; text-overflow: ellipsis; }
+.dc-recap__mvp { display: flex; align-items: center; gap: var(--space-6); color: var(--c-text-2); font: var(--type-caption-1); }
+
+/* v36: драфт карты строкой в блоке итога */
+.dc-dr { display: flex; align-items: center; gap: var(--space-16); }
+.dc-recap + .dc-dr { padding-top: var(--space-12); }
+.dc-dr__t { flex: none; width: 64px; color: var(--c-text-3); font: var(--type-caption-1-medium); }
+.dc-dr__side { display: flex; align-items: center; gap: var(--space-8); flex: 1; min-width: 0; }
+.dc-dr__side--end { flex-direction: row-reverse; }
+.dc-dr__side.is-lose .dc-dr__picks { opacity: .55; }
+.dc-dr__picks { display: flex; gap: var(--space-4); }
+
+/* v37–v40: лента по картам — заголовок карты как «Игроки» / «Команды» в статистике */
+.dc-mh { display: flex; align-items: baseline; gap: var(--space-12); padding: var(--space-12) var(--pad-block) 0; }
+.dc-mh h2 { margin: 0; color: var(--c-text); font: var(--type-title-2); }
+.dc-mh__st { display: inline-flex; align-items: center; gap: var(--space-6); color: var(--c-live); font: var(--type-body-2-strong); }
+.dc-mh__st i { width: 8px; height: 8px; border-radius: var(--radius-full); background: var(--c-live); }
+.dc-mh__res { display: inline-flex; align-items: center; gap: var(--space-8); color: var(--c-text-2); font: var(--type-body-2); }
+.dc-mh__res b { color: var(--c-text); font: var(--type-body-2-strong); }
+.dc-mh .dc-muted { font: var(--type-body-2); }
+.dc-mh__score { display: inline-flex; align-items: center; gap: var(--space-6); margin-left: var(--space-4); }
+.dc-part { display: contents; }
+.dc-mapcard { display: flex; flex-direction: column; gap: var(--layout-widget-gap); }
+.dc-mapcard__row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-8); align-items: stretch; }
+.dc-mapcard__graph { min-width: 0; }
+.dc-dcol { display: flex; gap: var(--space-8); padding: var(--pad-block); border-radius: var(--radius-widget); background: var(--c-surface-widget); }
+.dc-dcol__side { display: flex; flex-direction: column; align-items: center; gap: var(--space-6); }
+.dc-dcol__side.is-lose > :not(:first-child) { opacity: .55; }
+.dc-fold { display: flex; align-items: center; justify-content: space-between; gap: var(--space-12); margin-top: var(--space-12); }
+.dc-fold__mvp { display: flex; align-items: center; gap: var(--space-8); color: var(--c-text-2); font: var(--type-body-2); }
+.dc-fold__mvp b { color: var(--w-gold); font: var(--type-body-2-strong); }
+.dc-fold .dc-more { margin-top: 0; }
+
+/* лента */
+.dc-feed-now { display: flex; flex-direction: column; gap: var(--space-8); scroll-margin-top: 68px; }
+.dc-feed-past, #dc-stats { scroll-margin-top: 68px; }
+.dc-feed-sec { display: flex; flex-direction: column; gap: var(--layout-widget-gap); scroll-margin-top: calc(var(--page-head-bottom, 160px) + var(--space-12)); }
+.dc-more { align-self: flex-start; margin-top: var(--space-10); padding: 0; border: 0; background: none; color: var(--c-text-2); font: var(--type-caption-1-medium); cursor: pointer; }
+.dc-more:hover { color: var(--c-text); }
+.dc-chip { align-self: flex-start; padding: var(--space-4) var(--space-10); border-radius: var(--radius-full); background: var(--w-down-bg); color: var(--c-live); font: var(--type-caption-1-strong); }
+
+/* полка */
+.dc-shelf { display: flex; flex-direction: column; gap: var(--space-8); }
+.dc-shelf__heads { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-8); }
+.dc-shelf__head { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--pad-card); border: 1px solid transparent; border-radius: var(--radius-card); background: var(--c-surface-widget); text-align: left; cursor: pointer; }
+.dc-shelf__head b { color: var(--c-text); font: var(--type-body-2-strong); }
+.dc-shelf__head span { color: var(--c-text-3); font: var(--type-caption-1); }
+.dc-shelf__head:hover { background: var(--w-white-5); }
+.dc-shelf__head.is-on { border-color: var(--w-white-18); }
+.dc-shelf__body { padding: var(--pad-block); border-radius: var(--radius-widget); background: var(--c-surface-widget); }
+
+/* описание серии — в самом низу, неброско */
+.dc-seo { padding: var(--space-16) var(--pad-block) var(--space-24); color: var(--c-text-3); }
+.dc-seo h2 { margin: 0 0 var(--space-6); color: var(--c-text-2); font: var(--type-body-2-strong); }
+.dc-seo p { margin: 0; max-width: 720px; font: var(--type-body-2); }
+
+/* ── вкладки у обложки MatchCover (логика обложки — продукта; меняется только место вкладок) ── */
+/* Полоса под обложкой: своя плашка, прилипает вместе с обложкой */
+.dct-bar { display: flex; align-items: center; gap: var(--space-12); padding: var(--space-8) var(--space-12); border-radius: var(--radius-widget); background: var(--c-surface-widget); }
+.dct--bar .dct-bar { margin-top: calc(var(--p) * var(--space-8)); }
+.page-cover.is-stuck .dct-bar { background: var(--w-surface-2-95); }
+/* Слитно: та же полоса — нижней частью обложки */
+.page-cover.dct--glued { gap: 0; }
+.dct--glued .page-cover-card { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.dct--glued .dct-bar { border-top: 1px solid var(--w-white-6); border-top-left-radius: 0; border-top-right-radius: 0; }
+/* В строке турнира / по центру: внутри обложки, на высоте строки турнира; сжата — справа, перед кнопками */
+.dct-in { position: absolute; z-index: 2; top: calc(50% + (1 - var(--p)) * 47px); transform: translateY(-50%); }
+.dct--line .dct-in { left: calc(var(--space-20) - var(--p) * var(--space-4)); }
+.dct--center .dct-in { left: 50%; transform: translate(-50%, -50%); }
+.dct--center .page-cover-chips { position: absolute; top: var(--space-12); left: var(--space-20); opacity: calc(1 - var(--p) * 2); }
+.match-cover.is-compact:is(.dct--line, .dct--center) .match-cover-row { padding-right: calc(var(--about-w, 280px) + var(--tabs-w, 300px) + var(--space-40)); }
+
+/* v15 «На месте кнопок»: вкладки — в правой группе кнопок; группа сама переезжает со строки турнира в сжатую строку */
+.dct-about { display: flex; align-items: center; margin-right: var(--space-4); }
+.dct--right .page-cover-chips { align-self: flex-start; margin-left: var(--space-4); }
+.match-cover.is-compact.dct--right .match-cover-row { padding-right: calc(var(--about-w, 400px) + var(--space-16)); }
+/* v16 «Карты в счёте»: раскрыта — вкладки по центру строки турнира, турнир — в угол; сжата — вкладки рядом со счётом, на месте центра */
+.dct--score .page-cover-chips { visibility: hidden; }
+.dct-pre--left { position: absolute; z-index: 2; left: var(--space-20); top: calc(50% + (1 - var(--p)) * 47px); transform: translateY(-50%); opacity: calc(1 - var(--p) * 2); }
+.dct--score .dct-in { left: 50%; transform: translate(-50%, -50%); }
+.match-cover.is-compact.dct--score .dct-in { display: none; }
+.dct-kick { display: none; }
+.match-cover.is-compact.dct--score .match-cover-kick { flex-direction: row; gap: var(--space-12); }
+.match-cover.is-compact.dct--score .dct-kick { display: flex; }
+.match-cover.is-compact:is(.dct--score, .dct--left) .match-cover-row { padding-right: calc(var(--about-w, 280px) + var(--space-16)); }
+.dct-res { display: inline-flex; align-items: center; gap: var(--space-4); }
+/* v17 «Слева»: вкладки всегда у левого края; сжата — команды сдвигаются вправо */
+.dct--left .dct-in { left: calc(var(--space-20) - var(--p) * var(--space-4)); }
+.dct--left .page-cover-chips { align-self: flex-start; margin-left: calc(var(--tabs-w, 300px) + var(--space-24)); }
+.match-cover.is-compact.dct--left .match-cover-row { padding-left: calc(var(--tabs-w, 300px) + var(--space-24)); }
+/* v18 «Со строкой турнира»: турнир, Bo, стадия и вкладки — одной строкой справа, перед кнопками; сжата — только вкладки на том же месте */
+.dct--merged .page-cover-chips { visibility: hidden; }
+.dct--merged .dct-in { right: calc(var(--about-w, 280px) + var(--space-28)); display: flex; align-items: center; gap: var(--space-12); white-space: nowrap; }
+.dct-pre { color: var(--c-text-2); font: var(--type-caption-1-medium); }
+.match-cover.is-compact.dct--merged .dct-pre { display: none; }
+.match-cover.is-compact:is(.dct--merged, .dct--line, .dct--center) .dct-in { left: auto; right: calc(var(--about-w, 280px) + var(--space-28)); transform: translateY(-50%); }
+.match-cover.is-compact.dct--merged .match-cover-row { padding-right: calc(var(--about-w, 280px) + var(--tabs-w, 300px) + var(--space-40)); }
+
+/* v19 = v15 + ровные отступы в сжатой: спрятанные строки центра (верх, подпись, схема, подсказки) не держат ширину — у часов и счёта с обеих сторон один шаг строки */
+.dcl-even .match-cover.is-compact :is(.match-cover-top, .match-cover-bot, .match-cover-note, .match-cover-glow) { display: none; }
+
+/* v20 = v19 + счёт ровно по центру раскрытой: ширина левой команды считалась под центр 128 (v2), а с v3 центр 208 — сносило на 40 вправо */
+.dcl-center .match-cover-side--a { width: calc((1 - var(--p)) * (50% - 104px - var(--space-28)) + var(--p) * var(--aw, auto)); }
+
+/* Раскадровка шапки: по состоянию — раскрытая и сжатая рядом */
+.dcl-show { display: flex; flex-direction: column; gap: var(--space-24); }
+.dcl-show .page-cover { position: relative; top: auto; z-index: 1; }
+.dcl-show .page-header-crumbs { display: none; }
+.dcl-step { display: flex; flex-direction: column; gap: var(--space-8); }
+.dcl-step > h3 { margin: 0; color: var(--c-text-2); font: var(--type-caption-1-medium); }
+.dcl-step > small { color: var(--c-text-3); font: var(--type-caption-2); }
+
+/* история драфта и факты — колонкой внутри блока карты */
+.dc-inside { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: var(--space-8); align-items: start; }
+.dc-inside__col { display: flex; flex-direction: column; gap: var(--space-8); }
+.dc-inside__col { position: sticky; top: calc(var(--page-head-bottom, 160px) + var(--space-64)); }
+
+/* ── телефон и узкое окно ── */
+@media (max-width: 799px) {
+  .dct-in { position: static; transform: none; padding: var(--space-8) 0 0; }
+  .match-cover.is-compact .dct-in { position: static; transform: none; }
+  .dct-bar, .dct-in { overflow-x: auto; }
+  .dc-inside { grid-template-columns: minmax(0, 1fr); }
+  .dc-pause__body, .dc-pause--compact .dc-pause__body { grid-template-columns: minmax(0, 1fr); }
+  .dc-ladder__row { grid-template-columns: minmax(0, 1fr) 56px 20px 56px minmax(0, 1fr); gap: var(--space-4); }
+  .dc-ladder__row > :nth-child(2), .dc-ladder__row > :nth-child(6) { display: none; }
+  .dc-ladder__pl b { font: var(--type-caption-1-strong); }
+  .dc-win { flex-direction: column; gap: var(--space-12); }
+  .dc-win__goat { width: 96px; }
+  .dc-win__big { font: var(--type-large-title); }
+  .dc-recap { grid-template-columns: 48px minmax(0, 1fr) auto; }
+  .dc-recap > :nth-child(4), .dc-recap__mvp { display: none; }
+}
