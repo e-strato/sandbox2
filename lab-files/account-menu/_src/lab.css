@@ -88,3 +88,43 @@ button.site-header-account__row { width: 100%; border: 0; background: none; text
 .popover.lab-lang-pop { box-sizing: border-box; width: 216px; padding: var(--space-4); }
 .lab-lang-pop .lab-langs { max-height: 216px; }
 .popover.lab-lang-pop { z-index: var(--z-top); }
+
+/* v14 — ровные края меню аватара (дирижёр 14.12: «у аватара отступ больше, у строки меньше»): одна линия 12 слева и справа —
+   аватар, подписи групп, текст строк, переключатели и «›»; черта между строками — от того же края */
+body:is([data-v="v14"], [data-v="v15"]) .account-menu__me { padding: var(--space-4) var(--space-12) var(--space-8); }
+body:is([data-v="v14"], [data-v="v15"], [data-v="v16"], [data-v="v17"]) .menu-row { padding: 0 var(--space-12); }
+body:is([data-v="v14"], [data-v="v15"]) .menu-row + .menu-row::before { right: var(--space-12); }
+
+/* v15 — вид разделения меню аватара (дирижёр 14.12: «черта между строками есть, между группами нет — предложи идею»); края — как v14 */
+/* 1 · без черт: группы разделяет только промежуток 12 */
+body[data-v="v15"][data-sep="gap"] .menu-row + .menu-row::before { display: none; }
+body[data-v="v15"][data-sep="gap"] .menu-group + .menu-group { margin-top: var(--space-12); }
+/* 2 · черта между группами во всю ширину меню, внутри групп черт нет, подписи групп нет */
+body[data-v="v15"][data-sep="lines"] .menu-row + .menu-row::before, body[data-v="v15"][data-sep="lines"] .menu-group__title { display: none; }
+body[data-v="v15"][data-sep="lines"] .account-menu__me, body[data-v="v15"][data-sep="lines"] .menu-group + .menu-group { margin-top: 0; padding-bottom: var(--space-8); border-bottom: 1px solid var(--c-border); margin-bottom: var(--space-8); }
+body[data-v="v15"][data-sep="lines"] .menu-group:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+/* 3 · группы плашками (как настройки iOS): каждая группа — светлая плашка, внутри черта; подпись над плашкой */
+body[data-v="v15"][data-sep="plates"] .menu-group__box { background: var(--c-surface-2); }
+body[data-v="v15"][data-sep="plates"] .menu-group + .menu-group { margin-top: var(--space-8); }
+body[data-v="v15"][data-sep="plates"] .account-menu__me { padding-left: var(--space-12); }
+/* 4 · черта везде: между всеми строками и группами одинаковая */
+body[data-v="v15"][data-sep="all"] .menu-group__title { display: none; }
+body[data-v="v15"][data-sep="all"] .menu-group + .menu-group, body[data-v="v15"][data-sep="all"] .account-menu__me + .menu-group { margin-top: 0; border-top: 1px solid var(--c-border); }
+body[data-v="v15"][data-sep="all"] .account-menu__me { padding-bottom: var(--space-8); }
+body[data-v="v15"][data-sep="all"] .menu-row + .menu-row::before { left: 0; right: 0; }   /* черта во всю ширину — как между группами */
+
+/* v16 — «черта между группами» (v15 · 2) с ровными отступами (дирижёр 14.12: «сверху неравномерно, снизу мелко, у „Выйти“ — ровнее»):
+   20 до краёв меню со всех сторон (8 меню + 12), 12 с обеих сторон черты — до букв и до аватара. У строки 36 над и под буквами по 9 — добираем оптикой 3; блок «кто вошёл» на 4 выше аватара — сверху и снизу 10 */
+body[data-v="v16"] .menu-group__title, body[data-v="v16"] .menu-row + .menu-row::before { display: none; }
+body[data-v="v16"] .account-menu__me { padding: var(--space-10) var(--space-12); border-bottom: 1px solid var(--c-border); }
+body[data-v="v16"] .menu-group, body[data-v="v16"] .menu-group + .menu-group { margin: 0; padding: 3px 0; border-bottom: 1px solid var(--c-border); }
+body[data-v="v16"] .menu-group:last-child { border-bottom: 0; }
+
+/* v17 — отступы считаем от плашки строки (её видно при наведении), не от букв (дирижёр 15.12: «у „Выйти“ до черты меньше, чем до края; у шапки сверху больше, чем до черты»):
+   плашка → черта 8 и плашка → край меню 8 (поле меню); блок «кто вошёл» — 20 до края и 20 до черты (8 + 10 + 2 — блок с ником на 4 выше аватара) */
+body[data-v="v17"] .menu-group__title, body[data-v="v17"] .menu-row + .menu-row::before { display: none; }
+body[data-v="v17"] .account-menu__me { margin-bottom: var(--space-8); padding: var(--space-10) var(--space-12); }
+body[data-v="v17"] .menu-group, body[data-v="v17"] .menu-group + .menu-group { margin: 0; padding: var(--space-8) 0; border-top: 1px solid var(--c-border); }
+body[data-v="v17"] .menu-group:last-child { padding-bottom: 0; }
+body[data-v="v17"] .account-menu__me + .menu-group { margin-top: 0; }
+body[data-v="v17"] .popover.site-header-account { gap: 0; }   /* всплывашка ставит 2 между блоками — отступы держат сами группы */

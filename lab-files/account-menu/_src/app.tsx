@@ -19,11 +19,12 @@ configureSiteMatchHref((m) => `../ui-pages/match-engine.html?state=${MST[m.state
 
 type V = 'in' | 'guest'
 const q = new URLSearchParams(location.search)
-const st = { viewer: (q.get('viewer') as V) || 'in', page: q.get('page') || 'schedule', av: q.get('av') || 'heroes', lf: q.get('lf') || 'both' }
 const VN = +(document.body.dataset.v ?? 'v1').slice(1)   // номер версии числом
+const st = { viewer: (q.get('viewer') as V) || 'in', page: q.get('page') || 'schedule', av: q.get('av') || (VN >= 14 ? 'pixelbot' : 'heroes'), lf: q.get('lf') || 'both', sep: q.get('sep') || 'gap' }
+if (VN === 15) document.body.dataset.sep = st.sep   // v15: вид разделения меню — стили в lab.css
 const V3 = VN >= 3
 const V8 = VN === 8
-const go = () => { const u = new URLSearchParams(); if (st.viewer !== 'in') u.set('viewer', st.viewer); if (st.page !== 'schedule') u.set('page', st.page); if (st.av !== 'heroes') u.set('av', st.av); if (st.lf !== 'both') u.set('lf', st.lf); history.replaceState(null, '', '?' + u) }
+const go = () => { const u = new URLSearchParams(); if (st.viewer !== 'in') u.set('viewer', st.viewer); if (st.page !== 'schedule') u.set('page', st.page); if (st.av !== (VN >= 14 ? 'pixelbot' : 'heroes')) u.set('av', st.av); if (st.lf !== 'both') u.set('lf', st.lf); if (st.sep !== 'gap') u.set('sep', st.sep); history.replaceState(null, '', '?' + u) }
 
 function App() {
   const [viewer, setViewer] = useState<V>(st.viewer)
@@ -38,9 +39,10 @@ const AXES = [
   { key: 'page', name: 'Страница', options: [['schedule', 'Расписание'], ['terms', 'Соглашение'], ['privacy', 'Конфиденциальность']] },
 ] as const
 const LF = { key: 'lf', name: 'Язык', options: [['both', 'Флаг + RU'], ['flag', 'Только флаг']] } as const
-const AV = { key: 'av', name: 'Аватары', options: [['heroes', 'Герои Доты'], ['lorelei', 'Lorelei · CC0'], ['notionists', 'Notionists · CC0'], ['thumbs', 'Thumbs · CC0']] } as const
+const SEP = { key: 'sep', name: 'Разделение', options: [['gap', 'Без черт, промежутки'], ['lines', 'Черта между группами'], ['plates', 'Группы плашками'], ['all', 'Черта везде']] } as const
+const AV = { key: 'av', name: 'Аватары', options: [['heroes', 'Герои Доты'], ['lorelei', 'Lorelei · CC0'], ['notionists', 'Notionists · CC0'], ['thumbs', 'Thumbs · CC0'], ['pixelbot', 'Pixelbot · CC0']] } as const
 ;(window as unknown as { LAB: unknown }).LAB = { view: 'toolbar', flows: () => [], go() {}, cur: () => ({ f: 0, i: 0 }),
-  axes: () => [...AXES, ...(V3 ? [AV] : []), ...(V8 ? [LF] : [])].map((a) => ({ key: a.key, name: a.name, value: st[a.key], options: a.options.map(([v, label]) => ({ v, label })) })),
-  set(k: 'viewer' | 'page' | 'av' | 'lf', x: string) { (st as Record<string, string>)[k] = x; go(); location.reload() }, toggles: () => [], toggle() {}, caption: () => '' }
+  axes: () => [...AXES, ...(V3 ? [AV] : []), ...(V8 ? [LF] : []), ...(VN === 15 ? [SEP] : [])].map((a) => ({ key: a.key, name: a.name, value: st[a.key], options: a.options.map(([v, label]) => ({ v, label })) })),
+  set(k: 'viewer' | 'page' | 'av' | 'lf' | 'sep', x: string) { (st as Record<string, string>)[k] = x; go(); location.reload() }, toggles: () => [], toggle() {}, caption: () => '' }
 
 createRoot(document.getElementById('root')!).render(<App />)

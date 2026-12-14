@@ -12,14 +12,25 @@
   const MODES = [
     { v: 'why', label: 'Повод' }, { v: 'score', label: 'Счёт' }, { v: 'logos', label: 'Логотипы' }, { v: 'time', label: 'Время' },
   ]
-  const V = document.body.dataset.v
+  // v51–v54 (дирижёр 14.12: «не нравится, как текст перестраивается между 1 и 2 строками»): cap = flip · слова переезжают, reveal · строка открывается окном, dots · многоточие, swap · сменяются
+  { const c = new URLSearchParams(location.search).get('cap'); if (c) document.body.dataset.cap = c }
+  if (new URLSearchParams(location.search).has('bare')) document.body.dataset.bare = ''   // v50: просто подборка — без подложки виджета и заголовка
+  if (new URLSearchParams(location.search).has('embed')) document.body.dataset.embed = ''   // v49: баннер внутри главной — без подписи «Откуда» и полей страницы
+  let V = document.body.dataset.v
+  // v38–v40 (дирижёр 14.12: «анимация раскрытия плохая»): data-anim — win · окно открывает одну широкую картинку, без растяжения; fade · без раскрытия, ряд проявляется; slot · большая карточка стоит на месте, меняется содержимое
+  const ANIM = document.body.dataset.anim
   // v36–v37 (Claude-D, дирижёр 14.12): на месте серых сцен и афиш — генерации Codex. Файлы: _img/<сцена>/<N>.jpg (16 : 9) и _img/<сцена>/<N>-poster.jpg (2 : 3).
   // Нет файла — под ним остаётся серый вайрфрейм. N — стиль генерации (панель «Генерация»); 0 — без картинок.
-  const GEN = [{ v: '1', label: 'Фото' }, { v: '2', label: 'Иллюстрация' }, { v: '3', label: 'Графика' }, { v: '4', label: '3D' }, { v: '0', label: 'Вайрфрейм' }]
+  const GEN = [{ v: '5', label: 'Иллюстрация · по центру' }, { v: '1', label: 'Фото' }, { v: '2', label: 'Иллюстрация' }, { v: '3', label: 'Графика' }, { v: '4', label: '3D' }, { v: '0', label: 'Вайрфрейм' }]
   let gen = document.body.dataset.gen ?? '0'
+  // v45 (дирижёр 14.12: «текст не всегда читабелен»): подложка текста — переключатель в панели
+  const READ = [{ v: 'shadowwhite', label: 'Тень + белый заголовок' }, { v: 'blurwhite', label: 'Размытие + белый заголовок' }, { v: 'blur', label: 'Размытие снизу' }, { v: 'below', label: 'Текст под картинкой' }, { v: 'glass', label: 'Стеклянная плашка' }, { v: 'shadow', label: 'Тень у текста' }]
+  const wideUrl = (m) => `_img/${SLUG[m.why]}/${gen}.jpg`
+  // v44: набор 5 (Codex, композиция по центру) — пока файла нет, под ним видна иллюстрация 2
+  const wideBg = (m) => gen === '5' ? `url('${wideUrl(m)}'), url('_img/${SLUG[m.why]}/2.jpg')` : `url('${wideUrl(m)}')`
   const SLUG = { 'Решающая карта': 'duel', 'Финал': 'final', 'Андердог': 'underdog', 'Фаворит': 'favorite', 'Против бывших': 'ex-team', 'Игрок в фокусе': 'player' }
   const genImg = (m, poster) => gen === '0' ? '' : `<div class="gen-img" style="background-image:url('_img/${SLUG[m.why]}/${gen}${poster ? '-poster' : ''}.jpg')"></div>`
-  const SRC = {
+  const SRC_ALL = {
     kp: ['Кинопоиск', 'ряд афиш, карточка в фокусе шире остальных, ряд едет к ней'],
     nf: ['Netflix, главная 2025', 'рамка фокуса стоит слева, ряд едет под неё, вертикальная афиша раскрывается в широкую'],
     okko: ['Okko, megogo', 'карусель: в центре крупно, соседи по краям'],
@@ -52,7 +63,8 @@
     s365: ['365Scores, «Featured Match»', 'карточка матча: лига, отсчёт, команды на своих цветах, дата · время; ссылки в страницу матча'],
     city: ['Man City', 'большой анонс слева, справа — карточка «Следующий матч» с кнопками'],
     start: ['START', 'большое промо сверху, ряд обложек под ним — выбранная ведёт промо'],
-  }[V]
+  }
+  let SRC = SRC_ALL[V]
   let hover = false
   let mode = new URLSearchParams(location.search).get('m') || 'why', cur = 0, timer = null
   const DUR = 6000
@@ -406,7 +418,16 @@
     <div class="etags ${sz}">${etag(sz === 'L' ? m.a : m.sa, sz)}<span class="mid">vs</span>${etag(sz === 'L' ? m.b : m.sb, sz)}</div>
     <div class="${sz === 'L' ? 'date-l' : 'sub-s'}">${m.live ? `Идёт · ${m.map} · ${m.clock}` : m.when}</div>`
   // v18: тег команды как EntityTag v3 — картинка квадратом (скругление 4), без подложки, имя шрифтом строки
-  const etag = (n, sz) => `<span class="etag ${sz}"><span class="etag-pic"></span><span>${n}</span></span>`
+  // v41–v43 (дирижёр 14.12: «если теги — то и логотипы команд»): лого из общей базы лаб; нет в базе — квадрат с тегом
+  const LOGO = { 'Team Spirit': 'team-spirit', Spirit: 'team-spirit', 'Tundra Esports': 'tundra-esports', Tundra: 'tundra-esports', 'Team Falcons': 'team-falcons', Falcons: 'team-falcons', 'Nigma Galaxy': 'nigma-galaxy', Nigma: 'nigma-galaxy', 'Team Liquid': 'team-liquid', Liquid: 'team-liquid', 'BetBoom Team': 'betboom-team', BetBoom: 'betboom-team', PARIVISION: 'parivision' }
+  const TAG = { 'Gaimin Gladiators': 'GG', GG: 'GG' }
+  const etagPic = (n) => !('logos' in document.body.dataset) ? '<span class="etag-pic"></span>' : LOGO[n] ? `<span class="etag-pic etag-pic--logo"><img src="../_db/img/teams-fit/${LOGO[n]}.png" alt="" /></span>` : `<span class="etag-pic etag-pic--tag">${TAG[n] ?? n.slice(0, 2)}</span>`
+  // v47 (дирижёр 14.12): тег команды — ссылка на её страницу; навёл на тег — подсветка, клик — на команду, а не по карточке
+  // v48 (дирижёр 14.12: «реальные теги, без подчёркивания»): тег продукта EntityTag v3 (команда, размер S) — копия его CSS в _entity-tag.css; плашка при наведении, клик — на команду
+  const etagDs = (n, sz) => LOGO[n]
+    ? `<a class="entity-tag entity-tag--${sz === 'L' ? 'l' : 's'} entity-tag--team" href="../ui-pages/team-engine.html?team=${LOGO[n]}" target="_blank" rel="noopener" title="${n}"><span class="entity-tag__pic"><img src="../_db/img/teams-fit/${LOGO[n]}.png" alt="" /></span><span class="entity-tag__name">${n}</span></a>`
+    : `<span class="entity-tag entity-tag--${sz === 'L' ? 'l' : 's'} entity-tag--team entity-tag--plain"><span class="entity-tag__pic entity-tag__pic--none etag-pic--tag">${TAG[n] ?? n.slice(0, 2)}</span><span class="entity-tag__name">${n}</span></span>`
+  const etag = (n, sz) => 'ds' in document.body.dataset ? etagDs(n, sz) : 'links' in document.body.dataset && LOGO[n] ? `<a class="etag etag--link ${sz}" href="../ui-pages/team-engine.html?team=${LOGO[n]}" target="_blank" rel="noopener">${etagPic(n)}<span>${n}</span></a>` : `<span class="etag ${sz}">${etagPic(n)}<span>${n}</span></span>`
   const textEtag = (m, sz) => `<div class="${sz === 'L' ? 'ttl-m' : 'ttl-s'} why">${m.hook}</div>
     <div class="etags ${sz}">${etag(sz === 'L' ? m.a : m.sa, sz)}<span class="mid">vs</span>${etag(sz === 'L' ? m.b : m.sb, sz)}</div>
     <div class="${sz === 'L' ? 'date-l' : 'sub-s'}">${m.live ? `<span class="live">LIVE</span> ${m.map} · ${m.clock}` : m.when}</div>`
@@ -419,25 +440,39 @@
     let at = N + cur
     const blk = root.querySelector('.blk')
     blk.innerHTML = `${head()}<div class="nf-view" style="height:${HF}px"><div class="nf-track">${L.map((m, j) => `<div class="nf-card" data-j="${j}" style="height:${H}px">
-        <div class="nf-art nf-v">${PERSON(1, 'var(--w-hover)').replace('width:100%;height:92%', 'width:100%;height:62%')}</div>
+        ${ANIM === 'win' && gen !== '0' ? `<div class="gen-win" style="background-image:${wideBg(m)}"></div>` : ''}${'read' in document.body.dataset ? '<div class="read-blur"></div>' : ''}
+        <div class="nf-art nf-v">${PERSON(1, 'var(--w-hover)').replace('width:100%;height:92%', 'width:100%;height:62%')}${genImg(m, true)}</div>
         <div class="nf-art nf-h">${grow ? `<div style="position:absolute;top:0;bottom:0;left:-62%;width:162%">${sceneArt(m).replace(/<span class="scene-cap">.*<\/span>/, '')}</div><div class="shade"></div>` : small ? `<div style="position:absolute;inset:0;transform:scale(.78);transform-origin:right top">${sceneArt(m).replace(/<span class="scene-cap">.*<\/span>/, '')}</div><span class="scene-cap">${SCENE[m.why][0]}</span>` : mid ? `<div style="position:absolute;inset:0;left:-22%">${sceneArt(m).replace(/<span class="scene-cap">.*<\/span>/, '')}</div><span class="scene-cap">${SCENE[m.why][0]}</span><div class="shade"></div>` : tagged === 3 ? sceneArt(m) : `<div style="position:absolute;right:0;top:0;bottom:0;width:62%">${PERSON(-1, 'var(--w-zinc-500)')}</div>`}<div class="shade-l"></div></div>
         <div class="shade nf-sh"></div>
         <div class="tx nf-cap">${tagged === 3 ? textV19(m, 'S') : tagged === 2 ? textEtag(m, 'S') : tagged ? textTag(m, 'S') : text(m, 'S')}</div>
-        <div class="tx nf-big">${grow ? textV19(m, 'S') : tagged === 3 ? textV19(m, 'L') : tagged === 2 ? textEtag(m, 'L') : tagged ? textTag(m, 'L') : text(m, 'M') + cta(m)}</div></div>`).join('')}</div></div><div style="margin-top:var(--space-12)" class="nf-bars"></div>`
+        <div class="tx nf-big">${grow ? textV19(m, 'S') : tagged === 3 ? textV19(m, 'L') : tagged === 2 ? textEtag(m, 'L') : tagged ? textTag(m, 'L') : text(m, 'M') + cta(m)}</div></div>`).join('')}</div>${ANIM === 'slot' ? `<div class="nf-hero" style="left:${VIEW / 2 - WF / 2}px;width:${WF}px;height:${HF}px">${M.map((m, k) => `<div class="nf-hl" data-k="${k}">${gen !== '0' ? `<div class="gen-win" style="background-image:url('${wideUrl(m)}')"></div>` : `<div class="nf-hl-wire">${sceneArt(m).replace(/<span class="scene-cap">.*<\/span>/, '')}</div>`}<div class="shade-l"></div><div class="shade"></div><div class="tx nf-big">${textV19(m, 'L')}</div></div>`).join('')}</div>` : ''}</div><div style="margin-top:var(--space-12)" class="nf-bars"></div>`
     const track = blk.querySelector('.nf-track'), cards = [...blk.querySelectorAll('.nf-card')], barsEl = blk.querySelector('.nf-bars')
     const apply = () => {
       cards.forEach((c, j) => { c.classList.toggle('on', j === at); c.style.width = (j === at ? WF : W) + 'px'; if (grow) c.style.height = (j === at ? HF : H) + 'px' })
-      track.style.transform = `translateX(${center ? VIEW / 2 - (at * (W + G) + WF / 2) : -at * (W + G)}px)`
+      const VW = 'embed' in document.body.dataset ? blk.querySelector('.nf-view').clientWidth : VIEW   // v49: внутри главной — по реальной ширине колонки
+      track.style.transform = `translateX(${center ? VW / 2 - (at * (W + G) + WF / 2) : -at * (W + G)}px)`
       cur = at % N; barsEl.innerHTML = bars()
+      blk.querySelectorAll('.nf-hl').forEach((h) => h.classList.toggle('on', +h.dataset.k === at % N))
     }
     const jump = () => { // бесшовно: ушли в третью копию — тихо вернуться во вторую
       if (at < 2 * N && at >= N) return
       blk.classList.add('nf-still'); at = N + (at % N); apply(); void track.offsetWidth; blk.classList.remove('nf-still')
     }
     track.addEventListener('transitionend', (e) => { if (e.target === track) jump() })
-    nfGo = (k) => { at = k; apply(); tick() }
+    // v51: слова переезжают — запомнить места слов, перестроить, сдвинуть слова обратно и отпустить (FLIP)
+    const words = () => [...blk.querySelectorAll('.nf-cap .why .w')]
+    const flip = (go) => {
+      const ws = words(), a = ws.map((w) => [w.offsetLeft, w.offsetTop])
+      go()
+      ws.forEach((w, i) => { const dx = a[i][0] - w.offsetLeft, dy = a[i][1] - w.offsetTop; if (!dx && !dy) return
+        w.style.transition = 'none'; w.style.transform = `translate(${dx}px, ${dy}px)`
+        requestAnimationFrame(() => requestAnimationFrame(() => { w.style.transition = 'transform .7s cubic-bezier(.65,0,.35,1)'; w.style.transform = '' })) })
+    }
+    nfGo = (k) => { if (document.body.dataset.cap === 'flip') return flip(() => { at = k; apply() }), tick()
+      at = k; apply(); if (ANIM === 'fade') { blk.querySelector('.nf-view').animate([{ opacity: .3 }, { opacity: 1 }], { duration: 380, easing: 'ease-out' }); jump() } tick() }
     nfAt = () => at
     blk.classList.add('nf-still'); apply(); void track.offsetWidth; blk.classList.remove('nf-still')
+    if (document.body.dataset.cap === 'flip') blk.querySelectorAll('.nf-cap .why').forEach((e) => { e.innerHTML = e.textContent.trim().split(/\s+/).map((w) => `<span class="w">${w}</span>`).join(' ') })
   }
   let nfGo = null, nfAt = null
   const root = document.getElementById('w')
@@ -462,6 +497,7 @@
   root.addEventListener('click', (e) => {
     const b = e.target.closest('[data-go]'); if (b) return step(+b.dataset.go)
     const xc = e.target.closest('.xl-p'); if (xc) return nfGo(+xc.dataset.j)
+    if (e.target.closest('a.etag--link, a.entity-tag')) return
     const nc = e.target.closest('.nf-card[data-j]'); if (nc) return nfGo(+nc.dataset.j)
     const kc = e.target.closest('.kp-card'); if (kc) return kpGo(+kc.dataset.j)
     const c = e.target.closest('[data-i]'); if (c && V !== 'prime') go(+c.dataset.i)
@@ -472,8 +508,8 @@
   window.LAB = {
     view: 'toolbar', flows: () => [], go() {}, cur: () => ({ f: 0, i: 0 }), toggles: () => [], toggle() {},
     caption: () => `${SRC[0]}: ${SRC[1]}`,
-    axes: () => document.body.dataset.gen != null ? [{ key: 'gen', name: 'Генерация', value: gen, options: GEN }] : V === 'kp4' || V === 'kp5' || V === 'kp6' || V === 'kp7' || V === 'kp8' || V === 'kp9' || V.startsWith('r5') || V.startsWith('rw') || V.startsWith('x') ? [] : [{ key: 'main', name: 'Главное', value: mode, options: MODES }],
-    set(k, x) { if (k === 'main') { mode = x; render(); subs.forEach((f) => f()) } if (k === 'gen') { gen = x; render(); subs.forEach((f) => f()) } },
+    axes: () => document.body.dataset.gen != null ? [{ key: 'gen', name: 'Генерация', value: gen, options: GEN }, ...(ANIM ? [{ key: 'text', name: 'Текст', value: V, options: [{ v: 'kp6', label: 'Слева' }, { v: 'kp7', label: 'По центру' }] }] : []), ...('read' in document.body.dataset && !document.body.dataset.readOpts?.match(/^\S+$/) ? [{ key: 'read', name: 'Подложка текста', value: document.body.dataset.read, options: document.body.dataset.readOpts ? READ.filter((o) => document.body.dataset.readOpts.split(' ').includes(o.v)) : READ }] : [])] : V === 'kp4' || V === 'kp5' || V === 'kp6' || V === 'kp7' || V === 'kp8' || V === 'kp9' || V.startsWith('r5') || V.startsWith('rw') || V.startsWith('x') ? [] : [{ key: 'main', name: 'Главное', value: mode, options: MODES }],
+    set(k, x) { if (k === 'main') { mode = x; render(); subs.forEach((f) => f()) } if (k === 'gen') { gen = x; render(); subs.forEach((f) => f()) } if (k === 'read') { document.body.dataset.read = x; subs.forEach((f) => f()) } if (k === 'text') { V = x; document.body.dataset.v = x; SRC = SRC_ALL[V]; render(); subs.forEach((f) => f()) } },
   }
   render(); tick()
 })()

@@ -223,3 +223,121 @@ body[data-bleed] .nf-view { margin: 0 calc(-1 * var(--pad-block)); }
 
 /* v36–v37 (Claude-D): генерация поверх серой сцены / афиши; нет файла — фона нет, видна сцена */
 .gen-img { position: absolute; inset: 0; z-index: 0; background: center / cover no-repeat; }
+/* под текстом на картинке — плотнее, чем на сером вайрфрейме: слева (v36) и снизу (v37) */
+.nf-h:has(.gen-img) .shade-l { background: linear-gradient(90deg, var(--w-black-90), var(--w-black-72) 50%, transparent 90%); }
+.nf-card:has(.gen-img) .nf-sh, body[data-v="kp7"] .nf-h:has(.gen-img) .shade { background: linear-gradient(0deg, var(--w-black-90), var(--w-black-60) 40%, transparent 70%); }
+
+/* v38–v40 (Claude-D, 14.12): анимация раскрытия */
+/* win — одна широкая картинка на карточку: высота по карточке, прижата вправо; карточка растёт — окно открывает картинку, она не тянется и не меняется */
+.gen-win { position: absolute; inset: 0; background: right center / cover no-repeat; }
+body[data-anim="win"] .nf-card > .gen-win { background-size: auto 100%; }
+body[data-anim="win"] .nf-card:has(.gen-win) .gen-img, body[data-anim="win"] .nf-card:has(.gen-win) .nf-art svg { display: none; }
+body[data-anim="win"] .nf-card:has(.gen-win) .nf-art { background: none; }
+body[data-anim="win"] .nf-h { transform: none; }
+/* fade — без раскрытия: ширина и сдвиг сразу, весь ряд проявляется (анимация — в _wire.js) */
+body[data-anim="fade"] :is(.nf-track, .nf-card, .nf-art, .nf-big, .nf-cap, .nf-sh) { transition: none !important; }
+/* slot — большая карточка стоит в центре, под ней проезжают афиши; внутри меняются картинка и текст */
+.nf-hero { position: absolute; top: 0; z-index: 2; overflow: hidden; border-radius: var(--radius-card); background: var(--w-hover); pointer-events: none; }
+.nf-hl { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; }
+.nf-hl.on { opacity: 1; }
+.nf-hl-wire { position: absolute; inset: 0; }
+.nf-hero .nf-big { opacity: 1; transform: none; }
+.nf-hl:has(.gen-win) .shade-l { background: linear-gradient(90deg, var(--w-black-90), var(--w-black-72) 50%, transparent 90%); }
+body[data-v="kp7"] .nf-hl .shade-l { display: none; }
+body[data-v="kp7"] .nf-hl:has(.gen-win) .shade { background: linear-gradient(0deg, var(--w-black-90), var(--w-black-60) 40%, transparent 70%); }
+body[data-anim="slot"] .nf-card.on > * { visibility: hidden; }
+
+/* v41–v43 (Claude-D, 14.12): окно из центра — картинка привязана к центру карточки и стоит, пока окно раскрывается в обе стороны */
+body[data-anchor="center"] .nf-card > .gen-win { background-position: center; transition: transform .7s cubic-bezier(.65,0,.35,1); }
+/* логотипы команд в тегах */
+.etag-pic--logo { background: none; border-radius: 0; }
+.etag-pic--logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.etag-pic--tag { display: inline-flex; align-items: center; justify-content: center; font: var(--type-caption-2-medium); color: var(--w-white); }
+/* текст большой карточки — фиксированной ширины: окно его открывает, строки не перестраиваются на ходу */
+body[data-txt] .nf-big { right: auto; left: var(--space-20); width: 494px; }
+/* swap — подпись афиши и большой текст сменяются одновременно, без паузы */
+body[data-txt="swap"] .nf-big { transform: none; transition: opacity .3s ease; }
+body[data-txt="swap"] .nf-card.on .nf-big { transition: opacity .5s ease .1s; }
+body[data-txt="swap"] .nf-card.on .nf-cap { transition: opacity .25s ease; }
+body[data-txt="swap"] .nf-cap { transition: opacity .4s ease .3s; }
+/* rise — окно раскрылось, строки поднимаются по очереди; картинка медленно приближается, пока карточка открыта */
+body[data-txt="rise"] .nf-big, body[data-txt="rise"] .nf-card.on .nf-big { opacity: 1; transform: none; transition: none; }
+body[data-txt="rise"] .nf-big > * { opacity: 0; transform: translateY(var(--space-12)); transition: opacity .2s ease, transform .2s ease; }
+body[data-txt="rise"] .nf-card.on .nf-big > * { opacity: 1; transform: none; transition: opacity .45s ease .5s, transform .6s cubic-bezier(.2,.7,.2,1) .5s; }
+body[data-txt="rise"] .nf-card.on .nf-big > :nth-child(2) { transition-delay: .6s; }
+body[data-txt="rise"] .nf-card.on .nf-big > :nth-child(3) { transition-delay: .7s; }
+body[data-txt="rise"] .nf-card.on > .gen-win { transform: scale(1.06); transition: transform 8s linear; }
+/* grow — одна подпись: на афише маленькая, при раскрытии растёт до крупной; не пропадает */
+body[data-txt="grow"] .nf-big { display: none; }
+body[data-txt="grow"] .nf-cap { left: var(--space-16); right: auto; bottom: var(--space-16); width: 168px; transform-origin: left bottom; transition: transform .7s cubic-bezier(.65,0,.35,1); }
+body[data-txt="grow"] .nf-card.on .nf-cap { opacity: 1; transform: scale(1.45); transition: transform .7s cubic-bezier(.65,0,.35,1); }
+body[data-txt="grow"][data-v="kp7"] .nf-cap { left: 50%; transform: translateX(-50%); transform-origin: center bottom; }
+body[data-txt="grow"][data-v="kp7"] .nf-card.on .nf-cap { transform: translateX(-50%) scale(1.45); }
+body[data-txt="grow"] .nf-card.on .nf-sh { opacity: 1; }
+body[data-txt] .nf-card:has(.gen-win) .scene-cap { display: none; }   /* подпись сцены — для вайрфрейма; на картинке не нужна */
+
+/* v44 (Claude-D, 14.12): картинка — одна на карточку, главное в средней трети; на афише видна середина, при раскрытии окно открывает края и картинка растёт; без чёрной заливки слева */
+body[data-grow] .nf-card > .gen-win { background-size: auto 100%; background-position: center; transform-origin: center 40%; transition: transform .7s cubic-bezier(.65,0,.35,1); }
+body[data-grow] .nf-card.on > .gen-win { transform: scale(1.08); }
+body[data-grow] .nf-card:has(.gen-win) .nf-h .shade-l { display: none; }
+body[data-grow] .nf-card:has(.gen-win) .nf-h .shade, body[data-grow] .nf-card:has(.gen-win) .nf-sh { background: linear-gradient(0deg, var(--w-black-85), var(--w-black-40) 30%, transparent 55%); }
+body[data-grow] .nf-card:has(.gen-win) .nf-h > div:first-child { opacity: 1; }
+
+/* v45 (Claude-D, 14.12): читаемость текста на картинке — data-read */
+.read-blur { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 48%; pointer-events: none; }
+/* 1 · размытие снизу: картинка под текстом размыта, затемнение выше и плотнее */
+body:is([data-read="blur"], [data-read="blurwhite"]) .nf-card:has(.gen-win) .read-blur { display: block; backdrop-filter: blur(18px); -webkit-mask-image: linear-gradient(0deg, var(--w-black) 45%, transparent); mask-image: linear-gradient(0deg, var(--w-black) 45%, transparent); }
+body:is([data-read="blur"], [data-read="blurwhite"]) .nf-card:has(.gen-win) :is(.nf-sh, .nf-h .shade) { background: linear-gradient(0deg, var(--w-black-90), var(--w-black-72) 30%, var(--w-black-30) 55%, transparent 75%); }
+/* 2 · белый заголовок — фиолетовый повод спорит с фиолетовыми картинками */
+body[data-read="blurwhite"] .nf-card .nf-cap .why { color: var(--w-white); }
+/* 3 · текст под картинкой: картинка сверху, текст на тёмной полосе */
+body[data-read="below"] .nf-card:has(.gen-win) { background: var(--w-surface-95); }
+body[data-read="below"] .nf-card > .gen-win { bottom: 44%; background-size: cover; }
+body[data-read="below"] .nf-card.on > .gen-win { transform: none; }
+body[data-read="below"] .nf-card:has(.gen-win) :is(.nf-sh, .nf-h .shade) { display: none; }
+body[data-read="below"] .nf-card:has(.gen-win) .nf-cap { bottom: var(--space-12); }
+/* 4 · стеклянная плашка под текстом */
+body[data-read="glass"] .nf-card:has(.gen-win) .nf-cap { padding: var(--space-10); border-radius: var(--radius-card); background: var(--w-black-55); backdrop-filter: blur(14px); }
+body[data-read="glass"] .nf-card:has(.gen-win) :is(.nf-sh, .nf-h .shade) { display: none; }
+/* 5 · тень у текста */
+body[data-read="shadow"] .nf-card .nf-cap { text-shadow: 0 1px 2px var(--w-black-90), 0 0 18px var(--w-black-85); }
+
+/* v47 (Claude-D, 14.12): тень у текста + белый заголовок; теги команд — ссылки */
+body[data-read="shadowwhite"] .nf-card .nf-cap { text-shadow: 0 1px 2px var(--w-black-90), 0 0 18px var(--w-black-85); }
+body[data-read="shadowwhite"] .nf-card .nf-cap .why { color: var(--w-white); }
+.etag--link { position: relative; z-index: 1; margin: calc(-1 * var(--space-2)) calc(-1 * var(--space-4)); padding: var(--space-2) var(--space-4); border-radius: var(--radius-4); color: inherit; text-decoration: none; cursor: pointer; transition: background .15s ease; }
+.etag--link:hover { background: var(--w-white-19); }
+.etag--link:hover > span:last-child { text-decoration: underline; text-underline-offset: 2px; }
+
+/* v48 (Claude-D, 14.12): подпись при раскрытии не только растёт, но и расширяется — строки перестраиваются, повод встаёт в одну строку */
+body[data-wide] .nf-cap { transition: transform .7s cubic-bezier(.65,0,.35,1), width .7s cubic-bezier(.65,0,.35,1); }
+body[data-wide] .nf-card.on .nf-cap { width: 340px; transition: transform .7s cubic-bezier(.65,0,.35,1), width .7s cubic-bezier(.65,0,.35,1); }
+body[data-ds] .nf-cap .etags.S { gap: var(--space-2); }
+body[data-ds] .nf-cap .etags .mid { font: var(--type-body-1-medium); }
+
+/* v49 (Claude-D, 14.12): баннер внутри главной продукта — только сам блок */
+body[data-embed] { background: transparent; }
+body[data-embed] .page { width: auto; padding: 0; }
+body[data-embed] .src { display: none; }
+
+/* v50 (Claude-D, 14.12): на главной — просто подборка: без серой подложки и заголовка «Главные матчи», ряд во всю ширину страницы */
+body[data-bare] .blk { padding: 0; border-radius: 0; background: none; }
+body[data-bare] .blk > .hd { display: none; }
+body[data-bare] .nf-view { margin: 0; }
+
+/* v51–v54 (Claude-D, 14.12): подпись без перестроения строк на ходу */
+/* flip — ширина подписи меняется сразу, слова переезжают на новые места (JS), подпись растёт масштабом */
+body[data-cap="flip"] .nf-cap, body[data-cap="flip"] .nf-card.on .nf-cap { transition: transform .7s cubic-bezier(.65,0,.35,1); }
+body[data-cap="flip"] .nf-cap .why .w { display: inline-block; }
+/* reveal — повод всегда одной строкой; на афише края обрезает карточка, окно открывает строку вместе с картинкой */
+body[data-cap="reveal"] .nf-cap .why { white-space: nowrap; }
+/* dots — повод одной строкой с многоточием; подпись расширяется — строка дописывается */
+body[data-cap="dots"] .nf-cap .why { display: block; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+/* swap — маленькая подпись гаснет, большая проявляется на её месте; без масштаба и перестроения */
+body[data-cap="swap"] .nf-big { display: flex; opacity: 0; transform: none; transition: opacity .3s ease; }
+body[data-cap="swap"] .nf-card.on .nf-big { opacity: 1; transition: opacity .45s ease .15s; }
+body[data-cap="swap"] .nf-cap, body[data-cap="swap"] .nf-card.on .nf-cap { width: 168px; transform: translateX(-50%); }
+body[data-cap="swap"] .nf-card.on .nf-cap { opacity: 0; transition: opacity .25s ease; }
+body[data-cap="swap"] .nf-card .nf-big .ttl-m.why { color: var(--w-white); font: var(--type-title-2); }
+body[data-cap="swap"] .nf-cap { transition: opacity .3s ease .25s; }   /* уходящая карточка: маленькая подпись — после того, как погасла большая */
+body[data-cap="swap"] .nf-big { text-shadow: 0 1px 2px var(--w-black-90), 0 0 18px var(--w-black-85); }

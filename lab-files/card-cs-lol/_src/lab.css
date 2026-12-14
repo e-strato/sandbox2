@@ -1,0 +1,16 @@
+/* Страница лабы: карточки подряд, короткая подпись над каждой */
+body { margin: 0; background: var(--c-page); }
+.lab-gs { display: flex; flex-direction: column; gap: var(--space-24); padding: var(--space-24); }
+.lab-gs__case { display: flex; flex-direction: column; gap: var(--space-8); }
+.lab-gs__cap { margin: 0; font: var(--type-body-2); color: var(--c-text-2); }
+.lab-gs__group { display: flex; flex-direction: column; gap: var(--space-24); }
+.lab-gs__group + .lab-gs__group { padding-top: var(--space-24); border-top: 1px solid var(--c-border); }
+.lab-gs__gh { margin: 0; font: var(--type-title-1); color: var(--c-text); }
+.lab-gs__gh .num { color: var(--c-text-3); }
+/* v4: три колонки — Dota 2 | CS2 | LoL; карточка во всю ширину колонки (1376, как в «Матчах»), страница листается вбок */
+.lab-cols { display: flex; flex-direction: column; gap: var(--space-32); padding: var(--space-24); width: max-content; }
+.lab-cols__row { display: grid; grid-template-columns: repeat(3, 1376px); column-gap: var(--space-40); } /* вне-токенов: ширина колонки = ширина карточки в «Матчах» */
+.lab-cols__hd { position: sticky; top: 0; z-index: 2; padding: var(--space-12) 0; background: var(--c-page); }
+.lab-cols__grp { display: flex; flex-direction: column; gap: var(--space-24); }
+.lab-cols__grp-h { margin: 0; font: var(--type-title-2); color: var(--c-text-2); }
+.lab-cols__na { display: grid; place-items: center; min-height: 120px; border: 1px dashed var(--c-border); border-radius: var(--radius-widget); font: var(--type-body-2); color: var(--c-text-3); } /* вне-токенов: высота заглушки */

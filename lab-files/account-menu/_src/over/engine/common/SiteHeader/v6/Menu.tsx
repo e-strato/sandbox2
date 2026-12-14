@@ -161,7 +161,7 @@ const LN = +LV.slice(1)   // номер версии числом: строко�
 const NO_PROFILE = LV !== 'v1'
 /* аватары: набор — ?av= (оси лабы), выбор — localStorage */
 const HEROES = ['snapfire', 'crystal_maiden', 'lina', 'ogre_magi', 'tusk', 'pangolier', 'marci', 'hoodwink', 'dark_willow', 'techies']
-const AVSET = new URLSearchParams(typeof location !== 'undefined' ? location.search : '').get('av') || 'heroes'
+const AVSET = new URLSearchParams(typeof location !== 'undefined' ? location.search : '').get('av') || (LN >= 14 ? 'pixelbot' : 'heroes')   // v14+: в продукте — Pixelbot (дирижёр 14.12)
 const AVATARS = AVSET === 'heroes' ? HEROES.map((h) => img(`gs-match/img/heroes/${h}.png`)) : Array.from({ length: 10 }, (_, i) => `avatars/${AVSET}/${i + 1}.svg`)
 const LF = new URLSearchParams(typeof location !== 'undefined' ? location.search : '').get('lf') || 'both'
 const langOpt = (c: string, l: string, f: string, code: Lang) => LN >= 8

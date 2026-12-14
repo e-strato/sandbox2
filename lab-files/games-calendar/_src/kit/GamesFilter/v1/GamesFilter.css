@@ -1,0 +1,11 @@
+/* ЧЕРНОВИК для ui/ — GamesFilter v1 (лаба games-calendar v10): вид сегмента sm (ряд 30, пункт 24), выбранных — несколько; значок выбранной — цветом игры */
+.games-filter { display: inline-flex; flex: none; gap: var(--space-2); padding: 3px; border-radius: var(--radius-10); background: var(--w-mid-bg); }
+.games-filter__b { display: grid; place-items: center; min-width: 32px; height: 24px; padding: 0 var(--space-8); border: 0; border-radius: var(--radius-6); background: none; color: var(--c-text-2); font: var(--type-caption-1-medium); cursor: pointer; }
+.games-filter__b:hover { color: var(--c-text); }
+.games-filter__b.is-on { background: var(--w-muted); color: var(--c-text); }
+.games-filter__b:focus-visible { outline: 2px solid var(--c-brand); outline-offset: -2px; }
+.games-filter__g .game-ic { background-color: var(--c-text-3); }
+.games-filter__g:hover .game-ic { background-color: var(--c-text); }
+.games-filter__g.is-on.is-dota2 .game-ic { background-color: var(--c-game-dota2); }
+.games-filter__g.is-on.is-cs2 .game-ic { background-color: var(--c-game-cs2); }
+.games-filter__g.is-on.is-lol .game-ic { background-color: var(--c-game-lol); }

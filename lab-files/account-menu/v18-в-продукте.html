@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- v18: v17 перенесена в продукт (15.12) — готовые страницы движка lab/ui-pages: шапка SiteHeader v9 (MenuList v2), футер SiteFooter v3, страница Legal v1 -->
+<title>v18 · В продукте</title></head>
+<body style="margin:0;background:#171717"><!-- вне-токенов: обвязка лабы -->
+<iframe id="f" title="v18" style="display:block;border:0;width:100%;height:100vh"></iframe><!-- вне-токенов: обвязка лабы -->
+<script>
+  const f = document.getElementById('f'), st = { page: 'schedule' }
+  const PAGES = { schedule: 'schedule-engine.html', terms: 'legal-engine.html?doc=terms', privacy: 'legal-engine.html?doc=privacy', login: 'login-engine.html' }
+  const apply = () => { f.src = '../ui-pages/' + PAGES[st.page] }
+  window.LAB = { view: 'toolbar', flows: () => [], go() {}, cur: () => ({ f: 0, i: 0 }),
+    axes: () => [{ key: 'page', name: 'Страница', value: st.page, options: [{ v: 'schedule', label: 'Расписание' }, { v: 'terms', label: 'Соглашение' }, { v: 'privacy', label: 'Конфиденциальность' }, { v: 'login', label: 'Вход' }] }],
+    set(k, x) { st[k] = x; apply() }, toggles: () => [], toggle() {}, caption: () => '' }
+  apply()
+</script></body></html>

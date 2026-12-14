@@ -1,0 +1,23 @@
+/* ЧЕРНОВИК для ui/ — Calendar v13 (лаба games-calendar v10): правки поверх v12 — полосы с названием у всех, цвет по игре, без мигания щелей, «Вернуться к сегодня» */
+/* полосы: все с названием; тир-2+ — ниже, текст белый; на светлых тир-1 (CS2, LoL) — тёмный */
+.calendar .calendar-bar { height: 24px; }
+.calendar .calendar-bar.is-t2 { height: 20px; color: var(--c-text); }
+.calendar .calendar-bar.is-t2 b { font: var(--type-caption-1-medium); }
+.calendar .calendar-bar.is-t2 .calendar-game-icon { background-color: var(--c-text-2); }
+.calendar .calendar-bar.is-t1:is(.is-g-cs2, .is-g-lol) { color: var(--w-black-87); }
+.calendar .calendar-bar.is-t1:is(.is-g-cs2, .is-g-lol) .calendar-game-icon { background-color: var(--w-black-87); }
+.calendar .calendar-bar.is-sel { box-shadow: 0 0 0 1.5px var(--c-text); }
+
+/* наведение на день — без мигания щелей: затемнение остальных дней слоем ::before одного размера (захлёст 2 в щель), меняется только прозрачность;
+   рамки наведения и выбранного — на ::after по краю дня (как v12) */
+.calendar .calendar-day::before { content: ''; position: absolute; inset: 0 calc(-1 * var(--space-2)); z-index: 3; pointer-events: none; background: var(--w-black-45); opacity: 0; transition: opacity .15s; }
+.calendar:has(.calendar-day:hover) .calendar-day:not(:hover)::before { opacity: 1; }
+.calendar:has(.calendar-day:hover) .calendar-day:not(:hover)::after { inset: 0; border-radius: inherit; background: none; }
+
+/* «Вернуться к сегодня» — Button secondary снизу по центру, прилипает к низу прокрутки календаря; тень — чтобы не терялась поверх полос */
+.calendar__list { position: relative; }
+.calendar-today { position: sticky; z-index: 5; bottom: var(--space-24); display: flex; justify-content: center; height: 0; overflow: visible; opacity: 0; transform: translateY(var(--space-16)); pointer-events: none; transition: opacity var(--dur-150), transform var(--dur-150); }
+.calendar-today > .button { position: absolute; bottom: 0; box-shadow: var(--shadow-pop); }
+.calendar-today.is-on { opacity: 1; transform: none; }
+.calendar-today.is-on > .button { pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) { .calendar-today { transition: none; } }
