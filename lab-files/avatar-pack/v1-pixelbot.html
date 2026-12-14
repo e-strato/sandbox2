@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пять аватаров · Pixelbot</title>
+  <script>
+    const siteStyles = document.createElement('link')
+    siteStyles.rel = 'stylesheet'
+    siteStyles.href = location.pathname.startsWith('/sp/')
+      ? 'http://localhost:5174/site/styles.css'
+      : '/sandbox2/site/styles.css'
+    document.head.append(siteStyles)
+  </script>
+  <link rel="stylesheet" href="../кадр.css">
+  <style>
+    .avatar-pack { max-width: 960px; padding-block: 48px; }
+    .avatar-pack .sec-head { margin-bottom: 24px; }
+    .avatar-pack__options { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+    .avatar-pack__options legend { margin-bottom: 12px; padding: 0; }
+    .avatar-pack__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+      gap: 12px;
+    }
+    .avatar-pack__option { display: grid; cursor: pointer; }
+    .avatar-pack__option input { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
+    .avatar-pack__tile {
+      display: grid;
+      justify-items: center;
+      gap: 10px;
+      padding: 16px 8px;
+      font-size: var(--fs-small);
+    }
+    .avatar-pack__tile img { border-radius: var(--radius); width: min(100%, 96px); height: auto; }
+    .avatar-pack__option:hover .avatar-pack__tile { border-color: var(--c-muted); }
+    .avatar-pack__option input:checked + .avatar-pack__tile { border-color: var(--c-accent); }
+    .avatar-pack__option input:focus-visible + .avatar-pack__tile {
+      outline: 2px solid var(--c-focus);
+      outline-offset: 3px;
+    }
+    .avatar-pack__header { margin-top: 24px; }
+    .avatar-pack__header h2 { margin: 0 0 12px; font-size: var(--fs-lead); }
+    .avatar-pack__previews { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .avatar-pack__previews img { width: 32px; height: 32px; border-radius: 8px; }
+    .avatar-pack__previews img[data-selected] { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+    .avatar-pack__credit { margin-top: 16px; color: var(--c-muted); font-size: var(--fs-small); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="section avatar-pack" aria-labelledby="title">
+      <header class="sec-head">
+        <h1 class="sec-title" id="title">Пять аватаров Pixelbot</h1>
+      </header>
+      <fieldset class="avatar-pack__options">
+        <legend>Выберите аватар</legend>
+        <div class="avatar-pack__grid">
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="pip" checked>
+            <span class="card avatar-pack__tile"><img src="pip.svg" width="96" height="96" alt="">Пип</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="orbit">
+            <span class="card avatar-pack__tile"><img src="orbit.svg" width="96" height="96" alt="">Орбита</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="comet">
+            <span class="card avatar-pack__tile"><img src="comet.svg" width="96" height="96" alt="">Комета</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="mint">
+            <span class="card avatar-pack__tile"><img src="mint.svg" width="96" height="96" alt="">Мята</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="glitch">
+            <span class="card avatar-pack__tile"><img src="glitch.svg" width="96" height="96" alt="">Глитч</span>
+          </label>
+        </div>
+      </fieldset>
+      <section class="card avatar-pack__header" aria-labelledby="header-preview">
+        <h2 id="header-preview">В шапке · 32 px</h2>
+        <div class="avatar-pack__previews">
+          <img src="pip.svg" width="32" height="32" alt="Пип" data-avatar="pip" data-selected>
+          <img src="orbit.svg" width="32" height="32" alt="Орбита" data-avatar="orbit">
+          <img src="comet.svg" width="32" height="32" alt="Комета" data-avatar="comet">
+          <img src="mint.svg" width="32" height="32" alt="Мята" data-avatar="mint">
+          <img src="glitch.svg" width="32" height="32" alt="Глитч" data-avatar="glitch">
+        </div>
+      </section>
+      <footer class="avatar-pack__credit">
+        <a href="https://www.dicebear.com/styles/pixelbot/">DiceBear Pixelbot · CC0 1.0</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    const options = document.querySelector('.avatar-pack__options')
+    const previews = document.querySelectorAll('[data-avatar]')
+
+    function showSelectedAvatar() {
+      const selected = options.querySelector('input:checked').value
+      previews.forEach((preview) => {
+        preview.toggleAttribute('data-selected', preview.dataset.avatar === selected)
+      })
+    }
+
+    options.addEventListener('change', showSelectedAvatar)
+    showSelectedAvatar()
+  </script>
+</body>
+</html>
