@@ -1,0 +1,147 @@
+/* Лаба «(B) Карточки песочницы — карта и список». Токены — копия ui/src/tokens/tokens.css (_tokens.css). */
+@font-face { font-family: "Material Symbols Rounded"; font-display: block; src: url("../../lab/material-symbols-rounded.woff2") format("woff2"); }
+.ms { font-family: "Material Symbols Rounded"; font-weight: normal; font-style: normal; font-size: var(--fs-subtitle-1); line-height: var(--lh-subtitle-1); display: inline-block; flex: none; -webkit-font-smoothing: antialiased; }
+
+html, body { margin: 0; }
+body { background: var(--w-page); color: var(--w-fg); font: var(--type-body-1); }
+.page { display: grid; gap: var(--space-40); max-width: 1360px; margin: 0 auto; padding: var(--space-40) var(--space-24); }
+.page h1 { margin: 0; font: var(--type-title-1); }
+.page h2 { margin: 0 0 var(--space-12); font: var(--type-title-3); }
+.page p { margin: 0; color: var(--w-muted-fg); font: var(--type-body-2); }
+
+/* холсты: список — как сетка «Список» песочницы, карта — узлы на точечном фоне */
+.list { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-20); }
+.map { display: flex; flex-wrap: wrap; gap: var(--space-24); padding: var(--space-24); border-radius: var(--radius-widget); background: var(--w-black) radial-gradient(var(--w-white-10) 1px, transparent 1px) 0 0 / 16px 16px; }
+
+/* карточка — одна разметка; на карте та же, меньше */
+.card { display: grid; align-content: start; gap: var(--space-6); padding: var(--space-8); border: 1px solid var(--w-border); border-radius: var(--radius-widget); background: var(--w-surface); min-width: 0; }
+.card.mc { width: 180px; gap: var(--space-4); padding: var(--space-6); border-radius: var(--radius-card); }
+.cv { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius-card); background: var(--w-surface-2); }
+.cv img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.ph { display: grid; place-items: center; height: 100%; color: var(--w-muted-fg); }
+.ph .ms { font-size: var(--fs-large-title); line-height: var(--lh-large-title); }
+.t-planned .cv { background: var(--w-control); }
+
+.hd { display: flex; align-items: center; gap: var(--space-6); min-width: 0; }
+.hd b, .tx b { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: var(--type-body-1-strong); }
+.mc .hd b, .mc .tx b { font: var(--type-caption-1-strong); }
+.mt { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-4); color: var(--w-muted-fg); font: var(--type-caption-1); }
+.mc .mt { font: var(--type-caption-2); }
+.dot { color: var(--w-white-30); }
+.ver { font: var(--type-caption-1-medium); color: var(--w-fg); font-variant-numeric: tabular-nums; }
+.mc .ver { font: var(--type-caption-2-medium); }
+.ver.con { color: var(--w-violet); }
+.ver.mu { color: var(--w-muted-fg); }
+.dt { font-variant-numeric: tabular-nums; }
+
+/* тип — цветом иконки: страница нейтральная, сценарий зелёный, концепт фиолетовый (как ленточка «концепт»), ожидает — приглушён */
+.ty { display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--radius-6); background: var(--w-surface-2); color: var(--w-muted-fg); }
+.mc .ty { width: 20px; height: 20px; }
+.mc .ty .ms { font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+.ty-scenario { color: var(--w-green); }
+.ty-concept { color: var(--w-violet); }
+.ty-planned { color: var(--w-muted-fg); }
+
+/* игра: точка цвета дисциплины; «Все игры» — значок слоёв */
+.g { display: inline-flex; align-items: center; gap: var(--space-4); }
+.g i { width: 6px; height: 6px; border-radius: var(--radius-full); }
+.g-dota2 i { background: var(--c-game-dota2); }
+.g-cs2 i { background: var(--c-game-cs2); }
+.g-lol i { background: var(--c-game-lol); }
+.g .ms { font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+.mc .g .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+
+/* сценарий: с какой страницей связан */
+.rel { display: inline-flex; align-items: center; gap: var(--space-4); color: var(--w-muted-fg); font: var(--type-caption-2); }
+.rel .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+
+/* v2 — плашки на обложке */
+.chip { position: absolute; top: var(--space-6); display: inline-flex; align-items: center; gap: var(--space-4); padding: var(--space-2) var(--space-6); border-radius: var(--radius-6); background: var(--w-black-70); color: var(--w-fg); font: var(--type-caption-2-medium); }
+.chip .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+.chip.tl { left: var(--space-6); }
+.chip.tr { right: var(--space-6); }
+.chip.ty-scenario .ms { color: var(--w-green); }
+.chip.ty-concept .ms { color: var(--w-violet); }
+.mc .chip { top: var(--space-4); padding: 1px var(--space-4); font: var(--type-micro); }
+.mc .chip.tl { left: var(--space-4); }
+.mc .chip.tr { right: var(--space-4); }
+
+/* v3 — номер справа */
+.row { display: flex; align-items: flex-start; gap: var(--space-8); min-width: 0; }
+.tx { display: grid; gap: var(--space-2); flex: 1; min-width: 0; color: var(--w-muted-fg); font: var(--type-caption-1); }
+.mc .tx { font: var(--type-caption-2); }
+.side { display: grid; justify-items: end; gap: var(--space-2); color: var(--w-muted-fg); font: var(--type-caption-1); }
+.mc .side { font: var(--type-caption-2); }
+
+/* v4 — тип словом */
+.tw { display: inline-flex; align-items: center; gap: var(--space-4); }
+.tw.ty-scenario { color: var(--w-green); }
+.tw.ty-concept { color: var(--w-violet); }
+.tw .ms { font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+.mc .tw .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+
+/* v5 — основа v3 + тег типа «иконка + слово», как наш «Для всех игр»; висит в углу карточки или строкой под названием */
+.card { position: relative; }
+.tag5 { display: inline-flex; align-items: center; gap: var(--space-4); justify-self: start; padding: var(--space-2) var(--space-6); border: 1px solid var(--w-border); border-radius: var(--radius-6); background: var(--w-surface); font: var(--type-caption-1-medium); white-space: nowrap; }
+.tag5 .ms { font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+.mc .tag5 { padding: 1px var(--space-4); font: var(--type-caption-2-medium); }
+.mc .tag5 .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-1); }
+.tag5.corner { position: absolute; top: var(--space-14); right: var(--space-14); }
+.mc .tag5.corner { top: var(--space-10); right: var(--space-10); }
+[data-tag="corner"] .tag5.inrow, [data-tag="row"] .tag5.corner { display: none; }
+.inrow { margin-top: var(--space-4); max-width: 100%; white-space: normal; }
+/* цвет — по типу: для всех игр — зелёный, сценарий — синий, концепт — фиолетовый, нет страницы — приглушён, ждём спецификацию — янтарный */
+.k-shared { color: var(--w-green); }
+.k-scenario { color: var(--w-a); }
+.k-concept { color: var(--w-violet-glow); }
+.k-nopage { color: var(--w-muted-fg); }
+.k-planned { color: var(--w-b); }
+.ty.k-page, .ty.k-shared { color: var(--w-muted-fg); }
+.t-nopage .cv, .t-planned .cv { background: var(--w-control); }
+
+/* v6 — тип лентой под 45° в правом верхнем углу карточки, на цвете типа (не на чёрном) */
+[data-v="v6"] .card { overflow: hidden; }
+.rib { position: absolute; z-index: 1; top: 30px; right: -56px; width: 220px; display: flex; align-items: center; justify-content: center; gap: var(--space-4); padding: var(--space-4) 0; transform: rotate(45deg); font: var(--type-caption-1-strong); white-space: nowrap; box-shadow: 0 2px 8px var(--w-black-40); } /* вне-токенов: положение ленты под 45° — геометрия, не отступ */
+.rib .ms { font-size: var(--fs-body-2); line-height: var(--lh-body-2); }
+.mc .rib { top: 20px; right: -54px; width: 180px; padding: var(--space-2) 0; font: var(--type-micro); } /* вне-токенов: геометрия ленты на карте */
+.mc .rib .ms { font-size: var(--fs-caption-2); line-height: var(--lh-caption-2); }
+.rib.k-shared { background: var(--w-green); color: var(--w-black); }
+.rib.k-scenario { background: var(--w-a); color: var(--w-black); }
+.rib.k-concept { background: var(--w-violet-glow); color: var(--w-white); }
+.rib.k-nopage { background: var(--w-zinc-500); color: var(--w-white); }
+.rib.k-planned { background: var(--w-b); color: var(--w-black); }
+
+/* v7 — лента тоньше; иконка крупнее и залитая; ширина одна у всех — по самому длинному тексту («Для всех игр», «Нет страницы») */
+[data-v="v7"] .card { overflow: hidden; }
+[data-v="v7"] .rib { top: 38px; right: -52px; width: 196px; gap: var(--space-4); padding: 0; font: var(--type-caption-2-strong); } /* вне-токенов: геометрия ленты под 45° */
+[data-v="v7"] .rib .ms { font-size: var(--fs-subtitle-1); line-height: var(--lh-caption-1); font-variation-settings: "FILL" 1; }
+[data-v="v7"] .mc .rib { top: 28px; right: -46px; width: 160px; padding: 0; font: var(--type-micro); } /* вне-токенов: геометрия ленты на карте */
+[data-v="v7"] .mc .rib .ms { font-size: var(--fs-caption-1); line-height: var(--lh-micro); }
+
+/* v8 — как v7: текст чуть крупнее, иконка ближе к тексту; все иконки залитые и плотные; лента сдвинута вдоль себя влево — оптическая компенсация */
+[data-v="v8"] .card { overflow: hidden; }
+[data-v="v8"] .rib { top: 38px; right: -52px; width: 196px; gap: var(--space-2); padding: 0; font: var(--type-caption-1-strong); transform: rotate(45deg) translateX(-6px); } /* вне-токенов: геометрия ленты под 45° */
+[data-v="v8"] .rib .ms { font-size: var(--fs-subtitle-1); line-height: var(--lh-caption-1); font-variation-settings: "FILL" 1, "wght" 600; }
+[data-v="v8"] .mc .rib { top: 28px; right: -46px; width: 160px; padding: 0; font: var(--type-caption-2-strong); transform: rotate(45deg) translateX(-4px); } /* вне-токенов: геометрия ленты на карте */
+[data-v="v8"] .mc .rib .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-2); }
+[data-v="v8"] .ty .ms, [data-v="v8"] .ph .ms { font-variation-settings: "FILL" 1; }
+
+/* v9 — как v8, лента ближе к углу; на карте — маленький цветной уголок только с иконкой (у «Для всех игр» — только цвет) */
+[data-v="v9"] .card { overflow: hidden; }
+[data-v="v9"] .rib { top: 33px; right: -57px; width: 196px; gap: var(--space-2); padding: 0; font: var(--type-caption-1-strong); transform: rotate(45deg) translateX(-3px); } /* вне-токенов: геометрия ленты под 45° */
+[data-v="v9"] .rib .ms { font-size: var(--fs-subtitle-1); line-height: var(--lh-caption-1); font-variation-settings: "FILL" 1, "wght" 600; }
+[data-v="v9"] .ty .ms, [data-v="v9"] .ph .ms { font-variation-settings: "FILL" 1; }
+[data-v="v9"] .mc .rib { top: 9px; right: -27px; width: 90px; padding: var(--space-2) 0; transform: rotate(45deg); } /* вне-токенов: геометрия уголка на карте */
+[data-v="v9"] .mc .rib .rt { display: none; }
+[data-v="v9"] .mc .rib .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-2); }
+[data-v="v9"] .mc .rib.k-shared { padding: var(--space-8) 0; }
+
+/* v10 — как v9: лента в списке и уголок на карте чуть ближе к углу; уголок на карте чуть толще */
+[data-v="v10"] .card { overflow: hidden; }
+[data-v="v10"] .rib { top: 31px; right: -59px; width: 196px; gap: var(--space-2); padding: 0; font: var(--type-caption-1-strong); transform: rotate(45deg) translateX(-3px); } /* вне-токенов: геометрия ленты под 45° */
+[data-v="v10"] .rib .ms { font-size: var(--fs-subtitle-1); line-height: var(--lh-caption-1); font-variation-settings: "FILL" 1, "wght" 600; }
+[data-v="v10"] .ty .ms, [data-v="v10"] .ph .ms { font-variation-settings: "FILL" 1; }
+[data-v="v10"] .mc .rib { top: 6px; right: -29px; width: 92px; padding: var(--space-4) 0; transform: rotate(45deg); } /* вне-токенов: геометрия уголка на карте */
+[data-v="v10"] .mc .rib .rt { display: none; }
+[data-v="v10"] .mc .rib .ms { font-size: var(--fs-caption-1); line-height: var(--lh-caption-2); }
+[data-v="v10"] .mc .rib.k-shared { padding: var(--space-10) 0; }

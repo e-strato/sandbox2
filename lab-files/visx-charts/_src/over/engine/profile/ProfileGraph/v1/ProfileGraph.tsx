@@ -18,7 +18,7 @@ export function ProfileGraph({ p, smooth }: { p: Profile; /** плавная л�
   const [hov, setHov] = useState<number | null>(null)
   const pts = p.curve, W = 1000, H = 240, pad = 8
   const vals = pts.map((x) => x.total), max = Math.max(0, ...vals), min = Math.min(0, ...vals), span = max - min || 1
-  const sx = scaleLinear<number>({ domain: [0, Math.max(1, pts.length - 1)], range: [pad, W - pad] }), sy = scaleLinear<number>({ domain: [min, min + span], range: [H - pad, pad] })
+  const sx = scaleLinear<number>({ domain: [0, Math.max(1, pts.length - 1)], range: [pad, W - pad] }), sy = scaleLinear<number>({ domain: [max - span, max], range: [H - pad, pad] })
   const X = (i: number) => sx(i), Y = (v: number) => sy(v)
   const ticks = [...new Set([max, 0, min].map(Math.round))].filter((t) => !t || Math.abs(Y(t) - Y(0)) > 20)
   const h = hov != null ? pts[hov] : null

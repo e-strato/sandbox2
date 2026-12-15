@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type PointerEvent as RPointerEvent, type ReactNode } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, useState, type PointerEvent as RPointerEvent, type ReactNode } from 'react'
 import { useParentSize } from '@visx/responsive'
 import { AxisBottom, AxisRight } from '@visx/axis'
 import { GridRows } from '@visx/grid'
@@ -86,7 +86,9 @@ export function MapGraph({ state, map: mapN, case: mcase = 'none', layers, step 
   const uid = 'mg' + useId().replace(/[^a-zA-Z0-9]/g, '')
   // размер поля — по родителю (на странице график занимает всё место над командами): @visx/responsive
   const box = useRef<HTMLDivElement>(null)
-  const { parentRef, width: pW, height: pH } = useParentSize<HTMLDivElement>({ debounceTime: 0, externalRef: box })
+  const { parentRef, width: pW, height: pH, resize } = useParentSize<HTMLDivElement>({ debounceTime: 0, externalRef: box })
+  // первый размер — до отрисовки (иначе первый кадр пустой: useParentSize меряет в requestAnimationFrame)
+  useLayoutEffect(() => { const el = box.current; if (el) resize({ width: el.clientWidth, height: el.clientHeight, top: 0, left: 0 }) }, [resize])
   const [win, setWinS] = useState<Win>(null)
   const [pop, setPop] = useState<number | null>(defaultFight)
   const [lane, setLane] = useState(false)
@@ -106,7 +108,7 @@ export function MapGraph({ state, map: mapN, case: mcase = 'none', layers, step 
   const shown = useRef(live); if (moment == null) shown.current = live
   const tShown = shown.current
 
-  const W = Math.floor(pW), H = Math.floor(pH)
+  const W = Math.round(pW), H = Math.round(pH)
   const g = W && H ? geometry(m, mode, tShown, win, W, H, step) : null
   geoRef.current = g
 

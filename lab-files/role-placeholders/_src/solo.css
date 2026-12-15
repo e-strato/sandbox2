@@ -1,0 +1,12 @@
+/* Лаба role-placeholders — версии без страницы: карточка или большие аватары на фоне страницы */
+body { margin: 0; background: var(--c-page); color: var(--c-text); }
+.rp-solo { padding: var(--space-32); }
+.rp-big { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-12); }
+.rp-big__it { display: flex; flex-direction: column; gap: var(--space-8); }
+.rp-big__img { width: 100%; aspect-ratio: 1; display: block; }
+.rp-big__cap { display: flex; align-items: center; gap: var(--space-8); font: var(--type-body-2-strong); }
+.rp-big__small { flex: none; width: 28px; height: 28px; }
+.rp-big__pos { white-space: nowrap; font: var(--type-caption-1); color: var(--c-text-2); }
+/* Карточка с правилом строкой над ней */
+.rp-card { display: flex; flex-direction: column; gap: var(--space-12); }
+.rp-card__rule { font: var(--type-body-1-strong); }

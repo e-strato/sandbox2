@@ -1,1 +1,0 @@
-import{b as f}from"./D3ShapeFactories-BD2kOr3a.js";import{j as i}from"./app-NMa3WB0R.js";function c(r){let{top:s=0,left:t=0,transform:e,className:o,children:a,innerRef:n,...m}=r;return i.jsx("g",{ref:n,className:f("visx-group",o),transform:e||`translate(${t}, ${s})`,...m,children:a})}export{c as G};

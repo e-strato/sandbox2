@@ -1,0 +1,32 @@
+/* Узел карты — карточка v10 (лаба «(B) Карточки песочницы — карта и список», выбор дирижёра 15.12):
+   обложка; слева значок типа, название, под ним — с чем связан; справа столбиком версия и дата; тип — цветным уголком только с иконкой.
+   Цвета типов — card-kinds.ts (те же токены). Включается параметром карты cards=10. */
+@font-face { font-family: "Card Symbols"; font-display: block; src: url("../../lab/material-symbols-rounded.woff2") format("woff2"); }
+.c10s { display: inline-block; font-family: "Card Symbols"; font-weight: normal; font-style: normal; font-size: var(--fs-body-2); line-height: var(--lh-body-2); font-variation-settings: "FILL" 1; -webkit-font-smoothing: antialiased; }
+
+.smap .node.c10 { position: relative; overflow: hidden; }
+.smap .node.c10 img, .c10 .c10-ph { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius-card); }
+.c10 .c10-ph { display: grid; place-items: center; background: var(--w-control); color: var(--w-muted-fg); }
+.c10 .c10-ph .c10s { font-size: var(--fs-large-title); line-height: var(--lh-large-title); }
+.c10 .c10-row { display: flex; align-items: flex-start; gap: var(--space-8); min-width: 0; }
+.c10 .c10-ty { display: grid; place-items: center; flex: none; width: 24px; height: 24px; border-radius: var(--radius-6); background: var(--w-surface-2); color: var(--w-muted-fg); }
+.c10 .c10-tx { display: grid; gap: var(--space-2); flex: 1; min-width: 0; }
+.c10 .c10-tx b { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: var(--type-body-1-strong); }
+.c10 .c10-tx small { color: var(--w-muted-fg); font: var(--type-caption-2); }
+.c10 .c10-side { display: grid; justify-items: end; gap: var(--space-2); color: var(--w-muted-fg); font: var(--type-caption-1); font-variant-numeric: tabular-nums; }
+.c10 .c10-side b { color: var(--w-fg); font: var(--type-caption-1-medium); }
+
+/* уголок типа: лента под 45° только с иконкой; у «Для всех игр» — только цвет.
+   Узел карты 280 px против 180 в лабе v10 (top 6 / right -29 / 92) — уголок чуть крупнее в той же пропорции к узлу */
+.c10 .c10-rib { position: absolute; z-index: 2; top: 8px; right: -30px; width: 100px; display: flex; justify-content: center; padding: var(--space-4) 0; transform: rotate(45deg); } /* вне-токенов: геометрия уголка под 45° */
+.c10 .c10-rib .c10s { font-size: var(--fs-body-2); line-height: var(--lh-caption-1); }
+.c10 .c10-rib.k-shared { padding: var(--space-10) 0; }
+/* крестик «Нет страницы» — прямо: повёрнутый вместе с лентой, он читается как плюс */
+.c10 .c10-rib.k-nopage .c10s { transform: rotate(-45deg); }
+
+.c10 .k-shared.c10-rib { background: var(--w-green); color: var(--w-black); }
+.c10 .k-scenario.c10-rib { background: var(--w-a); color: var(--w-black); }
+.c10 .k-concept.c10-rib { background: var(--w-violet-glow); color: var(--w-white); }
+.c10 .k-nopage.c10-rib { background: var(--w-zinc-500); color: var(--w-white); }
+.c10-ty.k-scenario { color: var(--w-a); }
+.c10-ty.k-concept { color: var(--w-violet-glow); }

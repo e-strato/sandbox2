@@ -3,6 +3,7 @@
 <title>Карта сайта</title>
 <link rel="stylesheet" href="../site-map/_t.css" />
 <link rel="stylesheet" href="../discipline-map/_markers.css" />
+<link rel="stylesheet" href="_card10.css" />
 <style>
   html, body { margin: 0; height: 100%; background: var(--w-page); color: var(--w-fg); font-family: var(--font-sans); }
   button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
@@ -142,7 +143,28 @@
   function map(ws) {
     if (fullCanvas) ws.classList.add('full')
     if (markerVariant) ws.dataset.markerVariant = markerVariant
+    // 15.12 (лаба sandbox-cards v10, cards=10): узел — карточка v10; тип — уголок с иконкой; версия и дата справа (даты — у песочницы, window.PAGE_DATES)
+    const cards10 = params.get('cards') === '10'
+    const DATES = (() => { try { return (parent !== window && parent.PAGE_DATES) || {} } catch (e) { return {} } })()
+    const K10 = { shared: ['web', ''], page: ['web', ''], concept: ['bolt', 'bolt'], nopage: ['close', 'close'] }
+    const S10 = n => `<span class="c10s" aria-hidden="true">${n}</span>`
+    const node10 = id => {
+      if (planned[id]) return `<div class="node planned c10"><span class="c10-rib k-nopage" title="Нет страницы">${S10('close')}</span><span class="c10-ph">${S10('close')}</span>
+        <div class="c10-row"><span class="c10-ty">${S10('close')}</span><div class="c10-tx"><b>${planned[id]}</b></div><div class="c10-side"><b>—</b><span>—</span></div></div></div>`
+      const p = id === CS_MATCH.id ? CS_MATCH : by(id), x = PAGE[id] || {}
+      if (demoPages && !demoPages.has('gs-' + p.file)) return ''
+      const tag = listView ? 'button' : 'div', gs = 'gs-' + p.file
+      const kind = id === CS_MATCH.id ? 'concept' : sharedAreas.some(([, ids]) => ids.includes(id)) ? 'shared' : 'page'
+      const rib = kind === 'page' ? '' : `<span class="c10-rib k-${kind}" title="${{ shared: 'Для всех игр', concept: 'Концепт' }[kind]}">${K10[kind][1] ? S10(K10[kind][1]) : ''}</span>`
+      const name = fullCanvas && id === 'schedule' ? 'Главная' : p.name
+      return `<${tag} class="node c10" id="n-${id}" data-id="${id}">${rib}<img src="${p.cover}" alt="" draggable="false">
+        <div class="c10-row"><span class="c10-ty k-${kind}">${S10(K10[kind][0])}</span><div class="c10-tx"><b>${name}</b></div>
+        <div class="c10-side"><b>${kind === 'concept' ? '—' : pubVer(p.ver, gs)}</b><span>${DATES[gs] || '—'}</span></div></div>
+        ${x.subs ? `<div class="wl">${x.subs.map(s => `<span class="chip sub">${s}</span>`).join('')}</div>` : ''}
+        ${Number(markerVariant) >= 30 && ['tournament', 'player', 'hero'].includes(id) ? `<div class="wl" data-map-subpages="${gs}"></div>` : ''}</${tag}>`
+    }
     const node = id => {
+      if (cards10) return node10(id)
       if (planned[id]) {
         const cover = `<span class="planned-cover"${componentSegment ? ' data-planned-icon' : ''} aria-hidden="true"></span>`
         if (!markerVariant) return `<div class="node planned">${cover}<b>${planned[id]}</b><small>Ожидает спецификации</small></div>`

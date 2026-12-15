@@ -1,0 +1,188 @@
+/* Лаба «(B) Запустить прототип» — плашка над «Общими страницами» в песочнице и в Лаборатории. Токены — ../sandbox-cards/_tokens.css (копия ui/src/tokens/tokens.css). */
+@font-face { font-family: "Material Symbols Rounded"; font-display: block; src: url("../../lab/material-symbols-rounded.woff2") format("woff2"); }
+.ms { font-family: "Material Symbols Rounded"; font-weight: normal; font-style: normal; font-size: var(--fs-title-2); line-height: var(--lh-title-2); display: inline-block; flex: none; font-variation-settings: "FILL" 1; -webkit-font-smoothing: antialiased; }
+
+html, body { margin: 0; }
+body { background: var(--w-page); color: var(--w-fg); font: var(--type-body-1); }
+.page { display: grid; gap: var(--space-40); max-width: 1360px; margin: 0 auto; padding: var(--space-40) var(--space-24); }
+.page > div > h1 { margin: 0; font: var(--type-title-1); }
+.page > div > p { margin: var(--space-4) 0 0; color: var(--w-muted-fg); font: var(--type-body-2); }
+.lbl { margin: 0 0 var(--space-12); color: var(--w-muted-fg); font: var(--type-caption-1-strong); }
+
+/* макет экрана: песочница «Список» и Лаборатория */
+.screen { display: grid; gap: var(--space-16); padding: var(--space-24); border: 1px solid var(--w-border); border-radius: var(--radius-widget); background: var(--w-mid-bg); }
+.sh { display: flex; align-items: baseline; gap: var(--space-8); margin: 0; font: var(--type-title-2); }
+.sh small { color: var(--w-muted-fg); font: var(--type-body-2); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-12); }
+.top h1 { margin: 0; font: var(--type-title-1); }
+.appbtn { display: inline-flex; align-items: center; gap: var(--space-6); padding: var(--space-8) var(--space-14); border-radius: var(--radius-card); background: var(--w-a); color: var(--w-black); font: var(--type-body-2-strong); }
+.appbtn .ms { font-size: var(--fs-body-1); line-height: var(--lh-body-1); }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-20); }
+.card { overflow: hidden; border: 1px solid var(--w-border); border-radius: var(--radius-card); background: var(--w-surface); }
+.card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; background: var(--w-surface-2); }
+.card b { display: block; padding: var(--space-12); font: var(--type-body-2-strong); }
+.tabs { display: flex; gap: var(--space-4); padding: var(--space-4); border-radius: var(--radius-card); background: var(--w-control); color: var(--w-muted-fg); font: var(--type-caption-1); }
+.tabs span { padding: var(--space-4) var(--space-10); border-radius: var(--radius-6); }
+.tabs .on { background: var(--w-muted); color: var(--w-fg); }
+
+/* плашка — общая разметка, вид по варианту */
+.lp { position: relative; display: flex; align-items: center; gap: var(--space-16); overflow: hidden; border-radius: var(--radius-widget); cursor: pointer; text-decoration: none; color: inherit; }
+.lp .tx { display: grid; gap: var(--space-4); flex: 1; min-width: 0; }
+.lp .tx b { font: var(--type-title-2); }
+.lp .tx span { font: var(--type-body-2); }
+.lp .go { display: inline-flex; align-items: center; gap: var(--space-6); flex: none; padding: var(--space-10) var(--space-20); border-radius: var(--radius-card); font: var(--type-body-1-strong); }
+
+/* v1 — тёмная плашка с синей кнопкой и превью справа */
+[data-v="v1"] .lp { padding: var(--space-20) var(--space-24); border: 1px solid var(--w-a-35); background: var(--w-surface-2); }
+[data-v="v1"] .lp .ic { display: grid; place-items: center; width: 48px; height: 48px; flex: none; border-radius: var(--radius-full); background: var(--w-a-bg); color: var(--w-a); }
+[data-v="v1"] .lp .tx span { color: var(--w-muted-fg); }
+[data-v="v1"] .lp .pv { display: flex; flex: none; }
+[data-v="v1"] .lp .pv img { width: 120px; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--w-border); border-radius: var(--radius-6); }
+[data-v="v1"] .lp .pv img + img { margin-left: -40px; } /* вне-токенов: веер превью внахлёст */
+[data-v="v1"] .lp .go { background: var(--w-a); color: var(--w-black); }
+
+/* v2 — сплошная синяя полоса */
+[data-v="v2"] .lp { padding: var(--space-16) var(--space-24); background: var(--w-a); color: var(--w-black); }
+[data-v="v2"] .lp .ic { color: var(--w-black); }
+[data-v="v2"] .lp .ic .ms { font-size: var(--fs-large-title); line-height: var(--lh-large-title); }
+[data-v="v2"] .lp .tx span { color: var(--w-black-67); }
+[data-v="v2"] .lp .pv { display: none; }
+[data-v="v2"] .lp .go { background: var(--w-black); color: var(--w-white); }
+
+/* v3 — большая обложка приложения на всю ширину, текст поверх */
+[data-v="v3"] .lp { min-height: 200px; align-items: flex-end; padding: var(--space-24); background: var(--w-surface-2); } /* вне-токенов: высота плашки под обложку */
+[data-v="v3"] .lp .pv { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+[data-v="v3"] .lp .pv img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+[data-v="v3"] .lp::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--w-black-93) 0%, var(--w-black-67) 45%, transparent 100%); }
+[data-v="v3"] .lp > :not(.pv) { position: relative; z-index: 1; }
+[data-v="v3"] .lp .ic { display: grid; place-items: center; width: 56px; height: 56px; flex: none; border-radius: var(--radius-full); background: var(--w-a); color: var(--w-black); }
+[data-v="v3"] .lp .tx b { font: var(--type-title-1); }
+[data-v="v3"] .lp .tx span { max-width: 560px; color: var(--w-muted-fg); }
+[data-v="v3"] .lp .go { background: var(--w-a); color: var(--w-black); }
+
+/* макет карты: точечный холст с узлами */
+.mapc { display: flex; flex-wrap: wrap; gap: var(--space-40); padding: var(--space-40); border-radius: var(--radius-widget); background: var(--w-black) radial-gradient(var(--w-white-10) 1px, transparent 1px) 0 0 / 16px 16px; }
+.card.mn { width: 180px; }
+
+/* v4 — как v3, покрасивее: синее свечение слева, экраны приложения веером в перспективе справа; только список и карта */
+[data-v="v4"] .lp { min-height: 220px; padding: var(--space-32) var(--space-40); align-items: center; border: 1px solid var(--w-a-35); background: radial-gradient(120% 140% at 0% 100%, var(--w-a-bg) 0%, transparent 55%), var(--w-surface-2); } /* вне-токенов: высота плашки и размер свечения */
+[data-v="v4"] .lp .ic { display: grid; place-items: center; width: 64px; height: 64px; flex: none; border-radius: var(--radius-full); background: var(--w-a); color: var(--w-black); box-shadow: 0 0 0 8px var(--w-a-bg); } /* вне-токенов: кольцо вокруг кнопки */
+[data-v="v4"] .lp .ic .ms { font-size: var(--fs-large-title); line-height: var(--lh-large-title); }
+[data-v="v4"] .lp .tx { position: relative; z-index: 1; flex: 0 1 520px; }
+[data-v="v4"] .lp .tx b { font: var(--type-title-1); }
+[data-v="v4"] .lp .tx span { color: var(--w-muted-fg); }
+[data-v="v4"] .lp .go { position: relative; z-index: 1; margin-right: auto; background: var(--w-a); color: var(--w-black); }
+[data-v="v4"] .lp .pv { position: absolute; top: 24px; right: -40px; bottom: -60px; width: 560px; perspective: 1200px; } /* вне-токенов: место веера экранов */
+[data-v="v4"] .lp .pv img { position: absolute; width: 380px; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--w-white-13); border-radius: var(--radius-card); box-shadow: 0 20px 40px var(--w-black-67); transform: rotateY(-18deg) rotateX(6deg); } /* вне-токенов: перспектива экранов */
+[data-v="v4"] .lp .pv img:nth-child(1) { left: 0; top: 40px; opacity: .55; }
+[data-v="v4"] .lp .pv img:nth-child(2) { left: 90px; top: 20px; opacity: .8; }
+[data-v="v4"] .lp .pv img:nth-child(3) { left: 180px; top: 0; }
+[data-v="v4"] .lp::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, transparent 55%, var(--w-surface-2) 100%), linear-gradient(0deg, var(--w-surface-2) 0%, transparent 35%); opacity: .6; }
+
+/* ── v5–v8: кликается вся плашка, без кнопки «Запустить»; наклонённые экраны справа; .is-hover — то же, что :hover (в лабе первая плашка показана наведённой) ── */
+[data-v^="v"][data-v] .lp .tx i { font-style: normal; }
+[data-v="v5"] .lp, [data-v="v6"] .lp, [data-v="v7"] .lp, [data-v="v8"] .lp { min-height: 200px; padding: var(--space-32) var(--space-40); border: 1px solid var(--w-border); background: var(--w-surface-2); transition: border-color var(--dur-250) var(--ease-soft), background var(--dur-300) var(--ease-soft), transform var(--dur-300) var(--ease-soft); } /* вне-токенов: высота плашки под экраны */
+[data-v="v5"] .lp .tx, [data-v="v6"] .lp .tx, [data-v="v7"] .lp .tx, [data-v="v8"] .lp .tx { position: relative; z-index: 1; flex: 0 1 560px; }
+[data-v="v5"] .lp .tx b, [data-v="v6"] .lp .tx b, [data-v="v7"] .lp .tx b, [data-v="v8"] .lp .tx b { display: inline-flex; align-items: center; gap: var(--space-8); }
+.lp .ar { display: inline-flex; transition: transform var(--dur-250) var(--ease-soft), opacity var(--dur-250) var(--ease-soft); }
+[data-v="v5"] .lp .pv, [data-v="v6"] .lp .pv, [data-v="v7"] .lp .pv, [data-v="v8"] .lp .pv { position: absolute; top: 24px; right: -40px; bottom: -60px; width: 600px; perspective: 1200px; } /* вне-токенов: место веера экранов */
+[data-v="v5"] .lp .pv img, [data-v="v6"] .lp .pv img, [data-v="v7"] .lp .pv img, [data-v="v8"] .lp .pv img { position: absolute; width: 380px; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--w-white-13); border-radius: var(--radius-card); box-shadow: 0 20px 40px var(--w-black-67); transform: rotateY(-18deg) rotateX(6deg); transition: transform var(--dur-400) var(--ease-emph), opacity var(--dur-300) var(--ease-soft), filter var(--dur-300) var(--ease-soft); } /* вне-токенов: перспектива экранов */
+[data-v="v5"] .lp .pv img:nth-child(1), [data-v="v6"] .lp .pv img:nth-child(1), [data-v="v7"] .lp .pv img:nth-child(1), [data-v="v8"] .lp .pv img:nth-child(1) { left: 0; top: 40px; opacity: .55; }
+[data-v="v5"] .lp .pv img:nth-child(2), [data-v="v6"] .lp .pv img:nth-child(2), [data-v="v7"] .lp .pv img:nth-child(2), [data-v="v8"] .lp .pv img:nth-child(2) { left: 100px; top: 20px; opacity: .8; }
+[data-v="v5"] .lp .pv img:nth-child(3), [data-v="v6"] .lp .pv img:nth-child(3), [data-v="v7"] .lp .pv img:nth-child(3), [data-v="v8"] .lp .pv img:nth-child(3) { left: 200px; top: 0; }
+
+/* v5 — «Наклон выпрямляется»: подпись синим сверху, заголовок со стрелкой; наведение — экраны выпрямляются и выезжают, стрелка уходит вправо, рамка синеет */
+[data-v="v5"] .lp .tx i { color: var(--w-a); font: var(--type-caption-1-strong); }
+[data-v="v5"] .lp .tx b { font: var(--type-title-1); }
+[data-v="v5"] .lp .tx > span { color: var(--w-muted-fg); font: var(--type-body-1); }
+[data-v="v5"] .lp:is(:hover, .is-hover) { border-color: var(--w-a-35); }
+[data-v="v5"] .lp:is(:hover, .is-hover) .ar { transform: translateX(6px); color: var(--w-a); }
+[data-v="v5"] .lp:is(:hover, .is-hover) .pv img { transform: rotateY(-6deg) rotateX(2deg) translateX(-24px); opacity: 1; }
+
+/* v6 — «Крупный заголовок»: большой шрифт витрины, подпись мельче; наведение — свечение снизу слева, экраны поднимаются и расходятся веером */
+[data-v="v6"] .lp { background: radial-gradient(120% 140% at 0% 100%, var(--w-a-bg) 0%, transparent 50%), var(--w-surface-2); } /* вне-токенов: размер свечения */
+[data-v="v6"] .lp .tx { gap: var(--space-8); }
+[data-v="v6"] .lp .tx b { font: var(--type-large-title); letter-spacing: -.01em; }
+[data-v="v6"] .lp .tx > span { color: var(--w-muted-fg); font: var(--type-body-2); }
+[data-v="v6"] .lp .ar { opacity: 0; transform: translateX(-8px); }
+[data-v="v6"] .lp:is(:hover, .is-hover) { background: radial-gradient(140% 180% at 0% 100%, var(--w-a-35) 0%, transparent 55%), var(--w-surface-2); border-color: var(--w-a-35); } /* вне-токенов: размер свечения */
+[data-v="v6"] .lp:is(:hover, .is-hover) .ar { opacity: 1; transform: none; color: var(--w-a); }
+[data-v="v6"] .lp:is(:hover, .is-hover) .pv img:nth-child(1) { transform: rotateY(-22deg) rotateX(6deg) translate(-40px, -6px); }
+[data-v="v6"] .lp:is(:hover, .is-hover) .pv img:nth-child(2) { transform: rotateY(-20deg) rotateX(6deg) translate(-16px, -10px); }
+[data-v="v6"] .lp:is(:hover, .is-hover) .pv img:nth-child(3) { transform: rotateY(-18deg) rotateX(6deg) translate(12px, -14px); }
+
+/* v7 — «Плей на экранах»: подпись-призыв, заголовок средний; кружок-плей поверх переднего экрана; наведение — экраны из полутени в цвет, плей растёт */
+[data-v="v7"] .lp .tx i { color: var(--w-muted-fg); font: var(--type-caption-1); }
+[data-v="v7"] .lp .tx b { font: var(--type-title-2); }
+[data-v="v7"] .lp .tx > span { color: var(--w-muted-fg); font: var(--type-body-2); }
+[data-v="v7"] .lp .pv img { filter: grayscale(.7) brightness(.7); }
+[data-v="v7"] .lp .pl { position: absolute; left: 340px; top: 70px; z-index: 2; display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--radius-full); background: var(--w-a); color: var(--w-black); box-shadow: 0 0 0 8px var(--w-a-bg); transition: transform var(--dur-300) var(--ease-back); } /* вне-токенов: место плея на переднем экране */
+[data-v="v7"] .lp .pl .ms { font-size: var(--fs-large-title); line-height: var(--lh-large-title); }
+[data-v="v7"] .lp:is(:hover, .is-hover) { border-color: var(--w-a-35); }
+[data-v="v7"] .lp:is(:hover, .is-hover) .pv img { filter: none; }
+[data-v="v7"] .lp:is(:hover, .is-hover) .pl { transform: scale(1.15); }
+[data-v="v7"] .lp:is(:hover, .is-hover) .ar { transform: translateX(6px); }
+
+/* v8 — «Ниже и тише»: плашка ниже, заголовок синим, подпись одной строкой; наведение — вся плашка приподнимается, фон светлеет, экраны наклоняются сильнее */
+[data-v="v8"] .lp { min-height: 152px; padding: var(--space-24) var(--space-32); } /* вне-токенов: высота плашки */
+[data-v="v8"] .lp .pv { top: 16px; }
+[data-v="v8"] .lp .pv img { width: 300px; }
+[data-v="v8"] .lp .tx b { color: var(--w-a); font: var(--type-title-2); }
+[data-v="v8"] .lp .tx > span { color: var(--w-muted-fg); font: var(--type-body-1); }
+[data-v="v8"] .lp:is(:hover, .is-hover) { transform: translateY(-2px); background: var(--w-control); border-color: var(--w-ring); box-shadow: 0 12px 32px var(--w-black-67); }
+[data-v="v8"] .lp:is(:hover, .is-hover) .ar { transform: translateX(6px); }
+[data-v="v8"] .lp:is(:hover, .is-hover) .pv img { transform: rotateY(-28deg) rotateX(8deg) translateX(-20px); opacity: 1; }
+/* стрелка в заголовке — шрифт иконок (правило текста .lp .tx span его перебивало) */
+.lp .tx .ar .ms { font: inherit; font-family: "Material Symbols Rounded"; font-size: 1em; line-height: 1; } /* вне-токенов: иконка в размер заголовка */
+
+/* v9 — по v8: высота = карточке списка (--card-h из _lp.js), 6 настоящих превью страниц веером, заголовок крупный белый; в покое — как карточка, наведение — приподнята и серая (как v8) */
+[data-v="v9"] .lp { box-sizing: border-box; height: var(--card-h, 214px); min-height: 0; padding: 0 var(--space-32); border: 1px solid var(--w-border); border-radius: var(--radius-card); background: var(--w-surface); transition: transform var(--dur-300) var(--ease-soft), background var(--dur-300) var(--ease-soft), border-color var(--dur-250) var(--ease-soft), box-shadow var(--dur-300) var(--ease-soft); } /* вне-токенов: запасная высота до замера */
+[data-v="v9"] .lp .tx { position: relative; z-index: 1; flex: 0 1 520px; gap: var(--space-6); }
+[data-v="v9"] .lp .tx b { display: inline-flex; align-items: center; gap: var(--space-8); color: var(--w-fg); font: var(--type-large-title); }
+[data-v="v9"] .lp .tx > span { color: var(--w-muted-fg); font: var(--type-body-1); }
+[data-v="v9"] .lp .ar { color: var(--w-muted-fg); }
+[data-v="v9"] .lp .pv { position: absolute; top: 20px; right: -30px; bottom: -40px; width: 820px; perspective: 1400px; } /* вне-токенов: место веера экранов */
+[data-v="v9"] .lp .pv img { position: absolute; top: 0; width: 300px; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--w-white-13); border-radius: var(--radius-card); box-shadow: 0 16px 32px var(--w-black-67); transform: rotateY(-22deg) rotateX(6deg); transition: transform var(--dur-400) var(--ease-emph), opacity var(--dur-300) var(--ease-soft); } /* вне-токенов: перспектива экранов */
+[data-v="v9"] .lp .pv img:nth-child(1) { left: 0; top: 50px; opacity: .35; }
+[data-v="v9"] .lp .pv img:nth-child(2) { left: 100px; top: 40px; opacity: .45; }
+[data-v="v9"] .lp .pv img:nth-child(3) { left: 200px; top: 30px; opacity: .6; }
+[data-v="v9"] .lp .pv img:nth-child(4) { left: 300px; top: 20px; opacity: .75; }
+[data-v="v9"] .lp .pv img:nth-child(5) { left: 400px; top: 10px; opacity: .9; }
+[data-v="v9"] .lp .pv img:nth-child(6) { left: 500px; top: 0; }
+[data-v="v9"] .lp:is(:hover, .is-hover) { transform: translateY(-2px); background: var(--w-control); border-color: var(--w-ring); box-shadow: 0 12px 32px var(--w-black-67); }
+[data-v="v9"] .lp:is(:hover, .is-hover) .ar { transform: translateX(6px); color: var(--w-fg); }
+[data-v="v9"] .lp:is(:hover, .is-hover) .pv img { transform: rotateY(-30deg) rotateX(8deg) translateX(-20px); opacity: 1; }
+.lp .tx b .ar { font: inherit; } /* стрелка — в размер заголовка (правило текста .lp .tx span делало её мелкой) */
+
+/* v10 — по v9: своя секция «Полноценный прототип» над «Общими страницами»; экраны крупнее, без прозрачности, всегда в наклоне (на наведение не реагируют);
+   наведение — фон серый и тень под плашкой (не поднимается), заголовок синеет, стрелка стоит */
+[data-v="v10"] .lp { box-sizing: border-box; height: var(--card-h, 214px); padding: 0 var(--space-32); border: 1px solid var(--w-border); border-radius: var(--radius-card); background: var(--w-surface); transition: background var(--dur-300) var(--ease-soft), border-color var(--dur-250) var(--ease-soft), box-shadow var(--dur-300) var(--ease-soft); } /* вне-токенов: запасная высота до замера */
+[data-v="v10"] .lp .tx { position: relative; z-index: 1; flex: 0 1 480px; gap: var(--space-6); }
+[data-v="v10"] .lp .tx b { display: inline-flex; align-items: center; gap: var(--space-8); color: var(--w-fg); font: var(--type-large-title); transition: color var(--dur-200) var(--ease-soft); }
+[data-v="v10"] .lp .tx > span { color: var(--w-muted-fg); font: var(--type-body-1); }
+[data-v="v10"] .lp .pv { position: absolute; top: 14px; right: -40px; bottom: -40px; width: 900px; perspective: 1400px; } /* вне-токенов: место веера экранов */
+[data-v="v10"] .lp .pv img { position: absolute; width: 340px; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--w-white-13); border-radius: var(--radius-card); box-shadow: 0 16px 32px var(--w-black-67); transform: rotateY(-30deg) rotateX(8deg); } /* вне-токенов: перспектива экранов */
+[data-v="v10"] .lp .pv img:nth-child(1) { left: 0; top: 50px; }
+[data-v="v10"] .lp .pv img:nth-child(2) { left: 110px; top: 40px; }
+[data-v="v10"] .lp .pv img:nth-child(3) { left: 220px; top: 30px; }
+[data-v="v10"] .lp .pv img:nth-child(4) { left: 330px; top: 20px; }
+[data-v="v10"] .lp .pv img:nth-child(5) { left: 440px; top: 10px; }
+[data-v="v10"] .lp .pv img:nth-child(6) { left: 550px; top: 0; }
+[data-v="v10"] .lp:is(:hover, .is-hover) { background: var(--w-control); border-color: var(--w-ring); box-shadow: 0 12px 32px var(--w-black-67); }
+[data-v="v10"] .lp:is(:hover, .is-hover) .tx b { color: var(--w-a); }
+
+/* v11 — как v10: без заголовка секции, на плашке «Полноценный прототип», в шапке нет «Запустить приложение» */
+[data-v="v11"] .lp { box-sizing: border-box; height: var(--card-h, 214px); padding: 0 var(--space-32); border: 1px solid var(--w-border); border-radius: var(--radius-card); background: var(--w-surface); transition: background var(--dur-300) var(--ease-soft), border-color var(--dur-250) var(--ease-soft), box-shadow var(--dur-300) var(--ease-soft); } /* вне-токенов: запасная высота до замера */
+[data-v="v11"] .lp .tx { position: relative; z-index: 1; flex: 0 1 480px; gap: var(--space-6); }
+[data-v="v11"] .lp .tx b { display: inline-flex; align-items: center; gap: var(--space-8); color: var(--w-fg); font: var(--type-large-title); transition: color var(--dur-200) var(--ease-soft); }
+[data-v="v11"] .lp .tx > span { color: var(--w-muted-fg); font: var(--type-body-1); }
+[data-v="v11"] .lp .pv { position: absolute; top: 14px; right: -40px; bottom: -40px; width: 900px; perspective: 1400px; } /* вне-токенов: место веера экранов */
+[data-v="v11"] .lp .pv img { position: absolute; width: 340px; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--w-white-13); border-radius: var(--radius-card); box-shadow: 0 16px 32px var(--w-black-67); transform: rotateY(-30deg) rotateX(8deg); } /* вне-токенов: перспектива экранов */
+[data-v="v11"] .lp .pv img:nth-child(1) { left: 0; top: 50px; }
+[data-v="v11"] .lp .pv img:nth-child(2) { left: 110px; top: 40px; }
+[data-v="v11"] .lp .pv img:nth-child(3) { left: 220px; top: 30px; }
+[data-v="v11"] .lp .pv img:nth-child(4) { left: 330px; top: 20px; }
+[data-v="v11"] .lp .pv img:nth-child(5) { left: 440px; top: 10px; }
+[data-v="v11"] .lp .pv img:nth-child(6) { left: 550px; top: 0; }
+[data-v="v11"] .lp:is(:hover, .is-hover) { background: var(--w-control); border-color: var(--w-ring); box-shadow: 0 12px 32px var(--w-black-67); }
+[data-v="v11"] .lp:is(:hover, .is-hover) .tx b { color: var(--w-a); }
