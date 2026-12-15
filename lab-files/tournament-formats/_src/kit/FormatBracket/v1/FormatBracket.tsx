@@ -12,8 +12,7 @@ import './FormatBracket.css'
 
 export type Feed = [string, 'w' | 'l']
 export type FSide = { team?: string; label?: string; score?: number; win?: boolean }
-export type FMatch = { id: string; a: FSide; b: FSide; state: 'done' | 'live' | 'soon' | 'tbd'; when?: string; bo?: number; /** откуда стороны: победитель / проигравший матча id */ feeds?: [Feed?, Feed?]
-  /** v2: преимущество в карту (гранд-финал) — у стороны a или b; счёт — как у Liquipedia, с этой картой */ adv?: 'a' | 'b' }
+export type FMatch = { id: string; a: FSide; b: FSide; state: 'done' | 'live' | 'soon' | 'tbd'; when?: string; bo?: number; /** откуда стороны: победитель / проигравший матча id */ feeds?: [Feed?, Feed?] }
 export type FRound = { name: string; matches: FMatch[]; /** колонка сетки (с 0); по умолчанию — по порядку */ col?: number }
 export type FRow = { label?: string; rounds: FRound[] }
 export type FBracket = { rows: FRow[]; /** гранд-финал / финал — отдельной колонкой справа по центру рядов */ final?: FRound; /** матч за 3-е место — под финалом */ third?: FRound }
@@ -21,9 +20,9 @@ export type FBracket = { rows: FRow[]; /** гранд-финал / финал �
 type Side = FSide & { from?: string }
 type M = FMatch & { letter: string; A: Side; B: Side }
 
-export type FormatBracketProps = { title: string; data: FBracket; info: [string, string][]; head?: ReactNode; /** шире карточка — 16+ команд */ dense?: boolean }
+export type FormatBracketProps = { title: string; data: FBracket; info: [string, string][]; head?: ReactNode }
 
-export function FormatBracket({ title, data, info, head, dense }: FormatBracketProps) {
+export function FormatBracket({ title, data, info, head }: FormatBracketProps) {
   const [hl, setHl] = useState<string | null>(null)
   const [full, setFull] = useState(false)
   const { rows, final, third, lines, ncol } = useMemo(() => prepare(data), [data])
@@ -52,7 +51,7 @@ export function FormatBracket({ title, data, info, head, dense }: FormatBracketP
     </div>
   )
   const nrow = rows.length
-  const W = dense ? 152 : 168
+  const W = 168
   return (
     <FullFrame full={full} onClose={() => setFull(false)}>
       <Widget head="line" fluid title={title} actions={<>{head}<TableSettings info={{ title, rows: info }} /><FullButton full={full} onChange={setFull} /></>}>
@@ -95,8 +94,8 @@ function Match({ m, hl, setHl }: MP) {
           {m.state === 'live' ? <span className="bracket-m__live">LIVE</span> : <span>{m.when ?? (m.state === 'tbd' ? 'Пары ещё нет' : '')}</span>}
           {m.bo ? <span>Bo{m.bo}</span> : null}
         </div>
-        <Row s={m.A} m={m} hl={hl} setHl={setHl} adv={m.adv === 'a'} />
-        <Row s={m.B} m={m} hl={hl} setHl={setHl} adv={m.adv === 'b'} />
+        <Row s={m.A} m={m} hl={hl} setHl={setHl} />
+        <Row s={m.B} m={m} hl={hl} setHl={setHl} />
       </div>
     </div>
   )
@@ -106,13 +105,12 @@ function Letter({ l, hl, setHl, small }: { l: string; hl: string | null; setHl: 
   return <em className={`bracket-lt${small ? ' bracket-lt--s' : ''}${hl === l ? ' bracket-lt--hl' : ''}`} title={small ? `Упала из матча ${l}` : `Матч ${l}`} onMouseEnter={() => setHl(l)} onMouseLeave={() => setHl(null)}>{l}</em>
 }
 
-function Row({ s, m, hl, setHl, adv }: { s: Side; m: M; hl: string | null; setHl: (l: string | null) => void; adv?: boolean }) {
+function Row({ s, m, hl, setHl }: { s: Side; m: M; hl: string | null; setHl: (l: string | null) => void }) {
   const lose = m.state === 'done' && !s.win
   return (
     <div className={`bracket-m__r${s.win ? ' bracket-m__r--win' : ''}${lose ? ' bracket-m__r--lose' : ''}`}>
       {s.team ? <EntityTag kind="team" id={s.team} size="s" label={<span className="bracket-m__t">{teamName(s.team)}</span>} /> : <span className="bracket-m__tbd">{s.label}</span>}
       {s.from ? <Letter l={s.from} hl={hl} setHl={setHl} small /> : null}
-      {adv ? <span className="bracket-m__tag fbr__adv" title="Победитель верхней сетки начинает финал со счётом 1:0 по картам">+1 карта</span> : null}
       <span className="bracket-m__s">{s.score ?? (m.state === 'tbd' || m.state === 'soon' ? '' : '–')}</span>
     </div>
   )

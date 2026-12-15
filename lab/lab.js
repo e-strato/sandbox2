@@ -578,12 +578,8 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   $('#sendBtn').onclick = send
   const panels = (on) => { B.classList.toggle('ui-off', on); sv('uioff', on); $('#uiBtn').classList.toggle('on', on) }
   $('#uiBtn').onclick = () => panels(!B.classList.contains('ui-off')); panels(ld('uioff', false))
-  $('#fullBtn').onclick = () => { B.classList.add('full'); toast('На весь экран · ← → — варианты · Esc — выйти') }
   addEventListener('keydown', (e) => {
-    if ((e.metaKey || e.ctrlKey) && e.key === '\\') { e.preventDefault(); return panels(!B.classList.contains('ui-off')) }
-    if (!B.classList.contains('full') || /TEXTAREA|INPUT/.test(e.target.tagName)) return
-    if (e.key === 'Escape') B.classList.remove('full')
-    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const L = live(), i = L.findIndex((v) => v.файл === S.ver); if (L.length) setVer(L[(i + (e.key === 'ArrowRight' ? 1 : -1) + L.length) % L.length].файл) }
+    if ((e.metaKey || e.ctrlKey) && e.key === '\\') { e.preventDefault(); panels(!B.classList.contains('ui-off')) }
   })
   $('#sync').onclick = () => { S.sync = !S.sync; sv('sync', S.sync); syncThumbs(); ui() }
   $('#old').onclick = () => { S.showOld = !S.showOld; film(); ui() }

@@ -5,4 +5,3 @@
 .fbr__third { flex: none; }
 .fbr__third .bracket-m { padding: var(--space-6) 0 var(--space-4) var(--space-4); }
 .fbr__third .bracket-m__r { height: 26px; font: var(--type-body-1-medium); }
-.fbr__adv { margin-left: auto; }

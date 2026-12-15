@@ -29,20 +29,19 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* ——— кадр варианта */
 .cv{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:64px calc(var(--col) + 24px) 72px;transition:padding .55s var(--ease)}
-body.ui-off:not(.cm) .cv{padding:64px 24px 72px}body.cm .cv{padding:12px 12px 72px}body.full .cv{padding:0}
+body.ui-off:not(.cm) .cv{padding:64px 24px 72px}body.cm .cv{padding:12px 12px 72px}
 .holder{position:relative;flex:none;border-radius:10px;overflow:hidden;box-shadow:var(--sh);background:#0b0b0c}
 .holder>div{transform-origin:0 0;position:absolute;left:0;top:0}.holder iframe{border:0;display:block;background:#0b0b0c}
-body.full .cv .holder{border-radius:0}
 .pop{animation:pop .45s var(--ease)}@keyframes pop{from{opacity:.4;transform:scale(.97)}}
 
 /* ——— панели */
 .pn{position:fixed;z-index:5;background:var(--panel);border-radius:12px;box-shadow:0 0 0 .5px var(--line),var(--sh);transition:transform .55s var(--ease),opacity .4s}
-body.cm .hide,body.full .chrome,body.ui-off .col{transform:var(--out);opacity:0;pointer-events:none}
+body.cm .hide,body.ui-off .col{transform:var(--out);opacity:0;pointer-events:none}
 .sec{padding:12px 14px;border-top:.5px solid var(--line)}.sec:first-child{border-top:0}
 .k{font-size:11px;color:var(--m);font-weight:500;margin:0 0 6px}
 .left{left:12px;top:12px;bottom:12px;width:var(--col);overflow:auto;--out:translateX(-290px)}
 .right{right:12px;top:12px;bottom:12px;width:var(--col);overflow:auto;padding:10px;--out:translateX(290px)}
-.top{top:12px;left:50%;transform:translateX(-50%);padding:6px;--out:translate(-50%,-70px)}
+.top{top:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:6px;--out:translate(-50%,-70px)}
 .back{display:inline-flex;align-items:center;gap:2px;height:26px;padding:0 8px 0 2px;margin:-4px 0 8px -4px;border:0;border-radius:6px;background:none;color:var(--m);cursor:pointer}
 .back:hover{background:var(--fill);color:var(--t)}
 .lt{margin:0;font-size:15px;line-height:1.3;font-weight:600}
