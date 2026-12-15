@@ -7,18 +7,18 @@ import { DB } from '@/data/db'
 import { TableSettings } from '@/common/TableTools'
 
 /** Round Robin: команды в порядке мест, vs — счёт строки против колонки */
-export type RRGroup = { name: string; pass: number; /** серии Bo1 — без колонки карт, вместо неё SB (тай-брейк Нойштадтля) */ bo1?: boolean; teams: { team: string; series: string; maps: number[]; sb?: number; vs: Record<string, number[]> }[] }
+export type RRGroup = { name: string; pass: number; /** серии Bo1 — без колонки карт, вместо неё SB (тай-брейк Нойштадтля) */ bo1?: boolean; teams: { team: string; series: string; maps: number[]; sb?: number; /** плашка у имени: «Снялась» */ tag?: string; vs: Record<string, number[]> }[] }
 
 export function RoundRobin({ g, head, info }: { g: RRGroup; head?: ReactNode; info: [string, string][] }) {
   const by = Object.fromEntries(g.teams.map((r) => [r.team, r]))
   return (
     <CrossTable title={g.name}
       head={<span className="info-tip-header"><span>{g.name}</span>{head}<TableSettings info={{ title: g.name, rows: info }} /></span>}
-      teams={g.teams.map((r) => ({ id: r.team }))} pass={g.pass} toneLook="both" zoneLook="line"
+      teams={g.teams.map((r) => ({ id: r.team, tag: r.tag }))} pass={g.pass} toneLook="both" zoneLook="line"
       score={(a, b) => (by[a]?.vs[b] as [number, number] | undefined) ?? null}
       extra={g.bo1 ? [
         { key: 's', label: 'В–П', width: 64, cell: (x) => ({ main: { t: 'wl', w: by[x.id].maps[0], l: by[x.id].maps[1] } }) },
-        { key: 'sb', label: 'SB', width: 52, cell: (x) => ({ main: { t: 'num', value: String(by[x.id].sb ?? '—'), main: true } }) },
+        ...(g.teams.some((r) => r.sb != null) ? [{ key: 'sb', label: 'SB', width: 52, cell: (x: { id: string }) => ({ main: { t: 'num' as const, value: String(by[x.id].sb ?? '—'), main: true } }) }] : []),
       ] : [
         { key: 's', label: 'В–Н–П', width: 72, cell: (x) => ({ main: { t: 'num', value: by[x.id].series } }) },
         { key: 'm', label: 'Карты', width: 64, cell: (x) => ({ main: { t: 'wl', w: by[x.id].maps[0], l: by[x.id].maps[1] } }) },

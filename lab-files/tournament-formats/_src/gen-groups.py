@@ -40,5 +40,16 @@ for r in fin:
     txt = 'Плей-офф' if zone == 'in' else 'Выбыла' if zone == 'out' else ('Плей-офф' if elim.get(t) else 'Выбыла')
     swj.append({'team': t, 'place': int(r[0]), 'rounds': [rounds[t].get(i) for i in range(1, 6)], 'wl': [w, l_], 'zone': zone, 'fin': txt})
 for r in swj: assert sum(1 for m in r['rounds'] if m and m['score'][0] > m['score'][1]) == r['wl'][0], r['team']
-json.dump({'rr': rrj, 'swiss': swj}, open('_src/groups.json', 'w'), ensure_ascii=False, indent=1)
+# v2: BLAST SLAM VII — Round Robin → LCQ → DE (раздел 7)
+b7 = md[md.index('## 7. Hybrid'):md.index('## 8.')]
+t7 = [cells(l) for l in b7.split('### Итоговая таблица группы')[1].split('###')[0].splitlines() if re.match(r'^\| \d+ \|', l)]
+vs7 = {r[1]: {} for r in t7}
+for l in b7.split('### Все матчи группы')[1].split('### Last Chance')[0].splitlines():
+    c = cells(l) if l.startswith('| ') else []
+    if len(c) == 6 and c[0].isdigit():
+        a, s_, b = c[1], c[2], c[3]; x, y = map(int, s_.split(':'))
+        vs7[a][b] = [x, y]; vs7[b][a] = [y, x]
+rr7 = [{'team': r[1], 'series': r[2].replace('-', '–'), 'maps': list(map(int, r[2].split('-'))), 'vs': vs7[r[1]], **({'tag': 'Снялась'} if 'снялась' in r[3] else {})} for r in t7]
+for r in rr7: assert sum(v[0] for v in r['vs'].values()) == r['maps'][0] and len(r['vs']) == 11, r['team']
+json.dump({'rr': rrj, 'swiss': swj, 'rr7': rr7}, open('_src/groups.json', 'w'), ensure_ascii=False, indent=1)
 print(len(rrj), len(swj), sum(len(r['vs']) for r in rrj) // 2)

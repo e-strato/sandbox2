@@ -51,7 +51,7 @@
   // sessionStorage (умирает с вкладкой), в песочнице их нет вовсе; прямой адрес /lab/ — localStorage
   const ssv = (k, v) => { try { sessionStorage.setItem(KEY + k, JSON.stringify(v)) } catch (e) { toast('Черновик не сохранился (много картинок) — отправьте пачку') } }
   const sld = (k, d) => { try { return JSON.parse(sessionStorage.getItem(KEY + k)) ?? d } catch (e) { return d } }
-  const persist = () => { if (ONCE) ssv('c:' + S.lab.id, S.comments); else if (!EMBED || PUB) sv('c:' + S.lab.id, S.comments); sv('r:' + S.lab.id, S.rejected) }
+  const persist = () => { if (ONCE) ssv('c:' + S.lab.id, S.comments); else if (!EMBED) sv('c:' + S.lab.id, S.comments); sv('r:' + S.lab.id, S.rejected) }
   const chosen = (v) => S.lab.выбор && S.lab.выбор.файл === v.файл
 
   // ——— window.LAB варианта: снимок, восстановление, подпись состояния
@@ -361,7 +361,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
     const id = ++loadId
     S.lab = lab; if (fromHash() !== lab) location.hash = 'lab=' + encodeURIComponent(lab.id)
     B.classList.remove('index'); mode(false)
-    S.comments = ONCE ? sld('c:' + lab.id, []) : EMBED && !PUB ? [] : ld('c:' + lab.id, []); S.rejected = ld('r:' + lab.id, []); S.archived = []
+    S.comments = ONCE ? sld('c:' + lab.id, []) : EMBED ? [] : ld('c:' + lab.id, []); S.rejected = ld('r:' + lab.id, []); S.archived = []
     S.ver = live()[0]?.файл; S.key = null; ctrlSig = ''; $('#axes').innerHTML = ''; $('#steps').innerHTML = ''
     $('#title').textContent = lab.название
     film(); mountMain(); ui()
@@ -557,15 +557,14 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   // в песочнице «Комментировать» открывает эту же лабу отдельной вкладкой: песочница перезагружается от правок кода,
   // и сбивает комментирование (дирижёр 20.11); черновики общие (тот же адрес — то же localStorage)
   $('#cm').onclick = () => {
-    // в сборке для отправки (PUB) отдельной вкладки нет: данные — у песочницы-родителя, комментируем прямо в кадре
-    if (EMBED && !PUB && !S.cm && S.lab) {
+    if (EMBED && !S.cm && S.lab) {
       const u = new URL(location.pathname, location.origin)
       u.searchParams.set('cm', '1'); if (S.ver) u.searchParams.set('v', S.ver); u.searchParams.set('d', S.dev); const sn = snap(LAB(main)); if (sn) u.searchParams.set('s', JSON.stringify(sn)); u.hash = 'lab=' + encodeURIComponent(S.lab.id)
       return window.open(u, 'laba2-cm')
     }
     mode(!S.cm)
   }
-  if (EMBED && !PUB) $('#cm').title = 'Откроется отдельной вкладкой — там ничего не перезагружается'
+  if (EMBED) $('#cm').title = 'Откроется отдельной вкладкой — там ничего не перезагружается'
   // «Другой дизайн» (снятые варианты) общие для песочницы и вкладки комментариев — подхватываем из соседней вкладки
   addEventListener('storage', (e) => {
     if (!S.lab || e.key !== KEY + 'r:' + S.lab.id) return

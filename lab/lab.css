@@ -151,5 +151,5 @@ body.embed #sendBtn,body.embed #sendSep,body.embed #cmN{display:none!important}
 
 /* «Песочница для отправки 2» (205-11): без «Другой дизайн», старых вариантов и ZIP-снимка вариантов */
 body.pub #rej, body.pub .sep:has(+ #rej), body.pub #old, body.pub #zip { display: none !important; }
-/* в кадре сборки для отправки комментарии — здесь же: «Сохранить» и счётчик видны */
-body.embed.pub #sendBtn:not([hidden]),body.embed.pub #sendSep:not([hidden]){display:inline-flex!important}body.embed.pub #cmN:not([hidden]){display:inline-block!important}
+/* в кадре песочницы для отправки комментарии — панель самой песочницы, одна на все экраны: своей нижней панели нет */
+body.embed.pub .pn.dock{display:none!important}

@@ -1402,5 +1402,656 @@
    "zone": "out",
    "fin": "Выбыла"
   }
+ ],
+ "rr7": [
+  {
+   "team": "LGD Gaming",
+   "series": "8–3",
+   "maps": [
+    8,
+    3
+   ],
+   "vs": {
+    "BetBoom Team": [
+     1,
+     0
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "Team Falcons": [
+     0,
+     1
+    ],
+    "Aurora Gaming": [
+     1,
+     0
+    ],
+    "Team Spirit": [
+     1,
+     0
+    ],
+    "Team Liquid": [
+     0,
+     1
+    ],
+    "PARIVISION": [
+     1,
+     0
+    ],
+    "OG": [
+     0,
+     1
+    ],
+    "Xtreme Gaming": [
+     1,
+     0
+    ],
+    "Team Yandex": [
+     1,
+     0
+    ],
+    "Tundra Esports": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "team": "PARIVISION",
+   "series": "8–3",
+   "maps": [
+    8,
+    3
+   ],
+   "vs": {
+    "OG": [
+     1,
+     0
+    ],
+    "Xtreme Gaming": [
+     1,
+     0
+    ],
+    "Team Yandex": [
+     0,
+     1
+    ],
+    "Tundra Esports": [
+     1,
+     0
+    ],
+    "BetBoom Team": [
+     1,
+     0
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     0,
+     1
+    ],
+    "Aurora Gaming": [
+     1,
+     0
+    ],
+    "Team Spirit": [
+     0,
+     1
+    ],
+    "Team Liquid": [
+     1,
+     0
+    ],
+    "Team Falcons": [
+     1,
+     0
+    ]
+   },
+   "tag": "Снялась"
+  },
+  {
+   "team": "BetBoom Team",
+   "series": "8–3",
+   "maps": [
+    8,
+    3
+   ],
+   "vs": {
+    "LGD Gaming": [
+     0,
+     1
+    ],
+    "Aurora Gaming": [
+     1,
+     0
+    ],
+    "Team Spirit": [
+     1,
+     0
+    ],
+    "Team Liquid": [
+     0,
+     1
+    ],
+    "PARIVISION": [
+     0,
+     1
+    ],
+    "OG": [
+     1,
+     0
+    ],
+    "Xtreme Gaming": [
+     1,
+     0
+    ],
+    "Team Yandex": [
+     1,
+     0
+    ],
+    "Tundra Esports": [
+     1,
+     0
+    ],
+    "Team Falcons": [
+     1,
+     0
+    ],
+    "GLYPH": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "team": "Team Falcons",
+   "series": "7–4",
+   "maps": [
+    7,
+    4
+   ],
+   "vs": {
+    "GLYPH": [
+     0,
+     1
+    ],
+    "OG": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     1,
+     0
+    ],
+    "Xtreme Gaming": [
+     1,
+     0
+    ],
+    "Aurora Gaming": [
+     1,
+     0
+    ],
+    "Team Yandex": [
+     1,
+     0
+    ],
+    "Team Spirit": [
+     1,
+     0
+    ],
+    "Tundra Esports": [
+     1,
+     0
+    ],
+    "Team Liquid": [
+     0,
+     1
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ],
+    "PARIVISION": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "team": "Team Yandex",
+   "series": "7–4",
+   "maps": [
+    7,
+    4
+   ],
+   "vs": {
+    "Team Spirit": [
+     1,
+     0
+    ],
+    "Team Liquid": [
+     1,
+     0
+    ],
+    "PARIVISION": [
+     1,
+     0
+    ],
+    "OG": [
+     1,
+     0
+    ],
+    "Xtreme Gaming": [
+     1,
+     0
+    ],
+    "Team Falcons": [
+     0,
+     1
+    ],
+    "Tundra Esports": [
+     1,
+     0
+    ],
+    "Aurora Gaming": [
+     0,
+     1
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "team": "Team Liquid",
+   "series": "6–5",
+   "maps": [
+    6,
+    5
+   ],
+   "vs": {
+    "Xtreme Gaming": [
+     1,
+     0
+    ],
+    "Team Yandex": [
+     0,
+     1
+    ],
+    "Tundra Esports": [
+     0,
+     1
+    ],
+    "BetBoom Team": [
+     1,
+     0
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     1,
+     0
+    ],
+    "Aurora Gaming": [
+     0,
+     1
+    ],
+    "Team Spirit": [
+     0,
+     1
+    ],
+    "Team Falcons": [
+     1,
+     0
+    ],
+    "PARIVISION": [
+     0,
+     1
+    ],
+    "OG": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "team": "Aurora Gaming",
+   "series": "6–5",
+   "maps": [
+    6,
+    5
+   ],
+   "vs": {
+    "Tundra Esports": [
+     1,
+     0
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ],
+    "GLYPH": [
+     0,
+     1
+    ],
+    "LGD Gaming": [
+     0,
+     1
+    ],
+    "Team Falcons": [
+     0,
+     1
+    ],
+    "Team Spirit": [
+     1,
+     0
+    ],
+    "Team Liquid": [
+     1,
+     0
+    ],
+    "Team Yandex": [
+     1,
+     0
+    ],
+    "PARIVISION": [
+     0,
+     1
+    ],
+    "OG": [
+     1,
+     0
+    ],
+    "Xtreme Gaming": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "team": "Team Spirit",
+   "series": "5–6",
+   "maps": [
+    5,
+    6
+   ],
+   "vs": {
+    "Team Yandex": [
+     0,
+     1
+    ],
+    "Tundra Esports": [
+     1,
+     0
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     0,
+     1
+    ],
+    "Aurora Gaming": [
+     0,
+     1
+    ],
+    "Team Falcons": [
+     0,
+     1
+    ],
+    "Xtreme Gaming": [
+     0,
+     1
+    ],
+    "Team Liquid": [
+     1,
+     0
+    ],
+    "PARIVISION": [
+     1,
+     0
+    ],
+    "OG": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "team": "OG",
+   "series": "3–8",
+   "maps": [
+    3,
+    8
+   ],
+   "vs": {
+    "PARIVISION": [
+     0,
+     1
+    ],
+    "Team Falcons": [
+     0,
+     1
+    ],
+    "Xtreme Gaming": [
+     0,
+     1
+    ],
+    "Team Yandex": [
+     0,
+     1
+    ],
+    "Tundra Esports": [
+     1,
+     0
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     1,
+     0
+    ],
+    "Aurora Gaming": [
+     0,
+     1
+    ],
+    "Team Spirit": [
+     0,
+     1
+    ],
+    "Team Liquid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "team": "Tundra Esports",
+   "series": "3–8",
+   "maps": [
+    3,
+    8
+   ],
+   "vs": {
+    "Aurora Gaming": [
+     0,
+     1
+    ],
+    "Team Spirit": [
+     0,
+     1
+    ],
+    "Team Liquid": [
+     1,
+     0
+    ],
+    "PARIVISION": [
+     0,
+     1
+    ],
+    "OG": [
+     0,
+     1
+    ],
+    "Xtreme Gaming": [
+     1,
+     0
+    ],
+    "Team Yandex": [
+     0,
+     1
+    ],
+    "Team Falcons": [
+     0,
+     1
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "team": "Xtreme Gaming",
+   "series": "3–8",
+   "maps": [
+    3,
+    8
+   ],
+   "vs": {
+    "Team Liquid": [
+     0,
+     1
+    ],
+    "PARIVISION": [
+     0,
+     1
+    ],
+    "OG": [
+     1,
+     0
+    ],
+    "Team Falcons": [
+     0,
+     1
+    ],
+    "Team Yandex": [
+     0,
+     1
+    ],
+    "Tundra Esports": [
+     0,
+     1
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ],
+    "Team Spirit": [
+     1,
+     0
+    ],
+    "GLYPH": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     0,
+     1
+    ],
+    "Aurora Gaming": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "team": "GLYPH",
+   "series": "2–9",
+   "maps": [
+    2,
+    9
+   ],
+   "vs": {
+    "Team Falcons": [
+     1,
+     0
+    ],
+    "LGD Gaming": [
+     0,
+     1
+    ],
+    "Aurora Gaming": [
+     1,
+     0
+    ],
+    "Team Spirit": [
+     0,
+     1
+    ],
+    "Team Liquid": [
+     0,
+     1
+    ],
+    "PARIVISION": [
+     0,
+     1
+    ],
+    "OG": [
+     0,
+     1
+    ],
+    "Xtreme Gaming": [
+     0,
+     1
+    ],
+    "Team Yandex": [
+     0,
+     1
+    ],
+    "Tundra Esports": [
+     0,
+     1
+    ],
+    "BetBoom Team": [
+     0,
+     1
+    ]
+   }
+  }
  ]
 }

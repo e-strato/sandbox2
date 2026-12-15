@@ -15,13 +15,15 @@ import { EntityHrefProvider, type EntityHref } from '@/atoms/EntityTag'
 import { CellTagsProvider } from '@/common/Table/Cell'
 import { FormatBracket } from '~lab/kit/FormatBracket/v1/FormatBracket'
 import { RoundRobin, Swiss } from '~lab/kit/FormatGroups/v1/FormatGroups'
-import { FORMATS_V1, FORMATS_V2, type Fmt, type Stage } from './data'
+import { FORMATS_V1, FORMATS_V2, FORMATS_V3, type Fmt, type Stage } from './data'
 import './lab.css'
 
 const q = new URLSearchParams(location.search)
 const VN = +(document.body.dataset.v ?? 'v1').slice(1)
-const FORMATS = VN >= 2 ? FORMATS_V2 : FORMATS_V1
-const cur = FORMATS.find((f) => f.key === q.get('fmt')) ?? FORMATS[0]
+const FORMATS = VN >= 3 ? FORMATS_V3 : VN >= 2 ? FORMATS_V2 : FORMATS_V1
+// v4+ (дирижёр 15.12: «каждый формат — в отдельный вариант»): формат зашит в странице (<body data-fmt>), переключателя нет
+const FIX = document.body.dataset.fmt
+const cur = FORMATS.find((f) => f.key === (FIX ?? q.get('fmt'))) ?? FORMATS[0]
 const NO_HREF: EntityHref = () => undefined
 configureSiteNav({ href: () => undefined })
 
@@ -65,7 +67,7 @@ function Page({ f }: { f: Fmt }) {
 const App = () => <EntityHrefProvider value={NO_HREF}><CellTagsProvider><Page f={cur} /></CellTagsProvider></EntityHrefProvider>
 
 ;(window as unknown as { LAB: unknown }).LAB = { view: 'toolbar', flows: () => [], go() {}, cur: () => ({ f: 0, i: 0 }),
-  axes: () => [{ key: 'fmt', name: 'Формат', value: cur.key, options: FORMATS.map((f) => ({ v: f.key, label: f.name })) }],
+  axes: () => FIX ? [] : [{ key: 'fmt', name: 'Формат', value: cur.key, options: FORMATS.map((f) => ({ v: f.key, label: f.name })) }],
   set(_k: string, x: string) { const u = new URLSearchParams(location.search); u.set('fmt', x); location.search = '?' + u }, toggles: () => [], toggle() {}, caption: () => '' }
 
 createRoot(document.getElementById('root')!).render(<App />)
