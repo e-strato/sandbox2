@@ -1,0 +1,155 @@
+/* Лаба 2 — стили. Цвета — как у песочницы (sandbox/*.tsx), только тёмная тема.
+   Раскладка «Фокус · Сценарии слева» (выбор дирижёра 19.11): слева лаба и настройки примера, справа версии, снизу док. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@font-face{font-family:"Material Symbols Rounded";font-display:block;src:url(material-symbols-rounded.woff2) format("woff2")}
+:root{color-scheme:dark;--canvas:#1e1e1e;--panel:#2c2c2c;--fill:#383838;--fill2:#4a4a4a;--line:#404040;--t:#e6e6e6;--m:#b3b3b3;--m2:#7a7a7a;
+ --blue:#0d99ff;--green:#22c55e;--red:#f87171;--ease:cubic-bezier(.32,.72,0,1);--sh:0 2px 6px rgba(0,0,0,.35),0 12px 28px rgba(0,0,0,.45);--col:256px}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--canvas);color:var(--t);font:12px/1.4 Inter,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.ms{font-family:"Material Symbols Rounded";font-weight:normal;font-style:normal;font-size:18px;line-height:1;display:inline-block;white-space:nowrap;-webkit-font-smoothing:antialiased;font-variation-settings:"FILL" 1,"wght" 400,"opsz" 20;vertical-align:-4px}
+.mu{color:var(--m)}
+
+/* ——— кнопки, бейдж, переключатели */
+.btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border:0;border-radius:8px;background:var(--fill);cursor:pointer;white-space:nowrap;transition:background .15s,transform .15s var(--ease)}
+.btn:hover{background:var(--fill2)}.btn:active{transform:scale(.96)}.btn:disabled{opacity:.4;pointer-events:none}
+.btn.blue,.btn.on{background:var(--blue);color:#fff}.btn.blue:hover{filter:brightness(1.08)}.btn.red{color:var(--red)}
+.badge{min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--blue);color:#fff;font:600 10px/18px Inter,system-ui;text-align:center}
+.btn.on .badge{background:#fff;color:var(--blue)}.badge.bump{animation:bump .4s var(--ease)}@keyframes bump{40%{transform:scale(1.35)}}
+.seg{display:inline-flex;position:relative;background:var(--fill);border-radius:8px;padding:2px}
+.seg button{position:relative;z-index:1;border:0;background:none;height:28px;padding:0 12px;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;color:var(--m);transition:color .2s}
+.seg button[aria-pressed=true]{color:var(--t)}
+.seg>i{position:absolute;top:2px;bottom:2px;border-radius:6px;background:var(--fill2);transition:left .35s var(--ease),width .35s var(--ease)}
+.sw{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:4px 0;cursor:pointer;white-space:nowrap}
+.sw i{position:relative;width:28px;height:16px;border-radius:8px;background:var(--fill2);transition:background .2s}
+.sw i::after{content:'';position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:6px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:left .25s var(--ease)}
+.sw[aria-checked=true] i{background:var(--blue)}.sw[aria-checked=true] i::after{left:14px}.sw:disabled{opacity:.4}
+.lnk{display:inline-flex;align-items:center;gap:4px;border:0;background:none;color:var(--blue);cursor:pointer;padding:0}.lnk .ms{font-size:16px}
+
+/* ——— кадр варианта */
+.cv{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:64px calc(var(--col) + 24px) 72px;transition:padding .55s var(--ease)}
+body.ui-off:not(.cm) .cv{padding:64px 24px 72px}body.cm .cv{padding:12px 12px 72px}body.full .cv{padding:0}
+.holder{position:relative;flex:none;border-radius:10px;overflow:hidden;box-shadow:var(--sh);background:#0b0b0c}
+.holder>div{transform-origin:0 0;position:absolute;left:0;top:0}.holder iframe{border:0;display:block;background:#0b0b0c}
+body.full .cv .holder{border-radius:0}
+.pop{animation:pop .45s var(--ease)}@keyframes pop{from{opacity:.4;transform:scale(.97)}}
+
+/* ——— панели */
+.pn{position:fixed;z-index:5;background:var(--panel);border-radius:12px;box-shadow:0 0 0 .5px var(--line),var(--sh);transition:transform .55s var(--ease),opacity .4s}
+body.cm .hide,body.full .chrome,body.ui-off .col{transform:var(--out);opacity:0;pointer-events:none}
+.sec{padding:12px 14px;border-top:.5px solid var(--line)}.sec:first-child{border-top:0}
+.k{font-size:11px;color:var(--m);font-weight:500;margin:0 0 6px}
+.left{left:12px;top:12px;bottom:12px;width:var(--col);overflow:auto;--out:translateX(-290px)}
+.right{right:12px;top:12px;bottom:12px;width:var(--col);overflow:auto;padding:10px;--out:translateX(290px)}
+.top{top:12px;left:50%;transform:translateX(-50%);padding:6px;--out:translate(-50%,-70px)}
+.back{display:inline-flex;align-items:center;gap:2px;height:26px;padding:0 8px 0 2px;margin:-4px 0 8px -4px;border:0;border-radius:6px;background:none;color:var(--m);cursor:pointer}
+.back:hover{background:var(--fill);color:var(--t)}
+.lt{margin:0;font-size:15px;line-height:1.3;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}
+.tag{display:inline-flex;align-items:center;gap:4px;height:20px;padding:0 7px;border-radius:5px;font-size:11px;font-weight:500;background:var(--fill);color:var(--m)}
+.tag .ms{font-size:13px}.tag.rib{background:rgba(255,166,41,.16);color:#ffc470}.tag.pick{background:rgba(34,197,94,.15);color:#4ade80}
+.vn{font-weight:600;font-size:13px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.vnote,.task{color:var(--m);line-height:1.45;margin-top:2px}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.clamp.open{display:block}
+.more{border:0;background:none;padding:2px 0 0;color:var(--blue);cursor:pointer;font-size:12px}
+/* настройки примера: подпись над переключателем, длинные — переносятся, много вариантов — список */
+.ax{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}.ax>span{color:var(--m)}
+.opts{display:flex;flex-wrap:wrap;background:var(--fill);border-radius:6px;padding:2px}
+.opts button{flex:1 1 auto;border:0;background:none;height:24px;padding:0 8px;border-radius:4px;cursor:pointer;color:var(--m);white-space:nowrap;transition:background .2s,color .2s}
+.opts button[aria-pressed=true]{background:var(--fill2);color:var(--t)}.opts button:disabled{opacity:.35}
+.ax select{height:26px;border:0;border-radius:6px;background:var(--fill);padding:0 6px}
+#axes .sw{display:flex;margin-top:2px}
+.fl{display:flex;align-items:center;gap:6px;font-weight:600;margin:4px 0 6px}.fl .ms{font-size:16px;color:var(--m)}
+.step{display:grid;grid-template-columns:20px 1fr;gap:8px;width:100%;border:0;background:none;padding:6px;border-radius:6px;text-align:left;cursor:pointer;color:var(--m)}
+.step b{width:20px;height:20px;border-radius:10px;background:var(--fill);display:grid;place-items:center;font-size:10px}
+.step.on{background:rgba(13,153,255,.12);color:var(--t)}.step.on b{background:var(--blue);color:#fff}
+.step em{display:block;font-style:normal;color:var(--m);font-size:11px;margin-top:2px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px}.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:8px;height:8px;border-radius:2px}
+/* версии справа */
+.libs{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-bottom:10px;padding-bottom:10px;border-bottom:.5px solid var(--line)}
+#film{display:flex;flex-direction:column;gap:12px}
+.fv{position:relative;width:100%;border:0;padding:0;background:none;cursor:pointer;text-align:left;transition:transform .3s var(--ease)}
+.fv:hover{transform:translateY(-2px)}.fv .th{height:132px;display:flex;justify-content:center}
+.fv .holder{border-radius:6px;box-shadow:0 0 0 .5px var(--line);background:var(--fill);animation:wait 1.6s ease-in-out infinite}
+.fv .holder.ready{animation:none;background:#0b0b0c}@keyframes wait{50%{background:#424242}}
+.fv iframe{pointer-events:none;opacity:0;transition:opacity .4s}.fv .holder.ready iframe{opacity:1}
+.fv.on .holder{box-shadow:0 0 0 2px var(--blue)}
+.fv .nm{display:block;font-size:11px;margin-top:5px;color:var(--m);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fv.on .nm{color:var(--t);font-weight:600}
+.fv .badge{position:absolute;right:-5px;top:-5px;z-index:2}
+.fv .ok{position:absolute;left:4px;top:4px;z-index:2;width:18px;height:18px;border-radius:9px;background:var(--green);color:#fff;display:grid;place-items:center}.fv .ok .ms{font-size:13px}
+.fv.old{opacity:.5}.fv.old:hover{opacity:.85}
+.fsep{font-size:11px;color:var(--m);padding:6px 0 0;border-top:.5px solid var(--line)}
+/* док и «Отправить» */
+.dock{bottom:12px;left:50%;transform:translateX(-50%);z-index:7;display:flex;align-items:center;gap:4px;padding:5px}
+.dock .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
+/* режим комментариев: «Листать» — страница живая (прокрутка, клики, переключатели), «Выделять» — протяжкой рамка (дирижёр 23.11) */
+#tool{margin:0 4px}#tool button{height:28px}#tool .ms{font-size:16px}
+#tool button[data-t=freeze][aria-pressed=true]{color:var(--blue)}
+.only-cm{display:none!important}body.cm .only-cm{display:inline-flex!important}body.cm .no-cm{display:none!important}
+.state{align-items:center;gap:6px;height:32px;padding:0 10px;color:var(--m);white-space:nowrap}.state b{color:var(--t);font-weight:600;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hint{position:fixed;left:50%;top:14px;transform:translate(-50%,-50px);opacity:0;transition:.45s var(--ease);z-index:6;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--panel);box-shadow:0 0 0 .5px var(--line),0 4px 14px rgba(0,0,0,.3);color:var(--m)}
+.hint .ms{color:var(--blue);font-size:16px}body.cm.draw .hint{transform:translate(-50%,0);opacity:1}
+
+/* ——— заметки у рамок, поле комментария */
+#notes{position:fixed;inset:0;pointer-events:none;z-index:4}
+.note{position:absolute;width:220px;padding:8px 10px 8px 34px;border-radius:10px;pointer-events:auto;cursor:pointer;background:var(--panel);box-shadow:0 0 0 .5px var(--line),var(--sh)}
+.note>b{position:absolute;left:8px;top:8px;width:18px;height:18px;border-radius:9px;background:var(--blue);color:#fff;font-size:10px;display:grid;place-items:center}
+.note .x{position:absolute;right:4px;top:4px;border:0;background:none;color:var(--m);cursor:pointer;opacity:0;padding:2px}.note:hover .x{opacity:1}.note .x .ms{font-size:14px}
+.note .im{display:flex;gap:4px;margin-top:6px}.note .im img{width:48px;height:36px;object-fit:cover;border-radius:4px}
+.comp{position:fixed;z-index:50;background:var(--panel);border-radius:12px;box-shadow:var(--sh),0 0 0 .5px var(--line);padding:10px;animation:compIn .3s var(--ease);transform-origin:left top}
+.comp.wait{opacity:0;animation:none}.comp.out{animation:compOut .16s ease-in forwards}@keyframes compIn{from{opacity:0;transform:scale(.9) translateY(-4px)}}@keyframes compOut{to{opacity:0;transform:scale(.95)}}
+.comp textarea{width:100%;border:0;background:var(--fill);border-radius:8px;padding:8px 10px;font-size:13px;resize:none;outline:none}
+.comp textarea:focus{box-shadow:0 0 0 2px rgba(13,153,255,.5)}
+.comp .row{display:flex;justify-content:flex-end;gap:6px;margin-top:8px}.comp .row .btn{height:28px}
+.comp .ims{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.comp .ims:empty{display:none}
+.comp .ims span{position:relative}.comp .ims img{width:64px;height:48px;object-fit:cover;border-radius:6px;display:block}
+.comp .ims button{position:absolute;right:-6px;top:-6px;width:18px;height:18px;border-radius:9px;border:0;background:#000;color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}.comp .ims .ms{font-size:12px}
+.comp .drop{display:none;position:absolute;inset:0;border-radius:12px;border:2px dashed var(--blue);background:rgba(13,153,255,.12);align-items:center;justify-content:center;gap:6px;font-weight:500}
+.comp.is-drop .drop{display:flex}
+
+/* ——— тост и окно «Отправьте агенту» */
+.toast{position:fixed;left:50%;bottom:72px;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:14px;background:var(--panel);padding:10px 10px 10px 16px;border-radius:12px;box-shadow:var(--sh),0 0 0 .5px var(--line);animation:toastIn .4s var(--ease)}
+.toast button{border:0;background:none;color:var(--blue);font-weight:600;cursor:pointer;padding:4px 8px}
+.toast.out{opacity:0;transform:translate(-50%,10px);transition:.25s}@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px) scale(.96)}}
+.modal{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.4);display:grid;place-items:start center;padding-top:12vh;animation:fade .25s}
+.modal.out{opacity:0;transition:.25s}@keyframes fade{from{opacity:0}}
+.modal>div{width:min(560px,calc(100vw - 32px));background:var(--panel);border-radius:14px;box-shadow:var(--sh),0 0 0 .5px var(--line);padding:22px;animation:sheet .45s var(--ease)}
+@keyframes sheet{from{opacity:0;transform:translateY(-20px) scale(.97)}}
+.modal h2{font-size:17px;margin:0 0 4px}.modal textarea{width:100%;margin:14px 0 6px;border:0;border-radius:8px;background:var(--canvas);font-size:13px;line-height:1.5;padding:12px;resize:vertical;outline:none;box-shadow:inset 0 0 0 1px var(--line)}
+.modal textarea:focus{box-shadow:inset 0 0 0 1.5px var(--blue)}.modal .row{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
+
+/* ——— все лабы — как список в песочнице */
+#index{display:none;position:fixed;inset:0;overflow:auto;padding:28px 32px 48px;z-index:20;background:var(--canvas)}
+body.index #index{display:block}body.index .pn,body.index #notes,body.index .hint,body.index .cv{display:none}
+.ix-h{display:flex;align-items:center;gap:16px;margin-bottom:20px}.ix-h h1{margin:0;font-size:18px;font-weight:500}
+.ix-h .seg span{color:var(--m2);font-size:11px}
+.ix-q{margin-left:auto;display:flex;align-items:center;gap:6px;height:32px;padding:0 10px;border-radius:8px;background:var(--fill);color:var(--m);width:260px}
+.ix-q input{flex:1;border:0;background:none;outline:none}
+.ix-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px 20px}
+.ix-c{overflow:hidden;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:0;text-align:left;cursor:pointer;transition:border-color .15s}.ix-c:hover{border-color:var(--blue)}
+.ix-cv{position:relative;height:210px;background:#171717;overflow:hidden}
+.ix-pg{position:absolute;left:50%;top:50%;width:1440px;height:900px;transform:translate(-50%,-50%) scale(.202);padding:90px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;border-radius:15px;box-shadow:0 30px 90px rgba(0,0,0,.4)}
+.ix-t{font-size:80px;font-weight:700;line-height:1.08;letter-spacing:-.02em}.ix-cn{font-size:40px;color:var(--m);margin-bottom:24px}
+.ix-ch{display:flex;flex-wrap:wrap;gap:14px}.ix-ch span{padding:8px 20px;border-radius:14px;background:rgba(255,255,255,.08);font-size:30px;color:#ddd}
+.ix-rib{position:absolute;right:-46px;top:20px;width:170px;text-align:center;transform:rotate(35deg);background:#ffa629;color:#000;font-size:10px;font-weight:600;padding:2px 0;white-space:nowrap}
+.ix-f{display:flex;align-items:center;gap:10px;padding:12px}.ix-f>div{display:flex;flex-direction:column;min-width:0}
+.ix-f b{font-weight:400;font-size:13px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ix-f div span{color:var(--m);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ix-ic{flex:none;width:20px;height:20px;border-radius:4px;background:var(--blue);color:#fff;display:grid;place-items:center}.ix-ic.ok{background:var(--green)}.ix-ic .ms{font-size:14px}
+
+/* внутри песочницы: заголовок, поиск и «Все лабы» — её (меню и вкладки) */
+body.embed .ix-h h1,body.embed .ix-q,body.embed .back{display:none}body.embed{--canvas:#171717}body.embed #index{padding:4px 24px 32px}
+
+/* одноразовая вкладка комментариев: только комментирование и отправка — без выхода из режима и без списка лаб */
+body.once #cm, body.once #back { display: none !important; }
+/* в одноразовой вкладке левая колонка видна и в режиме комментариев — только настройки примера (оси и шаги), и видна «Отправить агенту» */
+body.once.cm .pn.left{transform:none;opacity:1;pointer-events:auto}
+body.once .pn.left>.sec:not(#axesSec):not(#stepsSec){display:none}
+body.once.cm .cv{padding:12px 12px 72px calc(var(--col) + 24px)}
+body.once.cm #sendBtn:not([hidden]),body.once.cm #sendSep:not([hidden]){display:inline-flex!important}
+/* в песочнице комментариев нет — только «Комментировать» (открывает вкладку); отправка — из вкладки комментариев */
+body.embed #sendBtn,body.embed #sendSep,body.embed #cmN{display:none!important}
+
+/* «Песочница для отправки 2» (205-11): без «Другой дизайн», старых вариантов и ZIP-снимка вариантов */
+body.pub #rej, body.pub .sep:has(+ #rej), body.pub #old, body.pub #zip { display: none !important; }
+/* в кадре сборки для отправки комментарии — здесь же: «Сохранить» и счётчик видны */
+body.embed.pub #sendBtn:not([hidden]),body.embed.pub #sendSep:not([hidden]){display:inline-flex!important}body.embed.pub #cmN:not([hidden]){display:inline-block!important}
