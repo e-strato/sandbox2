@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Восемь персонажей · Крупно лицо</title>
+  <script>
+    const siteStyles = document.createElement('link')
+    siteStyles.rel = 'stylesheet'
+    siteStyles.href = location.pathname.startsWith('/sp/')
+      ? 'http://localhost:5174/site/styles.css'
+      : '/sandbox2/site/styles.css'
+    document.head.append(siteStyles)
+  </script>
+  <link rel="stylesheet" href="../кадр.css">
+  <style>
+    .avatar-pack { max-width: 960px; padding-block: 48px; }
+    .avatar-pack .sec-head { margin-bottom: 24px; }
+    .avatar-pack__options { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+    .avatar-pack__options legend { margin-bottom: 12px; padding: 0; }
+    .avatar-pack__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+      gap: 12px;
+    }
+    .avatar-pack__option { display: grid; cursor: pointer; }
+    .avatar-pack__option input { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
+    .avatar-pack__tile {
+      display: grid;
+      justify-items: center;
+      gap: 10px;
+      padding: 16px 8px;
+      font-size: var(--fs-small);
+    }
+    .avatar-pack img { object-fit: cover; }
+    .avatar-pack__tile img {
+      border-radius: var(--radius);
+      width: min(100%, 96px);
+      aspect-ratio: 1;
+      height: auto;
+    }
+    .avatar-pack__option:hover .avatar-pack__tile { border-color: var(--c-muted); }
+    .avatar-pack__option input:checked + .avatar-pack__tile { border-color: var(--c-accent); }
+    .avatar-pack__option input:focus-visible + .avatar-pack__tile {
+      outline: 2px solid var(--c-focus);
+      outline-offset: 3px;
+    }
+    .avatar-pack__header { margin-top: 24px; }
+    .avatar-pack__header h2 { margin: 0 0 12px; font-size: var(--fs-lead); }
+    .avatar-pack__previews { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .avatar-pack__previews img { width: 32px; height: 32px; border-radius: 8px; }
+    .avatar-pack__previews img[data-selected] { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="section avatar-pack" aria-labelledby="title">
+      <header class="sec-head">
+        <h1 class="sec-title" id="title">Восемь персонажей · Крупно лицо</h1>
+      </header>
+      <fieldset class="avatar-pack__options">
+        <legend>Выберите аватар</legend>
+        <div class="avatar-pack__grid">
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="brute" checked>
+            <span class="card avatar-pack__tile"><img src="v7/brute.webp" width="96" height="96" alt="">Громила</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="witch">
+            <span class="card avatar-pack__tile"><img src="v7/witch.webp" width="96" height="96" alt="">Ведьма</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="gnome">
+            <span class="card avatar-pack__tile"><img src="v7/gnome.webp" width="96" height="96" alt="">Гном</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="knight">
+            <span class="card avatar-pack__tile"><img src="v7/knight.webp" width="96" height="96" alt="">Рыцарь</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="elder">
+            <span class="card avatar-pack__tile"><img src="v7/elder.webp" width="96" height="96" alt="">Шаманка</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="rogue">
+            <span class="card avatar-pack__tile"><img src="v7/rogue.webp" width="96" height="96" alt="">Разбойник</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="troll">
+            <span class="card avatar-pack__tile"><img src="v7/troll.webp" width="96" height="96" alt="">Тролль</span>
+          </label>
+          <label class="avatar-pack__option">
+            <input type="radio" name="avatar" value="ghost">
+            <span class="card avatar-pack__tile"><img src="v7/ghost.webp" width="96" height="96" alt="">Призрак</span>
+          </label>
+        </div>
+      </fieldset>
+      <section class="card avatar-pack__header" aria-labelledby="header-preview">
+        <h2 id="header-preview">В шапке · 32 px</h2>
+        <div class="avatar-pack__previews">
+          <img src="v7/brute.webp" width="32" height="32" alt="Громила" data-avatar="brute" data-selected>
+          <img src="v7/witch.webp" width="32" height="32" alt="Ведьма" data-avatar="witch">
+          <img src="v7/gnome.webp" width="32" height="32" alt="Гном" data-avatar="gnome">
+          <img src="v7/knight.webp" width="32" height="32" alt="Рыцарь" data-avatar="knight">
+          <img src="v7/elder.webp" width="32" height="32" alt="Шаманка" data-avatar="elder">
+          <img src="v7/rogue.webp" width="32" height="32" alt="Разбойник" data-avatar="rogue">
+          <img src="v7/troll.webp" width="32" height="32" alt="Тролль" data-avatar="troll">
+          <img src="v7/ghost.webp" width="32" height="32" alt="Призрак" data-avatar="ghost">
+        </div>
+      </section>
+    </section>
+  </main>
+  <script>
+    const options = document.querySelector('.avatar-pack__options')
+    const previews = document.querySelectorAll('[data-avatar]')
+
+    function showSelectedAvatar() {
+      const selected = options.querySelector('input:checked').value
+      previews.forEach((preview) => {
+        preview.toggleAttribute('data-selected', preview.dataset.avatar === selected)
+      })
+    }
+
+    options.addEventListener('change', showSelectedAvatar)
+    showSelectedAvatar()
+  </script>
+</body>
+</html>

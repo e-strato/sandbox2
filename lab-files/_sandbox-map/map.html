@@ -73,6 +73,7 @@
 </style></head>
 <body><div class="smap" id="ws"></div>
 <script src="../site-map/_data.js"></script>
+<script src="versions.js"></script>
 <script>
   // Карта страниц движка для песочницы (#/карта): клик по странице — её экран в песочнице
 
@@ -105,7 +106,7 @@
     player: { states: [['who', 'Игрок', [['pro', 'Про'], ['pub', 'Паблик']], 'pro']] },
   }
   const AREAS = [['Матч', ['match']], ['Турниры', ['tournaments', 'tournament']], ['Команды', ['teams', 'team']], ['Игроки', ['players', 'player']], ['Герои', ['heroes', 'hero']], ['Профиль', ['profile']]]
-  const CS_MATCH = { id: 'match-cs', file: 'match-cs-engine', name: 'Матч Counter-Strike', ver: 'v86', cover: '../_covers/gs-match-cs-engine.jpg' }
+  const CS_MATCH = { id: 'match-cs', file: 'match-cs-engine', name: 'Матч Counter-Strike', ver: 'концепт', cover: '../_covers/gs-match-cs-engine.jpg' }
   const VIEWS = [['dota', 'Dota 2'], ['cs', 'CS2'], ['lol', 'LoL']]
   const sharedAreas = [['Вход', ['login']], ['Главная', ['schedule']], ['Турниры', ['tournaments']], ['Профиль', ['profile']]]
   const dotaAreas = [['Матч и турнир', ['match', 'tournament']], ...AREAS.slice(2, 5)]
@@ -158,8 +159,8 @@
       const mark = common && (markerVariant === '16' || statusTags) ? statusTag(false) : ''
       const prefix = common && markerVariant === '18' ? markerSymbol('language') + ' ' : ''
       const title = common && inlineStatus
-        ? `<b class="marker-name"><span>${name} <span class="v">${p.ver}</span></span>${mark}</b>`
-        : `<b>${prefix}${name} <span class="v">${p.ver}</span></b>`
+        ? `<b class="marker-name"><span>${name} <span class="v">${pubVer(p.ver, 'gs-' + p.file)}</span></span>${mark}</b>`
+        : `<b>${prefix}${name} <span class="v">${pubVer(p.ver, 'gs-' + p.file)}</span></b>`
       return `<${tag} class="node" id="n-${id}" data-id="${id}"${common ? ' data-marker-kind="shared"' : ''}><img src="${p.cover}" alt="" draggable="false">${title}${inlineStatus ? '' : mark}
         ${x.subs ? `<div class="wl">${x.subs.map(s => `<span class="chip sub">${s}</span>`).join('')}</div>` : ''}
         ${Number(markerVariant) >= 30 && ['tournament', 'player', 'hero'].includes(id) ? `<div class="wl" data-map-subpages="gs-${p.file}"></div>` : ''}</${tag}>`
