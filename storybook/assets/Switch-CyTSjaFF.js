@@ -1,1 +1,0 @@
-import{j as n}from"./iframe-CxpHMuHj.js";function l({checked:t,onChange:a,label:o,labelledBy:r,className:i}){return n.jsx("button",{type:"button",role:"switch","aria-checked":t,"aria-label":o,"aria-labelledby":r,className:"switch"+(t?" is-on":"")+(i?" "+i:""),onClick:()=>a(!t)})}export{l as S};
