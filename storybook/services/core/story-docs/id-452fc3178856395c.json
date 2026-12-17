@@ -1,0 +1,194 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1": {
+      "id": "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1",
+      "name": "DraftSlot",
+      "path": "./src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.stories.tsx",
+      "import": "import { DraftSlot } from './DraftSlot';",
+      "stories": {
+        "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--пик": {
+          "id": "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--пик",
+          "name": "Пик",
+          "snippet": "const Пик = () => <DraftSlot hero=\"tidehunter\" n={8} />;",
+          "template": [
+            "const Пик = () => <DraftSlot",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"tidehunter\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={8}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--пусто": {
+          "id": "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--пусто",
+          "name": "Пусто",
+          "snippet": "const Пусто = () => <DraftSlot hero={null} n={14} />;",
+          "template": [
+            "const Пусто = () => <DraftSlot",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero={null}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={14}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--текущийпик": {
+          "id": "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--текущийпик",
+          "name": "Текущий ход · пик",
+          "snippet": "const ТекущийПик = () => <DraftSlot hero={null} now left={22} />;",
+          "template": [
+            "const ТекущийПик = () => <DraftSlot",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero={null}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": " now",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": " left={22}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "now",
+                "left"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--бан": {
+          "id": "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--бан",
+          "name": "Бан",
+          "snippet": "const Бан = () => <DraftSlot hero=\"antimage\" ban />;",
+          "template": [
+            "const Бан = () => <DraftSlot",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"antimage\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ban",
+              "text": " ban",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "ban"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--текущийбан": {
+          "id": "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1--текущийбан",
+          "name": "Текущий ход · бан",
+          "snippet": "const ТекущийБан = () => <DraftSlot hero={null} ban now left={22} />;",
+          "template": [
+            "const ТекущийБан = () => <DraftSlot",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero={null}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ban",
+              "text": " ban",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": " now",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": " left={22}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "ban",
+                "now",
+                "left"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

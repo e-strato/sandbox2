@@ -1,0 +1,114 @@
+{
+  "components": {
+    "архив-сайт-новости-главное-top-v1": {
+      "id": "архив-сайт-новости-главное-top-v1",
+      "name": "Top",
+      "path": "./src/news/Top/v1/Top.stories.tsx",
+      "import": "import { Top } from './Top';",
+      "stories": {
+        "архив-сайт-новости-главное-top-v1--обычное": {
+          "id": "архив-сайт-новости-главное-top-v1--обычное",
+          "name": "Обычное",
+          "snippet": "const Обычное = () => { const t = topBlock({}); return <Top list={t.list} main={t.main} meds={t.meds} fresh={rowOf(newsData().FRESH)} /> };",
+          "template": [
+            "const Обычное = () => { const t = topBlock({}); return <Top list={t.list} main={t.main} meds={t.meds} fresh={rowOf(newsData().FRESH)} /> };"
+          ],
+          "description": "Живое: слайдер листается, через 4 с сверху приходит «Новое»"
+        },
+        "архив-сайт-новости-главное-top-v1--загрузка": {
+          "id": "архив-сайт-новости-главное-top-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Top list={[]} main={[]} meds={[]} status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Top",
+            {
+              "kind": "attr",
+              "arg": "list",
+              "text": " list={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "main",
+              "text": " main={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "meds",
+              "text": " meds={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "list",
+                "main",
+                "meds",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-главное-top-v1--ошибка": {
+          "id": "архив-сайт-новости-главное-top-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Top list={[]} main={[]} meds={[]} status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Top",
+            {
+              "kind": "attr",
+              "arg": "list",
+              "text": " list={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "main",
+              "text": " main={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "meds",
+              "text": " meds={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "list",
+                "main",
+                "meds",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

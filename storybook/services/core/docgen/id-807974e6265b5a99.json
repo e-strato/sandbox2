@@ -1,0 +1,326 @@
+{
+  "components": {
+    "архив-движок-страницы-расписание-v6": {
+      "id": "архив-движок-страницы-расписание-v6",
+      "path": "./src/engine/pages/Schedule/v6/SchedulePage.stories.tsx",
+      "name": "SchedulePageV6",
+      "description": "Расписание v6 — правки начальника 26.11: заголовок отдельно, общий фильтр TourFilter (выбор игры, лента брендов, Live · Скоро · Итоги) (лаба sched-filter v8).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SchedulePageV6",
+        "exportName": "SchedulePageV6",
+        "filePath": "src/engine/pages/Schedule/v6/SchedulePage.tsx",
+        "props": {
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SchedulePageV6Props",
+              "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"nolive\" | \"empty\" | \"skel\" | \"offline\" | \"stale\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"nolive\""
+                },
+                {
+                  "value": "\"empty\""
+                },
+                {
+                  "value": "\"skel\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"stale\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "parent": {
+              "name": "SchedulePageV6Props",
+              "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "SchedulePageV6Props",
+              "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+              }
+            ]
+          },
+          "tab": {
+            "name": "tab",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"live\" | \"soon\" | \"done\"",
+              "value": [
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"soon\""
+                },
+                {
+                  "value": "\"done\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'soon'"
+            },
+            "parent": {
+              "name": "SchedulePageV6Props",
+              "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+              }
+            ]
+          },
+          "game": {
+            "name": "game",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"dota2\" | \"cs2\" | \"lol\" | \"val\" | \"mlbb\" | \"all\"",
+              "value": [
+                {
+                  "value": "\"dota2\""
+                },
+                {
+                  "value": "\"cs2\""
+                },
+                {
+                  "value": "\"lol\""
+                },
+                {
+                  "value": "\"val\""
+                },
+                {
+                  "value": "\"mlbb\""
+                },
+                {
+                  "value": "\"all\""
+                }
+              ]
+            },
+            "description": "Игра в начале; 'all' — все",
+            "defaultValue": {
+              "value": "'dota2'"
+            },
+            "parent": {
+              "name": "SchedulePageV6Props",
+              "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(m: SchedMatch) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SchedulePageV6Props",
+              "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Schedule/v6/SchedulePage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"nolive\" | \"empty\" | \"skel\" | \"offline\" | \"stale\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "nolive",
+              "empty",
+              "skel",
+              "offline",
+              "stale"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"nolive\" | \"empty\" | \"skel\" | \"offline\" | \"stale\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "tab": {
+          "name": "tab",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"live\" | \"soon\" | \"done\"",
+            "name": "enum",
+            "value": [
+              "live",
+              "soon",
+              "done"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"live\" | \"soon\" | \"done\""
+            },
+            "defaultValue": {
+              "summary": "'soon'"
+            }
+          }
+        },
+        "game": {
+          "name": "game",
+          "description": "Игра в начале; 'all' — все",
+          "type": {
+            "required": false,
+            "raw": "\"dota2\" | \"cs2\" | \"lol\" | \"val\" | \"mlbb\" | \"all\"",
+            "name": "enum",
+            "value": [
+              "dota2",
+              "cs2",
+              "lol",
+              "val",
+              "mlbb",
+              "all"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dota2\" | \"cs2\" | \"lol\" | \"val\" | \"mlbb\" | \"all\""
+            },
+            "defaultValue": {
+              "summary": "'dota2'"
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: SchedMatch) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: SchedMatch) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

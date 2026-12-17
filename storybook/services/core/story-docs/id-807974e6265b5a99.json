@@ -1,0 +1,245 @@
+{
+  "components": {
+    "архив-движок-страницы-расписание-v6": {
+      "id": "архив-движок-страницы-расписание-v6",
+      "name": "SchedulePageV6",
+      "path": "./src/engine/pages/Schedule/v6/SchedulePage.stories.tsx",
+      "import": "import { SchedulePageV6 } from './SchedulePage';",
+      "stories": {
+        "архив-движок-страницы-расписание-v6--компьютер": {
+          "id": "архив-движок-страницы-расписание-v6--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => <SchedulePageV6 state=\"ok\" />;",
+          "template": [
+            "const Компьютер = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--телефон": {
+          "id": "архив-движок-страницы-расписание-v6--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <SchedulePageV6 state=\"ok\" />;",
+          "template": [
+            "const Телефон = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--завершённые": {
+          "id": "архив-движок-страницы-расписание-v6--завершённые",
+          "name": "Завершённые",
+          "snippet": "const Завершённые = () => <SchedulePageV6 tab=\"done\" />;",
+          "template": [
+            "const Завершённые = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab=\"done\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--ничегонеидёт": {
+          "id": "архив-движок-страницы-расписание-v6--ничегонеидёт",
+          "name": "Ничего не идёт",
+          "snippet": "const НичегоНеИдёт = () => <SchedulePageV6 state=\"nolive\" tab=\"live\" />;",
+          "template": [
+            "const НичегоНеИдёт = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"nolive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--матчейнет": {
+          "id": "архив-движок-страницы-расписание-v6--матчейнет",
+          "name": "Матчей нет",
+          "snippet": "const МатчейНет = () => <SchedulePageV6 state=\"empty\" />;",
+          "template": [
+            "const МатчейНет = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"empty\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--загрузка": {
+          "id": "архив-движок-страницы-расписание-v6--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <SchedulePageV6 state=\"skel\" />;",
+          "template": [
+            "const Загрузка = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"skel\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--нетсети": {
+          "id": "архив-движок-страницы-расписание-v6--нетсети",
+          "name": "Нет сети",
+          "snippet": "const НетСети = () => <SchedulePageV6 state=\"offline\" />;",
+          "template": [
+            "const НетСети = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--источникотстаёт": {
+          "id": "архив-движок-страницы-расписание-v6--источникотстаёт",
+          "name": "Источник отстаёт",
+          "snippet": "const ИсточникОтстаёт = () => <SchedulePageV6 state=\"stale\" />;",
+          "template": [
+            "const ИсточникОтстаёт = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"stale\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v6--всеигры": {
+          "id": "архив-движок-страницы-расписание-v6--всеигры",
+          "name": "Все игры",
+          "snippet": "const ВсеИгры = () => <SchedulePageV6 game=\"all\" />;",
+          "template": [
+            "const ВсеИгры = () => <SchedulePageV6",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"all\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

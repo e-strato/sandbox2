@@ -1,0 +1,88 @@
+{
+  "components": {
+    "ядро-атомы-метка-линии-lanetag-v1": {
+      "id": "ядро-атомы-метка-линии-lanetag-v1",
+      "name": "LaneTag",
+      "path": "./src/atoms/LaneTag/v1/LaneTag.stories.tsx",
+      "import": "import { LaneTag } from './LaneTag';",
+      "stories": {
+        "ядро-атомы-метка-линии-lanetag-v1--выигрывает": {
+          "id": "ядро-атомы-метка-линии-lanetag-v1--выигрывает",
+          "name": "Выигрывает",
+          "snippet": "const Выигрывает = () => <LaneTag lane={{ line: 'mid', pct: 61, up: true }} />;",
+          "template": [
+            "const Выигрывает = () => <LaneTag",
+            {
+              "kind": "attr",
+              "arg": "lane",
+              "text": " lane={{ line: 'mid', pct: 61, up: true }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lane"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-метка-линии-lanetag-v1--проигрывает": {
+          "id": "ядро-атомы-метка-линии-lanetag-v1--проигрывает",
+          "name": "Проигрывает",
+          "snippet": "const Проигрывает = () => (\n  <LaneTag lane={{ line: 'hard', pct: 32, up: false }} />\n);",
+          "template": [
+            "const Проигрывает = () => (\n  <LaneTag",
+            {
+              "kind": "attr",
+              "arg": "lane",
+              "text": " lane={{ line: 'hard', pct: 32, up: false }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lane"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-метка-линии-lanetag-v1--додрафта": {
+          "id": "ядро-атомы-метка-линии-lanetag-v1--додрафта",
+          "name": "До драфта",
+          "snippet": "const ДоДрафта = () => <LaneTag lane={null} />;",
+          "template": [
+            "const ДоДрафта = () => <LaneTag",
+            {
+              "kind": "attr",
+              "arg": "lane",
+              "text": " lane={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lane"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

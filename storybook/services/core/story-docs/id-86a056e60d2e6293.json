@@ -1,0 +1,63 @@
+{
+  "components": {
+    "ядро-атомы-позиция-position-v1": {
+      "id": "ядро-атомы-позиция-position-v1",
+      "name": "Position",
+      "path": "./src/atoms/Position/v1/Position.stories.tsx",
+      "import": "import { Position } from './Position';",
+      "stories": {
+        "ядро-атомы-позиция-position-v1--керри": {
+          "id": "ядро-атомы-позиция-position-v1--керри",
+          "name": "Керри",
+          "snippet": "const Керри = () => <Position pos={1} />;",
+          "template": [
+            "const Керри = () => <Position",
+            {
+              "kind": "attr",
+              "arg": "pos",
+              "text": " pos={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pos"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-позиция-position-v1--пусто": {
+          "id": "ядро-атомы-позиция-position-v1--пусто",
+          "name": "Без позиции",
+          "snippet": "const Пусто = () => <Position pos={null} />;",
+          "template": [
+            "const Пусто = () => <Position",
+            {
+              "kind": "attr",
+              "arg": "pos",
+              "text": " pos={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pos"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

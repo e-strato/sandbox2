@@ -1,0 +1,355 @@
+{
+  "components": {
+    "архив-движок-турниры-календарь-calendar-v11": {
+      "id": "архив-движок-турниры-календарь-calendar-v11",
+      "path": "./src/engine/tournaments/Calendar/v11/Calendar.stories.tsx",
+      "name": "Calendar",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Calendar",
+        "exportName": "Calendar",
+        "filePath": "src/engine/tournaments/Calendar/v11/Calendar.tsx",
+        "props": {
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "TourRow[]",
+              "element": {
+                "name": "TourRow"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "play": {
+            "name": "play",
+            "required": true,
+            "type": {
+              "name": "PlayDays"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "today": {
+            "name": "today",
+            "required": true,
+            "type": {
+              "name": "Record<string, number>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(t: TourRow) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "canOpen": {
+            "name": "canOpen",
+            "required": false,
+            "type": {
+              "name": "(t: TourRow) => boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "matches": {
+            "name": "matches",
+            "required": false,
+            "type": {
+              "name": "Record<string, RealMatch[]>"
+            },
+            "description": "v7: матчи дня по id турнира — карточка дня при наведении, как в продукте (Calendar v9, byDay + hold)",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(m: RealMatch) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          },
+          "below": {
+            "name": "below",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "v10: под шапкой — строка «Идут сейчас»",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Calendar/v11/Calendar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TourRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourRow[]"
+            }
+          }
+        },
+        "play": {
+          "name": "play",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayDays"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayDays"
+            }
+          }
+        },
+        "today": {
+          "name": "today",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Record<string, number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, number>"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: TourRow) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: TourRow) => void"
+            }
+          }
+        },
+        "canOpen": {
+          "name": "canOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: TourRow) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: TourRow) => boolean"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "matches": {
+          "name": "matches",
+          "description": "v7: матчи дня по id турнира — карточка дня при наведении, как в продукте (Calendar v9, byDay + hold)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, RealMatch[]>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, RealMatch[]>"
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: RealMatch) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: RealMatch) => string | undefined"
+            }
+          }
+        },
+        "below": {
+          "name": "below",
+          "description": "v10: под шапкой — строка «Идут сейчас»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

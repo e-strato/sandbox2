@@ -1,0 +1,84 @@
+{
+  "components": {
+    "ядро-атомы-флаг-flag-v1": {
+      "id": "ядро-атомы-флаг-flag-v1",
+      "path": "./src/atoms/Flag/v1/Flag.stories.tsx",
+      "name": "Flag",
+      "description": "Флаг страны игрока — 16×11, скругление 2 (лаба img.f в «Участниках» и «Игроках по позициям»).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Flag",
+        "exportName": "Flag",
+        "filePath": "src/atoms/Flag/v1/Flag.tsx",
+        "props": {
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FlagProps",
+              "fileName": "src/atoms/Flag/v1/Flag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Flag/v1/Flag.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FlagProps",
+              "fileName": "src/atoms/Flag/v1/Flag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Flag/v1/Flag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "src": {
+          "name": "src",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

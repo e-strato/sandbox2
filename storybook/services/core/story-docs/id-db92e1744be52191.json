@@ -1,0 +1,88 @@
+{
+  "components": {
+    "ядро-атомы-перевес-строкой-advantagebar-v1": {
+      "id": "ядро-атомы-перевес-строкой-advantagebar-v1",
+      "name": "AdvantageBar",
+      "path": "./src/atoms/AdvantageBar/v1/AdvantageBar.stories.tsx",
+      "import": "import { AdvantageBar } from './AdvantageBar';",
+      "stories": {
+        "ядро-атомы-перевес-строкой-advantagebar-v1--поровну": {
+          "id": "ядро-атомы-перевес-строкой-advantagebar-v1--поровну",
+          "name": "Поровну",
+          "snippet": "const Поровну = () => <AdvantageBar value={50} />;",
+          "template": [
+            "const Поровну = () => <AdvantageBar",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={50}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-перевес-строкой-advantagebar-v1--перевесслева": {
+          "id": "ядро-атомы-перевес-строкой-advantagebar-v1--перевесслева",
+          "name": "Перевес слева",
+          "snippet": "const ПеревесСлева = () => <AdvantageBar value={64} />;",
+          "template": [
+            "const ПеревесСлева = () => <AdvantageBar",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={64}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-перевес-строкой-advantagebar-v1--перевессправа": {
+          "id": "ядро-атомы-перевес-строкой-advantagebar-v1--перевессправа",
+          "name": "Перевес справа",
+          "snippet": "const ПеревесСправа = () => <AdvantageBar value={31} />;",
+          "template": [
+            "const ПеревесСправа = () => <AdvantageBar",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={31}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,177 @@
+{
+  "components": {
+    "архив-движок-страницы-матч-v34": {
+      "id": "архив-движок-страницы-матч-v34",
+      "name": "MatchPage",
+      "path": "./src/engine/pages/Match/v34/MatchPage.stories.tsx",
+      "import": "import { MatchPage } from './MatchPage';",
+      "stories": {
+        "архив-движок-страницы-матч-v34--live": {
+          "id": "архив-движок-страницы-матч-v34--live",
+          "name": "Live",
+          "snippet": "const Live = () => <MatchPage state=\"live\" />;",
+          "template": [
+            "const Live = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v34--первые12": {
+          "id": "архив-движок-страницы-матч-v34--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <MatchPage state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v34--доматча": {
+          "id": "архив-движок-страницы-матч-v34--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <MatchPage state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v34--после": {
+          "id": "архив-движок-страницы-матч-v34--после",
+          "name": "После",
+          "snippet": "const После = () => <MatchPage state=\"post\" />;",
+          "template": [
+            "const После = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v34--задержка": {
+          "id": "архив-движок-страницы-матч-v34--задержка",
+          "name": "Live · задержка данных",
+          "snippet": "const Задержка = () => <MatchPage state=\"live\" data=\"lag\" />;",
+          "template": [
+            "const Задержка = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data=\"lag\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v34--пропали": {
+          "id": "архив-движок-страницы-матч-v34--пропали",
+          "name": "Live · данные пропали",
+          "snippet": "const Пропали = () => <MatchPage state=\"live\" data=\"lost\" />;",
+          "template": [
+            "const Пропали = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data=\"lost\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

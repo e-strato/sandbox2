@@ -1,0 +1,170 @@
+{
+  "components": {
+    "ядро-атомы-упоминание-mention-v1": {
+      "id": "ядро-атомы-упоминание-mention-v1",
+      "name": "Mention",
+      "path": "./src/atoms/Mention/v1/Mention.stories.tsx",
+      "import": "import { Mention } from './Mention';",
+      "stories": {
+        "ядро-атомы-упоминание-mention-v1--команда": {
+          "id": "ядро-атомы-упоминание-mention-v1--команда",
+          "name": "Команда",
+          "snippet": "const Команда = (a) => <Mention {...a} img={DB().url('gs-match/img/teams/7119388.png') ?? undefined} />;",
+          "template": [
+            "const Команда = (a) => <Mention {...a} img={DB().url('gs-match/img/teams/7119388.png') ?? undefined} />;"
+          ]
+        },
+        "ядро-атомы-упоминание-mention-v1--командабезлого": {
+          "id": "ядро-атомы-упоминание-mention-v1--командабезлого",
+          "name": "Команда без лого",
+          "snippet": "const КомандаБезЛого = () => <Mention kind=\"team\" label=\"PlayTime\" />;",
+          "template": [
+            "const КомандаБезЛого = () => <Mention",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"team\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"PlayTime\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-упоминание-mention-v1--игрокгерой": {
+          "id": "ядро-атомы-упоминание-mention-v1--игрокгерой",
+          "name": "Игрок — герой",
+          "snippet": "const ИгрокГерой = () => (\n  <Mention\n    kind=\"player\"\n    label=\"Yatoro\"\n    img=\"/lab/gs-match/img/heroes/drow_ranger.png\"\n  />\n);",
+          "template": [
+            "const ИгрокГерой = () => (\n  <Mention",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"player\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Yatoro\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "img",
+              "text": "\n    img=\"/lab/gs-match/img/heroes/drow_ranger.png\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "label",
+                "img"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "ядро-атомы-упоминание-mention-v1--игрокфото": {
+          "id": "ядро-атомы-упоминание-mention-v1--игрокфото",
+          "name": "Игрок — фото",
+          "snippet": "const ИгрокФото = () => (\n  <Mention\n    kind=\"player\"\n    label=\"Miposhka\"\n    photo\n    img=\"/lab/_db/img/players/miposhka.jpg\"\n  />\n);",
+          "template": [
+            "const ИгрокФото = () => (\n  <Mention",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"player\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Miposhka\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "photo",
+              "text": "\n    photo",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "img",
+              "text": "\n    img=\"/lab/_db/img/players/miposhka.jpg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "label",
+                "photo",
+                "img"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "ядро-атомы-упоминание-mention-v1--игрокбуква": {
+          "id": "ядро-атомы-упоминание-mention-v1--игрокбуква",
+          "name": "Игрок — буква",
+          "snippet": "const ИгрокБуква = () => <Mention kind=\"player\" label=\"Nix\" />;",
+          "template": [
+            "const ИгрокБуква = () => <Mention",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"player\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Nix\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

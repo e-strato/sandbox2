@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-команда-драфт-teamdraft-v2": {
+      "id": "движок-команда-драфт-teamdraft-v2",
+      "path": "./src/engine/team/TeamDraft/v2/TeamDraft.stories.tsx",
+      "name": "TeamDraft",
+      "description": "Страница команды движка (концепт) — «Драфт». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamDraft",
+        "exportName": "TeamDraft",
+        "filePath": "src/engine/team/TeamDraft/v2/TeamDraft.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamDraftProps",
+              "fileName": "src/engine/team/TeamDraft/v2/TeamDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamDraft/v2/TeamDraft.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

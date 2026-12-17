@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-страницы-pageheader-v6": {
+      "id": "архив-движок-общие-шапка-страницы-pageheader-v6",
+      "name": "PageHeader",
+      "path": "./src/engine/common/PageHeader/v6/PageHeader.stories.tsx",
+      "import": "import { MatchPageHeader } from './MatchPageHeader';\nimport { PageHeader } from './PageHeader';\nimport { TourPageHeader } from './TourPageHeader';",
+      "stories": {
+        "архив-движок-общие-шапка-страницы-pageheader-v6--матч": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v6--матч",
+          "name": "Матч",
+          "snippet": "const Матч = (a) => <MatchPageHeader {...a} />;",
+          "template": [
+            "const Матч = (a) => <MatchPageHeader {...a} />;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v6--матчвсесостояния": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v6--матчвсесостояния",
+          "name": "Матч · Все состояния",
+          "snippet": "const МатчВсеСостояния = () => <div style={{ display: 'grid', gap: 12 }}>{(['pre0', 'draft', 'pre', 'live12', 'live', 'post'] as const).map((s) => <MatchPageHeader key={s} state={s} />)}</div>;",
+          "template": [
+            "const МатчВсеСостояния = () => <div style={{ display: 'grid', gap: 12 }}>{(['pre0', 'draft', 'pre', 'live12', 'live', 'post'] as const).map((s) => <MatchPageHeader key={s} state={s} />)}</div>;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v6--матчособые": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v6--матчособые",
+          "name": "Матч · Особые случаи",
+          "snippet": "const МатчОсобые = () => <div style={{ display: 'grid', gap: 12 }}>\n  {(['announce', 'delayed', 'cancel'] as const).map((c) => <MatchPageHeader key={c} state=\"pre0\" case={c} />)}\n  {(['nodata', 'offline'] as const).map((c) => <MatchPageHeader key={c} state=\"live\" case={c} />)}\n</div>;",
+          "template": [
+            "const МатчОсобые = () => <div style={{ display: 'grid', gap: 12 }}>\n  {(['announce', 'delayed', 'cancel'] as const).map((c) => <MatchPageHeader key={c} state=\"pre0\" case={c} />)}\n  {(['nodata', 'offline'] as const).map((c) => <MatchPageHeader key={c} state=\"live\" case={c} />)}\n</div>;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v6--турнир": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v6--турнир",
+          "name": "Турнир · Идёт",
+          "snippet": "const Турнир = (a) => <TourPageHeader {...a} />;",
+          "template": [
+            "const Турнир = (a) => <TourPageHeader {...a} />;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v6--турнирпрошёл": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v6--турнирпрошёл",
+          "name": "Турнир · Прошёл",
+          "snippet": "const ТурнирПрошёл = (a) => <TourPageHeader {...a} />;",
+          "template": [
+            "const ТурнирПрошёл = (a) => <TourPageHeader {...a} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

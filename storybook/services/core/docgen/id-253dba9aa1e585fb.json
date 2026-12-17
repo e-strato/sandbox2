@@ -1,0 +1,99 @@
+{
+  "components": {
+    "архив-движок-турнир-строка-матчей-livestrip-v2": {
+      "id": "архив-движок-турнир-строка-матчей-livestrip-v2",
+      "path": "./src/engine/tournament/LiveStrip/v2/LiveStrip.stories.tsx",
+      "name": "LiveStrip",
+      "description": "Строка live и ближайших матчей под шапкой турнира — как у SofaScore (голосовое 16.11, 28-14; лаба live-strip v1). TI 2026 — идёт, Universe Ep. 7 — прошёл (последние итоги).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LiveStrip",
+        "exportName": "LiveStrip",
+        "filePath": "src/engine/tournament/LiveStrip/v2/LiveStrip.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveStripProps",
+              "fileName": "src/engine/tournament/LiveStrip/v2/LiveStrip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/LiveStrip/v2/LiveStrip.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(m: StripMatch) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveStripProps",
+              "fileName": "src/engine/tournament/LiveStrip/v2/LiveStrip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/LiveStrip/v2/LiveStrip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: StripMatch) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: StripMatch) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

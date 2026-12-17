@@ -1,0 +1,315 @@
+{
+  "components": {
+    "ядро-атомы-сегмент-segment-v3": {
+      "id": "ядро-атомы-сегмент-segment-v3",
+      "path": "./src/atoms/Segment/v3/Segment.stories.tsx",
+      "name": "Живой",
+      "description": "Сегмент — один выбранный из нескольких: «Календарь · Прошедшие», «Месяц · Год», вкладки карт матча, «Прогнозы · Мои ответы».\nv3 (24.11): ряд #202023, блик тише, одна высота 34, плашка переезжает и при пересоздании. v2 (23.11, дирижёр: «одним компонентом, Tabs пока не использовать»): тёмный ряд, выбранный — подвижная плашка; недоступный пункт с подсказкой.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Segment",
+        "exportName": "Segment",
+        "filePath": "src/atoms/Segment/v3/Segment.tsx",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "SegmentOption<V>[]",
+              "element": {
+                "name": "SegmentOption<V>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string | number",
+              "declared": "V"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(v: V) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Пункты поровну на всю ширину",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Ширина каждого пункта, px (вкладки карт — 112)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"md\" | \"sm\" | \"tabs\" | \"xs\"",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"tabs\""
+                },
+                {
+                  "value": "\"xs\""
+                }
+              ]
+            },
+            "description": "tabs — вкладки серии (поля 12; на телефоне плотнее, шрифт caption-1), xs — маленький (пункт 22) — сверка ДС 07.12",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v3/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v3/Segment.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "V extends string | number"
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "SegmentOption<V>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SegmentOption<V>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SegmentOption<V>[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(v: V) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: V) => void"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "Пункты поровну на всю ширину",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Ширина каждого пункта, px (вкладки карт — 112)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "tabs — вкладки серии (поля 12; на телефоне плотнее, шрифт caption-1), xs — маленький (пункт 22) — сверка ДС 07.12",
+          "type": {
+            "required": false,
+            "raw": "\"md\" | \"sm\" | \"tabs\" | \"xs\"",
+            "name": "enum",
+            "value": [
+              "md",
+              "sm",
+              "tabs",
+              "xs"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\" | \"tabs\" | \"xs\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

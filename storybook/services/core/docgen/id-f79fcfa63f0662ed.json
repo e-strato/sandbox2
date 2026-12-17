@@ -1,0 +1,202 @@
+{
+  "components": {
+    "движок-турнир-сетка-плей-офф-bracket-v5": {
+      "id": "движок-турнир-сетка-плей-офф-bracket-v5",
+      "path": "./src/engine/tournament/Bracket/v5/Bracket.stories.tsx",
+      "name": "Bracket",
+      "description": "Сетка плей-офф v2 — буквы матчей и «откуда упала» (лаба bracket v9, дирижёр 18.11). Double elimination на 8 команд, из единой базы (голосовое 16.11, 26-12). Universe Ep. 7 — сыгран целиком, TI 2026 — идёт: полуфинал ВС в эфире, дальше пар ещё нет.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Bracket",
+        "exportName": "Bracket",
+        "filePath": "src/engine/tournament/Bracket/v5/Bracket.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BracketProps",
+              "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+              }
+            ]
+          },
+          "cases": {
+            "name": "cases",
+            "required": false,
+            "type": {
+              "name": "TourCases"
+            },
+            "description": "Редкие случаи (лаба rare-cases v9): снялась в плей-офф — тех. победа сопернику; к данным из базы",
+            "defaultValue": null,
+            "parent": {
+              "name": "BracketProps",
+              "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+              }
+            ]
+          },
+          "head": {
+            "name": "head",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Заголовок узлом — переключатель стадии (лаба rare-cases v4)",
+            "defaultValue": null,
+            "parent": {
+              "name": "BracketProps",
+              "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "t('tournament:bracket.title')"
+            },
+            "parent": {
+              "name": "BracketProps",
+              "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(m: BMatch) => string | undefined"
+            },
+            "description": "Адрес страницы матча — карточка становится ссылкой (у пары, которой ещё нет, ссылки нет)",
+            "defaultValue": null,
+            "parent": {
+              "name": "BracketProps",
+              "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Bracket/v5/Bracket.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "cases": {
+          "name": "cases",
+          "description": "Редкие случаи (лаба rare-cases v9): снялась в плей-офф — тех. победа сопернику; к данным из базы",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TourCases"
+          },
+          "table": {
+            "type": {
+              "summary": "TourCases"
+            }
+          }
+        },
+        "head": {
+          "name": "head",
+          "description": "Заголовок узлом — переключатель стадии (лаба rare-cases v4)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "t('tournament:bracket.title')"
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "Адрес страницы матча — карточка становится ссылкой (у пары, которой ещё нет, ссылки нет)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: BMatch) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: BMatch) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

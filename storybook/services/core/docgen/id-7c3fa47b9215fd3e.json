@@ -1,0 +1,304 @@
+{
+  "components": {
+    "архив-движок-страницы-матч-v34": {
+      "id": "архив-движок-страницы-матч-v34",
+      "path": "./src/engine/pages/Match/v34/MatchPage.stories.tsx",
+      "name": "MatchPage",
+      "description": "Матч движка v34 (30.11, лаба match-adv v34; созвон 30.11, задачи 171-4 … 180-13): вкладка карты — график движка v1 (шкала времени каждые 5′, время карты — плашкой на шкале)\nи блок команд движка v1 (фраги по центру, перевес с краю, светофор позиций, линии, «U», возрождение, рейтинги до карты); клик по команде или игроку —\nсайдбар «Разбор» на месте правой колонки (SidePanel, тот же, что у дня на «Турнирах»); у вкладок серии и кнопок графика — отступ 12 со всех сторон. Остальное — как v33.\nБыло v33 (27.11, лаба page-banner v33, дирижёр 27.11): шапка — MatchCover v1 (обложка: при заходе крупная, при прокрутке прилипает и сжимается; на вкладках карт — сразу маленькая, крупная — только «О серии»).\nОсобый случай (перенесён, отменён, нет данных) и телефон (≤ 799; в лабе не сделан) — прежняя шапка MatchPageHeader. Остальное — как v32.\nБыло v32 — как v31, виджеты, главная колонка, прогнозы и шапка — один фон #0F0F0F без рамок (engine/common/Surface; лаба widget-black v16, дирижёр 20.11).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchPage",
+        "exportName": "MatchPage",
+        "filePath": "src/engine/pages/Match/v34/MatchPage.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "Куда ведут теги (v30, лаба entity-tags v15)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"lag\" | \"lost\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"lag\""
+                },
+                {
+                  "value": "\"lost\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v34/MatchPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "Куда ведут теги (v30, лаба entity-tags v15)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"lag\" | \"lost\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "lag",
+              "lost"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"lag\" | \"lost\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

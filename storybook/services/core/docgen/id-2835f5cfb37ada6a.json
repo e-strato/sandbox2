@@ -1,0 +1,319 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-сайта-siteheader-v1": {
+      "id": "архив-движок-общие-шапка-сайта-siteheader-v1",
+      "path": "./src/engine/common/SiteHeader/v1/SiteHeader.stories.tsx",
+      "name": "SiteHeader",
+      "description": "Шапка движка — лого, «Матчи · Турниры», поиск, профиль (у гостя — «Войти»). Стоит на всех страницах движка.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SiteHeader",
+        "exportName": "SiteHeader",
+        "filePath": "src/engine/common/SiteHeader/v1/SiteHeader.tsx",
+        "props": {
+          "active": {
+            "name": "active",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"matches\" | \"tournaments\"",
+              "value": [
+                {
+                  "value": "\"matches\""
+                },
+                {
+                  "value": "\"tournaments\""
+                }
+              ]
+            },
+            "description": "Раздел, где стоит страница: матч — «Матчи», турнир — «Турниры»",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "Вошёл — кошелёк и аватар; гость — «Войти»",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          },
+          "avatar": {
+            "name": "avatar",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Картинка аватара (путь в базе лабы)",
+            "defaultValue": {
+              "value": "'gs-match/img/heroes/snapfire.png'"
+            },
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onNavigate": {
+            "name": "onNavigate",
+            "required": false,
+            "type": {
+              "name": "(s: SiteSection) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onHome": {
+            "name": "onHome",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onSearch": {
+            "name": "onSearch",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onLogin": {
+            "name": "onLogin",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onProfile": {
+            "name": "onProfile",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v1/SiteHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "active": {
+          "name": "active",
+          "description": "Раздел, где стоит страница: матч — «Матчи», турнир — «Турниры»",
+          "type": {
+            "required": true,
+            "raw": "\"matches\" | \"tournaments\"",
+            "name": "enum",
+            "value": [
+              "matches",
+              "tournaments"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"matches\" | \"tournaments\""
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "Вошёл — кошелёк и аватар; гость — «Войти»",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "avatar": {
+          "name": "avatar",
+          "description": "Картинка аватара (путь в базе лабы)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'gs-match/img/heroes/snapfire.png'"
+            }
+          }
+        },
+        "onNavigate": {
+          "name": "onNavigate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(s: SiteSection) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(s: SiteSection) => void"
+            }
+          }
+        },
+        "onHome": {
+          "name": "onHome",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSearch": {
+          "name": "onSearch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onLogin": {
+          "name": "onLogin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onProfile": {
+          "name": "onProfile",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

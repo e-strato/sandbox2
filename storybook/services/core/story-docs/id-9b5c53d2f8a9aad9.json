@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-герой-в-мете-турнира-herometa-v1": {
+      "id": "движок-герой-в-мете-турнира-herometa-v1",
+      "name": "HeroMeta",
+      "path": "./src/engine/hero/HeroMeta/v1/HeroMeta.stories.tsx",
+      "import": "import { HeroMeta } from './HeroMeta';",
+      "stories": {
+        "движок-герой-в-мете-турнира-herometa-v1--earth-spirit": {
+          "id": "движок-герой-в-мете-турнира-herometa-v1--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroMeta h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroMeta h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-в-мете-турнира-herometa-v1--treant": {
+          "id": "движок-герой-в-мете-турнира-herometa-v1--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroMeta h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroMeta h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

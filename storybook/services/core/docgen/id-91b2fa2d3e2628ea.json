@@ -1,0 +1,86 @@
+{
+  "components": {
+    "архив-движок-команда-последние-матчи-teammatches-v1": {
+      "id": "архив-движок-команда-последние-матчи-teammatches-v1",
+      "path": "./src/engine/team/TeamMatches/v1/TeamMatches.stories.tsx",
+      "name": "TeamMatches",
+      "description": "Страница команды движка (концепт) — «Последние матчи». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamMatches",
+        "exportName": "TeamMatches",
+        "filePath": "src/engine/team/TeamMatches/v1/TeamMatches.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamMatchesProps",
+              "fileName": "src/engine/team/TeamMatches/v1/TeamMatches.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamMatches/v1/TeamMatches.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(s: Series) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamMatchesProps",
+              "fileName": "src/engine/team/TeamMatches/v1/TeamMatches.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamMatches/v1/TeamMatches.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(s: Series) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(s: Series) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

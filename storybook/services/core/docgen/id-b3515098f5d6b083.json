@@ -1,0 +1,49 @@
+{
+  "components": {
+    "ядро-атомы-подсказка-«i»-infotip-v1": {
+      "id": "ядро-атомы-подсказка-«i»-infotip-v1",
+      "path": "./src/atoms/InfoTip/v1/InfoTip.stories.tsx",
+      "name": "InfoTip",
+      "description": "«i» с подсказкой — в `actions` шапки виджета (Widget / TableWidget) или в конце заголовка, обёрнутого в `.info-tip-header`",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InfoTip",
+        "exportName": "InfoTip",
+        "filePath": "src/atoms/InfoTip/v1/InfoTip.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "InfoTipData"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/InfoTip/v1/InfoTip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "InfoTipData"
+          },
+          "table": {
+            "type": {
+              "summary": "InfoTipData"
+            }
+          }
+        }
+      }
+    }
+  }
+}

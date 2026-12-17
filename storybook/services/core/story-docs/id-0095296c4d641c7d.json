@@ -1,0 +1,309 @@
+{
+  "components": {
+    "архив-сайт-матч-mvp-матча-mvp-v2": {
+      "id": "архив-сайт-матч-mvp-матча-mvp-v2",
+      "name": "Mvp",
+      "path": "./src/match/Mvp/v2/Mvp.stories.tsx",
+      "import": "import { Mvp } from './Mvp';",
+      "stories": {
+        "архив-сайт-матч-mvp-матча-mvp-v2--матч": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--матч",
+          "name": "После матча · «Матч»",
+          "snippet": "const Матч = () => <Mvp state=\"post\" viewer=\"in\" tab={0} />;",
+          "template": [
+            "const Матч = () => <Mvp",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--турнир": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--турнир",
+          "name": "«Турнир» — в твоём составе",
+          "snippet": "const Турнир = () => <Mvp state=\"post\" viewer=\"in\" tab={1} />;",
+          "template": [
+            "const Турнир = () => <Mvp",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--гость": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--гость",
+          "name": "Гость · «Матч»",
+          "snippet": "const Гость = () => <Mvp state=\"post\" viewer=\"guest\" tab={0} />;",
+          "template": [
+            "const Гость = () => <Mvp",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--гостьтурнир": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--гостьтурнир",
+          "name": "Гость · «Турнир» — взять в фэнтези",
+          "snippet": "const ГостьТурнир = () => <Mvp state=\"post\" viewer=\"guest\" tab={1} />;",
+          "template": [
+            "const ГостьТурнир = () => <Mvp",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--доматча": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--доматча",
+          "name": "ДоМатча",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Mvp/v2/Mvp.stories.tsx: (19:23)\n> 19 | export const ДоМатча = byState(0)\n     |                        ^"
+          }
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--драфт": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--драфт",
+          "name": "Драфт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Mvp/v2/Mvp.stories.tsx: (20:21)\n> 20 | export const Драфт = byState(1)\n     |                      ^"
+          }
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--пикиготовы": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--пикиготовы",
+          "name": "ПикиГотовы",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Mvp/v2/Mvp.stories.tsx: (21:26)\n> 21 | export const ПикиГотовы = byState(2)\n     |                           ^"
+          }
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--первые12": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--первые12",
+          "name": "Первые12",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Mvp/v2/Mvp.stories.tsx: (22:24)\n> 22 | export const Первые12 = byState(3)\n     |                         ^"
+          }
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--live": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--live",
+          "name": "Live",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Mvp/v2/Mvp.stories.tsx: (23:20)\n> 23 | export const Live = byState(4)\n     |                     ^"
+          }
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--после": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--после",
+          "name": "После",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Mvp/v2/Mvp.stories.tsx: (24:21)\n> 24 | export const После = byState(5)\n     |                      ^"
+          }
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--загрузка": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => (\n  <Mvp state=\"post\" viewer=\"in\" tab={0} status=\"loading\" />\n);",
+          "template": [
+            "const Загрузка = () => (\n  <Mvp",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "tab",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-сайт-матч-mvp-матча-mvp-v2--ошибка": {
+          "id": "архив-сайт-матч-mvp-матча-mvp-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Mvp state=\"post\" viewer=\"in\" tab={0} status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Mvp",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "tab",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

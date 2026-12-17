@@ -1,0 +1,266 @@
+{
+  "components": {
+    "архив-сайт-матч-карта-команды-mapteams-v6": {
+      "id": "архив-сайт-матч-карта-команды-mapteams-v6",
+      "path": "./src/match/MapTeams/v6/MapTeams.stories.tsx",
+      "name": "MapTeams",
+      "description": "v6 — см. комментарий у разметки (зеркально, шкала перевеса с монетой).\nv4 (движок, 18.11, лаба match-engine-fixes v3 — голосовое 16.11, 54-40): блок команд таблицей слева направо — две строки, одна команда над другой\n(не зеркалом): команда полноценным заголовком, пятёрка, фраги, перевес по золоту (у ведущей — «+N», у другой пусто); суммарного золота нет.\nСверху строка колонок, слева в ней — время (момент наведения или «сейчас»). Герои — как v3.\nv3 (движок, 18.11, лаба match-engine-fixes v2 — голосовое 16.11, 55-41): при наведении на график герои не тише; погибший к этому моменту\n(за последние 30 с — как строка погибших над графиком) подсвечен; иконки героев меньше (26 вместо 34); номер позиции — слева.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapTeams",
+        "exportName": "MapTeams",
+        "filePath": "src/match/MapTeams/v6/MapTeams.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+              }
+            ]
+          },
+          "moment": {
+            "name": "moment",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "момент наведения на график — секунда игры; null — «сейчас»",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "«сейчас» — секунда игры; не задано — блок считает сам (live идёт ×6, как в лабе). Контейнер может передать ту же секунду, что у графика",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+              }
+            ]
+          },
+          "map": {
+            "name": "map",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "номер карты серии 1…N (как value вкладки шапки); не задан — карта состояния. Сыгранная карта — её итог",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "особый случай (лаба ?case=…): nodata — идущая карта без хода времени и без «LIVE»; announce · offline · delayed · cancel — вкладки карты нет, блока нет",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapTeams/v6/MapTeams.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "moment": {
+          "name": "moment",
+          "description": "момент наведения на график — секунда игры; null — «сейчас»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "«сейчас» — секунда игры; не задано — блок считает сам (live идёт ×6, как в лабе). Контейнер может передать ту же секунду, что у графика",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "map": {
+          "name": "map",
+          "description": "номер карты серии 1…N (как value вкладки шапки); не задан — карта состояния. Сыгранная карта — её итог",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "особый случай (лаба ?case=…): nodata — идущая карта без хода времени и без «LIVE»; announce · offline · delayed · cancel — вкладки карты нет, блока нет",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

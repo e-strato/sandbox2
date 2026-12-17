@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-игрок-цифры-playertotals-v1": {
+      "id": "движок-игрок-цифры-playertotals-v1",
+      "name": "PlayerTotals",
+      "path": "./src/engine/player/PlayerTotals/v1/PlayerTotals.stories.tsx",
+      "import": "import { PlayerTotals } from './PlayerTotals';",
+      "stories": {
+        "движок-игрок-цифры-playertotals-v1--pro": {
+          "id": "движок-игрок-цифры-playertotals-v1--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerTotals p={player('pro')} />;",
+          "template": [
+            "const Pro = () => <PlayerTotals p={player('pro')} />;"
+          ]
+        },
+        "движок-игрок-цифры-playertotals-v1--pub": {
+          "id": "движок-игрок-цифры-playertotals-v1--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerTotals p={player('pub')} />;",
+          "template": [
+            "const Pub = () => <PlayerTotals p={player('pub')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

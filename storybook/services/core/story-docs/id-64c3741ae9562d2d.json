@@ -1,0 +1,45 @@
+{
+  "components": {
+    "архив-движок-матч-о-серии-seriesstory-v14": {
+      "id": "архив-движок-матч-о-серии-seriesstory-v14",
+      "name": "SeriesStory",
+      "path": "./src/engine/match/SeriesStory/v14/SeriesStory.stories.tsx",
+      "import": "import { SeriesStory } from './SeriesStory';",
+      "stories": {
+        "архив-движок-матч-о-серии-seriesstory-v14--развилка": {
+          "id": "архив-движок-матч-о-серии-seriesstory-v14--развилка",
+          "name": "Развилка",
+          "snippet": "const Развилка = () => <SeriesStory state=\"live\" stakes=\"fork\" />;",
+          "template": [
+            "const Развилка = () => <SeriesStory",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stakes",
+              "text": " stakes=\"fork\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stakes"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

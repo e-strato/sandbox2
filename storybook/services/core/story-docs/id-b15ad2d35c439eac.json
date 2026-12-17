@@ -1,0 +1,37 @@
+{
+  "components": {
+    "движок-общие-список-listpage-v1": {
+      "id": "движок-общие-список-listpage-v1",
+      "name": "ListPage",
+      "path": "./src/engine/common/ListPage/v1/ListPage.stories.tsx",
+      "import": "import { EmptyState } from '@/atoms/EmptyState';\nimport { ListPage, Top } from './ListPage';",
+      "stories": {
+        "движок-общие-список-listpage-v1--колонка": {
+          "id": "движок-общие-список-listpage-v1--колонка",
+          "name": "С правой колонкой",
+          "snippet": "const Колонка = () => <ListPage section=\"teams\" title=\"Команды Dota 2\" crumb=\"Команды\" about={about} aside={aside}>{body}</ListPage>;",
+          "template": [
+            "const Колонка = () => <ListPage section=\"teams\" title=\"Команды Dota 2\" crumb=\"Команды\" about={about} aside={aside}>{body}</ListPage>;"
+          ]
+        },
+        "движок-общие-список-listpage-v1--широкая": {
+          "id": "движок-общие-список-listpage-v1--широкая",
+          "name": "Без правой колонки",
+          "snippet": "const Широкая = () => <ListPage section=\"players\" title=\"Игроки Dota 2\" crumb=\"Игроки\" about={about}>{body}</ListPage>;",
+          "template": [
+            "const Широкая = () => <ListPage section=\"players\" title=\"Игроки Dota 2\" crumb=\"Игроки\" about={about}>{body}</ListPage>;"
+          ]
+        },
+        "движок-общие-список-listpage-v1--телефон": {
+          "id": "движок-общие-список-listpage-v1--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <ListPage section=\"teams\" title=\"Команды Dota 2\" crumb=\"Команды\" about={about} aside={aside}>{body}</ListPage>;",
+          "template": [
+            "const Телефон = () => <ListPage section=\"teams\" title=\"Команды Dota 2\" crumb=\"Команды\" about={about} aside={aside}>{body}</ListPage>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

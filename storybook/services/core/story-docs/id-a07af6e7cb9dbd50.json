@@ -1,0 +1,77 @@
+{
+  "components": {
+    "архив-сайт-матч-прогнозы-счётчик-counter-v1": {
+      "id": "архив-сайт-матч-прогнозы-счётчик-counter-v1",
+      "name": "Живой",
+      "path": "./src/match/Predictions/Counter/v1/DeckCounter.stories.tsx",
+      "import": "import { DeckCounter } from './DeckCounter';",
+      "stories": {
+        "архив-сайт-матч-прогнозы-счётчик-counter-v1--покругу": {
+          "id": "архив-сайт-матч-прогнозы-счётчик-counter-v1--покругу",
+          "name": "По кругу",
+          "snippet": "const ПоКругу = () => <Живой index={0} total={3} />;",
+          "template": [
+            "const ПоКругу = () => <Живой",
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": " index={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={3}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "index",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-счётчик-counter-v1--третья": {
+          "id": "архив-сайт-матч-прогнозы-счётчик-counter-v1--третья",
+          "name": "3 / 3",
+          "snippet": "const Третья = () => <Живой index={2} total={3} />;",
+          "template": [
+            "const Третья = () => <Живой",
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": " index={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={3}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "index",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

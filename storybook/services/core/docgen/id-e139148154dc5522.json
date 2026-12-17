@@ -1,0 +1,90 @@
+{
+  "components": {
+    "движок-герой-команды-heroteams-v1": {
+      "id": "движок-герой-команды-heroteams-v1",
+      "path": "./src/engine/hero/HeroTeams/v1/HeroTeams.stories.tsx",
+      "name": "HeroTeams",
+      "description": "Страница героя движка (концепт) — «Команды». Стоит на странице героя v1. Герои — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroTeams",
+        "exportName": "HeroTeams",
+        "filePath": "src/engine/hero/HeroTeams/v1/HeroTeams.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroTeamsProps",
+              "fileName": "src/engine/hero/HeroTeams/v1/HeroTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroTeams/v1/HeroTeams.tsx"
+              }
+            ]
+          },
+          "n": {
+            "name": "n",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "HeroTeamsProps",
+              "fileName": "src/engine/hero/HeroTeams/v1/HeroTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroTeams/v1/HeroTeams.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        },
+        "n": {
+          "name": "n",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        }
+      }
+    }
+  }
+}

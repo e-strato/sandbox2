@@ -1,0 +1,125 @@
+{
+  "components": {
+    "движок-матч-статистика-составы-lineups-v2": {
+      "id": "движок-матч-статистика-составы-lineups-v2",
+      "path": "./src/match/Stats/Lineups/v2/Lineups.stories.tsx",
+      "name": "Lineups",
+      "description": "«Составы» — во всех состояниях: до матча, идёт, после — свои команды",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Lineups",
+        "exportName": "Lineups",
+        "filePath": "src/match/Stats/Lineups/v2/Lineups.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'pre0'"
+            },
+            "parent": {
+              "name": "LineupsProps",
+              "fileName": "src/match/Stats/Lineups/v2/Lineups.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/Lineups/v2/Lineups.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "LineupsData"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "statsLineups(state)"
+            },
+            "parent": {
+              "name": "LineupsProps",
+              "fileName": "src/match/Stats/Lineups/v2/Lineups.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/Lineups/v2/Lineups.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            },
+            "defaultValue": {
+              "summary": "'pre0'"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "LineupsData"
+          },
+          "table": {
+            "type": {
+              "summary": "LineupsData"
+            },
+            "defaultValue": {
+              "summary": "statsLineups(state)"
+            }
+          }
+        }
+      }
+    }
+  }
+}

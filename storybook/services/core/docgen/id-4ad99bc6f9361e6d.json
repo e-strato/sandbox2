@@ -1,0 +1,93 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-все-герои-heroboard-v1": {
+      "id": "движок-расписание-карточка-матча-все-герои-heroboard-v1",
+      "path": "./src/engine/schedule/LiveCard/HeroBoard/v1/HeroBoard.stories.tsx",
+      "name": "HeroBoard",
+      "description": "Все герои игры сеткой на всю область: выбранные — рамкой Radiant / Dire, остальные — серым, забаненные — крестом.\nРазмер иконки — самый крупный, при котором вся сетка влезает в место (10–40). Перенесено из лабы «(A) Главная — живые карточки» v87 (08.12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroBoard",
+        "exportName": "HeroBoard",
+        "filePath": "src/engine/schedule/LiveCard/HeroBoard/v1/HeroBoard.tsx",
+        "props": {
+          "picks": {
+            "name": "picks",
+            "required": true,
+            "type": {
+              "name": "[(string | number | null)[], (string | number | null)[]]"
+            },
+            "description": "Герои первой и второй команды (id) — рамкой цвета стороны",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroBoardProps",
+              "fileName": "src/engine/schedule/LiveCard/HeroBoard/v1/HeroBoard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/HeroBoard/v1/HeroBoard.tsx"
+              }
+            ]
+          },
+          "bans": {
+            "name": "bans",
+            "required": true,
+            "type": {
+              "name": "(string | number)[]",
+              "element": {
+                "name": "string | number"
+              }
+            },
+            "description": "Забаненные герои (id) — серым с крестом",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroBoardProps",
+              "fileName": "src/engine/schedule/LiveCard/HeroBoard/v1/HeroBoard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/HeroBoard/v1/HeroBoard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "picks": {
+          "name": "picks",
+          "description": "Герои первой и второй команды (id) — рамкой цвета стороны",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "[(string | number | null)[], (string | number | null)[]]"
+          },
+          "table": {
+            "type": {
+              "summary": "[(string | number | null)[], (string | number | null)[]]"
+            }
+          }
+        },
+        "bans": {
+          "name": "bans",
+          "description": "Забаненные герои (id) — серым с крестом",
+          "type": {
+            "required": true,
+            "raw": "(string | number)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "string | number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(string | number)[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

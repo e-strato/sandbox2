@@ -1,0 +1,183 @@
+{
+  "components": {
+    "движок-матч-прогнозы-v10": {
+      "id": "движок-матч-прогнозы-v10",
+      "name": "EnginePredictions",
+      "path": "./src/engine/match/Predictions/v10/EnginePredictions.stories.tsx",
+      "import": "import { EnginePredictions } from './EnginePredictions';",
+      "stories": {
+        "движок-матч-прогнозы-v10--live": {
+          "id": "движок-матч-прогнозы-v10--live",
+          "name": "Live · один прогноз за раз",
+          "snippet": "const Live = () => <EnginePredictions state=\"live\" stream start={2} />;",
+          "template": [
+            "const Live = () => <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": " start={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "start"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-прогнозы-v10--много": {
+          "id": "движок-матч-прогнозы-v10--много",
+          "name": "Пять в очереди",
+          "snippet": "const Много = () => <EnginePredictions state=\"live\" stream start={5} />;",
+          "template": [
+            "const Много = () => <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": " start={5}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "start"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-прогнозы-v10--загрузка": {
+          "id": "движок-матч-прогнозы-v10--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => (\n  <EnginePredictions state=\"live\" stream start={2} status=\"loading\" />\n);",
+          "template": [
+            "const Загрузка = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": " start={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "start",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-v10--ошибка": {
+          "id": "движок-матч-прогнозы-v10--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => (\n  <EnginePredictions state=\"live\" stream start={2} status=\"error\" />\n);",
+          "template": [
+            "const Ошибка = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": " start={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "start",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

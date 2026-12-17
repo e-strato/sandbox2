@@ -1,0 +1,70 @@
+{
+  "components": {
+    "ядро-атомы-вспышка-flash-v1": {
+      "id": "ядро-атомы-вспышка-flash-v1",
+      "path": "./src/atoms/Flash/v1/Flash.stories.tsx",
+      "name": "Flash",
+      "description": "Вспышка — ячейка вспыхивает цветом и гаснет (дирижёр 09.12, лаба «Матч Доты — мёртвые игроки» v8: одна вспышка на золото, убийства и гибель).\nСтавится первым ребёнком ячейки с position: relative и заливает её целиком. Новая вспышка — новый key (номер из useFlash).\nВ Figma атома пока нет (tags: no-figma) — перенесём скопом.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Flash",
+        "exportName": "Flash",
+        "filePath": "src/atoms/Flash/v1/Flash.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"gold\" | \"up\" | \"down\"",
+              "value": [
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"up\""
+                },
+                {
+                  "value": "\"down\""
+                }
+              ]
+            },
+            "description": "gold — перевес по золоту сменился · up — рост счёта (убийство) · down — гибель",
+            "defaultValue": null,
+            "parent": {
+              "name": "FlashProps",
+              "fileName": "src/atoms/Flash/v1/Flash.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Flash/v1/Flash.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "gold — перевес по золоту сменился · up — рост счёта (убийство) · down — гибель",
+          "type": {
+            "required": true,
+            "raw": "\"gold\" | \"up\" | \"down\"",
+            "name": "enum",
+            "value": [
+              "gold",
+              "up",
+              "down"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"gold\" | \"up\" | \"down\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

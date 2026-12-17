@@ -1,0 +1,104 @@
+{
+  "components": {
+    "движок-страницы-команды-v2": {
+      "id": "движок-страницы-команды-v2",
+      "path": "./src/engine/pages/TeamsList/v2/TeamsListPage.stories.tsx",
+      "name": "TeamsListPage",
+      "description": "«Рейтинг команд» v2 — правки начальника 26.11: одна колонка места, рейтинг с изменением, метки состава, регион и фильтр, без боковых виджетов (лаба teams-list-26 v4). Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamsListPage",
+        "exportName": "TeamsListPage",
+        "filePath": "src/engine/pages/TeamsList/v2/TeamsListPage.tsx",
+        "props": {
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "TeamsListPageProps",
+              "fileName": "src/engine/pages/TeamsList/v2/TeamsListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/TeamsList/v2/TeamsListPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamsListPageProps",
+              "fileName": "src/engine/pages/TeamsList/v2/TeamsListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/TeamsList/v2/TeamsListPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-сайта-siteheader-v11": {
+      "id": "архив-движок-общие-шапка-сайта-siteheader-v11",
+      "name": "SiteHeader",
+      "path": "./src/engine/common/SiteHeader/v11/SiteHeader.stories.tsx",
+      "import": "import { SiteHeader } from './SiteHeader';",
+      "stories": {
+        "архив-движок-общие-шапка-сайта-siteheader-v11--вошёл": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v11--вошёл",
+          "name": "Вошёл",
+          "snippet": "const Вошёл = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const Вошёл = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v11--менюоткрыто": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v11--менюоткрыто",
+          "name": "Меню открыто",
+          "snippet": "const МенюОткрыто = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const МенюОткрыто = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v11--гость": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v11--гость",
+          "name": "Гость",
+          "snippet": "const Гость = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const Гость = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v11--гостьменю": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v11--гостьменю",
+          "name": "Гость · меню",
+          "snippet": "const ГостьМеню = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const ГостьМеню = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v11--безстроки": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v11--безстроки",
+          "name": "Без строки матчей",
+          "snippet": "const БезСтроки = () => (\n  <SiteHeader active=\"matches\" viewer=\"in\" ticker={false} />\n);",
+          "template": [
+            "const БезСтроки = () => (\n  <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ticker",
+              "text": " ticker={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer",
+                "ticker"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

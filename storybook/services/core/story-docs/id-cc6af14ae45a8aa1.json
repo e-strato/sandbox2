@@ -1,0 +1,93 @@
+{
+  "components": {
+    "движок-матч-обложка-matchcover-v4": {
+      "id": "движок-матч-обложка-matchcover-v4",
+      "name": "MatchCover",
+      "path": "./src/engine/match/MatchCover/v4/MatchCover.stories.tsx",
+      "import": "import { MatchCover } from './MatchCover';",
+      "stories": {
+        "движок-матч-обложка-matchcover-v4--идёт": {
+          "id": "движок-матч-обложка-matchcover-v4--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <MatchCover state=\"live\" case=\"none\" />;",
+          "template": [
+            "const Идёт = () => <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"none\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-обложка-matchcover-v4--все": {
+          "id": "движок-матч-обложка-matchcover-v4--все",
+          "name": "Все состояния",
+          "snippet": "const Все = () => <div style={{ display: 'grid', gap: 'var(--space-12)' }}>{(['pre0', 'draft', 'pre', 'live', 'post'] as const).map((s) => <MatchCover key={s} state={s} />)}</div>;",
+          "template": [
+            "const Все = () => <div style={{ display: 'grid', gap: 'var(--space-12)' }}>{(['pre0', 'draft', 'pre', 'live', 'post'] as const).map((s) => <MatchCover key={s} state={s} />)}</div>;"
+          ]
+        },
+        "движок-матч-обложка-matchcover-v4--особые": {
+          "id": "движок-матч-обложка-matchcover-v4--особые",
+          "name": "Особые случаи",
+          "snippet": "const Особые = () => <div style={{ display: 'grid', gap: 'var(--space-12)' }}>{(['announce', 'delayed', 'cancel'] as const).map((c) => <MatchCover key={c} state=\"pre0\" case={c} />)}</div>;",
+          "template": [
+            "const Особые = () => <div style={{ display: 'grid', gap: 'var(--space-12)' }}>{(['announce', 'delayed', 'cancel'] as const).map((c) => <MatchCover key={c} state=\"pre0\" case={c} />)}</div>;"
+          ]
+        },
+        "движок-матч-обложка-matchcover-v4--маленькая": {
+          "id": "движок-матч-обложка-matchcover-v4--маленькая",
+          "name": "Маленькая (вкладка карты)",
+          "snippet": "const Маленькая = () => <MatchCover state=\"live\" small />;",
+          "template": [
+            "const Маленькая = () => <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": " small",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "small"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,215 @@
+{
+  "components": {
+    "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2": {
+      "id": "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2",
+      "name": "Живая",
+      "path": "./src/match/Predictions/SummaryRow/v2/SummaryRow.stories.tsx",
+      "import": "import { SummaryRow } from './SummaryRow';",
+      "stories": {
+        "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--неответил": {
+          "id": "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--неответил",
+          "name": "Не ответил — вернуться (золотая линия)",
+          "snippet": "const НеОтветил = () => <SummaryRow which={1} secs={10} />;",
+          "template": [
+            "const НеОтветил = () => <SummaryRow",
+            {
+              "kind": "attr",
+              "arg": "which",
+              "text": " which={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "secs",
+              "text": " secs={10}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "which",
+                "secs"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--ждёт": {
+          "id": "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--ждёт",
+          "name": "Ответил — ждёт итога (серая линия)",
+          "snippet": "const Ждёт = () => <SummaryRow which={2} pick={1} secs={15} />;",
+          "template": [
+            "const Ждёт = () => <SummaryRow",
+            {
+              "kind": "attr",
+              "arg": "which",
+              "text": " which={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pick",
+              "text": " pick={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "secs",
+              "text": " secs={15}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "which",
+                "pick",
+                "secs"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--угадал": {
+          "id": "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--угадал",
+          "name": "Угадал ✓ +N",
+          "snippet": "const Угадал = () => <SummaryRow which={0} pick={0} res=\"ok\" win={0} />;",
+          "template": [
+            "const Угадал = () => <SummaryRow",
+            {
+              "kind": "attr",
+              "arg": "which",
+              "text": " which={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pick",
+              "text": " pick={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "res",
+              "text": " res=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "win",
+              "text": " win={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "which",
+                "pick",
+                "res",
+                "win"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--мимо": {
+          "id": "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--мимо",
+          "name": "Мимо ✕",
+          "snippet": "const Мимо = () => <SummaryRow which={2} pick={0} res=\"no\" win={1} />;",
+          "template": [
+            "const Мимо = () => <SummaryRow",
+            {
+              "kind": "attr",
+              "arg": "which",
+              "text": " which={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pick",
+              "text": " pick={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "res",
+              "text": " res=\"no\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "win",
+              "text": " win={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "which",
+                "pick",
+                "res",
+                "win"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--неуспел": {
+          "id": "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2--неуспел",
+          "name": "Не ответил, решился —",
+          "snippet": "const НеУспел = () => <SummaryRow which={1} res=\"gone\" win={1} />;",
+          "template": [
+            "const НеУспел = () => <SummaryRow",
+            {
+              "kind": "attr",
+              "arg": "which",
+              "text": " which={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "res",
+              "text": " res=\"gone\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "win",
+              "text": " win={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "which",
+                "res",
+                "win"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

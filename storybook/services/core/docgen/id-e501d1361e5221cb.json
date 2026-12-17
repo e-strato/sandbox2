@@ -1,0 +1,163 @@
+{
+  "components": {
+    "архив-сайт-страницы-турнир": {
+      "id": "архив-сайт-страницы-турнир",
+      "path": "./src/pages/Tournament/v1/TournamentPage.stories.tsx",
+      "name": "TournamentPage",
+      "description": "Страница турнира целиком. Состояния — как в песочнице: «Турнир» × «Кто смотрит». Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TournamentPage",
+        "exportName": "TournamentPage",
+        "filePath": "src/pages/Tournament/v1/TournamentPage.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/pages/Tournament/v1/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/pages/Tournament/v1/TournamentPage.tsx"
+              }
+            ]
+          },
+          "who": {
+            "name": "who",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"fan\" | \"ed\"",
+              "value": [
+                {
+                  "value": "\"fan\""
+                },
+                {
+                  "value": "\"ed\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/pages/Tournament/v1/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/pages/Tournament/v1/TournamentPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/pages/Tournament/v1/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/pages/Tournament/v1/TournamentPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "who": {
+          "name": "who",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"fan\" | \"ed\"",
+            "name": "enum",
+            "value": [
+              "fan",
+              "ed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"fan\" | \"ed\""
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

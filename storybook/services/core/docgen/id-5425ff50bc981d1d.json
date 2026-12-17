@@ -1,0 +1,91 @@
+{
+  "components": {
+    "архив-движок-турнир-бегущая-строка-ticker-v1": {
+      "id": "архив-движок-турнир-бегущая-строка-ticker-v1",
+      "path": "./src/engine/tournament/Ticker/v1/Ticker.stories.tsx",
+      "name": "Ticker",
+      "description": "‼️ Устарело (07.12): на страницах сайта не стоит — архив.  Бегущая строка матчей турнира — под верхним меню, во всю ширину, текстом (созвон 20.11, 85-24). Навёл — встала. Стоит на странице турнира v5.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Ticker",
+        "exportName": "Ticker",
+        "filePath": "src/engine/tournament/Ticker/v1/Ticker.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Ticker/v1/Ticker.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(m: StripMatch) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Ticker/v1/Ticker.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: StripMatch) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: StripMatch) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

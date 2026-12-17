@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-движок-команда-последние-матчи-teammatches-v1": {
+      "id": "архив-движок-команда-последние-матчи-teammatches-v1",
+      "name": "TeamMatches",
+      "path": "./src/engine/team/TeamMatches/v1/TeamMatches.stories.tsx",
+      "import": "import { TeamMatches } from './TeamMatches';",
+      "stories": {
+        "архив-движок-команда-последние-матчи-teammatches-v1--spirit": {
+          "id": "архив-движок-команда-последние-матчи-teammatches-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamMatches t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamMatches t={team('team-spirit')} />;"
+          ]
+        },
+        "архив-движок-команда-последние-матчи-teammatches-v1--liquid": {
+          "id": "архив-движок-команда-последние-матчи-teammatches-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamMatches t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamMatches t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

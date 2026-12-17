@@ -1,0 +1,282 @@
+{
+  "components": {
+    "ядро-таблица-зоны": {
+      "id": "ядро-таблица-зоны",
+      "path": "./src/common/DataTable/v5/Zones.stories.tsx",
+      "name": "GroupZonesTable",
+      "description": "Лаба tables-zones (дирижёр 17.11): зоны в таблице — тон строк выходит / вылетает и черта между зонами. Варианты на выбор.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GroupZonesTable",
+        "exportName": "GroupZonesTable",
+        "filePath": "src/common/DataTable/v5/examples.tsx",
+        "props": {
+          "narrow": {
+            "name": "narrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "toneLook": {
+            "name": "toneLook",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bg\" | \"place\" | \"both\"",
+              "value": [
+                {
+                  "value": "\"bg\""
+                },
+                {
+                  "value": "\"place\""
+                },
+                {
+                  "value": "\"both\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "zoneLook": {
+            "name": "zoneLook",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"line\" | \"thick\" | \"dash\" | \"dots\" | \"label\" | \"none\" | \"band4\" | \"band8\" | \"band-label\" | \"band-cut\" | \"black24\" | \"black32\" | \"black24-2\" | \"black28-strong\" | \"inset24\" | \"inset32\" | \"inset24-2\" | \"inset28-strong\" | \"edge24\" | \"edge32\" | \"edge24-2\" | \"edge28-strong\"",
+              "value": [
+                {
+                  "value": "\"line\""
+                },
+                {
+                  "value": "\"thick\""
+                },
+                {
+                  "value": "\"dash\""
+                },
+                {
+                  "value": "\"dots\""
+                },
+                {
+                  "value": "\"label\""
+                },
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"band4\""
+                },
+                {
+                  "value": "\"band8\""
+                },
+                {
+                  "value": "\"band-label\""
+                },
+                {
+                  "value": "\"band-cut\""
+                },
+                {
+                  "value": "\"black24\""
+                },
+                {
+                  "value": "\"black32\""
+                },
+                {
+                  "value": "\"black24-2\""
+                },
+                {
+                  "value": "\"black28-strong\""
+                },
+                {
+                  "value": "\"inset24\""
+                },
+                {
+                  "value": "\"inset32\""
+                },
+                {
+                  "value": "\"inset24-2\""
+                },
+                {
+                  "value": "\"inset28-strong\""
+                },
+                {
+                  "value": "\"edge24\""
+                },
+                {
+                  "value": "\"edge32\""
+                },
+                {
+                  "value": "\"edge24-2\""
+                },
+                {
+                  "value": "\"edge28-strong\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "line": {
+            "name": "line",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "narrow": {
+          "name": "narrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "toneLook": {
+          "name": "toneLook",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"bg\" | \"place\" | \"both\"",
+            "name": "enum",
+            "value": [
+              "bg",
+              "place",
+              "both"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bg\" | \"place\" | \"both\""
+            }
+          }
+        },
+        "zoneLook": {
+          "name": "zoneLook",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"line\" | \"thick\" | \"dash\" | \"dots\" | \"label\" | \"none\" | \"band4\" | \"band8\" | \"band-label\" | \"band-cut\" | \"black24\" | \"black32\" | \"black24-2\" | \"black28-strong\" | \"inset24\" | \"inset32\" | \"inset24-2\" | \"inset28-strong\" | \"edge24\" | \"edge32\" | \"edge24-2\" | \"edge28-strong\"",
+            "name": "enum",
+            "value": [
+              "line",
+              "thick",
+              "dash",
+              "dots",
+              "label",
+              "none",
+              "band4",
+              "band8",
+              "band-label",
+              "band-cut",
+              "black24",
+              "black32",
+              "black24-2",
+              "black28-strong",
+              "inset24",
+              "inset32",
+              "inset24-2",
+              "inset28-strong",
+              "edge24",
+              "edge32",
+              "edge24-2",
+              "edge28-strong"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"line\" | \"thick\" | \"dash\" | \"dots\" | \"label\" | \"none\" | \"band4\" | \"band8\" | \"band-label\" | \"band-cut\" | \"black24\" | \"black32\" | \"black24-2\" | \"black28-strong\" | \"inset24\" | \"inset32\" | \"inset24-2\" | \"inset28-strong\" | \"edge24\" | \"edge32\" | \"edge24-2\" | \"edge28-strong\""
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "line": {
+          "name": "line",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "components": {
+    "движок-турнир-участники-roster-v5": {
+      "id": "движок-турнир-участники-roster-v5",
+      "path": "./src/engine/tournament/Roster/v5/Roster.stories.tsx",
+      "name": "Roster",
+      "description": "«Участники» движка v5 — у игрока медаль ранга с местом в рейтинге Valve (лаба roster-medals v6). Было v4 — группа «Игрок · Паб · Про» на позицию, значки ролей как в Доте, фокус при наведении (лаба tour-roster v15, созвон 25.11: 108-1 … 111-4). Стоит на странице турнира v6.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Roster",
+        "exportName": "Roster",
+        "filePath": "src/engine/tournament/Roster/v5/Roster.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterProps",
+              "fileName": "src/engine/tournament/Roster/v5/Roster.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Roster/v5/Roster.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "components": {
+    "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2": {
+      "id": "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2",
+      "path": "./src/common/SiteHeader/Wallet/v2/Wallet.stories.tsx",
+      "name": "Wallet",
+      "description": "Как в шапке: правая часть 188, карточка встаёт под неё справа",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Wallet",
+        "exportName": "Wallet",
+        "filePath": "src/common/SiteHeader/Wallet/v2/Wallet.tsx",
+        "props": {
+          "balance": {
+            "name": "balance",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Баллы за прогнозы",
+            "defaultValue": null,
+            "parent": {
+              "name": "WalletProps",
+              "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+              }
+            ]
+          },
+          "reserved": {
+            "name": "reserved",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Баллы в открытых прогнозах (ждут итога); 0 — бокса нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "WalletProps",
+              "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+              }
+            ]
+          },
+          "predictions": {
+            "name": "predictions",
+            "required": true,
+            "type": {
+              "name": "WalletPrediction[]",
+              "element": {
+                "name": "WalletPrediction"
+              }
+            },
+            "description": "Прогнозы по порядку, старые первыми: в карточке — 4 последних, «Этот матч» — сумма угаданных",
+            "defaultValue": null,
+            "parent": {
+              "name": "WalletProps",
+              "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Карточка открыта сразу",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "WalletProps",
+              "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+              }
+            ]
+          },
+          "onHistory": {
+            "name": "onHistory",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WalletProps",
+              "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/SiteHeader/Wallet/v2/Wallet.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "balance": {
+          "name": "balance",
+          "description": "Баллы за прогнозы",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "reserved": {
+          "name": "reserved",
+          "description": "Баллы в открытых прогнозах (ждут итога); 0 — бокса нет",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "predictions": {
+          "name": "predictions",
+          "description": "Прогнозы по порядку, старые первыми: в карточке — 4 последних, «Этот матч» — сумма угаданных",
+          "type": {
+            "required": true,
+            "raw": "WalletPrediction[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "WalletPrediction"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "WalletPrediction[]"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Карточка открыта сразу",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onHistory": {
+          "name": "onHistory",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

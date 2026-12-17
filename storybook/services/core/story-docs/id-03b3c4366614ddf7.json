@@ -1,0 +1,21 @@
+{
+  "components": {
+    "ядро-атомы-выбор-аватара-avatarpicker-v1": {
+      "id": "ядро-атомы-выбор-аватара-avatarpicker-v1",
+      "name": "AvatarPicker",
+      "path": "./src/atoms/AvatarPicker/v1/AvatarPicker.stories.tsx",
+      "import": "import { AvatarPicker } from './AvatarPicker';",
+      "stories": {
+        "ядро-атомы-выбор-аватара-avatarpicker-v1--набор": {
+          "id": "ядро-атомы-выбор-аватара-avatarpicker-v1--набор",
+          "name": "Персонажи · нажми",
+          "snippet": "const Набор = () => { const [v, set] = useState(AVATARS[0]); return <AvatarPicker items={AVATARS} value={v} onChange={set} label=\"Аватар\" /> };",
+          "template": [
+            "const Набор = () => { const [v, set] = useState(AVATARS[0]); return <AvatarPicker items={AVATARS} value={v} onChange={set} label=\"Аватар\" /> };"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

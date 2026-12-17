@@ -1,0 +1,156 @@
+{
+  "components": {
+    "ядро-атомы-выбор-аватара-avatarpicker-v1": {
+      "id": "ядро-атомы-выбор-аватара-avatarpicker-v1",
+      "path": "./src/atoms/AvatarPicker/v1/AvatarPicker.stories.tsx",
+      "name": "AvatarPicker",
+      "description": "Выбор аватара из готовых (лаба account-menu v11, 14.12): сетка 6 в ряд, выбранный — рамкой бренда. Набор — двенадцать персонажей (SiteHeader v8 avatars). Ширина — как в окне: 320",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AvatarPicker",
+        "exportName": "AvatarPicker",
+        "filePath": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Адреса картинок",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarPickerProps",
+              "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarPickerProps",
+              "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(src: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarPickerProps",
+              "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись группы для скринридера («Аватар») и пункта («Аватар 3»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarPickerProps",
+              "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AvatarPicker/v1/AvatarPicker.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Адреса картинок",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(src: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(src: string) => void"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Подпись группы для скринридера («Аватар») и пункта («Аватар 3»)",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

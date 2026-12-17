@@ -1,0 +1,217 @@
+{
+  "components": {
+    "архив-сайт-турнир-игроки-по-позициям-positions-v3": {
+      "id": "архив-сайт-турнир-игроки-по-позициям-positions-v3",
+      "path": "./src/tournament/Positions/v3/Positions.stories.tsx",
+      "name": "Positions",
+      "description": "⚠️ Устарело (дирижёр 17.11) → Ядро/Таблица/DataTable v4. Не использовать в новых страницах.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Positions",
+        "exportName": "Positions",
+        "filePath": "src/tournament/Positions/v3/Positions.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PositionsProps",
+              "fileName": "src/tournament/Positions/v3/Positions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Positions/v3/Positions.tsx"
+              }
+            ]
+          },
+          "pos": {
+            "name": "pos",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "Позиция по умолчанию (1–5)",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "PositionsProps",
+              "fileName": "src/tournament/Positions/v3/Positions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Positions/v3/Positions.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных (по умолчанию ready)",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "PositionsProps",
+              "fileName": "src/tournament/Positions/v3/Positions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Positions/v3/Positions.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Повторить» в состоянии error",
+            "defaultValue": null,
+            "parent": {
+              "name": "PositionsProps",
+              "fileName": "src/tournament/Positions/v3/Positions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Positions/v3/Positions.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "pos": {
+          "name": "pos",
+          "description": "Позиция по умолчанию (1–5)",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 5",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных (по умолчанию ready)",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "«Повторить» в состоянии error",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

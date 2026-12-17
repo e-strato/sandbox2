@@ -1,0 +1,88 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-minigraph-v3": {
+      "id": "движок-расписание-карточка-матча-minigraph-v3",
+      "name": "Demo",
+      "path": "./src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.stories.tsx",
+      "import": "import { MiniGraph } from './MiniGraph';",
+      "stories": {
+        "движок-расписание-карточка-матча-minigraph-v3--сменаперевеса": {
+          "id": "движок-расписание-карточка-матча-minigraph-v3--сменаперевеса",
+          "name": "Смена перевеса",
+          "snippet": "const СменаПеревеса = () => <MiniGraph fixture=\"lead_flip\" />;",
+          "template": [
+            "const СменаПеревеса = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"lead_flip\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-minigraph-v3--сособытиями": {
+          "id": "движок-расписание-карточка-матча-minigraph-v3--сособытиями",
+          "name": "Башни, бараки, Рошан",
+          "snippet": "const СоСобытиями = () => <MiniGraph fixture=\"event_feed\" />;",
+          "template": [
+            "const СоСобытиями = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"event_feed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-minigraph-v3--неровныйшаг": {
+          "id": "движок-расписание-карточка-матча-minigraph-v3--неровныйшаг",
+          "name": "Точки с неровным шагом (0, 60, 61 с)",
+          "snippet": "const НеровныйШаг = () => <MiniGraph fixture=\"partial_stats\" />;",
+          "template": [
+            "const НеровныйШаг = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"partial_stats\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,85 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-подробнее-more-v1": {
+      "id": "архив-сайт-общие-новости-подробнее-more-v1",
+      "path": "./src/common/News/More/v1/NewsMore.stories.tsx",
+      "name": "NewsMore",
+      "description": "«Подробнее» под заголовком новости (лаба widget-news v46+ icon: 'doc'): белым, значок-листок; наведение — радужное свечение, листок поворачивается, строки «пишутся».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NewsMore",
+        "exportName": "NewsMore",
+        "filePath": "src/common/News/More/v1/NewsMore.tsx",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Нажата: строка раскрылась — кнопка переливается и уходит (лаба reveal: раскрывается один раз и остаётся)",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsMoreProps",
+              "fileName": "src/common/News/More/v1/NewsMore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/More/v1/NewsMore.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsMoreProps",
+              "fileName": "src/common/News/More/v1/NewsMore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/More/v1/NewsMore.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "Нажата: строка раскрылась — кнопка переливается и уходит (лаба reveal: раскрывается один раз и остаётся)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

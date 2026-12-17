@@ -1,0 +1,163 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-на-турнире-tournament-v1": {
+      "id": "архив-сайт-матч-статистика-на-турнире-tournament-v1",
+      "name": "Tournament",
+      "path": "./src/match/Stats/Tournament/v1/Tournament.stories.tsx",
+      "import": "import { Tournament } from './Tournament';",
+      "stories": {
+        "архив-сайт-матч-статистика-на-турнире-tournament-v1--доматча": {
+          "id": "архив-сайт-матч-статистика-на-турнире-tournament-v1--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <Tournament state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-на-турнире-tournament-v1--драфт": {
+          "id": "архив-сайт-матч-статистика-на-турнире-tournament-v1--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <Tournament state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-на-турнире-tournament-v1--пикиготовы": {
+          "id": "архив-сайт-матч-статистика-на-турнире-tournament-v1--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <Tournament state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-на-турнире-tournament-v1--первые12": {
+          "id": "архив-сайт-матч-статистика-на-турнире-tournament-v1--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Tournament state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-на-турнире-tournament-v1--live": {
+          "id": "архив-сайт-матч-статистика-на-турнире-tournament-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Tournament state=\"live\" />;",
+          "template": [
+            "const Live = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-на-турнире-tournament-v1--после": {
+          "id": "архив-сайт-матч-статистика-на-турнире-tournament-v1--после",
+          "name": "После",
+          "snippet": "const После = () => <Tournament state=\"post\" />;",
+          "template": [
+            "const После = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

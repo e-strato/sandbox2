@@ -1,0 +1,57 @@
+{
+  "components": {
+    "архив-сайт-страницы-новости": {
+      "id": "архив-сайт-страницы-новости",
+      "name": "NewsPage",
+      "path": "./src/pages/News/v1/News.stories.tsx",
+      "import": "import { NewsPage } from './News';",
+      "stories": {
+        "архив-сайт-страницы-новости--матчвыбран": {
+          "id": "архив-сайт-страницы-новости--матчвыбран",
+          "name": "Матч выбран",
+          "snippet": "const МатчВыбран = () => <NewsPage />;",
+          "template": [
+            "const МатчВыбран = () => <NewsPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Как открывается страница: выбран идущий матч — колонки «Обе · команда · команда»"
+        },
+        "архив-сайт-страницы-новости--матчневыбран": {
+          "id": "архив-сайт-страницы-новости--матчневыбран",
+          "name": "Матч не выбран",
+          "snippet": "const МатчНеВыбран = () => <NewsPage match={null} />;",
+          "template": [
+            "const МатчНеВыбран = () => <NewsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Без матча — «Главное»: мелкие · слайдер · 2 средние; через 4 с сверху приходит «Новое»"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

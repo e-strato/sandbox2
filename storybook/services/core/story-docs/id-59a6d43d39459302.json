@@ -1,0 +1,21 @@
+{
+  "components": {
+    "движок-профиль-настройки-profilesettings-v1": {
+      "id": "движок-профиль-настройки-profilesettings-v1",
+      "name": "ProfileSettings",
+      "path": "./src/engine/profile/ProfileSettings/v1/ProfileSettings.stories.tsx",
+      "import": "import { ProfileSettings } from './ProfileSettings';",
+      "stories": {
+        "движок-профиль-настройки-profilesettings-v1--месяц": {
+          "id": "движок-профиль-настройки-profilesettings-v1--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => <ProfileSettings />;",
+          "template": [
+            "const Месяц = () => <ProfileSettings />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

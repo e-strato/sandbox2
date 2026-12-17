@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-игрок-герои-playerheroes-v2": {
+      "id": "движок-игрок-герои-playerheroes-v2",
+      "name": "PlayerHeroes",
+      "path": "./src/engine/player/PlayerHeroes/v2/PlayerHeroes.stories.tsx",
+      "import": "import { PlayerHeroes } from './PlayerHeroes';",
+      "stories": {
+        "движок-игрок-герои-playerheroes-v2--pro": {
+          "id": "движок-игрок-герои-playerheroes-v2--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerHeroes p={player('pro')} />;",
+          "template": [
+            "const Pro = () => <PlayerHeroes p={player('pro')} />;"
+          ]
+        },
+        "движок-игрок-герои-playerheroes-v2--pub": {
+          "id": "движок-игрок-герои-playerheroes-v2--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerHeroes p={player('pub')} />;",
+          "template": [
+            "const Pub = () => <PlayerHeroes p={player('pub')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

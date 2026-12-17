@@ -1,0 +1,180 @@
+{
+  "components": {
+    "архив-сайт-новости-трансферы-transfers-v1": {
+      "id": "архив-сайт-новости-трансферы-transfers-v1",
+      "path": "./src/news/Transfers/v1/Transfers.stories.tsx",
+      "name": "Transfers",
+      "description": "Трансферы (лаба widget-transfers-2/_tr4.js: hltv · v5 · gameAva · skinV1 · topAll · rows 'tint'):\nшапка «Трансферы · Смотреть все ›», в скролле — «Игрок · Трансфер · Дата», строки: фото со значком игры, ник, лого «откуда → куда», дата.\nНаведение — строка цветом новой команды. Встаёт в колонку любой ширины (на странице новостей — 340), высота 380.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Transfers",
+        "exportName": "Transfers",
+        "filePath": "src/news/Transfers/v1/Transfers.tsx",
+        "props": {
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "TransferRow[]",
+              "element": {
+                "name": "TransferRow"
+              }
+            },
+            "description": "Переходы; нет — все из базы (DB.transfers, все игры)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/news/Transfers/v1/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Transfers/v1/Transfers.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/news/Transfers/v1/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Transfers/v1/Transfers.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — шапка как есть, строки заглушками · error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/news/Transfers/v1/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Transfers/v1/Transfers.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/news/Transfers/v1/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Transfers/v1/Transfers.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "rows": {
+          "name": "rows",
+          "description": "Переходы; нет — все из базы (DB.transfers, все игры)",
+          "type": {
+            "required": false,
+            "raw": "TransferRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TransferRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TransferRow[]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — шапка как есть, строки заглушками · error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

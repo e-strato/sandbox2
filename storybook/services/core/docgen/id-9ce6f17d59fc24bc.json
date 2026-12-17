@@ -1,0 +1,149 @@
+{
+  "components": {
+    "ядро-атомы-состояние-виджета-widgetstatus-v1": {
+      "id": "ядро-атомы-состояние-виджета-widgetstatus-v1",
+      "path": "./src/atoms/WidgetStatus/v1/WidgetStatus.stories.tsx",
+      "name": "StatusError",
+      "description": "Ошибка загрузки: «Не удалось загрузить» (атом EmptyState) + «Повторить» (Button secondary sm)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatusError",
+        "exportName": "StatusError",
+        "filePath": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx",
+        "props": {
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusErrorProps",
+              "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "По центру всей высоты родителя",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusErrorProps",
+              "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+              }
+            ]
+          },
+          "inline": {
+            "name": "inline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "В строку (шапки)",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusErrorProps",
+              "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+              }
+            ]
+          },
+          "grow": {
+            "name": "grow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Растянуться в колонке-флексе родителя (виджеты новостей)",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusErrorProps",
+              "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/WidgetStatus/v1/WidgetStatus.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "По центру всей высоты родителя",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "inline": {
+          "name": "inline",
+          "description": "В строку (шапки)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "grow": {
+          "name": "grow",
+          "description": "Растянуться в колонке-флексе родителя (виджеты новостей)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

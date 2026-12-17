@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-сайт-новости-заголовок-title-v1": {
+      "id": "архив-сайт-новости-заголовок-title-v1",
+      "name": "Title",
+      "path": "./src/news/Title/v1/Title.stories.tsx",
+      "import": "import { Title } from './Title';",
+      "stories": {
+        "архив-сайт-новости-заголовок-title-v1--плашки": {
+          "id": "архив-сайт-новости-заголовок-title-v1--плашки",
+          "name": "Плашки (колонки, «Главное»)",
+          "snippet": "const Плашки = () => <Title parts={newsData().mark(n().title)} />;",
+          "template": [
+            "const Плашки = () => <Title parts={newsData().mark(n().title)} />;"
+          ]
+        },
+        "архив-сайт-новости-заголовок-title-v1--встроке": {
+          "id": "архив-сайт-новости-заголовок-title-v1--встроке",
+          "name": "В строке (карточки ленты)",
+          "snippet": "const ВСтроке = () => <Title look=\"chip\" parts={newsData().chips(n())} />;",
+          "template": [
+            "const ВСтроке = () => <Title look=\"chip\" parts={newsData().chips(n())} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

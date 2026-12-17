@@ -1,0 +1,387 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-stats-v1": {
+      "id": "архив-сайт-матч-статистика-stats-v1",
+      "name": "Stats",
+      "path": "./src/match/Stats/v1/Stats.stories.tsx",
+      "import": "import { Stats } from './Stats';",
+      "stories": {
+        "архив-сайт-матч-статистика-stats-v1--доматча": {
+          "id": "архив-сайт-матч-статистика-stats-v1--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <Stats state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--драфт": {
+          "id": "архив-сайт-матч-статистика-stats-v1--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <Stats state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--пикиготовы": {
+          "id": "архив-сайт-матч-статистика-stats-v1--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <Stats state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--первые12": {
+          "id": "архив-сайт-матч-статистика-stats-v1--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Stats state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--live": {
+          "id": "архив-сайт-матч-статистика-stats-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Stats state=\"live\" />;",
+          "template": [
+            "const Live = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--после": {
+          "id": "архив-сайт-матч-статистика-stats-v1--после",
+          "name": "После",
+          "snippet": "const После = () => <Stats state=\"post\" />;",
+          "template": [
+            "const После = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--анонс": {
+          "id": "архив-сайт-матч-статистика-stats-v1--анонс",
+          "name": "Анонс",
+          "snippet": "const Анонс = () => <Stats state=\"pre0\" case=\"announce\" />;",
+          "template": [
+            "const Анонс = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"announce\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--перенос": {
+          "id": "архив-сайт-матч-статистика-stats-v1--перенос",
+          "name": "Перенос",
+          "snippet": "const Перенос = () => <Stats state=\"pre0\" case=\"delayed\" />;",
+          "template": [
+            "const Перенос = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"delayed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--отмена": {
+          "id": "архив-сайт-матч-статистика-stats-v1--отмена",
+          "name": "Отмена",
+          "snippet": "const Отмена = () => <Stats state=\"pre0\" case=\"cancel\" />;",
+          "template": [
+            "const Отмена = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"cancel\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--нетданных": {
+          "id": "архив-сайт-матч-статистика-stats-v1--нетданных",
+          "name": "Нет данных",
+          "snippet": "const НетДанных = () => <Stats state=\"live\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанных = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--неттрансляции": {
+          "id": "архив-сайт-матч-статистика-stats-v1--неттрансляции",
+          "name": "Нет данных и трансляции",
+          "snippet": "const НетТрансляции = () => <Stats state=\"live\" case=\"offline\" />;",
+          "template": [
+            "const НетТрансляции = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--загрузка": {
+          "id": "архив-сайт-матч-статистика-stats-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Stats state=\"live\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-stats-v1--ошибка": {
+          "id": "архив-сайт-матч-статистика-stats-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Stats state=\"live\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Stats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

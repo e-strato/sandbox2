@@ -1,0 +1,155 @@
+{
+  "components": {
+    "архив-движок-страницы-матч-v39": {
+      "id": "архив-движок-страницы-матч-v39",
+      "name": "MatchPage",
+      "path": "./src/engine/pages/Match/v39/MatchPage.stories.tsx",
+      "import": "import { MatchPage } from './MatchPage';",
+      "stories": {
+        "архив-движок-страницы-матч-v39--live": {
+          "id": "архив-движок-страницы-матч-v39--live",
+          "name": "Идёт (PARIVISION — Spirit)",
+          "snippet": "const Live = () => <MatchPage />;",
+          "template": [
+            "const Live = () => <MatchPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v39--драфт": {
+          "id": "архив-движок-страницы-матч-v39--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <MatchPage seriesId=\"f-draft\" />;",
+          "template": [
+            "const Драфт = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"f-draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v39--задержкастарта": {
+          "id": "архив-движок-страницы-матч-v39--задержкастарта",
+          "name": "Задержка старта",
+          "snippet": "const ЗадержкаСтарта = () => <MatchPage seriesId=\"f-s1\" />;",
+          "template": [
+            "const ЗадержкаСтарта = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"f-s1\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v39--перенос": {
+          "id": "архив-движок-страницы-матч-v39--перенос",
+          "name": "Перенос",
+          "snippet": "const Перенос = () => <MatchPage seriesId=\"f-s2\" />;",
+          "template": [
+            "const Перенос = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"f-s2\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v39--определится": {
+          "id": "архив-движок-страницы-матч-v39--определится",
+          "name": "Соперник определится",
+          "snippet": "const Определится = () => <MatchPage seriesId=\"tbd-gf\" />;",
+          "template": [
+            "const Определится = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"tbd-gf\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-матч-v39--задержка": {
+          "id": "архив-движок-страницы-матч-v39--задержка",
+          "name": "Live · задержка данных",
+          "snippet": "const Задержка = () => <MatchPage data=\"lag\" />;",
+          "template": [
+            "const Задержка = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data=\"lag\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

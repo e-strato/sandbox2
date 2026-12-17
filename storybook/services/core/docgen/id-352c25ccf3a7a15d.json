@@ -1,0 +1,74 @@
+{
+  "components": {
+    "движок-общие-когда-пришли-данные-datatime-v7-·-отвал-крестиком": {
+      "id": "движок-общие-когда-пришли-данные-datatime-v7-·-отвал-крестиком",
+      "path": "./src/engine/common/DataTime/v7/DataTime.stories.tsx",
+      "name": "DataTime",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DataTime",
+        "exportName": "DataTime",
+        "filePath": "src/engine/common/DataTime/v7/DataTime.tsx",
+        "props": {
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"lag\" | \"lost\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"lag\""
+                },
+                {
+                  "value": "\"lost\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "parent": {
+              "name": "DataTimeProps",
+              "fileName": "src/engine/common/DataTime/v6/DataTime.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/DataTime/v6/DataTime.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"lag\" | \"lost\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "lag",
+              "lost"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"lag\" | \"lost\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

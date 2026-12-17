@@ -1,0 +1,170 @@
+{
+  "components": {
+    "архив-движок-страницы-список-турниров-v11": {
+      "id": "архив-движок-страницы-список-турниров-v11",
+      "path": "./src/engine/pages/Tournaments/v11/ToursPage.stories.tsx",
+      "name": "ToursPage",
+      "description": "Список турниров движка v10 — правки начальника 26.11: турниры всех игр своими цветами, тир-1 плашками и линии, фильтр TourFilter, сайдбар дня как «Разбор», клик по турниру — его страница (лаба tours-cal-26 v18, дирижёр 26.11).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToursPage",
+        "exportName": "ToursPage",
+        "filePath": "src/engine/pages/Tournaments/v11/ToursPage.tsx",
+        "props": {
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "ToursPageProps",
+              "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "Куда ведут теги",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursPageProps",
+              "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+              }
+            ]
+          },
+          "tourHref": {
+            "name": "tourHref",
+            "required": false,
+            "type": {
+              "name": "(t: TourRow) => string | undefined"
+            },
+            "description": "Страница турнира (есть у TI) — клик по турниру в сайдбаре дня",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursPageProps",
+              "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(m: RealMatch) => string | undefined"
+            },
+            "description": "Страница матча — пока не используется (матчи в сайдбаре без перехода)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursPageProps",
+              "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournaments/v11/ToursPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "Куда ведут теги",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        },
+        "tourHref": {
+          "name": "tourHref",
+          "description": "Страница турнира (есть у TI) — клик по турниру в сайдбаре дня",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: TourRow) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: TourRow) => string | undefined"
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "Страница матча — пока не используется (матчи в сайдбаре без перехода)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: RealMatch) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: RealMatch) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

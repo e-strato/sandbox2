@@ -1,0 +1,245 @@
+{
+  "components": {
+    "архив-сайт-новости-лента-feed-v1": {
+      "id": "архив-сайт-новости-лента-feed-v1",
+      "path": "./src/news/Feed/v1/Feed.stories.tsx",
+      "name": "Feed",
+      "description": "Лента ниже «Главного» / колонок матча: по дням, карточки по две в ряд, свежие сверху; «Показать ещё 16 из N».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Feed",
+        "exportName": "Feed",
+        "filePath": "src/news/Feed/v1/Feed.tsx",
+        "props": {
+          "days": {
+            "name": "days",
+            "required": true,
+            "type": {
+              "name": "FeedDay[]",
+              "element": {
+                "name": "FeedDay"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedProps",
+              "fileName": "src/news/Feed/v1/Feed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Feed/v1/Feed.tsx"
+              }
+            ]
+          },
+          "more": {
+            "name": "more",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сколько ещё подгрузит «Показать ещё» и сколько всего осталось; 0 — кнопки нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedProps",
+              "fileName": "src/news/Feed/v1/Feed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Feed/v1/Feed.tsx"
+              }
+            ]
+          },
+          "rest": {
+            "name": "rest",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedProps",
+              "fileName": "src/news/Feed/v1/Feed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Feed/v1/Feed.tsx"
+              }
+            ]
+          },
+          "onMore": {
+            "name": "onMore",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedProps",
+              "fileName": "src/news/Feed/v1/Feed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Feed/v1/Feed.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — день и 4 карточки заглушками, error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "FeedProps",
+              "fileName": "src/news/Feed/v1/Feed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Feed/v1/Feed.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedProps",
+              "fileName": "src/news/Feed/v1/Feed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Feed/v1/Feed.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "days": {
+          "name": "days",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "FeedDay[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FeedDay"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "FeedDay[]"
+            }
+          }
+        },
+        "more": {
+          "name": "more",
+          "description": "Сколько ещё подгрузит «Показать ещё» и сколько всего осталось; 0 — кнопки нет",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "rest": {
+          "name": "rest",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onMore": {
+          "name": "onMore",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — день и 4 карточки заглушками, error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

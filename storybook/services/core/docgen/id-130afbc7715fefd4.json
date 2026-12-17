@@ -1,0 +1,104 @@
+{
+  "components": {
+    "архив-движок-страницы-игроки-v1-·-концепт": {
+      "id": "архив-движок-страницы-игроки-v1-·-концепт",
+      "path": "./src/engine/pages/PlayersList/v1/PlayersListPage.stories.tsx",
+      "name": "PlayersListPage",
+      "description": "«Все игроки» v1 · концепт (лаба players-list v15). Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayersListPage",
+        "exportName": "PlayersListPage",
+        "filePath": "src/engine/pages/PlayersList/v1/PlayersListPage.tsx",
+        "props": {
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "PlayersListPageProps",
+              "fileName": "src/engine/pages/PlayersList/v1/PlayersListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/PlayersList/v1/PlayersListPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayersListPageProps",
+              "fileName": "src/engine/pages/PlayersList/v1/PlayersListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/PlayersList/v1/PlayersListPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        }
+      }
+    }
+  }
+}

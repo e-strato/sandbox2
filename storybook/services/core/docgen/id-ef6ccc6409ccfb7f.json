@@ -1,0 +1,242 @@
+{
+  "components": {
+    "архив-ядро-атомы-сегмент-segment-v1": {
+      "id": "архив-ядро-атомы-сегмент-segment-v1",
+      "path": "./src/atoms/Segment/v1/Segment.stories.tsx",
+      "name": "Живой",
+      "description": "Сегмент «Этот матч · Все», «Неделя · Месяц»… — один выбранный вариант из нескольких.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Segment",
+        "exportName": "Segment",
+        "filePath": "src/atoms/Segment/v1/Segment.tsx",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "SegmentOption<V>[]",
+              "element": {
+                "name": "SegmentOption<V>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v1/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v1/Segment.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string",
+              "declared": "V"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v1/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v1/Segment.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(v: V) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v1/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v1/Segment.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Кнопки поровну на всю ширину",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v1/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v1/Segment.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"md\" | \"sm\"",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"sm\""
+                }
+              ]
+            },
+            "description": "Ниже: 24 вместо 28",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v1/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v1/Segment.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentProps",
+              "fileName": "src/atoms/Segment/v1/Segment.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Segment/v1/Segment.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "V extends string"
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "SegmentOption<V>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SegmentOption<V>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SegmentOption<V>[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(v: V) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: V) => void"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "Кнопки поровну на всю ширину",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Ниже: 24 вместо 28",
+          "type": {
+            "required": false,
+            "raw": "\"md\" | \"sm\"",
+            "name": "enum",
+            "value": [
+              "md",
+              "sm"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

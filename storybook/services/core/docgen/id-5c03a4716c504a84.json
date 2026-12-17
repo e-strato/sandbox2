@@ -1,0 +1,181 @@
+{
+  "components": {
+    "архив-сайт-новости-строка-матчей-matchbar-v1": {
+      "id": "архив-сайт-новости-строка-матчей-matchbar-v1",
+      "path": "./src/news/MatchBar/v1/MatchBar.stories.tsx",
+      "name": "MatchBar",
+      "description": "Строка матчей под шапкой (лаба match-bar v5 «tick», как 99damage): бежит сама, наведение — стоп; «лого Команда [счёт|время] Команда лого».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchBar",
+        "exportName": "MatchBar",
+        "filePath": "src/news/MatchBar/v1/MatchBar.tsx",
+        "props": {
+          "matches": {
+            "name": "matches",
+            "required": true,
+            "type": {
+              "name": "Match[]",
+              "element": {
+                "name": "Match"
+              }
+            },
+            "description": "Матчи дня (идут и скоро)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchBarProps",
+              "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+              }
+            ]
+          },
+          "onPick": {
+            "name": "onPick",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "Нажали на матч — фильтр новостей по нему",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchBarProps",
+              "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — строка из заглушек (не бежит) · error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "MatchBarProps",
+              "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchBarProps",
+              "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/MatchBar/v1/MatchBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "matches": {
+          "name": "matches",
+          "description": "Матчи дня (идут и скоро)",
+          "type": {
+            "required": true,
+            "raw": "Match[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Match"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Match[]"
+            }
+          }
+        },
+        "onPick": {
+          "name": "onPick",
+          "description": "Нажали на матч — фильтр новостей по нему",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — строка из заглушек (не бежит) · error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

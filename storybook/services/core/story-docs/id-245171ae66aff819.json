@@ -1,0 +1,349 @@
+{
+  "components": {
+    "движок-матч-карта-команды-mapteams-v5": {
+      "id": "движок-матч-карта-команды-mapteams-v5",
+      "name": "MapTeams",
+      "path": "./src/engine/match/MapTeams/v5/MapTeams.stories.tsx",
+      "import": "import { MapTeams } from './MapTeams';",
+      "stories": {
+        "движок-матч-карта-команды-mapteams-v5--доматча": {
+          "id": "движок-матч-карта-команды-mapteams-v5--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <MapTeams state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--драфт": {
+          "id": "движок-матч-карта-команды-mapteams-v5--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <MapTeams state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--пикиготовы": {
+          "id": "движок-матч-карта-команды-mapteams-v5--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <MapTeams state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--первые12": {
+          "id": "движок-матч-карта-команды-mapteams-v5--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <MapTeams state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--live": {
+          "id": "движок-матч-карта-команды-mapteams-v5--live",
+          "name": "Live",
+          "snippet": "const Live = () => <MapTeams state=\"live\" />;",
+          "template": [
+            "const Live = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--после": {
+          "id": "движок-матч-карта-команды-mapteams-v5--после",
+          "name": "После",
+          "snippet": "const После = () => <MapTeams state=\"post\" />;",
+          "template": [
+            "const После = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--момент": {
+          "id": "движок-матч-карта-команды-mapteams-v5--момент",
+          "name": "Момент наведения",
+          "snippet": "const Момент = (a) => <Наведение {...a} />;",
+          "template": [
+            "const Момент = (a) => <Наведение {...a} />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--вспышки": {
+          "id": "движок-матч-карта-команды-mapteams-v5--вспышки",
+          "name": "Вспышки — время идёт",
+          "snippet": "const Вспышки = (a) => <Ход {...a} />;",
+          "template": [
+            "const Вспышки = (a) => <Ход {...a} />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--моментпосле": {
+          "id": "движок-матч-карта-команды-mapteams-v5--моментпосле",
+          "name": "Момент наведения · после",
+          "snippet": "const МоментПосле = (a) => <Наведение {...a} />;",
+          "template": [
+            "const МоментПосле = (a) => <Наведение {...a} />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--live-map-1": {
+          "id": "движок-матч-карта-команды-mapteams-v5--live-map-1",
+          "name": "Live · Map 1",
+          "snippet": "const LiveMap1 = () => <MapTeams state=\"live\" map={1} />;",
+          "template": [
+            "const LiveMap1 = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Выбор карты во вкладках шапки: сыгранная карта — её итог"
+        },
+        "движок-матч-карта-команды-mapteams-v5--live-map-2": {
+          "id": "движок-матч-карта-команды-mapteams-v5--live-map-2",
+          "name": "Live · Map 2",
+          "snippet": "const LiveMap2 = () => <MapTeams state=\"live\" map={2} />;",
+          "template": [
+            "const LiveMap2 = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--после-map-1": {
+          "id": "движок-матч-карта-команды-mapteams-v5--после-map-1",
+          "name": "После · Map 1",
+          "snippet": "const ПослеMap1 = () => <MapTeams state=\"post\" map={1} />;",
+          "template": [
+            "const ПослеMap1 = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v5--нетданных": {
+          "id": "движок-матч-карта-команды-mapteams-v5--нетданных",
+          "name": "Нет данных",
+          "snippet": "const НетДанных = () => <MapTeams state=\"live\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанных = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Особые случаи. Блок виден только при «Нет данных» — идущая карта, время стоит, без «LIVE» (в лабе — при любом шаге хода матча).\n Анонс, «Нет данных и трансляции», перенос, отмена — вкладки карты нет, блока нет (null)."
+        },
+        "движок-матч-карта-команды-mapteams-v5--нетданных12": {
+          "id": "движок-матч-карта-команды-mapteams-v5--нетданных12",
+          "name": "Нет данных · Первые 12′",
+          "snippet": "const НетДанных12 = () => <MapTeams state=\"live12\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанных12 = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

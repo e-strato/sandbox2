@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-герой-команды-heroteams-v1": {
+      "id": "движок-герой-команды-heroteams-v1",
+      "name": "HeroTeams",
+      "path": "./src/engine/hero/HeroTeams/v1/HeroTeams.stories.tsx",
+      "import": "import { HeroTeams } from './HeroTeams';",
+      "stories": {
+        "движок-герой-команды-heroteams-v1--earth-spirit": {
+          "id": "движок-герой-команды-heroteams-v1--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroTeams h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroTeams h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-команды-heroteams-v1--treant": {
+          "id": "движок-герой-команды-heroteams-v1--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroTeams h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroTeams h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

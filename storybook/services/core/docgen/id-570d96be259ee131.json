@@ -1,0 +1,100 @@
+{
+  "components": {
+    "движок-профиль-прогнозы-profilepredictions-v1": {
+      "id": "движок-профиль-прогнозы-profilepredictions-v1",
+      "path": "./src/engine/profile/ProfilePredictions/v1/ProfilePredictions.stories.tsx",
+      "name": "ProfilePredictions",
+      "description": "Профиль пользователя движка (концепт) — «Прогнозы». Стоит на странице профиля v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProfilePredictions",
+        "exportName": "ProfilePredictions",
+        "filePath": "src/engine/profile/ProfilePredictions/v1/ProfilePredictions.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfilePredictions/v1/ProfilePredictions.tsx"
+              }
+            ]
+          },
+          "group": {
+            "name": "group",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"series\" | \"map\" | \"flat\"",
+              "value": [
+                {
+                  "value": "\"series\""
+                },
+                {
+                  "value": "\"map\""
+                },
+                {
+                  "value": "\"flat\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'series'"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfilePredictions/v1/ProfilePredictions.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            }
+          }
+        },
+        "group": {
+          "name": "group",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"series\" | \"map\" | \"flat\"",
+            "name": "enum",
+            "value": [
+              "series",
+              "map",
+              "flat"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"series\" | \"map\" | \"flat\""
+            },
+            "defaultValue": {
+              "summary": "'series'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "components": {
+    "архив-движок-страницы-матч-v38": {
+      "id": "архив-движок-страницы-матч-v38",
+      "path": "./src/engine/pages/Match/v38/MatchPage.stories.tsx",
+      "name": "MatchPage",
+      "description": "v38: серия по ID — из того же входа, что «Матчи» (наши матчи в формате GoatScout); состояние — по фазе серии",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchPage",
+        "exportName": "MatchPage",
+        "filePath": "src/engine/pages/Match/v38/MatchPage.tsx",
+        "props": {
+          "seriesId": {
+            "name": "seriesId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ID серии из адреса; нет — по state (старые ссылки «?state=…»), иначе идущая серия страницы",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+              }
+            ]
+          },
+          "mapId": {
+            "name": "mapId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+              }
+            ]
+          },
+          "matchesHref": {
+            "name": "matchesHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "«Матчи» в крошках",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "Куда ведут теги (v30, лаба entity-tags v15)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"lag\" | \"lost\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"lag\""
+                },
+                {
+                  "value": "\"lost\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "parent": {
+              "name": "MatchPageProps",
+              "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Match/v38/MatchPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "seriesId": {
+          "name": "seriesId",
+          "description": "ID серии из адреса; нет — по state (старые ссылки «?state=…»), иначе идущая серия страницы",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "mapId": {
+          "name": "mapId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "matchesHref": {
+          "name": "matchesHref",
+          "description": "«Матчи» в крошках",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "Куда ведут теги (v30, лаба entity-tags v15)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"lag\" | \"lost\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "lag",
+              "lost"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"lag\" | \"lost\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

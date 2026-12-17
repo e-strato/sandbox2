@@ -1,0 +1,459 @@
+{
+  "components": {
+    "ядро-таблица-заголовок-headcell-v2": {
+      "id": "ядро-таблица-заголовок-headcell-v2",
+      "path": "./src/common/Table/HeadCell/v2/HeadCell.stories.tsx",
+      "name": "HeadCellv2",
+      "description": "Заголовок колонки (<th>) v2: по центру; стрелка сортировки — за подписью, место под неё заложено, подпись не прыгает. Группа — плашкой. Шапка всегда непрозрачная.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeadCell",
+        "exportName": "HeadCell",
+        "filePath": "src/common/Table/HeadCell/v2/HeadCell.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "logo": {
+            "name": "logo",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Колонка подписана лого команды (шахматка) — 26, как в ячейке; children — не нужен",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"center\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"center\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'center'"
+            },
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "\"asc\" | \"desc\" | null | undefined"
+            },
+            "description": "Сортировка: undefined — не сортируется · null — можно · 'desc' / 'asc' — сортирует эта колонка",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "onSort": {
+            "name": "onSort",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "group": {
+            "name": "group",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Название группы над колонками («Бой») — плашкой",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "colSpan": {
+            "name": "colSpan",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "hover": {
+            "name": "hover",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"col\" | \"grp\" | \"dim\"",
+              "value": [
+                {
+                  "value": "\"col\""
+                },
+                {
+                  "value": "\"grp\""
+                },
+                {
+                  "value": "\"dim\""
+                }
+              ]
+            },
+            "description": "Наведение: col — колонка под мышью (крест) · grp — колонка наведённой группы · dim — вне наведённой группы (тише, но фон не прозрачный)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "pinLeft": {
+            "name": "pinLeft",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Закреплён слева: отступ, px",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hover\" | \"focus\"",
+              "value": [
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"focus\""
+                }
+              ]
+            },
+            "description": "Только для историй: наведение / фокус без мыши",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "Record<string, string | number>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadCellProps",
+              "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/HeadCell/v2/HeadCell.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "logo": {
+          "name": "logo",
+          "description": "Колонка подписана лого команды (шахматка) — 26, как в ячейке; children — не нужен",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"center\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "center"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"center\""
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "Сортировка: undefined — не сортируется · null — можно · 'desc' / 'asc' — сортирует эта колонка",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"asc\" | \"desc\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"asc\" | \"desc\" | null | undefined"
+            }
+          }
+        },
+        "onSort": {
+          "name": "onSort",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "group": {
+          "name": "group",
+          "description": "Название группы над колонками («Бой») — плашкой",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "colSpan": {
+          "name": "colSpan",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "hover": {
+          "name": "hover",
+          "description": "Наведение: col — колонка под мышью (крест) · grp — колонка наведённой группы · dim — вне наведённой группы (тише, но фон не прозрачный)",
+          "type": {
+            "required": false,
+            "raw": "\"col\" | \"grp\" | \"dim\"",
+            "name": "enum",
+            "value": [
+              "col",
+              "grp",
+              "dim"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"col\" | \"grp\" | \"dim\""
+            }
+          }
+        },
+        "pinLeft": {
+          "name": "pinLeft",
+          "description": "Закреплён слева: отступ, px",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Только для историй: наведение / фокус без мыши",
+          "type": {
+            "required": false,
+            "raw": "\"hover\" | \"focus\"",
+            "name": "enum",
+            "value": [
+              "hover",
+              "focus"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hover\" | \"focus\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, string | number>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

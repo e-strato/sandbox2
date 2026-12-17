@@ -1,0 +1,78 @@
+{
+  "components": {
+    "ядро-атомы-вкладки-tabs-v1": {
+      "id": "ядро-атомы-вкладки-tabs-v1",
+      "name": "Живой",
+      "path": "./src/atoms/Tabs/v1/Tabs.stories.tsx",
+      "import": "import { Tabs } from './Tabs';",
+      "stories": {
+        "ядро-атомы-вкладки-tabs-v1--обычные": {
+          "id": "ядро-атомы-вкладки-tabs-v1--обычные",
+          "name": "Обычные",
+          "snippet": "const Обычные = () => (\n  <Tabs\n    options={[{ value: 'a', label: <span>Статистика</span> }, { value: 'b', label: <span>Map 1</span> }, { value: 'c', label: <span>Map 2</span> }]}\n    value=\"a\"\n  />\n);",
+          "template": [
+            "const Обычные = () => (\n  <Tabs",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[{ value: 'a', label: <span>Статистика</span> }, { value: 'b', label: <span>Map 1</span> }, { value: 'c', label: <span>Map 2</span> }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "value"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "ядро-атомы-вкладки-tabs-v1--снедоступной": {
+          "id": "ядро-атомы-вкладки-tabs-v1--снедоступной",
+          "name": "С недоступной",
+          "snippet": "const СНедоступной = () => (\n  <Tabs\n    options={[...три.slice(0, 2), { ...три[2], disabled: true, tip: 'Будет доступна, когда начнётся матч' }]}\n    value=\"a\"\n  />\n);",
+          "template": [
+            "const СНедоступной = () => (\n  <Tabs",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[...три.slice(0, 2), { ...три[2], disabled: true, tip: 'Будет доступна, когда начнётся матч' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "value"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...три[2]`, `три` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

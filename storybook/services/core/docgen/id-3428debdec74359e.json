@@ -1,0 +1,196 @@
+{
+  "components": {
+    "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2": {
+      "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2",
+      "path": "./src/match/Predictions/OutcomeButton/v2/OutcomeButton.stories.tsx",
+      "name": "OutcomeButton",
+      "description": "v2 (16.11): исход-команда — цветом её стороны на карте (outcome.team: radiant / dire), «Да» / «Нет» — серые, нажатая — акцент.\nКнопка исхода прогноза: «Да +18» / «Нет +7», у команды — лого (лаба w-predict-col: .qz-dbt, PC_YN = 'color', PC_NOPCT — без процентов).\nАтом Button yes / no 2xl (выбран — pressed); внутри — своя сетка «название · +N» на всю ширину.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "OutcomeButton",
+        "exportName": "OutcomeButton",
+        "filePath": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx",
+        "props": {
+          "outcome": {
+            "name": "outcome",
+            "required": true,
+            "type": {
+              "name": "Outcome"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OutcomeButtonProps",
+              "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"y\" | \"n\"",
+              "value": [
+                {
+                  "value": "\"y\""
+                },
+                {
+                  "value": "\"n\""
+                }
+              ]
+            },
+            "description": "Первый исход («Да» / команда слева) или второй. v2: «Да» / «Нет» — серые, нажатая — акцент",
+            "defaultValue": null,
+            "parent": {
+              "name": "OutcomeButtonProps",
+              "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+              }
+            ]
+          },
+          "on": {
+            "name": "on",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Выбран: залит цветом исхода",
+            "defaultValue": null,
+            "parent": {
+              "name": "OutcomeButtonProps",
+              "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+              }
+            ]
+          },
+          "off": {
+            "name": "off",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Выбран другой исход: тусклая",
+            "defaultValue": null,
+            "parent": {
+              "name": "OutcomeButtonProps",
+              "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OutcomeButtonProps",
+              "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/OutcomeButton/v2/OutcomeButton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "outcome": {
+          "name": "outcome",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Outcome"
+          },
+          "table": {
+            "type": {
+              "summary": "Outcome"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "Первый исход («Да» / команда слева) или второй. v2: «Да» / «Нет» — серые, нажатая — акцент",
+          "type": {
+            "required": true,
+            "raw": "\"y\" | \"n\"",
+            "name": "enum",
+            "value": [
+              "y",
+              "n"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"y\" | \"n\""
+            }
+          }
+        },
+        "on": {
+          "name": "on",
+          "description": "Выбран: залит цветом исхода",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "off": {
+          "name": "off",
+          "description": "Выбран другой исход: тусклая",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

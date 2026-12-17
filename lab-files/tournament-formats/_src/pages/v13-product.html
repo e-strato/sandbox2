@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<title>v13 · Наша страница v9 + якоря</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1200" />
+<!-- Лаба tournament-formats v13 (дирижёр 17.12): продуктовая страница турнира v9 + якоря в шапке, Live у этапа, без пустых блоков -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700;800;900&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@500;600;700&family=IBM+Plex+Mono:wght@500&family=Geist+Mono:wght@400;500;600;700&display=swap" />
+<script src="../_db/_db.js"></script>
+<script src="../_db/_fake.js"></script>
+<script src="../_db/db.js"></script>
+<script>window.DB.setBase("../")</script>
+<script src="../_db/compat.js"></script>
+<script src="../gs-match/data/_matches.js"></script>
+<style>html { min-width: 1200px; } /* вне-токенов: страницы движка от 1200, как ui/build-pages/desktop-viewport.css */</style>
+</head>
+<body data-v="v13">
+<div id="root"></div>
+<script type="module" src="./v13-product.tsx"></script>
+</body>
+</html>

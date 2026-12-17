@@ -1,0 +1,46 @@
+{
+  "components": {
+    "архив-ядро-атомы-аватар-avatar-v1": {
+      "id": "архив-ядро-атомы-аватар-avatar-v1",
+      "name": "Avatar",
+      "path": "./src/atoms/Avatar/v1/Avatar.stories.tsx",
+      "import": "import { Avatar } from './Avatar';",
+      "stories": {
+        "архив-ядро-атомы-аватар-avatar-v1--картинка": {
+          "id": "архив-ядро-атомы-аватар-avatar-v1--картинка",
+          "name": "Картинка",
+          "snippet": "const Картинка = () => <Avatar src={img('gs-match/img/heroes/snapfire.png')} />;",
+          "template": [
+            "const Картинка = () => <Avatar src={img('gs-match/img/heroes/snapfire.png')} />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v1--буква": {
+          "id": "архив-ядро-атомы-аватар-avatar-v1--буква",
+          "name": "Буква",
+          "snippet": "const Буква = () => <Avatar letter=\"G\" />;",
+          "template": [
+            "const Буква = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "letter",
+              "text": " letter=\"G\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "letter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

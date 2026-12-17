@@ -1,0 +1,468 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-сайта-siteheader-v9": {
+      "id": "архив-движок-общие-шапка-сайта-siteheader-v9",
+      "path": "./src/engine/common/SiteHeader/v9/SiteHeader.stories.tsx",
+      "name": "SiteHeader",
+      "description": "v9: меню аватара на атомах MenuList v2 / Dialog / AvatarPicker (лаба account-menu v17 → v18; GS-007, 009, 010 — созвон 11.12). Вошёл — аватар → меню; гость — серый аватар → вход и язык в шапке.\n «Меню открыто» и «Гость · меню» открывают меню сами после загрузки. Ширина — как на страницах лабы при окне 1440: 1376",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SiteHeader",
+        "exportName": "SiteHeader",
+        "filePath": "src/engine/common/SiteHeader/v9/SiteHeader.tsx",
+        "props": {
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\" | \"profile\" | \"\"",
+              "value": [
+                {
+                  "value": "\"matches\""
+                },
+                {
+                  "value": "\"tournaments\""
+                },
+                {
+                  "value": "\"teams\""
+                },
+                {
+                  "value": "\"players\""
+                },
+                {
+                  "value": "\"heroes\""
+                },
+                {
+                  "value": "\"profile\""
+                },
+                {
+                  "value": "\"\""
+                }
+              ]
+            },
+            "description": "Раздел, где стоит страница; '' — ничего не подсвечено; 'profile' — страница профиля: в меню аватара «Профиль» выделен",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "Вошёл — аватар; гость — «Войти»",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "avatar": {
+            "name": "avatar",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Картинка аватара (путь в базе лабы)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "unread": {
+            "name": "unread",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Непрочитанное — числом на углу аватара (по умолчанию из configureSiteNav)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "onNavigate": {
+            "name": "onNavigate",
+            "required": false,
+            "type": {
+              "name": "(s: SiteSection) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "onHome": {
+            "name": "onHome",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "onSearch": {
+            "name": "onSearch",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "onLogin": {
+            "name": "onLogin",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Войти через Telegram»",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "onLogout": {
+            "name": "onLogout",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Выйти»",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "onProfile": {
+            "name": "onProfile",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "v8: не используется — профиля на MVP 1 нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/Menu.tsx"
+              }
+            ]
+          },
+          "ticker": {
+            "name": "ticker",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/SiteHeader.tsx"
+              }
+            ]
+          },
+          "matches": {
+            "name": "matches",
+            "required": false,
+            "type": {
+              "name": "TickerMatch[]",
+              "element": {
+                "name": "TickerMatch"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v8/SiteHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "active": {
+          "name": "active",
+          "description": "Раздел, где стоит страница; '' — ничего не подсвечено; 'profile' — страница профиля: в меню аватара «Профиль» выделен",
+          "type": {
+            "required": false,
+            "raw": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\" | \"profile\" | \"\"",
+            "name": "enum",
+            "value": [
+              "matches",
+              "tournaments",
+              "teams",
+              "players",
+              "heroes",
+              "profile",
+              ""
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\" | \"profile\" | \"\""
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "Вошёл — аватар; гость — «Войти»",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "avatar": {
+          "name": "avatar",
+          "description": "Картинка аватара (путь в базе лабы)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "unread": {
+          "name": "unread",
+          "description": "Непрочитанное — числом на углу аватара (по умолчанию из configureSiteNav)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onNavigate": {
+          "name": "onNavigate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(s: SiteSection) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(s: SiteSection) => void"
+            }
+          }
+        },
+        "onHome": {
+          "name": "onHome",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSearch": {
+          "name": "onSearch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onLogin": {
+          "name": "onLogin",
+          "description": "Нажали «Войти через Telegram»",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onLogout": {
+          "name": "onLogout",
+          "description": "Нажали «Выйти»",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onProfile": {
+          "name": "onProfile",
+          "description": "v8: не используется — профиля на MVP 1 нет",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "ticker": {
+          "name": "ticker",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "matches": {
+          "name": "matches",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "TickerMatch[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TickerMatch"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TickerMatch[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

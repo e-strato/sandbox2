@@ -1,0 +1,262 @@
+{
+  "components": {
+    "архив-движок-расписание-главные-матчи-topbanner-v3": {
+      "id": "архив-движок-расписание-главные-матчи-topbanner-v3",
+      "path": "./src/engine/schedule/TopBanner/v3/TopBanner.stories.tsx",
+      "name": "Demo",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TopBanner",
+        "exportName": "TopBanner",
+        "filePath": "src/engine/schedule/TopBanner/v3/TopBanner.tsx",
+        "props": {
+          "matches": {
+            "name": "matches",
+            "required": true,
+            "type": {
+              "name": "TopMatch[]",
+              "element": {
+                "name": "TopMatch"
+              }
+            },
+            "description": "матчи страницы — из них главные",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+              }
+            ]
+          },
+          "pool": {
+            "name": "pool",
+            "required": false,
+            "type": {
+              "name": "TopMatch[]",
+              "element": {
+                "name": "TopMatch"
+              }
+            },
+            "description": "все матчи вокруг (сегодня и ближайшие дни) — добирают подборку",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "«сейчас» страницы, мс",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+              }
+            ]
+          },
+          "clock": {
+            "name": "clock",
+            "required": true,
+            "type": {
+              "name": "(sec: number) => string"
+            },
+            "description": "время карты «31:30»",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "(m: TopMatch) => string"
+            },
+            "description": "адрес страницы матча",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+              }
+            ]
+          },
+          "top": {
+            "name": "top",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "сколько матчей в подборке",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+              }
+            ]
+          },
+          "caption": {
+            "name": "caption",
+            "required": false,
+            "type": {
+              "name": "(m: TopMatch, on: boolean) => ReactNode"
+            },
+            "description": "своя подпись карточки (v4: две подписи); нет — подпись v2",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v2/TopBanner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "matches": {
+          "name": "matches",
+          "description": "матчи страницы — из них главные",
+          "type": {
+            "required": true,
+            "raw": "TopMatch[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TopMatch"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TopMatch[]"
+            }
+          }
+        },
+        "pool": {
+          "name": "pool",
+          "description": "все матчи вокруг (сегодня и ближайшие дни) — добирают подборку",
+          "type": {
+            "required": false,
+            "raw": "TopMatch[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TopMatch"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TopMatch[]"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "«сейчас» страницы, мс",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "clock": {
+          "name": "clock",
+          "description": "время карты «31:30»",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(sec: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(sec: number) => string"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "адрес страницы матча",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: TopMatch) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: TopMatch) => string"
+            }
+          }
+        },
+        "top": {
+          "name": "top",
+          "description": "сколько матчей в подборке",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "caption": {
+          "name": "caption",
+          "description": "своя подпись карточки (v4: две подписи); нет — подпись v2",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: TopMatch, on: boolean) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: TopMatch, on: boolean) => ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

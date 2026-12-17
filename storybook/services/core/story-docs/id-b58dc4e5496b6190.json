@@ -1,0 +1,136 @@
+{
+  "components": {
+    "ядро-таблица-оболочка-table-v2": {
+      "id": "ядро-таблица-оболочка-table-v2",
+      "name": "Table",
+      "path": "./src/common/Table/v2/Table.stories.tsx",
+      "import": "import { Table } from './Table';",
+      "stories": {
+        "ядро-таблица-оболочка-table-v2--обычная": {
+          "id": "ядро-таблица-оболочка-table-v2--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => (\n  <Table label=\"Команды\" density=\"normal\">\n    <><thead><tr><th>Команда</th><th>Карт</th><th>Побед</th><th>Винрейт</th></tr></thead><tbody>{rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></>\n  </Table>\n);",
+          "template": [
+            "const Обычная = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Команды\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "density",
+              "text": " density=\"normal\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "density",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <><thead><tr><th>Команда</th><th>Карт</th><th>Побед</th><th>Винрейт</th></tr></thead><tbody>{rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></>",
+              "space": "\n    "
+            },
+            "\n  </Table>\n);"
+          ],
+          "warning": "Incomplete snippet: `rows` could not be resolved statically."
+        },
+        "ядро-таблица-оболочка-table-v2--плотная": {
+          "id": "ядро-таблица-оболочка-table-v2--плотная",
+          "name": "Плотная",
+          "snippet": "const Плотная = () => (\n  <Table label=\"Команды\" density=\"compact\">\n    <><thead><tr><th>Команда</th><th>Карт</th><th>Побед</th><th>Винрейт</th></tr></thead><tbody>{rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></>\n  </Table>\n);",
+          "template": [
+            "const Плотная = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Команды\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "density",
+              "text": " density=\"compact\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "density",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <><thead><tr><th>Команда</th><th>Карт</th><th>Побед</th><th>Винрейт</th></tr></thead><tbody>{rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></>",
+              "space": "\n    "
+            },
+            "\n  </Table>\n);"
+          ],
+          "warning": "Incomplete snippet: `rows` could not be resolved statically."
+        },
+        "ядро-таблица-оболочка-table-v2--широкая": {
+          "id": "ядро-таблица-оболочка-table-v2--широкая",
+          "name": "Широкая — прокрутка вбок",
+          "snippet": "const Широкая = () => (\n  <Table label=\"Команды\" minWidth={1400}>\n    <><thead><tr><th>Команда</th><th>Карт</th><th>Побед</th><th>Винрейт</th></tr></thead><tbody>{rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></>\n  </Table>\n);",
+          "template": [
+            "const Широкая = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Команды\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": " minWidth={1400}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "minWidth",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <><thead><tr><th>Команда</th><th>Карт</th><th>Побед</th><th>Винрейт</th></tr></thead><tbody>{rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></>",
+              "space": "\n    "
+            },
+            "\n  </Table>\n);"
+          ],
+          "warning": "Incomplete snippet: `rows` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

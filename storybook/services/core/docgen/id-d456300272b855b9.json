@@ -1,0 +1,159 @@
+{
+  "components": {
+    "ядро-атомы-поле-поиска-searchfield-v1": {
+      "id": "ядро-атомы-поле-поиска-searchfield-v1",
+      "path": "./src/atoms/SearchField/v1/SearchField.stories.tsx",
+      "name": "SearchField",
+      "description": "Поиск в шапке: выглядит полем, по клику открывает поиск.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SearchField",
+        "exportName": "SearchField",
+        "filePath": "src/atoms/SearchField/v1/SearchField.tsx",
+        "props": {
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "t('common:search.placeholder')"
+            },
+            "parent": {
+              "name": "SearchFieldProps",
+              "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+              }
+            ]
+          },
+          "hotkey": {
+            "name": "hotkey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Клавиша-подсказка справа («/»); пусто — без неё",
+            "defaultValue": {
+              "value": "'/'"
+            },
+            "parent": {
+              "name": "SearchFieldProps",
+              "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchFieldProps",
+              "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchFieldProps",
+              "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchField/v1/SearchField.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "t('common:search.placeholder')"
+            }
+          }
+        },
+        "hotkey": {
+          "name": "hotkey",
+          "description": "Клавиша-подсказка справа («/»); пусто — без неё",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'/'"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

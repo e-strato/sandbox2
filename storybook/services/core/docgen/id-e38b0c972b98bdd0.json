@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-игрок-обложка-playercover-v1": {
+      "id": "движок-игрок-обложка-playercover-v1",
+      "path": "./src/engine/player/PlayerCover/v1/PlayerCover.stories.tsx",
+      "name": "PlayerCover",
+      "description": "Шапка-обложка игрока (PageCover v1, лаба page-banner v22, 154-33): фото кругом (паблик — аватар Steam; нет — без картинки, без заглушки).\nЯрлыки: про — команда (сам тег), роль серым значком, страна флагом; паблик — ранг и MMR, роль, страна. Плитки — первые 5 цифр выборки, винрейт первым.\nИмя, возраст, остальные цифры и ссылки — в «Об игроке».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerCover",
+        "exportName": "PlayerCover",
+        "filePath": "src/engine/player/PlayerCover/v1/PlayerCover.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "PlayerView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerCoverProps",
+              "fileName": "src/engine/player/PlayerCover/v1/PlayerCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerCover/v1/PlayerCover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayerView"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayerView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

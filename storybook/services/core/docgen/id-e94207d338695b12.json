@@ -1,0 +1,18 @@
+{
+  "components": {
+    "архив-движок-общие-футер-сайта-sitefooter-v2": {
+      "id": "архив-движок-общие-футер-сайта-sitefooter-v2",
+      "path": "./src/engine/common/SiteFooter/v2/SiteFooter.stories.tsx",
+      "name": "SiteFooter",
+      "description": "Футер сайта v2 — на всех страницах, кроме матча и «Турниров» (сверка ДС 07.12: своей истории не было).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SiteFooter",
+        "exportName": "SiteFooter",
+        "filePath": "src/engine/common/SiteFooter/v2/SiteFooter.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

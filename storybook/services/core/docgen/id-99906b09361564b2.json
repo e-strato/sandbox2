@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-герой-на-турнире-herototals-v1": {
+      "id": "движок-герой-на-турнире-herototals-v1",
+      "path": "./src/engine/hero/HeroTotals/v1/HeroTotals.stories.tsx",
+      "name": "HeroTotals",
+      "description": "Страница героя движка (концепт) — «На турнире». Стоит на странице героя v1. Герои — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroTotals",
+        "exportName": "HeroTotals",
+        "filePath": "src/engine/hero/HeroTotals/v1/HeroTotals.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroTotalsProps",
+              "fileName": "src/engine/hero/HeroTotals/v1/HeroTotals.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroTotals/v1/HeroTotals.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

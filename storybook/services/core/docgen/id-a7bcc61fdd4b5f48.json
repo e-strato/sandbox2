@@ -1,0 +1,379 @@
+{
+  "components": {
+    "движок-общие-сайдбар-sidepanel-v1": {
+      "id": "движок-общие-сайдбар-sidepanel-v1",
+      "path": "./src/engine/common/SidePanel/v1/SidePanel.stories.tsx",
+      "name": "SidePanel",
+      "description": "Сайдбар v1 — оболочка: шапка, прокрутка внутри, кнопка на страницу. Ширина — как правая колонка страницы (360), высота — 640.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SidePanel",
+        "exportName": "SidePanel",
+        "filePath": "src/engine/common/SidePanel/v1/SidePanel.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Название — крупно в шапке",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "sub": {
+            "name": "sub",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Подпись под названием (одна строка, обрезается)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "pic": {
+            "name": "pic",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Картинка слева от названия: фото, лого, герой",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "onBack": {
+            "name": "onBack",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Есть куда вернуться — кнопка «назад» слева",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "× и Esc",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "cta": {
+            "name": "cta",
+            "required": false,
+            "type": {
+              "name": "{ href?: string | undefined; label: string; }"
+            },
+            "description": "Кнопка внизу: адрес и подпись; нет адреса — «подпись — пока нет»; не задана — низа нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "bodyKey": {
+            "name": "bodyKey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Сменился — содержимое въезжает заново (переход вглубь / назад)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "out": {
+            "name": "out",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Уезжает (закрытие с анимацией)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись для скринридера",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidePanelProps",
+              "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SidePanel/v1/SidePanel.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Название — крупно в шапке",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "sub": {
+          "name": "sub",
+          "description": "Подпись под названием (одна строка, обрезается)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "pic": {
+          "name": "pic",
+          "description": "Картинка слева от названия: фото, лого, герой",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onBack": {
+          "name": "onBack",
+          "description": "Есть куда вернуться — кнопка «назад» слева",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "× и Esc",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "cta": {
+          "name": "cta",
+          "description": "Кнопка внизу: адрес и подпись; нет адреса — «подпись — пока нет»; не задана — низа нет",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ href?: string | undefined; label: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ href?: string | undefined; label: string; }"
+            }
+          }
+        },
+        "bodyKey": {
+          "name": "bodyKey",
+          "description": "Сменился — содержимое въезжает заново (переход вглубь / назад)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "out": {
+          "name": "out",
+          "description": "Уезжает (закрытие с анимацией)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Подпись для скринридера",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

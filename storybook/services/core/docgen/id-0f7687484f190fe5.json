@@ -1,0 +1,195 @@
+{
+  "components": {
+    "ядро-атомы-значок-события-eventicon-v2": {
+      "id": "ядро-атомы-значок-события-eventicon-v2",
+      "path": "./src/atoms/EventIcon/v2/EventIcon.stories.tsx",
+      "name": "EventIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EventIcon",
+        "exportName": "EventIcon",
+        "filePath": "src/atoms/EventIcon/v2/EventIcon.tsx",
+        "props": {
+          "ev": {
+            "name": "ev",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись события («Рошан», «Карта», «Событие»…) — по ней выбирается значок",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "EventIconProps",
+              "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+              }
+            ]
+          },
+          "kind": {
+            "name": "kind",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"rosh\" | \"tower\" | \"rax\" | \"ancient\" | \"fight\" | \"clock\" | \"map\" | \"ev\"",
+              "value": [
+                {
+                  "value": "\"rosh\""
+                },
+                {
+                  "value": "\"tower\""
+                },
+                {
+                  "value": "\"rax\""
+                },
+                {
+                  "value": "\"ancient\""
+                },
+                {
+                  "value": "\"fight\""
+                },
+                {
+                  "value": "\"clock\""
+                },
+                {
+                  "value": "\"map\""
+                },
+                {
+                  "value": "\"ev\""
+                }
+              ]
+            },
+            "description": "Или вид значка напрямую",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventIconProps",
+              "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Размер, px (по умолчанию 14)",
+            "defaultValue": {
+              "value": "14"
+            },
+            "parent": {
+              "name": "EventIconProps",
+              "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventIconProps",
+              "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EventIcon/v2/EventIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "ev": {
+          "name": "ev",
+          "description": "Подпись события («Рошан», «Карта», «Событие»…) — по ней выбирается значок",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "kind": {
+          "name": "kind",
+          "description": "Или вид значка напрямую",
+          "type": {
+            "required": false,
+            "raw": "\"rosh\" | \"tower\" | \"rax\" | \"ancient\" | \"fight\" | \"clock\" | \"map\" | \"ev\"",
+            "name": "enum",
+            "value": [
+              "rosh",
+              "tower",
+              "rax",
+              "ancient",
+              "fight",
+              "clock",
+              "map",
+              "ev"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"rosh\" | \"tower\" | \"rax\" | \"ancient\" | \"fight\" | \"clock\" | \"map\" | \"ev\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Размер, px (по умолчанию 14)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "14"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

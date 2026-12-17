@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-сайт-новости-фильтр-filters-v1": {
+      "id": "архив-сайт-новости-фильтр-filters-v1",
+      "name": "Filters",
+      "path": "./src/news/Filters/v1/Filters.stories.tsx",
+      "import": "import { Filters } from './Filters';",
+      "stories": {
+        "архив-сайт-новости-фильтр-filters-v1--матчвыбран": {
+          "id": "архив-сайт-новости-фильтр-filters-v1--матчвыбран",
+          "name": "Матч выбран",
+          "snippet": "const МатчВыбран = () => <Живой match={newsData().MM.find((m) => m.state === 'live')?.id ?? null} />;",
+          "template": [
+            "const МатчВыбран = () => <Живой match={newsData().MM.find((m) => m.state === 'live')?.id ?? null} />;"
+          ]
+        },
+        "архив-сайт-новости-фильтр-filters-v1--матчневыбран": {
+          "id": "архив-сайт-новости-фильтр-filters-v1--матчневыбран",
+          "name": "Матч не выбран",
+          "snippet": "const МатчНеВыбран = () => <Живой />;",
+          "template": [
+            "const МатчНеВыбран = () => <Живой />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

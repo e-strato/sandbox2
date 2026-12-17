@@ -1,0 +1,55 @@
+{
+  "components": {
+    "ядро-атомы-поле-поиска-searchfield-v1": {
+      "id": "ядро-атомы-поле-поиска-searchfield-v1",
+      "name": "SearchField",
+      "path": "./src/atoms/SearchField/v1/SearchField.stories.tsx",
+      "import": "import { SearchField } from './SearchField';",
+      "stories": {
+        "ядро-атомы-поле-поиска-searchfield-v1--обычное": {
+          "id": "ядро-атомы-поле-поиска-searchfield-v1--обычное",
+          "name": "Обычное",
+          "snippet": "const Обычное = () => <SearchField />;",
+          "template": [
+            "const Обычное = () => <SearchField",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-поле-поиска-searchfield-v1--безклавиши": {
+          "id": "ядро-атомы-поле-поиска-searchfield-v1--безклавиши",
+          "name": "Без клавиши",
+          "snippet": "const БезКлавиши = () => <SearchField hotkey=\"\" />;",
+          "template": [
+            "const БезКлавиши = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "hotkey",
+              "text": " hotkey=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hotkey"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,456 @@
+{
+  "components": {
+    "ядро-атомы-список-меню-menulist-v3": {
+      "id": "ядро-атомы-список-меню-menulist-v3",
+      "path": "./src/atoms/MenuList/v3/MenuList.stories.tsx",
+      "name": "MenuRow",
+      "description": "Список меню v2 (лаба account-menu v17 → v18, 15.12): группы — черта во всю ширину между ними, отступы от плашки строки 8; строка — ссылка ›, значение ›, переключатель, выбор ✓, действие, недоступна, число.\n Ширина — как у меню аватара шапки сайта: 216",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MenuRow",
+        "exportName": "MenuRow",
+        "filePath": "src/atoms/MenuList/v3/MenuList.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "start": {
+            "name": "start",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Слева от подписи: флаг, значок, аватар",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Справа серым: текущее значение («Русский»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "end": {
+            "name": "end",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"chevron\" | \"down\" | \"check\" | \"switch\"",
+              "value": [
+                {
+                  "value": "\"chevron\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"switch\""
+                }
+              ]
+            },
+            "description": "Что справа: chevron — переход ›, down — раскрыть ⌄, check — галочка у выбранного, switch — переключатель",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "switch — включён; check — выбран (галочка)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(v: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"danger\"",
+              "value": [
+                {
+                  "value": "\"danger\""
+                }
+              ]
+            },
+            "description": "danger — красный текст («Выйти»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "string | boolean | undefined"
+            },
+            "description": "Недоступна; строка — подпись справа («скоро»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "badge": {
+            "name": "badge",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Число справа (непрочитанное)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hover\" | \"focus\"",
+              "value": [
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"focus\""
+                }
+              ]
+            },
+            "description": "Показать состояние без мыши и клавиатуры — для историй Storybook",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuRowProps",
+              "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MenuList/v2/MenuList.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "start": {
+          "name": "start",
+          "description": "Слева от подписи: флаг, значок, аватар",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Справа серым: текущее значение («Русский»)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "end": {
+          "name": "end",
+          "description": "Что справа: chevron — переход ›, down — раскрыть ⌄, check — галочка у выбранного, switch — переключатель",
+          "type": {
+            "required": false,
+            "raw": "\"chevron\" | \"down\" | \"check\" | \"switch\"",
+            "name": "enum",
+            "value": [
+              "chevron",
+              "down",
+              "check",
+              "switch"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"chevron\" | \"down\" | \"check\" | \"switch\""
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "switch — включён; check — выбран (галочка)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(v: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: boolean) => void"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "danger — красный текст («Выйти»)",
+          "type": {
+            "required": false,
+            "raw": "\"danger\"",
+            "name": "enum",
+            "value": [
+              "danger"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"danger\""
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Недоступна; строка — подпись справа («скоро»)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | boolean | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | boolean | undefined"
+            }
+          }
+        },
+        "badge": {
+          "name": "badge",
+          "description": "Число справа (непрочитанное)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "Показать состояние без мыши и клавиатуры — для историй Storybook",
+          "type": {
+            "required": false,
+            "raw": "\"hover\" | \"focus\"",
+            "name": "enum",
+            "value": [
+              "hover",
+              "focus"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hover\" | \"focus\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

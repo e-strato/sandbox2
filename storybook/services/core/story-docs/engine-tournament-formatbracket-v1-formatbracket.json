@@ -1,0 +1,180 @@
+{
+  "components": {
+    "engine-tournament-formatbracket-v1-formatbracket": {
+      "id": "engine-tournament-formatbracket-v1-formatbracket",
+      "name": "FormatBracket",
+      "path": "./src/engine/tournament/FormatBracket/v1/FormatBracket.stories.tsx",
+      "import": "import { FormatBracket } from './FormatBracket';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "engine-tournament-formatbracket-v1-formatbracket--сеткана6": {
+          "id": "engine-tournament-formatbracket-v1-formatbracket--сеткана6",
+          "name": "Плей-офф на 6 · идёт",
+          "snippet": "const СеткаНа6 = () => (\n  <FormatBracket title={po.name} data={br(po)} info={po.info} onMatch={fn()} />\n);",
+          "template": [
+            "const СеткаНа6 = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title={po.name}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={br(po)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "info",
+              "text": " info={po.info}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMatch",
+              "text": " onMatch={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "data",
+                "info",
+                "onMatch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `po`, `br` could not be resolved statically."
+        },
+        "engine-tournament-formatbracket-v1-formatbracket--gsl": {
+          "id": "engine-tournament-formatbracket-v1-formatbracket--gsl",
+          "name": "GSL-группа",
+          "snippet": "const GSL = () => (\n  <FormatBracket title=\"Группа A\" data={br(gsl)} info={gsl.info} />\n);",
+          "template": [
+            "const GSL = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Группа A\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={br(gsl)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "info",
+              "text": " info={gsl.info}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "data",
+                "info"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `br`, `gsl` could not be resolved statically."
+        },
+        "engine-tournament-formatbracket-v1-formatbracket--матчи": {
+          "id": "engine-tournament-formatbracket-v1-formatbracket--матчи",
+          "name": "Этап из матчей · за посев",
+          "snippet": "const Матчи = () => (\n  <FormatBracket title={seed.name} data={br(seed)} info={seed.info} />\n);",
+          "template": [
+            "const Матчи = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title={seed.name}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={br(seed)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "info",
+              "text": " info={seed.info}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "data",
+                "info"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `seed`, `br` could not be resolved statically."
+        },
+        "engine-tournament-formatbracket-v1-formatbracket--плейин": {
+          "id": "engine-tournament-formatbracket-v1-formatbracket--плейин",
+          "name": "Один матч · плей-ин",
+          "snippet": "const ПлейИн = () => (\n  <FormatBracket\n    title={stage('lol-worlds', 'playin').name}\n    data={br(stage('lol-worlds', 'playin'))}\n    info={stage('lol-worlds', 'playin').info}\n  />\n);",
+          "template": [
+            "const ПлейИн = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title={stage('lol-worlds', 'playin').name}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={br(stage('lol-worlds', 'playin'))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "info",
+              "text": "\n    info={stage('lol-worlds', 'playin').info}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "data",
+                "info"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `stage`, `br` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,55 @@
+{
+  "components": {
+    "архив-движок-общие-трансферы-transfers-v1": {
+      "id": "архив-движок-общие-трансферы-transfers-v1",
+      "name": "Transfers",
+      "path": "./src/engine/common/Transfers/v1/Transfers.stories.tsx",
+      "import": "import { Transfers } from './Transfers';",
+      "stories": {
+        "архив-движок-общие-трансферы-transfers-v1--все": {
+          "id": "архив-движок-общие-трансферы-transfers-v1--все",
+          "name": "Все",
+          "snippet": "const Все = () => <Transfers />;",
+          "template": [
+            "const Все = () => <Transfers",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-трансферы-transfers-v1--команда": {
+          "id": "архив-движок-общие-трансферы-transfers-v1--команда",
+          "name": "Команда",
+          "snippet": "const Команда = () => <Transfers team=\"team-spirit\" />;",
+          "template": [
+            "const Команда = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

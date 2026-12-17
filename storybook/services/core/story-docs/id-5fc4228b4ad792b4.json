@@ -1,0 +1,29 @@
+{
+  "components": {
+    "ядро-атомы-окно-dialog-v1": {
+      "id": "ядро-атомы-окно-dialog-v1",
+      "name": "Dialog",
+      "path": "./src/atoms/Dialog/v1/Dialog.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { Dialog } from './Dialog';",
+      "stories": {
+        "ядро-атомы-окно-dialog-v1--открыто": {
+          "id": "ядро-атомы-окно-dialog-v1--открыто",
+          "name": "Открыто",
+          "snippet": "const Открыто = () => <Dialog title=\"Аватар\" onClose={() => {}} actions={<Button variant=\"primary\" size=\"s\">Готово</Button>}><p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Содержимое окна</p></Dialog>;",
+          "template": [
+            "const Открыто = () => <Dialog title=\"Аватар\" onClose={() => {}} actions={<Button variant=\"primary\" size=\"s\">Готово</Button>}><p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Содержимое окна</p></Dialog>;"
+          ]
+        },
+        "ядро-атомы-окно-dialog-v1--кнопкой": {
+          "id": "ядро-атомы-окно-dialog-v1--кнопкой",
+          "name": "Открыть кнопкой",
+          "snippet": "const Кнопкой = () => { const [on, set] = useState(false)\n  return <div style={{ padding: 'var(--space-32)' }}><Button onClick={() => set(true)}>Открыть окно</Button>{on && <Dialog title=\"Аватар\" onClose={() => set(false)} actions={<Button variant=\"primary\" size=\"s\" onClick={() => set(false)}>Готово</Button>}><p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Esc, крестик или клик мимо — закрыть</p></Dialog>}</div> };",
+          "template": [
+            "const Кнопкой = () => { const [on, set] = useState(false)\n  return <div style={{ padding: 'var(--space-32)' }}><Button onClick={() => set(true)}>Открыть окно</Button>{on && <Dialog title=\"Аватар\" onClose={() => set(false)} actions={<Button variant=\"primary\" size=\"s\" onClick={() => set(false)}>Готово</Button>}><p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Esc, крестик или клик мимо — закрыть</p></Dialog>}</div> };"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

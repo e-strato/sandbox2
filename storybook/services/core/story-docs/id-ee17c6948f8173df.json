@@ -1,0 +1,89 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-о-матче-about-v1": {
+      "id": "архив-сайт-матч-статистика-о-матче-about-v1",
+      "name": "About",
+      "path": "./src/match/Stats/About/v1/About.stories.tsx",
+      "import": "import { About } from './About';",
+      "stories": {
+        "архив-сайт-матч-статистика-о-матче-about-v1--доматча": {
+          "id": "архив-сайт-матч-статистика-о-матче-about-v1--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <About />;",
+          "template": [
+            "const ДоМатча = () => <About",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-о-матче-about-v1--драфт": {
+          "id": "архив-сайт-матч-статистика-о-матче-about-v1--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <About />;",
+          "template": [
+            "const Драфт = () => <About",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-о-матче-about-v1--пикиготовы": {
+          "id": "архив-сайт-матч-статистика-о-матче-about-v1--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <About />;",
+          "template": [
+            "const ПикиГотовы = () => <About",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-о-матче-about-v1--отмена": {
+          "id": "архив-сайт-матч-статистика-о-матче-about-v1--отмена",
+          "name": "Отмена — «Шансы»",
+          "snippet": "const Отмена = () => <About case=\"cancel\" />;",
+          "template": [
+            "const Отмена = () => <About",
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"cancel\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "движок-турнир-участники-строка-состава-rosterrow-v6": {
+      "id": "движок-турнир-участники-строка-состава-rosterrow-v6",
+      "name": "RosterRowv6",
+      "path": "./src/recipes/RosterRow/v6/RosterRow.stories.tsx",
+      "import": "import { RosterList, RosterRow } from './RosterRow';",
+      "stories": {
+        "движок-турнир-участники-строка-состава-rosterrow-v6--состав": {
+          "id": "движок-турнир-участники-строка-состава-rosterrow-v6--состав",
+          "name": "Состав",
+          "snippet": "const Состав = () => (\n  <RosterList label=\"Состав\" head>\n    <RosterRow pos={1} flag={F} nick=\"Yatoro\" rating={{ b: 1853, d: 1852 }} />\n    <RosterRow pos={2} nick=\"Larl\" rating={{ b: 1859, d: 1859 }} swap=\"Map\" />\n    <RosterRow pos={3} flag={F} nick=\"Collapse\" rating={{ b: 1818, d: 1820 }} />\n    <RosterRow pos={4} flag={F} nick=\"rue\" rating={{ b: 1725, d: 1730 }} />\n    <RosterRow pos={5} flag={F} nick=\"Miposhka\" rating={{ b: 1746, d: 1749 }} />\n    <RosterRow pos=\"coach\" nick=\"не указан\" />\n  </RosterList>\n);",
+          "template": [
+            "const Состав = () => (\n  <RosterList label=\"Состав\" head>\n    <RosterRow pos={1} flag={F} nick=\"Yatoro\" rating={{ b: 1853, d: 1852 }} />\n    <RosterRow pos={2} nick=\"Larl\" rating={{ b: 1859, d: 1859 }} swap=\"Map\" />\n    <RosterRow pos={3} flag={F} nick=\"Collapse\" rating={{ b: 1818, d: 1820 }} />\n    <RosterRow pos={4} flag={F} nick=\"rue\" rating={{ b: 1725, d: 1730 }} />\n    <RosterRow pos={5} flag={F} nick=\"Miposhka\" rating={{ b: 1746, d: 1749 }} />\n    <RosterRow pos=\"coach\" nick=\"не указан\" />\n  </RosterList>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

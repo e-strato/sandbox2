@@ -1,0 +1,674 @@
+{
+  "components": {
+    "архив-движок-турнир-участники-participants-v12": {
+      "id": "архив-движок-турнир-участники-participants-v12",
+      "path": "./src/recipes/Participants/v12/Participants.stories.tsx",
+      "name": "Participants",
+      "description": "Участники — в главной колонке страницы турнира (1016 на 1440). Состояния песочницы: турнир × «Кто смотрит».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Participants",
+        "exportName": "Participants",
+        "filePath": "src/recipes/Participants/v12/Participants.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "who": {
+            "name": "who",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"fan\" | \"ed\"",
+              "value": [
+                {
+                  "value": "\"fan\""
+                },
+                {
+                  "value": "\"ed\""
+                }
+              ]
+            },
+            "description": "Зритель — смотрит; редактор — задаёт посев перетаскиванием, замены (нажатие на игрока), заметки, «Вернуть состав»",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "view": {
+            "name": "view",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"teams\" | \"list\" | \"pos\"",
+              "value": [
+                {
+                  "value": "\"teams\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"pos\""
+                }
+              ]
+            },
+            "description": "Вид при открытии: teams — карточки · list — список · pos — по позиции",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "look": {
+            "name": "look",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"avatars\" | \"nicks\" | \"three\" | \"combo\"",
+              "value": [
+                {
+                  "value": "\"avatars\""
+                },
+                {
+                  "value": "\"nicks\""
+                },
+                {
+                  "value": "\"three\""
+                },
+                {
+                  "value": "\"combo\""
+                }
+              ]
+            },
+            "description": "Вид строками (лаба participants-table): avatars — v5 аватарки · nicks — v6 ники · three — v7 три вида (список, карточки, по позиции)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"seed\" | \"rate\" | \"az\"",
+              "value": [
+                {
+                  "value": "\"seed\""
+                },
+                {
+                  "value": "\"rate\""
+                },
+                {
+                  "value": "\"az\""
+                }
+              ]
+            },
+            "description": "Порядок при открытии: seed — посев · rate — рейтинг · az — А–Я",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "collapsed": {
+            "name": "collapsed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Составы свёрнуты при открытии",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"cell\" | \"line\" | \"avatars\" | \"expand\"",
+              "value": [
+                {
+                  "value": "\"cell\""
+                },
+                {
+                  "value": "\"line\""
+                },
+                {
+                  "value": "\"avatars\""
+                },
+                {
+                  "value": "\"expand\""
+                }
+              ]
+            },
+            "description": "Составы строками (лаба v18–v20, дирижёр 19.11): cell — игрок ячейкой, MMR над GL2 (v17) · line — аватар, ник и GL2 в строку, MMR в подсказке · avatars — пятёрка аватарок, наведение — карточка · expand — аватарки + нажал команду — раскрылся состав",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "expandAll": {
+            "name": "expandAll",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "С rows='expand': кнопка «Раскрыть все / Свернуть все» и в виде строками — на месте «Свернуть составы» карточек (дирижёр 19.11, лаба v21)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "expandLook": {
+            "name": "expandLook",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"div\" | \"fill\" | \"fill2\" | \"zebra\" | \"zline\" | \"zdim\" | \"zboth\" | \"zflat\"",
+              "value": [
+                {
+                  "value": "\"div\""
+                },
+                {
+                  "value": "\"fill\""
+                },
+                {
+                  "value": "\"fill2\""
+                },
+                {
+                  "value": "\"zebra\""
+                },
+                {
+                  "value": "\"zline\""
+                },
+                {
+                  "value": "\"zdim\""
+                },
+                {
+                  "value": "\"zboth\""
+                },
+                {
+                  "value": "\"zflat\""
+                }
+              ]
+            },
+            "description": "Как видно раскрытое (rows='expand'): div — без полосок, команда с составом — блок, блоки разделены линией (лаба v22); fill — раскрытая команда и состав на одной светлой подложке, ячейки игроков тёмные (лаба v23); fill2 — как fill, но наведение не красит раскрытую команду отдельно от состава (лаба v24); zebra — полоски через одну, как в свёрнутом: раскрытие цвет не меняет, состав — на подложке своей команды, ячейки игроков контрастом (лаба v25);\nкак zebra, но ячейки игроков тише и одинаковые во всех группах: zline — обводка (v26) · zdim — лёгкое затемнение (v27) · zboth — обводка и затемнение (v28) · zflat — без ячеек, черты между игроками (v29)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "xpLook": {
+            "name": "xpLook",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"side\" | \"over\" | \"over1\"",
+              "value": [
+                {
+                  "value": "\"side\""
+                },
+                {
+                  "value": "\"over\""
+                },
+                {
+                  "value": "\"over1\""
+                }
+              ]
+            },
+            "description": "Ячейка игрока в раскрытой строке (дирижёр 19.11, лабы v30–v32): аватар 24; side — значок позиции рядом с аватаром, подпись позиции под ником · over — значок заезжает на угол аватара · over1 — как over, без подписи под ником (ячейка в строку)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "smallAv": {
+            "name": "smallAv",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Аватарки меньше: в строке команды 24 (было 32), в раскрытой части 20 (было 24) — дирижёр 19.11, лабы v33–v35",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "phone": {
+            "name": "phone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"m1\" | \"m2\" | \"m3\"",
+              "value": [
+                {
+                  "value": "\"m1\""
+                },
+                {
+                  "value": "\"m2\""
+                },
+                {
+                  "value": "\"m3\""
+                }
+              ]
+            },
+            "description": "Телефон (уже 640), вид строками (дирижёр 19.11, лабы v36–v38): m1 — строка: место, лого, название, MMR · GL2; нажал — форма и игроки по одному · m2 — то же + вторая строка: аватарки и форма · m3 — карточки команд с аватарками; нажал — состав",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных (по умолчанию ready)",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Повторить» в состоянии error",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/recipes/Participants/v12/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/Participants/v12/Participants.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "who": {
+          "name": "who",
+          "description": "Зритель — смотрит; редактор — задаёт посев перетаскиванием, замены (нажатие на игрока), заметки, «Вернуть состав»",
+          "type": {
+            "required": true,
+            "raw": "\"fan\" | \"ed\"",
+            "name": "enum",
+            "value": [
+              "fan",
+              "ed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"fan\" | \"ed\""
+            }
+          }
+        },
+        "view": {
+          "name": "view",
+          "description": "Вид при открытии: teams — карточки · list — список · pos — по позиции",
+          "type": {
+            "required": false,
+            "raw": "\"teams\" | \"list\" | \"pos\"",
+            "name": "enum",
+            "value": [
+              "teams",
+              "list",
+              "pos"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"teams\" | \"list\" | \"pos\""
+            }
+          }
+        },
+        "look": {
+          "name": "look",
+          "description": "Вид строками (лаба participants-table): avatars — v5 аватарки · nicks — v6 ники · three — v7 три вида (список, карточки, по позиции)",
+          "type": {
+            "required": false,
+            "raw": "\"avatars\" | \"nicks\" | \"three\" | \"combo\"",
+            "name": "enum",
+            "value": [
+              "avatars",
+              "nicks",
+              "three",
+              "combo"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"avatars\" | \"nicks\" | \"three\" | \"combo\""
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "Порядок при открытии: seed — посев · rate — рейтинг · az — А–Я",
+          "type": {
+            "required": false,
+            "raw": "\"seed\" | \"rate\" | \"az\"",
+            "name": "enum",
+            "value": [
+              "seed",
+              "rate",
+              "az"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"seed\" | \"rate\" | \"az\""
+            }
+          }
+        },
+        "collapsed": {
+          "name": "collapsed",
+          "description": "Составы свёрнуты при открытии",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Составы строками (лаба v18–v20, дирижёр 19.11): cell — игрок ячейкой, MMR над GL2 (v17) · line — аватар, ник и GL2 в строку, MMR в подсказке · avatars — пятёрка аватарок, наведение — карточка · expand — аватарки + нажал команду — раскрылся состав",
+          "type": {
+            "required": false,
+            "raw": "\"cell\" | \"line\" | \"avatars\" | \"expand\"",
+            "name": "enum",
+            "value": [
+              "cell",
+              "line",
+              "avatars",
+              "expand"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"cell\" | \"line\" | \"avatars\" | \"expand\""
+            }
+          }
+        },
+        "expandAll": {
+          "name": "expandAll",
+          "description": "С rows='expand': кнопка «Раскрыть все / Свернуть все» и в виде строками — на месте «Свернуть составы» карточек (дирижёр 19.11, лаба v21)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "expandLook": {
+          "name": "expandLook",
+          "description": "Как видно раскрытое (rows='expand'): div — без полосок, команда с составом — блок, блоки разделены линией (лаба v22); fill — раскрытая команда и состав на одной светлой подложке, ячейки игроков тёмные (лаба v23); fill2 — как fill, но наведение не красит раскрытую команду отдельно от состава (лаба v24); zebra — полоски через одну, как в свёрнутом: раскрытие цвет не меняет, состав — на подложке своей команды, ячейки игроков контрастом (лаба v25);\nкак zebra, но ячейки игроков тише и одинаковые во всех группах: zline — обводка (v26) · zdim — лёгкое затемнение (v27) · zboth — обводка и затемнение (v28) · zflat — без ячеек, черты между игроками (v29)",
+          "type": {
+            "required": false,
+            "raw": "\"div\" | \"fill\" | \"fill2\" | \"zebra\" | \"zline\" | \"zdim\" | \"zboth\" | \"zflat\"",
+            "name": "enum",
+            "value": [
+              "div",
+              "fill",
+              "fill2",
+              "zebra",
+              "zline",
+              "zdim",
+              "zboth",
+              "zflat"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"div\" | \"fill\" | \"fill2\" | \"zebra\" | \"zline\" | \"zdim\" | \"zboth\" | \"zflat\""
+            }
+          }
+        },
+        "xpLook": {
+          "name": "xpLook",
+          "description": "Ячейка игрока в раскрытой строке (дирижёр 19.11, лабы v30–v32): аватар 24; side — значок позиции рядом с аватаром, подпись позиции под ником · over — значок заезжает на угол аватара · over1 — как over, без подписи под ником (ячейка в строку)",
+          "type": {
+            "required": false,
+            "raw": "\"side\" | \"over\" | \"over1\"",
+            "name": "enum",
+            "value": [
+              "side",
+              "over",
+              "over1"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"side\" | \"over\" | \"over1\""
+            }
+          }
+        },
+        "smallAv": {
+          "name": "smallAv",
+          "description": "Аватарки меньше: в строке команды 24 (было 32), в раскрытой части 20 (было 24) — дирижёр 19.11, лабы v33–v35",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "phone": {
+          "name": "phone",
+          "description": "Телефон (уже 640), вид строками (дирижёр 19.11, лабы v36–v38): m1 — строка: место, лого, название, MMR · GL2; нажал — форма и игроки по одному · m2 — то же + вторая строка: аватарки и форма · m3 — карточки команд с аватарками; нажал — состав",
+          "type": {
+            "required": false,
+            "raw": "\"m1\" | \"m2\" | \"m3\"",
+            "name": "enum",
+            "value": [
+              "m1",
+              "m2",
+              "m3"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"m1\" | \"m2\" | \"m3\""
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных (по умолчанию ready)",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "«Повторить» в состоянии error",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

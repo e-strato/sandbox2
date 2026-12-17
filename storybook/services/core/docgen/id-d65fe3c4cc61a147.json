@@ -1,0 +1,200 @@
+{
+  "components": {
+    "ядро-атомы-метка-карты-mapchip-v2": {
+      "id": "ядро-атомы-метка-карты-mapchip-v2",
+      "path": "./src/atoms/MapChip/v2/MapChip.stories.tsx",
+      "name": "MapChip",
+      "description": "MapChip v2 (17.12, 327-12): точка идущей карты — атом LiveDot (один знак Live на весь продукт); остальное — v1.\nМетка карты / состояния: «● Map 2», «📅 Вс, 23 августа», «⏳ Задержка». Перенесено из лабы «(A) Главная — живые карточки» v87 (08.12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapChip",
+        "exportName": "MapChip",
+        "filePath": "src/atoms/MapChip/v2/MapChip.tsx",
+        "props": {
+          "live": {
+            "name": "live",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Идёт сейчас — мигающая фиолетовая точка перед текстом (как вкладка идущей карты на странице матча)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapChipProps",
+              "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Значок перед текстом (календарь у даты, песочные часы у задержки…) — атомом Icon размером 14",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapChipProps",
+              "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"warn\" | \"bad\" | \"on\"",
+              "value": [
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"bad\""
+                },
+                {
+                  "value": "\"on\""
+                }
+              ]
+            },
+            "description": "Тон особого случая: warn — золото (задержка, перенос, замена) · bad — красный (отмена) · on — спокойный (стенд-ин)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapChipProps",
+              "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Текст: «Map 2», дата, «Перенесён»…",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapChipProps",
+              "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapChipProps",
+              "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/MapChip/v2/MapChip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "live": {
+          "name": "live",
+          "description": "Идёт сейчас — мигающая фиолетовая точка перед текстом (как вкладка идущей карты на странице матча)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Значок перед текстом (календарь у даты, песочные часы у задержки…) — атомом Icon размером 14",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Тон особого случая: warn — золото (задержка, перенос, замена) · bad — красный (отмена) · on — спокойный (стенд-ин)",
+          "type": {
+            "required": false,
+            "raw": "\"warn\" | \"bad\" | \"on\"",
+            "name": "enum",
+            "value": [
+              "warn",
+              "bad",
+              "on"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"warn\" | \"bad\" | \"on\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Текст: «Map 2», дата, «Перенесён»…",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

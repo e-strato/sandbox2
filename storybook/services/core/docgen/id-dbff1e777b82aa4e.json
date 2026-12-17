@@ -1,0 +1,141 @@
+{
+  "components": {
+    "архив-движок-страницы-герой-v1-·-концепт": {
+      "id": "архив-движок-страницы-герой-v1-·-концепт",
+      "path": "./src/engine/pages/Hero/v1/HeroPage.stories.tsx",
+      "name": "HeroPage",
+      "description": "Страница героя движка — ‼️ концепт (лаба hero-page v9). Герои TI 2026 из базы. Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroPage",
+        "exportName": "HeroPage",
+        "filePath": "src/engine/pages/Hero/v1/HeroPage.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroPageProps",
+              "fileName": "src/engine/pages/Hero/v1/HeroPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Hero/v1/HeroPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "HeroPageProps",
+              "fileName": "src/engine/pages/Hero/v1/HeroPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Hero/v1/HeroPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => undefined"
+            },
+            "parent": {
+              "name": "HeroPageProps",
+              "fileName": "src/engine/pages/Hero/v1/HeroPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Hero/v1/HeroPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            },
+            "defaultValue": {
+              "summary": "() => undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

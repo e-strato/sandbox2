@@ -1,0 +1,111 @@
+{
+  "components": {
+    "архив-сайт-новости-заголовок-title-v1": {
+      "id": "архив-сайт-новости-заголовок-title-v1",
+      "path": "./src/news/Title/v1/Title.stories.tsx",
+      "name": "Title",
+      "description": "Заголовок новости с упоминаниями: команды и турнир — плашкой с лого, игроки — с героем или фото.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Title",
+        "exportName": "Title",
+        "filePath": "src/news/Title/v1/Title.tsx",
+        "props": {
+          "parts": {
+            "name": "parts",
+            "required": true,
+            "type": {
+              "name": "Part[]",
+              "element": {
+                "name": "Part"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TitleProps",
+              "fileName": "src/news/Title/v1/Title.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Title/v1/Title.tsx"
+              }
+            ]
+          },
+          "look": {
+            "name": "look",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"tag\" | \"chip\"",
+              "value": [
+                {
+                  "value": "\"tag\""
+                },
+                {
+                  "value": "\"chip\""
+                }
+              ]
+            },
+            "description": "tag — плашка 17 px с лого / героем у ника (колонки, «Главное»); chip — плашка в строке текста, у игрока фото (карточки ленты)",
+            "defaultValue": {
+              "value": "'tag'"
+            },
+            "parent": {
+              "name": "TitleProps",
+              "fileName": "src/news/Title/v1/Title.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Title/v1/Title.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "parts": {
+          "name": "parts",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Part[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Part"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Part[]"
+            }
+          }
+        },
+        "look": {
+          "name": "look",
+          "description": "tag — плашка 17 px с лого / героем у ника (колонки, «Главное»); chip — плашка в строке текста, у игрока фото (карточки ленты)",
+          "type": {
+            "required": false,
+            "raw": "\"tag\" | \"chip\"",
+            "name": "enum",
+            "value": [
+              "tag",
+              "chip"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"tag\" | \"chip\""
+            },
+            "defaultValue": {
+              "summary": "'tag'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

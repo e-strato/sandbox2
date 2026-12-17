@@ -1,0 +1,935 @@
+{
+  "components": {
+    "ядро-атомы-карточка-виджета-widget-v1": {
+      "id": "ядро-атомы-карточка-виджета-widget-v1",
+      "path": "./src/atoms/Widget/v1/Widget.stories.tsx",
+      "name": "Widget",
+      "description": "Карточка виджета: рамка, радиус, шапка «заголовок · действия». Основа всех виджетов колонок.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Widget",
+        "exportName": "Widget",
+        "filePath": "src/atoms/Widget/v1/Widget.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Заголовок в шапке; нет — шапки нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "sub": {
+            "name": "sub",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Серым сразу после заголовка (вид card: «05 – 08.10.2025 · Bo2»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Справа в шапке: сегмент, ссылка, кнопки",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "head": {
+            "name": "head",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"compact\" | \"line\" | \"card\"",
+              "value": [
+                {
+                  "value": "\"compact\""
+                },
+                {
+                  "value": "\"line\""
+                },
+                {
+                  "value": "\"card\""
+                }
+              ]
+            },
+            "description": "Вид шапки: compact — 44, без черты (по умолчанию: новости, MVP, трансферы, турниры) · line — 48, черта снизу (лаба .w-hd: участники, игроки по позициям, статистика героев)\n· card — карточка страницы турнира: шапка 52 без полей, поля карточки var(--g-pad) (групповой этап, формат).\nШапку line можно подстроить переменными на корне: --widget-hd-h (высота), --widget-hd-gap (зазор).",
+            "defaultValue": {
+              "value": "'compact'"
+            },
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "titleSize": {
+            "name": "titleSize",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"m\" | \"s\"",
+              "value": [
+                {
+                  "value": "\"m\""
+                },
+                {
+                  "value": "\"s\""
+                }
+              ]
+            },
+            "description": "Размер заголовка (дирижёр 08.12: свойство атома, не переменная родителя): m — Body 2 Strong (по умолчанию), s — Body 1 Strong («Участники» сайта)",
+            "defaultValue": {
+              "value": "'m'"
+            },
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+              "value": [
+                {
+                  "value": "\"arrow-right\""
+                },
+                {
+                  "value": "\"arrow-up\""
+                },
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"barracks\""
+                },
+                {
+                  "value": "\"bell\""
+                },
+                {
+                  "value": "\"bell-off\""
+                },
+                {
+                  "value": "\"bolt\""
+                },
+                {
+                  "value": "\"calendar\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"chat\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"chevron-down\""
+                },
+                {
+                  "value": "\"chevron-left\""
+                },
+                {
+                  "value": "\"chevron-right\""
+                },
+                {
+                  "value": "\"chevron-up\""
+                },
+                {
+                  "value": "\"clock\""
+                },
+                {
+                  "value": "\"close\""
+                },
+                {
+                  "value": "\"coach\""
+                },
+                {
+                  "value": "\"coin\""
+                },
+                {
+                  "value": "\"collapse\""
+                },
+                {
+                  "value": "\"collapse-content\""
+                },
+                {
+                  "value": "\"discord\""
+                },
+                {
+                  "value": "\"doc\""
+                },
+                {
+                  "value": "\"ev-ancient\""
+                },
+                {
+                  "value": "\"ev-barracks\""
+                },
+                {
+                  "value": "\"ev-event\""
+                },
+                {
+                  "value": "\"ev-fight\""
+                },
+                {
+                  "value": "\"ev-length\""
+                },
+                {
+                  "value": "\"ev-map\""
+                },
+                {
+                  "value": "\"ev-roshan\""
+                },
+                {
+                  "value": "\"ev-tower\""
+                },
+                {
+                  "value": "\"event\""
+                },
+                {
+                  "value": "\"event-repeat\""
+                },
+                {
+                  "value": "\"expand\""
+                },
+                {
+                  "value": "\"expand-content\""
+                },
+                {
+                  "value": "\"external\""
+                },
+                {
+                  "value": "\"eye\""
+                },
+                {
+                  "value": "\"fight\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"finish\""
+                },
+                {
+                  "value": "\"fit\""
+                },
+                {
+                  "value": "\"flag\""
+                },
+                {
+                  "value": "\"flame\""
+                },
+                {
+                  "value": "\"gamepad\""
+                },
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"grid\""
+                },
+                {
+                  "value": "\"grip\""
+                },
+                {
+                  "value": "\"groups\""
+                },
+                {
+                  "value": "\"hourglass\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"info-outline\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"lock\""
+                },
+                {
+                  "value": "\"lock-nokey\""
+                },
+                {
+                  "value": "\"lock-solid\""
+                },
+                {
+                  "value": "\"map\""
+                },
+                {
+                  "value": "\"minimize\""
+                },
+                {
+                  "value": "\"minus\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"notes\""
+                },
+                {
+                  "value": "\"notv\""
+                },
+                {
+                  "value": "\"operator\""
+                },
+                {
+                  "value": "\"person-add\""
+                },
+                {
+                  "value": "\"ph-player\""
+                },
+                {
+                  "value": "\"ph-team\""
+                },
+                {
+                  "value": "\"play\""
+                },
+                {
+                  "value": "\"plus\""
+                },
+                {
+                  "value": "\"q-live\""
+                },
+                {
+                  "value": "\"q-pre\""
+                },
+                {
+                  "value": "\"ranks\""
+                },
+                {
+                  "value": "\"reset\""
+                },
+                {
+                  "value": "\"roshan\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"sensors\""
+                },
+                {
+                  "value": "\"settings\""
+                },
+                {
+                  "value": "\"share\""
+                },
+                {
+                  "value": "\"shield\""
+                },
+                {
+                  "value": "\"shuffle\""
+                },
+                {
+                  "value": "\"skip\""
+                },
+                {
+                  "value": "\"skull\""
+                },
+                {
+                  "value": "\"stage\""
+                },
+                {
+                  "value": "\"swap\""
+                },
+                {
+                  "value": "\"swords\""
+                },
+                {
+                  "value": "\"telegram\""
+                },
+                {
+                  "value": "\"tower\""
+                },
+                {
+                  "value": "\"trending\""
+                },
+                {
+                  "value": "\"trophy\""
+                },
+                {
+                  "value": "\"tune\""
+                },
+                {
+                  "value": "\"tv\""
+                },
+                {
+                  "value": "\"twitch\""
+                },
+                {
+                  "value": "\"undo\""
+                },
+                {
+                  "value": "\"wand\""
+                },
+                {
+                  "value": "\"wd-calendar\""
+                },
+                {
+                  "value": "\"wd-career\""
+                },
+                {
+                  "value": "\"wd-chart\""
+                },
+                {
+                  "value": "\"wd-fire\""
+                },
+                {
+                  "value": "\"wd-group\""
+                },
+                {
+                  "value": "\"wd-groups\""
+                },
+                {
+                  "value": "\"wd-history\""
+                },
+                {
+                  "value": "\"wd-mvp\""
+                },
+                {
+                  "value": "\"wd-percent\""
+                },
+                {
+                  "value": "\"wd-shield\""
+                },
+                {
+                  "value": "\"wd-sides\""
+                },
+                {
+                  "value": "\"wd-stars\""
+                },
+                {
+                  "value": "\"wd-swords\""
+                },
+                {
+                  "value": "\"wd-transfers\""
+                },
+                {
+                  "value": "\"wd-trend\""
+                },
+                {
+                  "value": "\"wd-trophy\""
+                },
+                {
+                  "value": "\"wd-wallet\""
+                },
+                {
+                  "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"x-logo\""
+                },
+                {
+                  "value": "\"youtube\""
+                }
+              ]
+            },
+            "description": "Иконка перед заголовком — в плитке 24 цвета tone, у виджета — мягкое свечение этого цвета из левого верхнего угла (правая колонка движка, лаба side-icons v21). Подпись sub у таких виджетов не ставим.",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\"",
+              "value": [
+                {
+                  "value": "\"grey\""
+                },
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"yellow\""
+                },
+                {
+                  "value": "\"purple\""
+                },
+                {
+                  "value": "\"blue\""
+                },
+                {
+                  "value": "\"indigo\""
+                },
+                {
+                  "value": "\"cyan\""
+                },
+                {
+                  "value": "\"teal\""
+                },
+                {
+                  "value": "\"green\""
+                },
+                {
+                  "value": "\"red\""
+                },
+                {
+                  "value": "\"orange\""
+                },
+                {
+                  "value": "\"sand\""
+                }
+              ]
+            },
+            "description": "Цвет иконки и свечения; по умолчанию grey",
+            "defaultValue": {
+              "value": "'grey'"
+            },
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "fluid": {
+            "name": "fluid",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Растянуть на ширину колонки (по умолчанию 320)",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "overflow": {
+            "name": "overflow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Не обрезать содержимое по рамке (всплывающее за край — например, раскрытый состав команды)",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v1/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v1/Widget.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Заголовок в шапке; нет — шапки нет",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "sub": {
+          "name": "sub",
+          "description": "Серым сразу после заголовка (вид card: «05 – 08.10.2025 · Bo2»)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "Справа в шапке: сегмент, ссылка, кнопки",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "head": {
+          "name": "head",
+          "description": "Вид шапки: compact — 44, без черты (по умолчанию: новости, MVP, трансферы, турниры) · line — 48, черта снизу (лаба .w-hd: участники, игроки по позициям, статистика героев)\n· card — карточка страницы турнира: шапка 52 без полей, поля карточки var(--g-pad) (групповой этап, формат).\nШапку line можно подстроить переменными на корне: --widget-hd-h (высота), --widget-hd-gap (зазор).",
+          "type": {
+            "required": false,
+            "raw": "\"compact\" | \"line\" | \"card\"",
+            "name": "enum",
+            "value": [
+              "compact",
+              "line",
+              "card"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"compact\" | \"line\" | \"card\""
+            },
+            "defaultValue": {
+              "summary": "'compact'"
+            }
+          }
+        },
+        "titleSize": {
+          "name": "titleSize",
+          "description": "Размер заголовка (дирижёр 08.12: свойство атома, не переменная родителя): m — Body 2 Strong (по умолчанию), s — Body 1 Strong («Участники» сайта)",
+          "type": {
+            "required": false,
+            "raw": "\"m\" | \"s\"",
+            "name": "enum",
+            "value": [
+              "m",
+              "s"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"m\" | \"s\""
+            },
+            "defaultValue": {
+              "summary": "'m'"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Иконка перед заголовком — в плитке 24 цвета tone, у виджета — мягкое свечение этого цвета из левого верхнего угла (правая колонка движка, лаба side-icons v21). Подпись sub у таких виджетов не ставим.",
+          "type": {
+            "required": false,
+            "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+            "name": "enum",
+            "value": [
+              "arrow-right",
+              "arrow-up",
+              "auto",
+              "barracks",
+              "bell",
+              "bell-off",
+              "bolt",
+              "calendar",
+              "cancel",
+              "chat",
+              "check",
+              "chevron-down",
+              "chevron-left",
+              "chevron-right",
+              "chevron-up",
+              "clock",
+              "close",
+              "coach",
+              "coin",
+              "collapse",
+              "collapse-content",
+              "discord",
+              "doc",
+              "ev-ancient",
+              "ev-barracks",
+              "ev-event",
+              "ev-fight",
+              "ev-length",
+              "ev-map",
+              "ev-roshan",
+              "ev-tower",
+              "event",
+              "event-repeat",
+              "expand",
+              "expand-content",
+              "external",
+              "eye",
+              "fight",
+              "filter",
+              "finish",
+              "fit",
+              "flag",
+              "flame",
+              "gamepad",
+              "gold",
+              "grid",
+              "grip",
+              "groups",
+              "hourglass",
+              "info",
+              "info-outline",
+              "link",
+              "list",
+              "lock",
+              "lock-nokey",
+              "lock-solid",
+              "map",
+              "minimize",
+              "minus",
+              "nodata",
+              "notes",
+              "notv",
+              "operator",
+              "person-add",
+              "ph-player",
+              "ph-team",
+              "play",
+              "plus",
+              "q-live",
+              "q-pre",
+              "ranks",
+              "reset",
+              "roshan",
+              "search",
+              "sensors",
+              "settings",
+              "share",
+              "shield",
+              "shuffle",
+              "skip",
+              "skull",
+              "stage",
+              "swap",
+              "swords",
+              "telegram",
+              "tower",
+              "trending",
+              "trophy",
+              "tune",
+              "tv",
+              "twitch",
+              "undo",
+              "wand",
+              "wd-calendar",
+              "wd-career",
+              "wd-chart",
+              "wd-fire",
+              "wd-group",
+              "wd-groups",
+              "wd-history",
+              "wd-mvp",
+              "wd-percent",
+              "wd-shield",
+              "wd-sides",
+              "wd-stars",
+              "wd-swords",
+              "wd-transfers",
+              "wd-trend",
+              "wd-trophy",
+              "wd-wallet",
+              "wifi-off",
+              "x-logo",
+              "youtube"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\""
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Цвет иконки и свечения; по умолчанию grey",
+          "type": {
+            "required": false,
+            "raw": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\"",
+            "name": "enum",
+            "value": [
+              "grey",
+              "gold",
+              "yellow",
+              "purple",
+              "blue",
+              "indigo",
+              "cyan",
+              "teal",
+              "green",
+              "red",
+              "orange",
+              "sand"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\""
+            },
+            "defaultValue": {
+              "summary": "'grey'"
+            }
+          }
+        },
+        "fluid": {
+          "name": "fluid",
+          "description": "Растянуть на ширину колонки (по умолчанию 320)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "overflow": {
+          "name": "overflow",
+          "description": "Не обрезать содержимое по рамке (всплывающее за край — например, раскрытый состав команды)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "components": {
+    "ядро-атомы-подсказка-tooltip-v1": {
+      "id": "ядро-атомы-подсказка-tooltip-v1",
+      "name": "Tooltip",
+      "path": "./src/atoms/Tooltip/v1/Tooltip.stories.tsx",
+      "import": "import { Button } from '../../Button';\nimport { Icon } from '../../Icon';\nimport { Tooltip } from './Tooltip';",
+      "stories": {
+        "ядро-атомы-подсказка-tooltip-v1--обычная": {
+          "id": "ядро-атомы-подсказка-tooltip-v1--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => (\n  <Tooltip content=\"Будет доступна, когда начнётся матч\">\n    <Button variant=\"ghost\" size=\"s\">Map 3</Button>\n  </Tooltip>\n);",
+          "template": [
+            "const Обычная = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": " content=\"Будет доступна, когда начнётся матч\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button variant=\"ghost\" size=\"s\">Map 3</Button>",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ],
+          "description": "Закрыта: наведите или Tab — откроется"
+        },
+        "ядро-атомы-подсказка-tooltip-v1--открыта": {
+          "id": "ядро-атомы-подсказка-tooltip-v1--открыта",
+          "name": "Открыта",
+          "snippet": "const Открыта = () => (\n  <Tooltip content=\"Будет доступна, когда начнётся матч\" open>\n    <Button variant=\"ghost\" size=\"s\">Map 3</Button>\n  </Tooltip>\n);",
+          "template": [
+            "const Открыта = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": " content=\"Будет доступна, когда начнётся матч\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content",
+                "open",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button variant=\"ghost\" size=\"s\">Map 3</Button>",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ]
+        },
+        "ядро-атомы-подсказка-tooltip-v1--сверху": {
+          "id": "ядро-атомы-подсказка-tooltip-v1--сверху",
+          "name": "Сверху",
+          "snippet": "const Сверху = () => (\n  <Tooltip content=\"Сбросить сортировку\" open side=\"top\">\n    <Button variant=\"tonal\" size=\"s\"><Icon name=\"reset\" />Сбросить</Button>\n  </Tooltip>\n);",
+          "template": [
+            "const Сверху = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": " content=\"Сбросить сортировку\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"top\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content",
+                "open",
+                "side",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button variant=\"tonal\" size=\"s\"><Icon name=\"reset\" />Сбросить</Button>",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ]
+        },
+        "ядро-атомы-подсказка-tooltip-v1--уиконки": {
+          "id": "ядро-атомы-подсказка-tooltip-v1--уиконки",
+          "name": "У кнопки-иконки",
+          "snippet": "const УИконки = () => (\n  <Tooltip content=\"Поделиться\" open side=\"bottom\" align=\"end\">\n    <Button variant=\"ghost\" size=\"xs\" aria-label=\"Поделиться\" icon=\"share\" />\n  </Tooltip>\n);",
+          "template": [
+            "const УИконки = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": " content=\"Поделиться\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"bottom\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"end\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content",
+                "open",
+                "side",
+                "align",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button variant=\"ghost\" size=\"xs\" aria-label=\"Поделиться\" icon=\"share\" />",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

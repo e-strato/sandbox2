@@ -1,0 +1,688 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-страницы-pageheader-v1": {
+      "id": "архив-движок-общие-шапка-страницы-pageheader-v1",
+      "path": "./src/engine/common/PageHeader/v1/PageHeader.stories.tsx",
+      "name": "PageHeader",
+      "description": "Общая шапка страницы движка (лаба page-header: компьютер — v9, телефон — v13–v15; дирижёр 18.11; задачи 22-8, 25-11, 29-15, 47-33).\nКомпьютер: крошки → лого + название, под ним статус и оператор / Bo; справа строкой данные + «Формат»; под ними трансляции.\nТелефон (ширина шапки ≤ 640, container query): первая строка 44 — крошки без текущей + «Свернуть»; название + ⓘ; статус. ⓘ — нижний лист.\nСжатая — одна строка 44 px; «Развернуть» стоит там же, где «Свернуть» (не прыгает). ‼️ Каналы трансляций в базе нет — пример.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PageHeader",
+        "exportName": "PageHeader",
+        "filePath": "src/engine/common/PageHeader/v1/PageHeader.tsx",
+        "props": {
+          "crumbs": {
+            "name": "crumbs",
+            "required": true,
+            "type": {
+              "name": "PhCrumb[]",
+              "element": {
+                "name": "PhCrumb"
+              }
+            },
+            "description": "Хлебные крошки — последняя без ссылки (эта страница). На телефоне последнюю не показываем — название и так ниже",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "logo": {
+            "name": "logo",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Лого турнира (у матча нет — в названии команды)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Название: турнир — текст, матч — команды и счёт",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "barTitle": {
+            "name": "barTitle",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Название в сжатой строке на телефоне (матч — только лого команд и счёт). Нет — title",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "mobileTitle": {
+            "name": "mobileTitle",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Название в полной шапке на телефоне (матч — короткие имена команд). Нет — title",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "center": {
+            "name": "center",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Название по центру (матч)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "chips": {
+            "name": "chips",
+            "required": false,
+            "type": {
+              "name": "PhChip[]",
+              "element": {
+                "name": "PhChip"
+              }
+            },
+            "description": "Строка под названием",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "operator": {
+            "name": "operator",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Оператор турнира — на компьютере после статуса, на телефоне в листе",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "subExtra": {
+            "name": "subExtra",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "После статуса строкой и в сжатой строке (компьютер): матч — ping данных (лаба match-engine-fixes v8–v9, задача 18-4)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "facts": {
+            "name": "facts",
+            "required": false,
+            "type": {
+              "name": "PhFact[]",
+              "element": {
+                "name": "PhFact"
+              }
+            },
+            "description": "Справа строкой: тир, даты, команд / стадия, начало",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "format": {
+            "name": "format",
+            "required": false,
+            "type": {
+              "name": "PhFormatStep[]",
+              "element": {
+                "name": "PhFormatStep"
+              }
+            },
+            "description": "«Формат» — кнопка в конце строки справа (компьютер) / группа в листе (телефон)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "streams": {
+            "name": "streams",
+            "required": false,
+            "type": {
+              "name": "PhStream[]",
+              "element": {
+                "name": "PhStream"
+              }
+            },
+            "description": "Трансляции. Пусто — не показываем; streamsNote — вместо них строка («Трансляции объявят ближе к старту»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "streamsNote": {
+            "name": "streamsNote",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "sheetTitle": {
+            "name": "sheetTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Заголовок нижнего листа на телефоне: «О турнире» / «О матче»",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "compact": {
+            "name": "compact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Сжатая строка (при прокрутке, кнопкой): название, один статус, трансляции (компьютер)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "barChip": {
+            "name": "barChip",
+            "required": false,
+            "type": {
+              "name": "PhChip | null | undefined"
+            },
+            "description": "Статус для сжатой строки — только важный (нет у «Идёт»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "onToggle": {
+            "name": "onToggle",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Кнопка «Свернуть» / «Развернуть». Нет — кнопки нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "toggleOn": {
+            "name": "toggleOn",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"all\" | \"mobile\"",
+              "value": [
+                {
+                  "value": "\"all\""
+                },
+                {
+                  "value": "\"mobile\""
+                }
+              ]
+            },
+            "description": "Где кнопка: везде (матч — прокрутки нет) или только на телефоне (турнир — на компьютере сворачивается прокруткой)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          },
+          "dim": {
+            "name": "dim",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Всё серым (матч отменён)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeaderProps",
+              "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageHeader/v1/PageHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "crumbs": {
+          "name": "crumbs",
+          "description": "Хлебные крошки — последняя без ссылки (эта страница). На телефоне последнюю не показываем — название и так ниже",
+          "type": {
+            "required": true,
+            "raw": "PhCrumb[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PhCrumb"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PhCrumb[]"
+            }
+          }
+        },
+        "logo": {
+          "name": "logo",
+          "description": "Лого турнира (у матча нет — в названии команды)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Название: турнир — текст, матч — команды и счёт",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "barTitle": {
+          "name": "barTitle",
+          "description": "Название в сжатой строке на телефоне (матч — только лого команд и счёт). Нет — title",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "mobileTitle": {
+          "name": "mobileTitle",
+          "description": "Название в полной шапке на телефоне (матч — короткие имена команд). Нет — title",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "center": {
+          "name": "center",
+          "description": "Название по центру (матч)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "chips": {
+          "name": "chips",
+          "description": "Строка под названием",
+          "type": {
+            "required": false,
+            "raw": "PhChip[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PhChip"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PhChip[]"
+            }
+          }
+        },
+        "operator": {
+          "name": "operator",
+          "description": "Оператор турнира — на компьютере после статуса, на телефоне в листе",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subExtra": {
+          "name": "subExtra",
+          "description": "После статуса строкой и в сжатой строке (компьютер): матч — ping данных (лаба match-engine-fixes v8–v9, задача 18-4)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "facts": {
+          "name": "facts",
+          "description": "Справа строкой: тир, даты, команд / стадия, начало",
+          "type": {
+            "required": false,
+            "raw": "PhFact[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PhFact"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PhFact[]"
+            }
+          }
+        },
+        "format": {
+          "name": "format",
+          "description": "«Формат» — кнопка в конце строки справа (компьютер) / группа в листе (телефон)",
+          "type": {
+            "required": false,
+            "raw": "PhFormatStep[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PhFormatStep"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PhFormatStep[]"
+            }
+          }
+        },
+        "streams": {
+          "name": "streams",
+          "description": "Трансляции. Пусто — не показываем; streamsNote — вместо них строка («Трансляции объявят ближе к старту»)",
+          "type": {
+            "required": false,
+            "raw": "PhStream[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PhStream"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PhStream[]"
+            }
+          }
+        },
+        "streamsNote": {
+          "name": "streamsNote",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "sheetTitle": {
+          "name": "sheetTitle",
+          "description": "Заголовок нижнего листа на телефоне: «О турнире» / «О матче»",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "compact": {
+          "name": "compact",
+          "description": "Сжатая строка (при прокрутке, кнопкой): название, один статус, трансляции (компьютер)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "barChip": {
+          "name": "barChip",
+          "description": "Статус для сжатой строки — только важный (нет у «Идёт»)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PhChip | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "PhChip | null | undefined"
+            }
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "description": "Кнопка «Свернуть» / «Развернуть». Нет — кнопки нет",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "toggleOn": {
+          "name": "toggleOn",
+          "description": "Где кнопка: везде (матч — прокрутки нет) или только на телефоне (турнир — на компьютере сворачивается прокруткой)",
+          "type": {
+            "required": false,
+            "raw": "\"all\" | \"mobile\"",
+            "name": "enum",
+            "value": [
+              "all",
+              "mobile"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"all\" | \"mobile\""
+            }
+          }
+        },
+        "dim": {
+          "name": "dim",
+          "description": "Всё серым (матч отменён)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

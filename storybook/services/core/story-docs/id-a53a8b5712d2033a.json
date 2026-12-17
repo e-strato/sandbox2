@@ -1,0 +1,254 @@
+{
+  "components": {
+    "архив-движок-страницы-расписание-v12": {
+      "id": "архив-движок-страницы-расписание-v12",
+      "name": "Demo",
+      "path": "./src/engine/pages/Schedule/v12/SchedulePage.stories.tsx",
+      "import": "import { SchedulePageV11 } from './SchedulePage';\nimport { SchedulePageV11Site } from './SchedulePageSite';",
+      "stories": {
+        "архив-движок-страницы-расписание-v12--порасписанию": {
+          "id": "архив-движок-страницы-расписание-v12--порасписанию",
+          "name": "По расписанию",
+          "snippet": "const ПоРасписанию = () => <Demo fixture=\"scheduled\" />;",
+          "template": [
+            "const ПоРасписанию = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"scheduled\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--идёт": {
+          "id": "архив-движок-страницы-расписание-v12--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <Demo fixture=\"live_after_event\" />;",
+          "template": [
+            "const Идёт = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"live_after_event\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--данныеустарели": {
+          "id": "архив-движок-страницы-расписание-v12--данныеустарели",
+          "name": "Данные могли устареть",
+          "snippet": "const ДанныеУстарели = () => <Demo fixture=\"stale\" />;",
+          "template": [
+            "const ДанныеУстарели = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"stale\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--нетсвязи": {
+          "id": "архив-движок-страницы-расписание-v12--нетсвязи",
+          "name": "Нет связи с источником",
+          "snippet": "const НетСвязи = () => <Demo fixture=\"offline\" />;",
+          "template": [
+            "const НетСвязи = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--завершён": {
+          "id": "архив-движок-страницы-расписание-v12--завершён",
+          "name": "Завершён",
+          "snippet": "const Завершён = () => <Demo fixture=\"finished\" />;",
+          "template": [
+            "const Завершён = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"finished\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--матчейнет": {
+          "id": "архив-движок-страницы-расписание-v12--матчейнет",
+          "name": "Матчей нет",
+          "snippet": "const МатчейНет = () => <Demo fixture=\"empty\" />;",
+          "template": [
+            "const МатчейНет = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"empty\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--загрузка": {
+          "id": "архив-движок-страницы-расписание-v12--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Demo fixture=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--ошибка": {
+          "id": "архив-движок-страницы-расписание-v12--ошибка",
+          "name": "Ошибка · «Повторить»",
+          "snippet": "const Ошибка = () => <Demo fixture=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--скрытьсчёт": {
+          "id": "архив-движок-страницы-расписание-v12--скрытьсчёт",
+          "name": "Скрывать счёт",
+          "snippet": "const СкрытьСчёт = () => <Demo fixture=\"live_after_event\" spoil />;",
+          "template": [
+            "const СкрытьСчёт = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"live_after_event\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spoil",
+              "text": " spoil",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "spoil"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v12--насайте": {
+          "id": "архив-движок-страницы-расписание-v12--насайте",
+          "name": "На сайте · наши матчи",
+          "snippet": "const НаСайте = () => <SchedulePageV11Site />;",
+          "template": [
+            "const НаСайте = () => <SchedulePageV11Site />;"
+          ],
+          "description": "Как на сайте: наши матчи (база лабы, ‼️ выдуманные идущие) в формате входа GoatScout — тот же путь данных"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

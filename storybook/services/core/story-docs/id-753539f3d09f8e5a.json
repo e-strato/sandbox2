@@ -1,0 +1,45 @@
+{
+  "components": {
+    "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2": {
+      "id": "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2",
+      "name": "Wallet",
+      "path": "./src/common/SiteHeader/Wallet/v2/Wallet.stories.tsx",
+      "import": "import { Wallet } from './Wallet';",
+      "stories": {
+        "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--закрыт": {
+          "id": "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--закрыт",
+          "name": "Закрыт",
+          "snippet": "const Закрыт = () => <Wallet balance={ME.balance} reserved={ME.reserved} predictions={myPredictions()} />;",
+          "template": [
+            "const Закрыт = () => <Wallet balance={ME.balance} reserved={ME.reserved} predictions={myPredictions()} />;"
+          ]
+        },
+        "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--раскрыт": {
+          "id": "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--раскрыт",
+          "name": "Раскрыт",
+          "snippet": "const Раскрыт = () => <Wallet balance={ME.balance} reserved={ME.reserved} predictions={myPredictions()} defaultOpen />;",
+          "template": [
+            "const Раскрыт = () => <Wallet balance={ME.balance} reserved={ME.reserved} predictions={myPredictions()} defaultOpen />;"
+          ]
+        },
+        "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--безрезерва": {
+          "id": "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--безрезерва",
+          "name": "Без зарезервированного",
+          "snippet": "const БезРезерва = () => <Wallet balance={ME.balance} reserved={0} predictions={myPredictions()} />;",
+          "template": [
+            "const БезРезерва = () => <Wallet balance={ME.balance} reserved={0} predictions={myPredictions()} />;"
+          ]
+        },
+        "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--прогноз": {
+          "id": "архив-сайт-общие-шапка-сайта-кошелёк-wallet-v2--прогноз",
+          "name": "Прогноз: +30 в игре → угадал",
+          "snippet": "const Прогноз = () => <Живой />;",
+          "template": [
+            "const Прогноз = () => <Живой />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

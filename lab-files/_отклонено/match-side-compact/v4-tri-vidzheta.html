@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>v4 · Три виджета — стопкой</title>
+<!-- Лаба match-side-compact v4 (17.12, задача 324-9; дирижёр: «все 3 виджета, факты придумать, маленький драфт»; созвон 17.12, блоки 13, 14, 31): правая колонка — «Прогнозы» по содержимому (как v3), «Факты серии» — метка мелко над фактом, 5 последних; драфт карты — пики портретами и баны мелко.
+     Живая страница матча (ui-pages/app.html); «Факты серии» и маленький драфт — макет, вставляется в правую колонку после «Прогнозов» (<template id="side">). «Медиа» скрыта, чтобы видеть три виджета. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #000; } /* вне-токенов: обвязка лабы — фон под страницей */
+  .stage { height: 100%; }
+  .stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<div class="stage"><iframe id="page" title="Страница"></iframe></div>
+
+<!-- слой правок этой версии: вставляется в страницу после её стилей; v1 — пусто -->
+<template id="patch"><style>
+  .mpage__side .engine-predictions.engine-predictions { height: auto; max-height: 424px; }
+  .eng-surface aside.mpage__side .engine-predictions.engine-predictions { flex-grow: 0; }
+  .engine-predictions__stage { flex: none; }
+  .engine-predictions__btns { margin-top: var(--space-16); }
+  .engine-predictions .button--l { --btn-h: 42px; --btn-px: var(--space-16); --btn-pi: var(--space-12); --btn-r: var(--radius-10); --btn-i: 20px; font: var(--type-body-1-medium); }
+
+  .match-media { display: none; }
+  .lab-w { box-sizing: border-box; padding: var(--pad-block); border-radius: var(--radius-widget); background: var(--eng-surface, var(--c-surface)); color: var(--c-text); flex: none; }
+  .lab-w__hd { display: flex; align-items: center; justify-content: space-between; min-height: 28px; margin-bottom: var(--space-8); }
+  .lab-w__t { font: var(--type-body-1-strong); }
+  .lab-w__m { color: var(--c-text-3); font: var(--type-caption-1); }
+  .lab-dr__row { display: grid; grid-template-columns: 20px minmax(0, 1fr); align-items: center; gap: var(--space-8); }
+  .lab-dr__row + .lab-dr__row { margin-top: var(--space-10); }
+  .lab-dr__logo { width: 20px; height: 20px; object-fit: contain; }
+  .lab-dr__picks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-4); }
+  .lab-dr__p { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-4); }
+  .lab-dr__bans { display: flex; gap: var(--space-2); margin-top: var(--space-4); }
+  .lab-dr__b { width: 18px; height: 18px; border-radius: var(--radius-2); filter: grayscale(1); opacity: .45; }
+
+  .lab-f__l { display: flex; flex-direction: column; gap: var(--space-10); margin: 0; padding: 0; list-style: none; }
+  .lab-f__i { display: flex; flex-direction: column; gap: var(--space-2); }
+  .lab-f__i small { color: var(--c-text-3); font: var(--type-caption-2); }
+  .lab-f__i span { font: var(--type-body-1); }
+</style></template>
+<template id="side"><section class="lab-w lab-f"><div class="lab-w__hd"><span class="lab-w__t">Факты серии</span><span class="lab-w__m">9</span></div><ul class="lab-f__l"><li class="lab-f__i"><small>Map 3 · драфт</small><span>Spirit забрали Sven и Invoker первыми</span></li><li class="lab-f__i"><small>Map 2 · MVP</small><span>Larl — Night Stalker, 12 / 1 / 7</span></li><li class="lab-f__i"><small>Map 2 · Top GPM</small><span>Yatoro — 644</span></li><li class="lab-f__i"><small>Map 2</small><span>Победа Team Spirit за 28:34</span></li><li class="lab-f__i"><small>Серия</small><span>Встреча в группе — PARIVISION 2:0</span></li></ul></section><section class="lab-w lab-dr"><div class="lab-w__hd"><span class="lab-w__t">Драфт · Map 3</span><span class="lab-w__m">пики и баны</span></div>
+<div class="lab-dr__row"><img class="lab-dr__logo" src="../_db/img/teams-fit/team-spirit.png" alt="" /><div><div class="lab-dr__picks"><img class="lab-dr__p" src="../gs-match/img/heroes/sven.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/invoker.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/abyssal_underlord.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/winter_wyvern.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/lion.png" alt="" /></div><div class="lab-dr__bans"><img class="lab-dr__b" src="../gs-match/img/heroes/icon/faceless_void.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/puck.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/tidehunter.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/rubick.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/terrorblade.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/luna.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/mars.png" alt="" /></div></div></div>
+<div class="lab-dr__row"><img class="lab-dr__logo" src="../_db/img/teams-fit/parivision.png" alt="" /><div><div class="lab-dr__picks"><img class="lab-dr__p" src="../gs-match/img/heroes/dark_willow.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/mirana.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/doom_bringer.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/ember_spirit.png" alt="" /><img class="lab-dr__p" src="../gs-match/img/heroes/nevermore.png" alt="" /></div><div class="lab-dr__bans"><img class="lab-dr__b" src="../gs-match/img/heroes/icon/storm_spirit.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/earth_spirit.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/tusk.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/medusa.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/beastmaster.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/lina.png" alt="" /><img class="lab-dr__b" src="../gs-match/img/heroes/icon/axe.png" alt="" /></div></div></div></section></template>
+
+<script>
+  const ROUTE = '#/match'
+  const AXES = [{ key: 'lang', name: 'Язык', options: [{ v: 'ru', label: 'RU' }, { v: 'en', label: 'EN' }] }, { key: 'series', name: 'Серия', options: [{ v: '', label: 'Идёт — Map 3 (драфт уже был)' }] }]
+  const S = Object.fromEntries(AXES.map((a) => [a.key, a.options[0].v]))
+  const fr = document.getElementById('page')
+  // страница без запрета узкого окна (в продукте пока html { min-width: 1200px }) + слой правок версии
+  const inject = () => { try { const d = fr.contentDocument; if (!d || d.getElementById('lab-patch')) return
+    const st = d.createElement('style'); st.id = 'lab-patch'; st.textContent = 'html { min-width: 0 !important; }\n' + document.getElementById('patch').content.textContent; d.head.appendChild(st) } catch (e) {} }
+  const src = () => { let r = ROUTE
+    if (S.series) r += '/' + S.series
+    if (S.tour) r += '?tour=' + S.tour
+    return '../ui-pages/app.html?lang=' + S.lang + r }
+  function load() { fr.src = src() }
+
+  const injectSide = () => { try { const d = fr.contentDocument; if (!d || d.getElementById('lab-side')) return
+    const pr = d.querySelector('.mpage__side .engine-predictions'); if (!pr) return
+    const box = d.createElement('div'); box.id = 'lab-side'; box.style.display = 'contents'; box.innerHTML = document.getElementById('side').innerHTML
+    pr.after(box) } catch (e) {} }
+  fr.addEventListener('load', () => { [300, 900, 1800].forEach((t) => setTimeout(injectSide, t)) })
+  fr.addEventListener('load', () => { inject(); setTimeout(inject, 300) })
+  window.LAB = {
+    axes: () => AXES.map((a) => ({ key: a.key, name: a.name, value: S[a.key], options: a.options })),
+    set: (k, v) => { S[k] = v; load() },
+    toggles: () => [], toggle: () => {}, flows: () => [], cur: () => null, go: () => {},
+    caption: () => AXES.map((a) => (a.options.find((o) => o.v === S[a.key]) || {}).label).join(' · '),
+  }
+  load()
+</script>
+</body>
+</html>

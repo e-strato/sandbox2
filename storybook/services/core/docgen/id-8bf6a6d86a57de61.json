@@ -1,0 +1,248 @@
+{
+  "components": {
+    "ядро-атомы-заглушка-загрузки-skeleton-v1": {
+      "id": "ядро-атомы-заглушка-загрузки-skeleton-v1",
+      "path": "./src/atoms/Skeleton/v1/Skeleton.stories.tsx",
+      "name": "Skeleton",
+      "description": "Заглушка на время загрузки (образец — shadcn/ui Skeleton): мерцает; при «уменьшить движение» — стоит. Для скринридера скрыта.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Skeleton",
+        "exportName": "Skeleton",
+        "filePath": "src/atoms/Skeleton/v1/Skeleton.tsx",
+        "props": {
+          "shape": {
+            "name": "shape",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"line\" | \"circle\" | \"block\"",
+              "value": [
+                {
+                  "value": "\"line\""
+                },
+                {
+                  "value": "\"circle\""
+                },
+                {
+                  "value": "\"block\""
+                }
+              ]
+            },
+            "description": "line — строка текста · circle — аватар / лого · block — картинка, карточка",
+            "defaultValue": {
+              "value": "'line'"
+            },
+            "parent": {
+              "name": "SkeletonProps",
+              "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"lg\"",
+              "value": [
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "lg — скругление 14 (заглушка карточки) — сверка ДС 07.12",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProps",
+              "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Ширина: число — px, строка — как в CSS. Нет — line и block на всю ширину",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProps",
+              "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Высота: line — 12, circle — как ширина (32), block — 64",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProps",
+              "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProps",
+              "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProps",
+              "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Skeleton/v1/Skeleton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "shape": {
+          "name": "shape",
+          "description": "line — строка текста · circle — аватар / лого · block — картинка, карточка",
+          "type": {
+            "required": false,
+            "raw": "\"line\" | \"circle\" | \"block\"",
+            "name": "enum",
+            "value": [
+              "line",
+              "circle",
+              "block"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"line\" | \"circle\" | \"block\""
+            },
+            "defaultValue": {
+              "summary": "'line'"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "lg — скругление 14 (заглушка карточки) — сверка ДС 07.12",
+          "type": {
+            "required": false,
+            "raw": "\"lg\"",
+            "name": "enum",
+            "value": [
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\""
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Ширина: число — px, строка — как в CSS. Нет — line и block на всю ширину",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "Высота: line — 12, circle — как ширина (32), block — 64",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        }
+      }
+    }
+  }
+}

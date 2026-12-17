@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-движок-игрок-динамика-playertrend-v1": {
+      "id": "архив-движок-игрок-динамика-playertrend-v1",
+      "name": "PlayerTrend",
+      "path": "./src/engine/player/PlayerTrend/v1/PlayerTrend.stories.tsx",
+      "import": "import { PlayerTrend } from './PlayerTrend';",
+      "stories": {
+        "архив-движок-игрок-динамика-playertrend-v1--pro": {
+          "id": "архив-движок-игрок-динамика-playertrend-v1--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerTrend p={player('pro')} />;",
+          "template": [
+            "const Pro = () => <PlayerTrend p={player('pro')} />;"
+          ]
+        },
+        "архив-движок-игрок-динамика-playertrend-v1--pub": {
+          "id": "архив-движок-игрок-динамика-playertrend-v1--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerTrend p={player('pub')} />;",
+          "template": [
+            "const Pub = () => <PlayerTrend p={player('pub')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

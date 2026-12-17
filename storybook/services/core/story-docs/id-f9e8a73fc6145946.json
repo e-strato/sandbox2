@@ -1,0 +1,738 @@
+{
+  "components": {
+    "движок-турнир-участники-participants-v13": {
+      "id": "движок-турнир-участники-participants-v13",
+      "name": "Participants",
+      "path": "./src/recipes/Participants/v13/Participants.stories.tsx",
+      "import": "import { Participants } from './Participants';",
+      "stories": {
+        "движок-турнир-участники-participants-v13--universe": {
+          "id": "движок-турнир-участники-participants-v13--universe",
+          "name": "Universe Ep. 7 · Зритель",
+          "snippet": "const Universe = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ep7\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const Universe = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ep7\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турнир-участники-participants-v13--universe-ed": {
+          "id": "движок-турнир-участники-participants-v13--universe-ed",
+          "name": "Universe Ep. 7 · Редактор",
+          "snippet": "const UniverseEd = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ep7\"\n    who=\"ed\"\n  />\n);",
+          "template": [
+            "const UniverseEd = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ep7\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"ed\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турнир-участники-participants-v13--ti": {
+          "id": "движок-турнир-участники-participants-v13--ti",
+          "name": "TI 2026 · Зритель",
+          "snippet": "const TI = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ti\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const TI = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турнир-участники-participants-v13--ti-ed": {
+          "id": "движок-турнир-участники-participants-v13--ti-ed",
+          "name": "TI 2026 · Редактор",
+          "snippet": "const TIEd = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ti\"\n    who=\"ed\"\n  />\n);",
+          "template": [
+            "const TIEd = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"ed\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турнир-участники-participants-v13--рейтинг": {
+          "id": "движок-турнир-участники-participants-v13--рейтинг",
+          "name": "Порядок: рейтинг",
+          "snippet": "const Рейтинг = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ti\"\n    who=\"fan\"\n    sort=\"rate\"\n  />\n);",
+          "template": [
+            "const Рейтинг = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sort",
+              "text": "\n    sort=\"rate\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who",
+                "sort"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турнир-участники-participants-v13--загрузка": {
+          "id": "движок-турнир-участники-participants-v13--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ti\"\n    who=\"fan\"\n    status=\"loading\"\n  />\n);",
+          "template": [
+            "const Загрузка = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"loading\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турнир-участники-participants-v13--ошибка": {
+          "id": "движок-турнир-участники-participants-v13--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ti\"\n    who=\"fan\"\n    status=\"error\"\n  />\n);",
+          "template": [
+            "const Ошибка = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турнир-участники-participants-v13--телефонстрока": {
+          "id": "движок-турнир-участники-participants-v13--телефонстрока",
+          "name": "Телефон · строка и раскрытие",
+          "snippet": "const ТелефонСтрока = () => (\n  <Participants\n    look=\"combo\"\n    view=\"list\"\n    rows=\"expand\"\n    expandAll\n    expandLook=\"zdim\"\n    xpLook=\"over\"\n    smallAv\n    phone=\"m1\"\n    tour=\"ti\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const ТелефонСтрока = () => (\n  <Participants",
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": "\n    look=\"combo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows=\"expand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandAll",
+              "text": "\n    expandAll",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "expandLook",
+              "text": "\n    expandLook=\"zdim\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xpLook",
+              "text": "\n    xpLook=\"over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "smallAv",
+              "text": "\n    smallAv",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phone",
+              "text": "\n    phone=\"m1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "look",
+                "view",
+                "rows",
+                "expandAll",
+                "expandLook",
+                "xpLook",
+                "smallAv",
+                "phone",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

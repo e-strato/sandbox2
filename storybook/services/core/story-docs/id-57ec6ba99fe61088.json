@@ -1,0 +1,148 @@
+{
+  "components": {
+    "движок-турниры-таблица-tourstable-v2": {
+      "id": "движок-турниры-таблица-tourstable-v2",
+      "name": "ToursTable",
+      "path": "./src/engine/tournaments/ToursTable/v2/ToursTable.stories.tsx",
+      "import": "import { ToursTable } from './ToursTable';\nimport { tourRows } from '@/engine/tournaments/data';",
+      "stories": {
+        "движок-турниры-таблица-tourstable-v2--всетурниры": {
+          "id": "движок-турниры-таблица-tourstable-v2--всетурниры",
+          "name": "Все турниры · с фильтром",
+          "snippet": "const ВсеТурниры = () => <ToursTable rows={tourRows()} />;",
+          "template": [
+            "const ВсеТурниры = () => <ToursTable",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={tourRows()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турниры-таблица-tourstable-v2--прошедшие": {
+          "id": "движок-турниры-таблица-tourstable-v2--прошедшие",
+          "name": "Прошедшие · как на странице",
+          "snippet": "const Прошедшие = () => (\n  <ToursTable\n    rows={tourRows().filter((t) => t.state === 'done')}\n    title=\"Прошедшие турниры\"\n    filter={false}\n    bare\n  />\n);",
+          "template": [
+            "const Прошедшие = () => (\n  <ToursTable",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={tourRows().filter((t) => t.state === 'done')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Прошедшие турниры\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": "\n    filter={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bare",
+              "text": "\n    bare",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows",
+                "title",
+                "filter",
+                "bare"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турниры-таблица-tourstable-v2--загрузка": {
+          "id": "движок-турниры-таблица-tourstable-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <ToursTable rows={tourRows()} status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <ToursTable",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={tourRows()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турниры-таблица-tourstable-v2--ошибка": {
+          "id": "движок-турниры-таблица-tourstable-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <ToursTable rows={tourRows()} status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <ToursTable",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={tourRows()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

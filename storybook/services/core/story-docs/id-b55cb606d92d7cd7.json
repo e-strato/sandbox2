@@ -1,0 +1,105 @@
+{
+  "components": {
+    "архив-сайт-новости-сторис-stories-v2": {
+      "id": "архив-сайт-новости-сторис-stories-v2",
+      "name": "Stories",
+      "path": "./src/news/Stories/v2/Stories.stories.tsx",
+      "import": "import { Stories } from './Stories';",
+      "stories": {
+        "архив-сайт-новости-сторис-stories-v2--обычный": {
+          "id": "архив-сайт-новости-сторис-stories-v2--обычный",
+          "name": "Обычный",
+          "snippet": "const Обычный = () => <Stories />;",
+          "template": [
+            "const Обычный = () => <Stories",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-сторис-stories-v2--просмотроткрыт": {
+          "id": "архив-сайт-новости-сторис-stories-v2--просмотроткрыт",
+          "name": "Просмотр открыт",
+          "snippet": "const ПросмотрОткрыт = () => <Stories openAt={0} />;",
+          "template": [
+            "const ПросмотрОткрыт = () => <Stories",
+            {
+              "kind": "attr",
+              "arg": "openAt",
+              "text": " openAt={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "openAt"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-сторис-stories-v2--загрузка": {
+          "id": "архив-сайт-новости-сторис-stories-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Stories status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Stories",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-сторис-stories-v2--ошибка": {
+          "id": "архив-сайт-новости-сторис-stories-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Stories status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Stories",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-движок-герой-шапка-herobanner-v1": {
+      "id": "архив-движок-герой-шапка-herobanner-v1",
+      "path": "./src/engine/hero/HeroBanner/v1/HeroBanner.stories.tsx",
+      "name": "HeroBanner",
+      "description": "Страница героя движка (концепт) — шапка-баннер: арт, атрибуты и характеристики, винрейт в пабликах; при прокрутке — общая шапка (лаба hero-base v14). Стоит на странице героя v2.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroBanner",
+        "exportName": "HeroBanner",
+        "filePath": "src/engine/hero/HeroBanner/v1/HeroBanner.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroBannerProps",
+              "fileName": "src/engine/hero/HeroBanner/v1/HeroBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroBanner/v1/HeroBanner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-игрок-активность-playeractivity-v1": {
+      "id": "движок-игрок-активность-playeractivity-v1",
+      "name": "PlayerActivity",
+      "path": "./src/engine/player/PlayerActivity/v1/PlayerActivity.stories.tsx",
+      "import": "import { PlayerActivity } from './PlayerActivity';",
+      "stories": {
+        "движок-игрок-активность-playeractivity-v1--pro": {
+          "id": "движок-игрок-активность-playeractivity-v1--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerActivity p={player('pro')} />;",
+          "template": [
+            "const Pro = () => <PlayerActivity p={player('pro')} />;"
+          ]
+        },
+        "движок-игрок-активность-playeractivity-v1--pub": {
+          "id": "движок-игрок-активность-playeractivity-v1--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerActivity p={player('pub')} />;",
+          "template": [
+            "const Pub = () => <PlayerActivity p={player('pub')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

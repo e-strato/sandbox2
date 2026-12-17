@@ -1,0 +1,389 @@
+{
+  "components": {
+    "архив-ядро-атомы-тег-entitytag-v1": {
+      "id": "архив-ядро-атомы-тег-entitytag-v1",
+      "path": "./src/atoms/EntityTag/v1/EntityTag.stories.tsx",
+      "name": "EntityTag",
+      "description": "Тег сущности — лаба entity-tags v15 (дирижёр 20.11). Плашка — при наведении: наведите на тег.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EntityTag",
+        "exportName": "EntityTag",
+        "filePath": "src/atoms/EntityTag/v1/EntityTag.tsx",
+        "props": {
+          "kind": {
+            "name": "kind",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"team\" | \"player\" | \"tour\" | \"hero\"",
+              "value": [
+                {
+                  "value": "\"team\""
+                },
+                {
+                  "value": "\"player\""
+                },
+                {
+                  "value": "\"tour\""
+                },
+                {
+                  "value": "\"hero\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "id, имя или тег — как в базе",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"s\" | \"m\" | \"l\"",
+              "value": [
+                {
+                  "value": "\"s\""
+                },
+                {
+                  "value": "\"m\""
+                },
+                {
+                  "value": "\"l\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'m'"
+            },
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Подпись вместо названия из базы (короткое имя, тег команды, подпись с ролью)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "end": {
+            "name": "end",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Справа от названия: место, счёт, позиция, стадия — серым, картинки 12",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "pic": {
+            "name": "pic",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Своя картинка вместо картинки из базы (фото с позицией в составе)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Своя ссылка; по умолчанию — из EntityHrefProvider",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "plain": {
+            "name": "plain",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Без ссылки: сущность этой же страницы или тег внутри карточки-ссылки",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "muted": {
+            "name": "muted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Тише: проигравшая команда, выбывший игрок",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v1/EntityTag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "kind": {
+          "name": "kind",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"team\" | \"player\" | \"tour\" | \"hero\"",
+            "name": "enum",
+            "value": [
+              "team",
+              "player",
+              "tour",
+              "hero"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"team\" | \"player\" | \"tour\" | \"hero\""
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "id, имя или тег — как в базе",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"s\" | \"m\" | \"l\"",
+            "name": "enum",
+            "value": [
+              "s",
+              "m",
+              "l"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"s\" | \"m\" | \"l\""
+            },
+            "defaultValue": {
+              "summary": "'m'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Подпись вместо названия из базы (короткое имя, тег команды, подпись с ролью)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "end": {
+          "name": "end",
+          "description": "Справа от названия: место, счёт, позиция, стадия — серым, картинки 12",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "pic": {
+          "name": "pic",
+          "description": "Своя картинка вместо картинки из базы (фото с позицией в составе)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "Своя ссылка; по умолчанию — из EntityHrefProvider",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "plain": {
+          "name": "plain",
+          "description": "Без ссылки: сущность этой же страницы или тег внутри карточки-ссылки",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "muted": {
+          "name": "muted",
+          "description": "Тише: проигравшая команда, выбывший игрок",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

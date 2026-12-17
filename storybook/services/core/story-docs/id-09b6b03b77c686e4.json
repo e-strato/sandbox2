@@ -1,0 +1,37 @@
+{
+  "components": {
+    "движок-команда-обложка-teamcover-v1": {
+      "id": "движок-команда-обложка-teamcover-v1",
+      "name": "TeamCover",
+      "path": "./src/engine/team/TeamCover/v1/TeamCover.stories.tsx",
+      "import": "import { TeamCover } from './TeamCover';",
+      "stories": {
+        "движок-команда-обложка-teamcover-v1--a": {
+          "id": "движок-команда-обложка-teamcover-v1--a",
+          "name": "Team Spirit",
+          "snippet": "const A = () => <TeamCover t={team('team-spirit')} />;",
+          "template": [
+            "const A = () => <TeamCover t={team('team-spirit')} />;"
+          ]
+        },
+        "движок-команда-обложка-teamcover-v1--b": {
+          "id": "движок-команда-обложка-teamcover-v1--b",
+          "name": "Team Liquid",
+          "snippet": "const B = () => <TeamCover t={team('team-liquid')} />;",
+          "template": [
+            "const B = () => <TeamCover t={team('team-liquid')} />;"
+          ]
+        },
+        "движок-команда-обложка-teamcover-v1--телефон": {
+          "id": "движок-команда-обложка-teamcover-v1--телефон",
+          "name": "Телефон · Team Spirit",
+          "snippet": "const Телефон = () => <TeamCover t={team('team-spirit')} />;",
+          "template": [
+            "const Телефон = () => <TeamCover t={team('team-spirit')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

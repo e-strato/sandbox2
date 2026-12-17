@@ -1,0 +1,78 @@
+{
+  "components": {
+    "ядро-фильтр-таблицы-tablefilter-v2": {
+      "id": "ядро-фильтр-таблицы-tablefilter-v2",
+      "path": "./src/common/TableFilter/v2/TableFilter.stories.tsx",
+      "name": "TableFilterv2",
+      "description": "Общий фильтр таблиц v2 (лаба tables-mob v38): по умолчанию спрятан — кнопка «Фильтр» в шапке виджета (число выбранных полей);\nкомпьютер — попап под кнопкой (атом Popover: Esc и клик мимо закрывают), телефон — шторка снизу. Полей немного: 2–3 (дирижёр 17.11).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TableFilter",
+        "exportName": "TableFilter",
+        "filePath": "src/common/TableFilter/v2/TableFilter.tsx",
+        "props": {
+          "f": {
+            "name": "f",
+            "required": true,
+            "type": {
+              "name": "TableFilterState<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/TableFilter/v2/TableFilter.tsx"
+              }
+            ]
+          },
+          "narrow": {
+            "name": "narrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/TableFilter/v2/TableFilter.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T"
+      },
+      "argTypes": {
+        "f": {
+          "name": "f",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TableFilterState<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "TableFilterState<T>"
+            }
+          }
+        },
+        "narrow": {
+          "name": "narrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

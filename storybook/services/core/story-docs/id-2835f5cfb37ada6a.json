@@ -1,0 +1,109 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-сайта-siteheader-v1": {
+      "id": "архив-движок-общие-шапка-сайта-siteheader-v1",
+      "name": "SiteHeader",
+      "path": "./src/engine/common/SiteHeader/v1/SiteHeader.stories.tsx",
+      "import": "import { SiteHeader } from './SiteHeader';",
+      "stories": {
+        "архив-движок-общие-шапка-сайта-siteheader-v1--матчи": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v1--матчи",
+          "name": "Матчи · вошёл",
+          "snippet": "const Матчи = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const Матчи = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v1--турниры": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v1--турниры",
+          "name": "Турниры",
+          "snippet": "const Турниры = () => <SiteHeader active=\"tournaments\" viewer=\"in\" />;",
+          "template": [
+            "const Турниры = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"tournaments\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v1--гость": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v1--гость",
+          "name": "Гость",
+          "snippet": "const Гость = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const Гость = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

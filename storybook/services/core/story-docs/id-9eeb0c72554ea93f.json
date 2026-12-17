@@ -1,0 +1,63 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1": {
+      "id": "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1",
+      "name": "FactsTicker",
+      "path": "./src/engine/schedule/LiveCard/FactsTicker/v1/FactsTicker.stories.tsx",
+      "import": "import { FactsTicker } from './FactsTicker';",
+      "stories": {
+        "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1--факты": {
+          "id": "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1--факты",
+          "name": "Факты",
+          "snippet": "const Факты = () => (\n  <FactsTicker facts={['Решающая карта: победитель — в финал верхней сетки', 'Spirit не проигрывали PARIVISION 6 матчей подряд', 'Yatoro — 3 серии подряд с 10+ убийствами']} />\n);",
+          "template": [
+            "const Факты = () => (\n  <FactsTicker",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": " facts={['Решающая карта: победитель — в финал верхней сетки', 'Spirit не проигрывали PARIVISION 6 матчей подряд', 'Yatoro — 3 серии подряд с 10+ убийствами']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1--один": {
+          "id": "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1--один",
+          "name": "Один факт",
+          "snippet": "const Один = () => <FactsTicker facts={['Гранд-финал TI 2026 — Bo5']} />;",
+          "template": [
+            "const Один = () => <FactsTicker",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": " facts={['Гранд-финал TI 2026 — Bo5']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

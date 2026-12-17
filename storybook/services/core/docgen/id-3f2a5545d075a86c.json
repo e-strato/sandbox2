@@ -1,0 +1,77 @@
+{
+  "components": {
+    "архив-движок-профиль-баллы-по-матчам-profilegraph-v1": {
+      "id": "архив-движок-профиль-баллы-по-матчам-profilegraph-v1",
+      "path": "./src/engine/profile/ProfileGraph/v1/ProfileGraph.stories.tsx",
+      "name": "ProfileGraph",
+      "description": "Профиль пользователя движка (концепт) — «Баллы по матчам». Стоит на странице профиля v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProfileGraph",
+        "exportName": "ProfileGraph",
+        "filePath": "src/engine/profile/ProfileGraph/v1/ProfileGraph.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfileGraph/v1/ProfileGraph.tsx"
+              }
+            ]
+          },
+          "smooth": {
+            "name": "smooth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfileGraph/v1/ProfileGraph.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            }
+          }
+        },
+        "smooth": {
+          "name": "smooth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

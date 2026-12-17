@@ -1,0 +1,85 @@
+{
+  "components": {
+    "архив-сайт-новости-колонки-матча-matchcolumns-v1": {
+      "id": "архив-сайт-новости-колонки-матча-matchcolumns-v1",
+      "name": "MatchColumns",
+      "path": "./src/news/MatchColumns/v1/MatchColumns.stories.tsx",
+      "import": "import { MatchColumns } from './MatchColumns';",
+      "stories": {
+        "архив-сайт-новости-колонки-матча-matchcolumns-v1--обычные": {
+          "id": "архив-сайт-новости-колонки-матча-matchcolumns-v1--обычные",
+          "name": "Обычные",
+          "snippet": "const Обычные = () => <MatchColumns columns={matchColumns(newsData().MM.find((m) => m.state === 'live')!)} />;",
+          "template": [
+            "const Обычные = () => <MatchColumns columns={matchColumns(newsData().MM.find((m) => m.state === 'live')!)} />;"
+          ]
+        },
+        "архив-сайт-новости-колонки-матча-matchcolumns-v1--загрузка": {
+          "id": "архив-сайт-новости-колонки-матча-matchcolumns-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <MatchColumns columns={[]} status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <MatchColumns",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": " columns={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-колонки-матча-matchcolumns-v1--ошибка": {
+          "id": "архив-сайт-новости-колонки-матча-matchcolumns-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <MatchColumns columns={[]} status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <MatchColumns",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": " columns={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

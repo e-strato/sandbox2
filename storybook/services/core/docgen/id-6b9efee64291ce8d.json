@@ -1,0 +1,332 @@
+{
+  "components": {
+    "архив-сайт-турнир-участники-participants-v3": {
+      "id": "архив-сайт-турнир-участники-participants-v3",
+      "path": "./src/tournament/Participants/v3/Participants.stories.tsx",
+      "name": "Participants",
+      "description": "Участники — в главной колонке страницы турнира (1016 на 1440). Состояния песочницы: турнир × «Кто смотрит».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Participants",
+        "exportName": "Participants",
+        "filePath": "src/tournament/Participants/v3/Participants.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/tournament/Participants/v3/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Participants/v3/Participants.tsx"
+              }
+            ]
+          },
+          "who": {
+            "name": "who",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"fan\" | \"ed\"",
+              "value": [
+                {
+                  "value": "\"fan\""
+                },
+                {
+                  "value": "\"ed\""
+                }
+              ]
+            },
+            "description": "Зритель — смотрит; редактор — задаёт посев перетаскиванием, замены (нажатие на игрока), заметки, «Вернуть состав»",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/tournament/Participants/v3/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Participants/v3/Participants.tsx"
+              }
+            ]
+          },
+          "view": {
+            "name": "view",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"teams\" | \"list\" | \"pos\"",
+              "value": [
+                {
+                  "value": "\"teams\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"pos\""
+                }
+              ]
+            },
+            "description": "Вид при открытии: teams — карточки · list — список · pos — по позиции",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/tournament/Participants/v3/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Participants/v3/Participants.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"seed\" | \"rate\" | \"az\"",
+              "value": [
+                {
+                  "value": "\"seed\""
+                },
+                {
+                  "value": "\"rate\""
+                },
+                {
+                  "value": "\"az\""
+                }
+              ]
+            },
+            "description": "Порядок при открытии: seed — посев · rate — рейтинг · az — А–Я",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/tournament/Participants/v3/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Participants/v3/Participants.tsx"
+              }
+            ]
+          },
+          "collapsed": {
+            "name": "collapsed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Составы свёрнуты при открытии",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/tournament/Participants/v3/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Participants/v3/Participants.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных (по умолчанию ready)",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/tournament/Participants/v3/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Participants/v3/Participants.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Повторить» в состоянии error",
+            "defaultValue": null,
+            "parent": {
+              "name": "ParticipantsProps",
+              "fileName": "src/tournament/Participants/v3/Participants.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Participants/v3/Participants.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "who": {
+          "name": "who",
+          "description": "Зритель — смотрит; редактор — задаёт посев перетаскиванием, замены (нажатие на игрока), заметки, «Вернуть состав»",
+          "type": {
+            "required": true,
+            "raw": "\"fan\" | \"ed\"",
+            "name": "enum",
+            "value": [
+              "fan",
+              "ed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"fan\" | \"ed\""
+            }
+          }
+        },
+        "view": {
+          "name": "view",
+          "description": "Вид при открытии: teams — карточки · list — список · pos — по позиции",
+          "type": {
+            "required": false,
+            "raw": "\"teams\" | \"list\" | \"pos\"",
+            "name": "enum",
+            "value": [
+              "teams",
+              "list",
+              "pos"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"teams\" | \"list\" | \"pos\""
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "Порядок при открытии: seed — посев · rate — рейтинг · az — А–Я",
+          "type": {
+            "required": false,
+            "raw": "\"seed\" | \"rate\" | \"az\"",
+            "name": "enum",
+            "value": [
+              "seed",
+              "rate",
+              "az"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"seed\" | \"rate\" | \"az\""
+            }
+          }
+        },
+        "collapsed": {
+          "name": "collapsed",
+          "description": "Составы свёрнуты при открытии",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных (по умолчанию ready)",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "«Повторить» в состоянии error",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "components": {
+    "движок-страницы-игрок-v2-·-концепт": {
+      "id": "движок-страницы-игрок-v2-·-концепт",
+      "path": "./src/engine/pages/Player/v2/PlayerPage.stories.tsx",
+      "name": "PlayerPage",
+      "description": "Страница игрока движка — ‼️ концепт (лаба player-page v31). «Игрок»: про (Yatoro, TI 2026) или паблик (пример). Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerPage",
+        "exportName": "PlayerPage",
+        "filePath": "src/engine/pages/Player/v2/PlayerPage.tsx",
+        "props": {
+          "who": {
+            "name": "who",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pro\" | \"pub\"",
+              "value": [
+                {
+                  "value": "\"pro\""
+                },
+                {
+                  "value": "\"pub\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerPageProps",
+              "fileName": "src/engine/pages/Player/v2/PlayerPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Player/v2/PlayerPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "PlayerPageProps",
+              "fileName": "src/engine/pages/Player/v2/PlayerPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Player/v2/PlayerPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => undefined"
+            },
+            "parent": {
+              "name": "PlayerPageProps",
+              "fileName": "src/engine/pages/Player/v2/PlayerPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Player/v2/PlayerPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "who": {
+          "name": "who",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pro\" | \"pub\"",
+            "name": "enum",
+            "value": [
+              "pro",
+              "pub"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pro\" | \"pub\""
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            },
+            "defaultValue": {
+              "summary": "() => undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

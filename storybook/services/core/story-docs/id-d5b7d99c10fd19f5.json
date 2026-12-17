@@ -1,0 +1,198 @@
+{
+  "components": {
+    "архив-сайт-турнир-статистика-героев-herostats-v2": {
+      "id": "архив-сайт-турнир-статистика-героев-herostats-v2",
+      "name": "HeroStats",
+      "path": "./src/tournament/HeroStats/v2/HeroStats.stories.tsx",
+      "import": "import { HeroStats } from './HeroStats';",
+      "stories": {
+        "архив-сайт-турнир-статистика-героев-herostats-v2--universe": {
+          "id": "архив-сайт-турнир-статистика-героев-herostats-v2--universe",
+          "name": "Universe Ep. 7",
+          "snippet": "const Universe = () => <HeroStats tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-статистика-героев-herostats-v2--ti": {
+          "id": "архив-сайт-турнир-статистика-героев-herostats-v2--ti",
+          "name": "TI 2026",
+          "snippet": "const TI = () => <HeroStats tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-статистика-героев-herostats-v2--попикам": {
+          "id": "архив-сайт-турнир-статистика-героев-herostats-v2--попикам",
+          "name": "Сортировка: пики",
+          "snippet": "const ПоПикам = () => <HeroStats tour=\"ep7\" sort=\"p\" />;",
+          "template": [
+            "const ПоПикам = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sort",
+              "text": " sort=\"p\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "sort"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-статистика-героев-herostats-v2--поимени": {
+          "id": "архив-сайт-турнир-статистика-героев-herostats-v2--поимени",
+          "name": "Сортировка: герой А–Я",
+          "snippet": "const ПоИмени = () => <HeroStats tour=\"ep7\" sort=\"n\" dir={1} />;",
+          "template": [
+            "const ПоИмени = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sort",
+              "text": " sort=\"n\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dir",
+              "text": " dir={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "sort",
+                "dir"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-статистика-героев-herostats-v2--загрузка": {
+          "id": "архив-сайт-турнир-статистика-героев-herostats-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <HeroStats tour=\"ti\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-статистика-героев-herostats-v2--ошибка": {
+          "id": "архив-сайт-турнир-статистика-героев-herostats-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <HeroStats tour=\"ti\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

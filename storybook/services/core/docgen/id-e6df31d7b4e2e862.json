@@ -1,0 +1,154 @@
+{
+  "components": {
+    "движок-страницы-юридическая-legalpage-v1": {
+      "id": "движок-страницы-юридическая-legalpage-v1",
+      "path": "./src/engine/pages/Legal/v1/LegalPage.stories.tsx",
+      "name": "LegalPage",
+      "description": "Юридическая страница (лаба account-menu v11, GS-014): соглашение и политика — шаблон «заголовок + текст», тексты — рыба",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LegalPage",
+        "exportName": "LegalPage",
+        "filePath": "src/engine/pages/Legal/v1/LegalPage.tsx",
+        "props": {
+          "doc": {
+            "name": "doc",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"terms\" | \"privacy\"",
+              "value": [
+                {
+                  "value": "\"terms\""
+                },
+                {
+                  "value": "\"privacy\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LegalPageProps",
+              "fileName": "src/engine/pages/Legal/v1/LegalPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Legal/v1/LegalPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "LegalPageProps",
+              "fileName": "src/engine/pages/Legal/v1/LegalPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Legal/v1/LegalPage.tsx"
+              }
+            ]
+          },
+          "date": {
+            "name": "date",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'01.12.2026'"
+            },
+            "parent": {
+              "name": "LegalPageProps",
+              "fileName": "src/engine/pages/Legal/v1/LegalPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Legal/v1/LegalPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "doc": {
+          "name": "doc",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"terms\" | \"privacy\"",
+            "name": "enum",
+            "value": [
+              "terms",
+              "privacy"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"terms\" | \"privacy\""
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "date": {
+          "name": "date",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'01.12.2026'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

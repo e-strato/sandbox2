@@ -1,0 +1,45 @@
+{
+  "components": {
+    "движок-турниры-календарь-calendar-v13": {
+      "id": "движок-турниры-календарь-calendar-v13",
+      "name": "Calendar",
+      "path": "./src/engine/tournaments/Calendar/v13/Calendar.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { Calendar } from './Calendar';",
+      "stories": {
+        "движок-турниры-календарь-calendar-v13--месяц": {
+          "id": "движок-турниры-календарь-calendar-v13--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => <Demo mode=\"month\" />;",
+          "template": [
+            "const Месяц = () => <Demo mode=\"month\" />;"
+          ]
+        },
+        "движок-турниры-календарь-calendar-v13--сверху": {
+          "id": "движок-турниры-календарь-calendar-v13--сверху",
+          "name": "Месяц · над прошлым месяцем — кнопка (пролистай вверх)",
+          "snippet": "const Сверху = () => <Demo mode=\"month\" top />;",
+          "template": [
+            "const Сверху = () => <Demo mode=\"month\" top />;"
+          ]
+        },
+        "движок-турниры-календарь-calendar-v13--год": {
+          "id": "движок-турниры-календарь-calendar-v13--год",
+          "name": "Год",
+          "snippet": "const Год = () => <Demo mode=\"year\" />;",
+          "template": [
+            "const Год = () => <Demo mode=\"year\" />;"
+          ]
+        },
+        "движок-турниры-календарь-calendar-v13--телефон": {
+          "id": "движок-турниры-календарь-calendar-v13--телефон",
+          "name": "Телефон · месяц",
+          "snippet": "const Телефон = () => <Demo mode=\"month\" />;",
+          "template": [
+            "const Телефон = () => <Demo mode=\"month\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

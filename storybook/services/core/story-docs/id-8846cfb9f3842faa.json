@@ -1,0 +1,63 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-eventfeed-v2": {
+      "id": "движок-расписание-карточка-матча-eventfeed-v2",
+      "name": "Demo",
+      "path": "./src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.stories.tsx",
+      "import": "import { EventFeed } from './EventFeed';",
+      "stories": {
+        "движок-расписание-карточка-матча-eventfeed-v2--лента": {
+          "id": "движок-расписание-карточка-матча-eventfeed-v2--лента",
+          "name": "События карты",
+          "snippet": "const Лента = () => <EventFeed fixture=\"event_feed\" />;",
+          "template": [
+            "const Лента = () => <EventFeed",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"event_feed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-eventfeed-v2--пусто": {
+          "id": "движок-расписание-карточка-матча-eventfeed-v2--пусто",
+          "name": "Событий пока нет",
+          "snippet": "const Пусто = () => <EventFeed fixture=\"live_after_event\" />;",
+          "template": [
+            "const Пусто = () => <EventFeed",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"live_after_event\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

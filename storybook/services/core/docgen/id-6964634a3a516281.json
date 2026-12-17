@@ -1,0 +1,89 @@
+{
+  "components": {
+    "архив-сайт-новости-заголовок-страницы-pagehead-v1": {
+      "id": "архив-сайт-новости-заголовок-страницы-pagehead-v1",
+      "path": "./src/news/PageHead/v1/PageHead.stories.tsx",
+      "name": "PageHead",
+      "description": "Заголовок страницы «Новости» + переключатель игр «Dota 2 ▾» (список «Мои игры» с галочками — атом Popover, фокус остаётся на кнопке; ‼️ данные только по Dota 2).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PageHead",
+        "exportName": "PageHead",
+        "filePath": "src/news/PageHead/v1/PageHead.tsx",
+        "props": {
+          "note": {
+            "name": "note",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись справа: «cybersport.ru · 10–21 августа»",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageHeadProps",
+              "fileName": "src/news/PageHead/v1/PageHead.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/PageHead/v1/PageHead.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Открыт список игр (для истории)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PageHeadProps",
+              "fileName": "src/news/PageHead/v1/PageHead.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/PageHead/v1/PageHead.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "note": {
+          "name": "note",
+          "description": "Подпись справа: «cybersport.ru · 10–21 августа»",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Открыт список игр (для истории)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

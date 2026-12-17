@@ -1,0 +1,263 @@
+{
+  "components": {
+    "движок-матч-драфт-mapdraft-v3": {
+      "id": "движок-матч-драфт-mapdraft-v3",
+      "path": "./src/engine/match/MapDraft/v3/MapDraft.stories.tsx",
+      "name": "MapDraft",
+      "description": "Драфт карты движка v2 — лаба match-draft v19 (09.12): v1 + конец драфта по фазам. На странице — во вкладке карты движка (engine/match/MapTab), она раскрывает график.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapDraft",
+        "exportName": "MapDraft",
+        "filePath": "src/engine/match/MapDraft/v3/MapDraft.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "особый случай матча: драфта нет ни в одном",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "ход, на котором драфт стоит (−1 — до драфта, 24 — готов): для историй и снимков; не задан — идёт сам",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+              }
+            ]
+          },
+          "random": {
+            "name": "random",
+            "required": false,
+            "type": {
+              "name": "{ i: number; key: string; }"
+            },
+            "description": "Героя за команду выбрала система (резерв кончился): номер хода (0…23) и герой — на карточке «Случайный»",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+              }
+            ]
+          },
+          "onPhase": {
+            "name": "onPhase",
+            "required": false,
+            "type": {
+              "name": "(ph: DraftPhase) => void"
+            },
+            "description": "Фаза конца драфта — наверх (вкладке карты и странице). «Пики готовы» — сразу end",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapDraft/v3/MapDraft.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "особый случай матча: драфта нет ни в одном",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "ход, на котором драфт стоит (−1 — до драфта, 24 — готов): для историй и снимков; не задан — идёт сам",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "random": {
+          "name": "random",
+          "description": "Героя за команду выбрала система (резерв кончился): номер хода (0…23) и герой — на карточке «Случайный»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ i: number; key: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ i: number; key: string; }"
+            }
+          }
+        },
+        "onPhase": {
+          "name": "onPhase",
+          "description": "Фаза конца драфта — наверх (вкладке карты и странице). «Пики готовы» — сразу end",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(ph: DraftPhase) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(ph: DraftPhase) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

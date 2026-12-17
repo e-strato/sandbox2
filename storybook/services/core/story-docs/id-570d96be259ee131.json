@@ -1,0 +1,21 @@
+{
+  "components": {
+    "движок-профиль-прогнозы-profilepredictions-v1": {
+      "id": "движок-профиль-прогнозы-profilepredictions-v1",
+      "name": "ProfilePredictions",
+      "path": "./src/engine/profile/ProfilePredictions/v1/ProfilePredictions.stories.tsx",
+      "import": "import { ProfilePredictions } from './ProfilePredictions';",
+      "stories": {
+        "движок-профиль-прогнозы-profilepredictions-v1--месяц": {
+          "id": "движок-профиль-прогнозы-profilepredictions-v1--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => { const p = profile(\"month\"); return <ProfilePredictions p={{ ...p, series: [...openSeries(), ...p.series] }} /> };",
+          "template": [
+            "const Месяц = () => { const p = profile(\"month\"); return <ProfilePredictions p={{ ...p, series: [...openSeries(), ...p.series] }} /> };"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

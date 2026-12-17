@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-команда-на-турнире-teamtotals-v1": {
+      "id": "движок-команда-на-турнире-teamtotals-v1",
+      "name": "TeamTotals",
+      "path": "./src/engine/team/TeamTotals/v1/TeamTotals.stories.tsx",
+      "import": "import { TeamTotals } from './TeamTotals';",
+      "stories": {
+        "движок-команда-на-турнире-teamtotals-v1--spirit": {
+          "id": "движок-команда-на-турнире-teamtotals-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamTotals t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamTotals t={team('team-spirit')} />;"
+          ]
+        },
+        "движок-команда-на-турнире-teamtotals-v1--liquid": {
+          "id": "движок-команда-на-турнире-teamtotals-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamTotals t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamTotals t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

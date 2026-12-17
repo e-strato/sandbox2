@@ -1,0 +1,52 @@
+{
+  "components": {
+    "engine-tournament-tourteams-v1-tourteams": {
+      "id": "engine-tournament-tourteams-v1-tourteams",
+      "path": "./src/engine/tournament/TourTeams/v1/TourTeams.stories.tsx",
+      "name": "TourTeams",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TourTeams",
+        "exportName": "TourTeams",
+        "filePath": "src/engine/tournament/TourTeams/v1/TourTeams.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "TourV"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourTeamsProps",
+              "fileName": "src/engine/tournament/TourTeams/v1/TourTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/TourTeams/v1/TourTeams.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TourV"
+          },
+          "table": {
+            "type": {
+              "summary": "TourV"
+            }
+          }
+        }
+      }
+    }
+  }
+}

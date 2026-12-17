@@ -1,0 +1,294 @@
+{
+  "components": {
+    "архив-сайт-новости-главное-top-v1": {
+      "id": "архив-сайт-новости-главное-top-v1",
+      "path": "./src/news/Top/v1/Top.stories.tsx",
+      "name": "Top",
+      "description": "«Главное» (лаба .n2-top is-eq is-fill is-low is-under): три равные колонки 460 px — мелкие · слайдер · 2 средние.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Top",
+        "exportName": "Top",
+        "filePath": "src/news/Top/v1/Top.tsx",
+        "props": {
+          "list": {
+            "name": "list",
+            "required": true,
+            "type": {
+              "name": "NewsRowProps[]",
+              "element": {
+                "name": "NewsRowProps"
+              }
+            },
+            "description": "Первая колонка — 5 мелких",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopProps",
+              "fileName": "src/news/Top/v1/Top.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Top/v1/Top.tsx"
+              }
+            ]
+          },
+          "main": {
+            "name": "main",
+            "required": true,
+            "type": {
+              "name": "TopItem[]",
+              "element": {
+                "name": "TopItem"
+              }
+            },
+            "description": "Слайдер — 5 главных с фото, смена каждые 6 с (наведение — стоп)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopProps",
+              "fileName": "src/news/Top/v1/Top.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Top/v1/Top.tsx"
+              }
+            ]
+          },
+          "meds": {
+            "name": "meds",
+            "required": true,
+            "type": {
+              "name": "TopItem[]",
+              "element": {
+                "name": "TopItem"
+              }
+            },
+            "description": "Справа — 2 средние с фото",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopProps",
+              "fileName": "src/news/Top/v1/Top.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Top/v1/Top.tsx"
+              }
+            ]
+          },
+          "fresh": {
+            "name": "fresh",
+            "required": false,
+            "type": {
+              "name": "NewsRowProps | null | undefined"
+            },
+            "description": "Через 4 с сверху приходит новая новость «Новое» (один раз), нижняя уходит",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopProps",
+              "fileName": "src/news/Top/v1/Top.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Top/v1/Top.tsx"
+              }
+            ]
+          },
+          "onFreshShown": {
+            "name": "onFreshShown",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopProps",
+              "fileName": "src/news/Top/v1/Top.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Top/v1/Top.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — три колонки заглушками · error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "TopProps",
+              "fileName": "src/news/Top/v1/Top.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Top/v1/Top.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopProps",
+              "fileName": "src/news/Top/v1/Top.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Top/v1/Top.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "list": {
+          "name": "list",
+          "description": "Первая колонка — 5 мелких",
+          "type": {
+            "required": true,
+            "raw": "NewsRowProps[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NewsRowProps"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "NewsRowProps[]"
+            }
+          }
+        },
+        "main": {
+          "name": "main",
+          "description": "Слайдер — 5 главных с фото, смена каждые 6 с (наведение — стоп)",
+          "type": {
+            "required": true,
+            "raw": "TopItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TopItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TopItem[]"
+            }
+          }
+        },
+        "meds": {
+          "name": "meds",
+          "description": "Справа — 2 средние с фото",
+          "type": {
+            "required": true,
+            "raw": "TopItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TopItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TopItem[]"
+            }
+          }
+        },
+        "fresh": {
+          "name": "fresh",
+          "description": "Через 4 с сверху приходит новая новость «Новое» (один раз), нижняя уходит",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "NewsRowProps | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "NewsRowProps | null | undefined"
+            }
+          }
+        },
+        "onFreshShown": {
+          "name": "onFreshShown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — три колонки заглушками · error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

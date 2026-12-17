@@ -1,0 +1,247 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-livecard-v1": {
+      "id": "архив-движок-расписание-карточка-матча-livecard-v1",
+      "path": "./src/engine/schedule/LiveCard/v1/LiveCard.stories.tsx",
+      "name": "Demo",
+      "description": "Карточка матча в списке «Матчи»",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LiveCard",
+        "exportName": "LiveCard",
+        "filePath": "src/engine/schedule/LiveCard/v1/LiveCard.tsx",
+        "props": {
+          "m": {
+            "name": "m",
+            "required": true,
+            "type": {
+              "name": "LiveMatch"
+            },
+            "description": "Матч (формат — liveData.ts)",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сейчас, мс — для отсчёта до матча",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Данные: ready — карточка · loading — заглушки по форме · error — «Не удалось загрузить» и «Повторить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Повторить» в состоянии error",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+              }
+            ]
+          },
+          "kase": {
+            "name": "kase",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"startDelay\" | \"waiting\" | \"delayed\" | \"cancel\" | \"subMatch\" | \"subTour\" | \"between\" | \"nodata\" | \"offline\"",
+              "value": [
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                },
+                {
+                  "value": "\"between\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                }
+              ]
+            },
+            "description": "Особый случай: задержка, ждём старта, перенос, отмена, замена, стенд-ин, между картами, нет данных, нет данных и трансляции",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v1/LiveCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "m": {
+          "name": "m",
+          "description": "Матч (формат — liveData.ts)",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LiveMatch"
+          },
+          "table": {
+            "type": {
+              "summary": "LiveMatch"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "Сейчас, мс — для отсчёта до матча",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Данные: ready — карточка · loading — заглушки по форме · error — «Не удалось загрузить» и «Повторить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "Нажали «Повторить» в состоянии error",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "kase": {
+          "name": "kase",
+          "description": "Особый случай: задержка, ждём старта, перенос, отмена, замена, стенд-ин, между картами, нет данных, нет данных и трансляции",
+          "type": {
+            "required": false,
+            "raw": "\"startDelay\" | \"waiting\" | \"delayed\" | \"cancel\" | \"subMatch\" | \"subTour\" | \"between\" | \"nodata\" | \"offline\"",
+            "name": "enum",
+            "value": [
+              "startDelay",
+              "waiting",
+              "delayed",
+              "cancel",
+              "subMatch",
+              "subTour",
+              "between",
+              "nodata",
+              "offline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"startDelay\" | \"waiting\" | \"delayed\" | \"cancel\" | \"subMatch\" | \"subTour\" | \"between\" | \"nodata\" | \"offline\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

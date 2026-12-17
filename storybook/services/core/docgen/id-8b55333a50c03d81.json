@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-герой-стороны-herosides-v1": {
+      "id": "движок-герой-стороны-herosides-v1",
+      "path": "./src/engine/hero/HeroSides/v1/HeroSides.stories.tsx",
+      "name": "HeroSides",
+      "description": "Страница героя движка (концепт) — «Стороны». Стоит на странице героя v1. Герои — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroSides",
+        "exportName": "HeroSides",
+        "filePath": "src/engine/hero/HeroSides/v1/HeroSides.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroSidesProps",
+              "fileName": "src/engine/hero/HeroSides/v1/HeroSides.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroSides/v1/HeroSides.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "components": {
+    "архив-сайт-турнир-участники-participants-v3": {
+      "id": "архив-сайт-турнир-участники-participants-v3",
+      "name": "Participants",
+      "path": "./src/tournament/Participants/v3/Participants.stories.tsx",
+      "import": "import { Participants } from './Participants';",
+      "stories": {
+        "архив-сайт-турнир-участники-participants-v3--universe": {
+          "id": "архив-сайт-турнир-участники-participants-v3--universe",
+          "name": "Universe Ep. 7 · Зритель",
+          "snippet": "const Universe = () => <Participants tour=\"ep7\" who=\"fan\" />;",
+          "template": [
+            "const Universe = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--universe-ed": {
+          "id": "архив-сайт-турнир-участники-participants-v3--universe-ed",
+          "name": "Universe Ep. 7 · Редактор",
+          "snippet": "const UniverseEd = () => <Participants tour=\"ep7\" who=\"ed\" />;",
+          "template": [
+            "const UniverseEd = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"ed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--ti": {
+          "id": "архив-сайт-турнир-участники-participants-v3--ti",
+          "name": "TI 2026 · Зритель",
+          "snippet": "const TI = () => <Participants tour=\"ti\" who=\"fan\" />;",
+          "template": [
+            "const TI = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--ti-ed": {
+          "id": "архив-сайт-турнир-участники-participants-v3--ti-ed",
+          "name": "TI 2026 · Редактор",
+          "snippet": "const TIEd = () => <Participants tour=\"ti\" who=\"ed\" />;",
+          "template": [
+            "const TIEd = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"ed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--список": {
+          "id": "архив-сайт-турнир-участники-participants-v3--список",
+          "name": "Вид: список",
+          "snippet": "const Список = () => <Participants tour=\"ti\" who=\"fan\" view=\"list\" />;",
+          "template": [
+            "const Список = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": " view=\"list\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who",
+                "view"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--списокред": {
+          "id": "архив-сайт-турнир-участники-participants-v3--списокред",
+          "name": "Вид: список · Редактор",
+          "snippet": "const СписокРед = () => <Participants tour=\"ti\" who=\"ed\" view=\"list\" />;",
+          "template": [
+            "const СписокРед = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"ed\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": " view=\"list\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who",
+                "view"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--попозиции": {
+          "id": "архив-сайт-турнир-участники-participants-v3--попозиции",
+          "name": "Вид: по позиции",
+          "snippet": "const ПоПозиции = () => <Participants tour=\"ti\" who=\"fan\" view=\"pos\" />;",
+          "template": [
+            "const ПоПозиции = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": " view=\"pos\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who",
+                "view"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--свёрнуто": {
+          "id": "архив-сайт-турнир-участники-participants-v3--свёрнуто",
+          "name": "Составы свёрнуты",
+          "snippet": "const Свёрнуто = () => <Participants tour=\"ep7\" who=\"fan\" collapsed />;",
+          "template": [
+            "const Свёрнуто = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsed",
+              "text": " collapsed",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who",
+                "collapsed"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--рейтинг": {
+          "id": "архив-сайт-турнир-участники-participants-v3--рейтинг",
+          "name": "Порядок: рейтинг",
+          "snippet": "const Рейтинг = () => <Participants tour=\"ti\" who=\"fan\" sort=\"rate\" />;",
+          "template": [
+            "const Рейтинг = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sort",
+              "text": " sort=\"rate\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who",
+                "sort"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--загрузка": {
+          "id": "архив-сайт-турнир-участники-participants-v3--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Participants tour=\"ti\" who=\"fan\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-участники-participants-v3--ошибка": {
+          "id": "архив-сайт-турнир-участники-participants-v3--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Participants tour=\"ti\" who=\"fan\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Participants",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

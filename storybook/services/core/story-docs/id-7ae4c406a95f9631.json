@@ -1,0 +1,98 @@
+{
+  "components": {
+    "ядро-атомы-фото-игрока-playerphoto-v2": {
+      "id": "ядро-атомы-фото-игрока-playerphoto-v2",
+      "name": "PlayerPhoto",
+      "path": "./src/atoms/PlayerPhoto/v2/PlayerPhoto.stories.tsx",
+      "import": "import { PlayerPhoto } from './PlayerPhoto';",
+      "stories": {
+        "ядро-атомы-фото-игрока-playerphoto-v2--спозицией": {
+          "id": "ядро-атомы-фото-игрока-playerphoto-v2--спозицией",
+          "name": "С позицией",
+          "snippet": "const СПозицией = () => (\n  <PlayerPhoto player=\"saksa\" size={40} radius={8} pos={5} />\n);",
+          "template": [
+            "const СПозицией = () => (\n  <PlayerPhoto",
+            {
+              "kind": "attr",
+              "arg": "player",
+              "text": " player=\"saksa\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": " radius={8}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pos",
+              "text": " pos={5}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "player",
+                "size",
+                "radius",
+                "pos"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-фото-игрока-playerphoto-v2--крупное": {
+          "id": "ядро-атомы-фото-игрока-playerphoto-v2--крупное",
+          "name": "Крупное",
+          "snippet": "const Крупное = () => <PlayerPhoto player=\"gpk\" size={72} radius={12} />;",
+          "template": [
+            "const Крупное = () => <PlayerPhoto",
+            {
+              "kind": "attr",
+              "arg": "player",
+              "text": " player=\"gpk\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={72}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "radius",
+              "text": " radius={12}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "player",
+                "size",
+                "radius"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

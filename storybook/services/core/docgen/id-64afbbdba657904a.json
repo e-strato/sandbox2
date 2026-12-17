@@ -1,0 +1,93 @@
+{
+  "components": {
+    "архив-движок-турниры-избранные-featured-v1": {
+      "id": "архив-движок-турниры-избранные-featured-v1",
+      "path": "./src/engine/tournaments/Featured/v1/Featured.stories.tsx",
+      "name": "Featured",
+      "description": "Главные турниры обложками (концепт gs-calendar v3+, обложки dltv.org): Tier 1, не прошедшие, ближайшие 4.\nКомпьютер — 4 в ряд, телефон — лентой с прокруткой вбок.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Featured",
+        "exportName": "Featured",
+        "filePath": "src/engine/tournaments/Featured/v1/Featured.tsx",
+        "props": {
+          "tours": {
+            "name": "tours",
+            "required": true,
+            "type": {
+              "name": "TourRow[]",
+              "element": {
+                "name": "TourRow"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeaturedProps",
+              "fileName": "src/engine/tournaments/Featured/v1/Featured.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Featured/v1/Featured.tsx"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(t: TourRow) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeaturedProps",
+              "fileName": "src/engine/tournaments/Featured/v1/Featured.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/Featured/v1/Featured.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tours": {
+          "name": "tours",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TourRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourRow[]"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: TourRow) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: TourRow) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

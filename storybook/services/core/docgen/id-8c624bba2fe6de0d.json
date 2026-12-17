@@ -1,0 +1,303 @@
+{
+  "components": {
+    "архив-сайт-матч-карта-драфт-mapdraft-v2": {
+      "id": "архив-сайт-матч-карта-драфт-mapdraft-v2",
+      "path": "./src/match/MapDraft/v2/MapDraft.stories.tsx",
+      "name": "MapDraft",
+      "description": "Драфт по центру вместо графика (лаба w-draft-2 v40 «mirror», код ../w-draft-2/_wd2.js): две половины зеркально, как в Доте — название, пики, баны мельче;\nшанс по драфту полосой с меткой; сверху — таймер хода. Ход — 1,5 с. Всё выбрано — таймер гаснет, через 5 с итог уменьшается и уезжает к низу графика.\n«Пики готовы» (pre) — сразу внизу, без анимации. Корень — position: absolute на всё поле графика (родитель — position: relative).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapDraft",
+        "exportName": "MapDraft",
+        "filePath": "src/match/MapDraft/v2/MapDraft.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+              }
+            ]
+          },
+          "startStep": {
+            "name": "startStep",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "с какого хода начать (0–24); 24 — всё выбрано: итог, через 5 с блок уезжает к низу",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "ход и секунды таймера — заданы: драфт стоит на месте (для сверки и снимков)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+              }
+            ]
+          },
+          "dockX": {
+            "name": "dockX",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "сдвиг итога по горизонтали внизу графика — к центру поля без колонки подписей справа (в лабе −15,5 при ширине 1016)",
+            "defaultValue": {
+              "value": "-15.5"
+            },
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "особый случай (лаба ?case=…): драфта нет ни в одном — при «Нет данных» на вкладке идущая карта, в остальных вкладки карты нет",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "MapDraftProps",
+              "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/MapDraft/v2/MapDraft.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "startStep": {
+          "name": "startStep",
+          "description": "с какого хода начать (0–24); 24 — всё выбрано: итог, через 5 с блок уезжает к низу",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "ход и секунды таймера — заданы: драфт стоит на месте (для сверки и снимков)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "dockX": {
+          "name": "dockX",
+          "description": "сдвиг итога по горизонтали внизу графика — к центру поля без колонки подписей справа (в лабе −15,5 при ширине 1016)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "-15.5"
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "особый случай (лаба ?case=…): драфта нет ни в одном — при «Нет данных» на вкладке идущая карта, в остальных вкладки карты нет",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

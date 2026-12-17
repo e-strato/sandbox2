@@ -1,0 +1,421 @@
+{
+  "components": {
+    "архив-движок-матч-шапка-матча-header-v4": {
+      "id": "архив-движок-матч-шапка-матча-header-v4",
+      "path": "./src/engine/match/Header/v4/Header.stories.tsx",
+      "name": "Живая",
+      "description": "v3 (18.11, задача 48-34): вместо «Map 1 / 2 / 3» — сыгранная карта: лого победителя и кубок; идущая — точка и минута; не начатая — замок\n(номер карты — в подсказке); справа от вкладок — слот настроек графика (57-43).\nv2 (18.11, Claude-A): турнир, время и Bo убраны — они в общей шапке страницы MatchPageHeader (лаба page-header); остались «поделиться» и вкладки «Статистика · Map N».\nv1: Шапка матча для движка — копия сайтовой (match/Header v1) без «назад» (дирижёр 17.11). Дальше — хлебные крошки.\nШапка матча — верхняя полоса главной колонки (лаба .bw-bar: w-top «2 строки в одну» + w-series/w-header-3 вкладки серии).\nСлева «назад», игра, турнир с временем и Bo, «поделиться»; справа вкладки «Статистика · Map 1…N» с подвижной подложкой.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Header",
+        "exportName": "Header",
+        "filePath": "src/engine/match/Header/v4/Header.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "Особый случай матча (лаба ?case=…): announce · delayed · cancel — при pre0; nodata · offline — при live12 и live",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Открытая вкладка: 0 — «Статистика», 1…N — карта. Нет — как в лабе при входе (SERIES_BY_STATE)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(v: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "onShare": {
+            "name": "onShare",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — «назад» и полосы вместо турнира и вкладок · error — «Не удалось загрузить» и «Повторить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Повторить» (status = error)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "settings": {
+            "name": "settings",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Справа от вкладок — кнопка настроек графика (страница матча движка v2, 57-43)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          },
+          "statLabel": {
+            "name": "statLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись вкладки 0. Нет — «Статистика» (лаба match-engine-fixes v13: «О серии», задача 49-35)",
+            "defaultValue": {
+              "value": "t('match:header.stats')"
+            },
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/engine/match/Header/v4/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Header/v4/Header.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "Особый случай матча (лаба ?case=…): announce · delayed · cancel — при pre0; nodata · offline — при live12 и live",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Открытая вкладка: 0 — «Статистика», 1…N — карта. Нет — как в лабе при входе (SERIES_BY_STATE)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(v: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: number) => void"
+            }
+          }
+        },
+        "onShare": {
+          "name": "onShare",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — «назад» и полосы вместо турнира и вкладок · error — «Не удалось загрузить» и «Повторить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "Нажали «Повторить» (status = error)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "settings": {
+          "name": "settings",
+          "description": "Справа от вкладок — кнопка настроек графика (страница матча движка v2, 57-43)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "statLabel": {
+          "name": "statLabel",
+          "description": "Подпись вкладки 0. Нет — «Статистика» (лаба match-engine-fixes v13: «О серии», задача 49-35)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "t('match:header.stats')"
+            }
+          }
+        }
+      }
+    }
+  }
+}

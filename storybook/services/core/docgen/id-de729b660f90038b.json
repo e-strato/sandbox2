@@ -1,0 +1,104 @@
+{
+  "components": {
+    "архив-движок-страницы-команды-v1-·-концепт": {
+      "id": "архив-движок-страницы-команды-v1-·-концепт",
+      "path": "./src/engine/pages/TeamsList/v1/TeamsListPage.stories.tsx",
+      "name": "TeamsListPage",
+      "description": "«Все команды» v1 · концепт (лаба teams-list v12). Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamsListPage",
+        "exportName": "TeamsListPage",
+        "filePath": "src/engine/pages/TeamsList/v1/TeamsListPage.tsx",
+        "props": {
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "TeamsListPageProps",
+              "fileName": "src/engine/pages/TeamsList/v1/TeamsListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/TeamsList/v1/TeamsListPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamsListPageProps",
+              "fileName": "src/engine/pages/TeamsList/v1/TeamsListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/TeamsList/v1/TeamsListPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        }
+      }
+    }
+  }
+}

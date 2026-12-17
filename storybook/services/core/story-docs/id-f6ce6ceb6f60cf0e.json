@@ -1,0 +1,345 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-news-v2": {
+      "id": "архив-сайт-общие-новости-news-v2",
+      "name": "News",
+      "path": "./src/common/News/v2/News.stories.tsx",
+      "import": "import { News } from './News';",
+      "stories": {
+        "архив-сайт-общие-новости-news-v2--наматче": {
+          "id": "архив-сайт-общие-новости-news-v2--наматче",
+          "name": "На матче",
+          "snippet": "const НаМатче = () => (\n  <News teams={['parivision', 'team-spirit']} width={320} compact dock fade />\n);",
+          "template": [
+            "const НаМатче = () => (\n  <News",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={['parivision', 'team-spirit']}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={320}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": " compact",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dock",
+              "text": " dock",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fade",
+              "text": " fade",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "width",
+                "compact",
+                "dock",
+                "fade"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-сайт-общие-новости-news-v2--наматчевсе": {
+          "id": "архив-сайт-общие-новости-news-v2--наматчевсе",
+          "name": "На матче — «Все»",
+          "snippet": "const НаМатчеВсе = () => (\n  <News\n    teams={['parivision', 'team-spirit']}\n    width={320}\n    compact\n    dock\n    fade\n    scope=\"a\"\n    freshAfter={null}\n  />\n);",
+          "template": [
+            "const НаМатчеВсе = () => (\n  <News",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={['parivision', 'team-spirit']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": "\n    compact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dock",
+              "text": "\n    dock",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fade",
+              "text": "\n    fade",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scope",
+              "text": "\n    scope=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "freshAfter",
+              "text": "\n    freshAfter={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "width",
+                "compact",
+                "dock",
+                "fade",
+                "scope",
+                "freshAfter"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-сайт-общие-новости-news-v2--натурнире": {
+          "id": "архив-сайт-общие-новости-news-v2--натурнире",
+          "name": "На турнире",
+          "snippet": "const НаТурнире = () => <News tour=\"universe-ep7\" width={340} />;",
+          "template": [
+            "const НаТурнире = () => <News",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"universe-ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={340}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-общие-новости-news-v2--новаяновость": {
+          "id": "архив-сайт-общие-новости-news-v2--новаяновость",
+          "name": "Новая новость",
+          "snippet": "const НоваяНовость = () => (\n  <News\n    teams={['parivision', 'team-spirit']}\n    width={320}\n    compact\n    dock\n    fade\n    freshAfter={300}\n  />\n);",
+          "template": [
+            "const НоваяНовость = () => (\n  <News",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={['parivision', 'team-spirit']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": "\n    compact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dock",
+              "text": "\n    dock",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fade",
+              "text": "\n    fade",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "freshAfter",
+              "text": "\n    freshAfter={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "width",
+                "compact",
+                "dock",
+                "fade",
+                "freshAfter"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-сайт-общие-новости-news-v2--загрузка": {
+          "id": "архив-сайт-общие-новости-news-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => (\n  <News\n    teams={['parivision', 'team-spirit']}\n    width={320}\n    compact\n    dock\n    fade\n    status=\"loading\"\n  />\n);",
+          "template": [
+            "const Загрузка = () => (\n  <News",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={['parivision', 'team-spirit']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": "\n    compact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dock",
+              "text": "\n    dock",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fade",
+              "text": "\n    fade",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"loading\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "width",
+                "compact",
+                "dock",
+                "fade",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-сайт-общие-новости-news-v2--ошибка": {
+          "id": "архив-сайт-общие-новости-news-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => (\n  <News\n    teams={['parivision', 'team-spirit']}\n    width={320}\n    compact\n    dock\n    fade\n    status=\"error\"\n  />\n);",
+          "template": [
+            "const Ошибка = () => (\n  <News",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={['parivision', 'team-spirit']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": "\n    compact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dock",
+              "text": "\n    dock",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fade",
+              "text": "\n    fade",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "width",
+                "compact",
+                "dock",
+                "fade",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "движок-расписание-полоса-фильтров-schedulebar-v4": {
+      "id": "движок-расписание-полоса-фильтров-schedulebar-v4",
+      "path": "./src/engine/schedule/ScheduleBar/v4/ScheduleBar.stories.tsx",
+      "name": "ScheduleBarv4",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/engine/schedule/ScheduleBar/v4/ScheduleBar.stories.tsx: (14:0)\n> 14 | const meta: Meta = { tags: ['deprecated'], title: 'Движок/Расписание/Полоса фильтров/ScheduleBar v4', parameters: { layout: 'fullscreen' } }\n     | ^\n\n./src/engine/schedule/ScheduleBar/v4/ScheduleBar.stories.tsx:\nimport type { Meta, StoryObj } from '@storybook/react-vite'\nimport { useState } from 'react'\nimport { allMatches, allTours, countOf, listOf, tierN, type GameId, type Tab } from '@/engine/schedule/data'\nimport { ScheduleBarV4 } from './ScheduleBar'\n\n/** ‼️ Устарело (07.12): на страницах сайта не стоит — архив.  Полоса над расписанием — игры (фильтр), вкладки «Live · Скоро · Итоги» с числом, турниры карточками. Как на странице расписания движка. */\nfunction Demo({ g0 = ['dota2'] as GameId[] }) {\n  const [games, setGames] = useState<GameId[]>(g0), [tab, setTab] = useState<Tab>('soon'), [tour, setTour] = useState('all')\n  const M = allMatches(), counts = { live: countOf(M, 'live', 'ok'), soon: countOf(M, 'soon', 'ok'), done: countOf(M, 'done', 'ok') }\n  const tours = allTours().map((t) => ({ ...t, n: listOf(M.filter((m) => m.tour === t.id), tab, 'ok').length })).filter((t) => t.n > 0 || (tab === 'soon' && t.state !== 'done'))\n    .sort((a, b) => (+(b.state === 'live') - +(a.state === 'live')) || tierN(a) - tierN(b) || a.from.localeCompare(b.from))\n  return <ScheduleBarV4 games={games} onGames={setGames} tab={tab} counts={counts} onTab={setTab} tours={tours} more={0} tour={tour} onTour={setTour} total={countOf(M, tab, 'ok')} />\n}\nconst meta: Meta = { tags: ['deprecated'], title: 'Движок/Расписание/Полоса фильтров/ScheduleBar v4', parameters: { layout: 'fullscreen' } }\nexport default meta\nexport const Dota2: StoryObj = { name: 'Dota 2', render: () => <Demo /> }\nexport const ВсеИгры: StoryObj = { name: 'Все игры', render: () => <Demo g0={[]} /> }\n"
+      }
+    }
+  }
+}

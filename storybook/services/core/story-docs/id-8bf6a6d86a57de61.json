@@ -1,0 +1,111 @@
+{
+  "components": {
+    "ядро-атомы-заглушка-загрузки-skeleton-v1": {
+      "id": "ядро-атомы-заглушка-загрузки-skeleton-v1",
+      "name": "Skeleton",
+      "path": "./src/atoms/Skeleton/v1/Skeleton.stories.tsx",
+      "import": "import { Skeleton } from './Skeleton';",
+      "stories": {
+        "ядро-атомы-заглушка-загрузки-skeleton-v1--полоса": {
+          "id": "ядро-атомы-заглушка-загрузки-skeleton-v1--полоса",
+          "name": "Полоса",
+          "snippet": "const Полоса = () => <Skeleton shape=\"line\" />;",
+          "template": [
+            "const Полоса = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"line\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "shape"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-заглушка-загрузки-skeleton-v1--круг": {
+          "id": "ядро-атомы-заглушка-загрузки-skeleton-v1--круг",
+          "name": "Круг",
+          "snippet": "const Круг = () => <Skeleton shape=\"circle\" width={40} />;",
+          "template": [
+            "const Круг = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"circle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={40}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "shape",
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-заглушка-загрузки-skeleton-v1--блок": {
+          "id": "ядро-атомы-заглушка-загрузки-skeleton-v1--блок",
+          "name": "Блок",
+          "snippet": "const Блок = () => <Skeleton shape=\"block\" height={120} />;",
+          "template": [
+            "const Блок = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"block\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={120}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "shape",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-заглушка-загрузки-skeleton-v1--строка": {
+          "id": "ядро-атомы-заглушка-загрузки-skeleton-v1--строка",
+          "name": "Строка",
+          "snippet": "const Строка = () => (\n  <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>\n    <Skeleton shape=\"circle\" width={32} />\n    <div style={{ flex: 1, display: 'grid', gap: 8 }}><Skeleton width=\"40%\" /><Skeleton /></div>\n    <Skeleton shape=\"block\" width={56} height={56} />\n  </div>\n);",
+          "template": [
+            "const Строка = () => (\n  <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>\n    <Skeleton shape=\"circle\" width={32} />\n    <div style={{ flex: 1, display: 'grid', gap: 8 }}><Skeleton width=\"40%\" /><Skeleton /></div>\n    <Skeleton shape=\"block\" width={56} height={56} />\n  </div>\n);"
+          ],
+          "description": "Строка новости, пока грузится: лого, две строки текста, картинка"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

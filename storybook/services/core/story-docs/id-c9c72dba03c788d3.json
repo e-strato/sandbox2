@@ -1,0 +1,102 @@
+{
+  "components": {
+    "ядро-атомы-форма-form-v1": {
+      "id": "ядро-атомы-форма-form-v1",
+      "name": "Form",
+      "path": "./src/atoms/Form/v1/Form.stories.tsx",
+      "import": "import { Form } from './Form';",
+      "stories": {
+        "ядро-атомы-форма-form-v1--обычная": {
+          "id": "ядро-атомы-форма-form-v1--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => <Form res={['w', 'w', 'l', 'w', 'l']} />;",
+          "template": [
+            "const Обычная = () => <Form",
+            {
+              "kind": "attr",
+              "arg": "res",
+              "text": " res={['w', 'w', 'l', 'w', 'l']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "res"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-форма-form-v1--маленькая": {
+          "id": "ядро-атомы-форма-form-v1--маленькая",
+          "name": "Маленькая",
+          "snippet": "const Маленькая = () => <Form res={['w', 'w', 'l', 'w', 'l']} size=\"sm\" />;",
+          "template": [
+            "const Маленькая = () => <Form",
+            {
+              "kind": "attr",
+              "arg": "res",
+              "text": " res={['w', 'w', 'l', 'w', 'l']}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "res",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-форма-form-v1--неполная": {
+          "id": "ядро-атомы-форма-form-v1--неполная",
+          "name": "Неполная",
+          "snippet": "const Неполная = () => <Form res={['w', 'ff', 'd']} of={5} />;",
+          "template": [
+            "const Неполная = () => <Form",
+            {
+              "kind": "attr",
+              "arg": "res",
+              "text": " res={['w', 'ff', 'd']}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "of",
+              "text": " of={5}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "res",
+                "of"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-mvp-серии-mvp-v2": {
+      "id": "архив-сайт-матч-статистика-mvp-серии-mvp-v2",
+      "name": "Mvp",
+      "path": "./src/match/Stats/Mvp/v2/Mvp.stories.tsx",
+      "import": "import { Mvp } from './Mvp';",
+      "stories": {
+        "архив-сайт-матч-статистика-mvp-серии-mvp-v2--после": {
+          "id": "архив-сайт-матч-статистика-mvp-серии-mvp-v2--после",
+          "name": "После",
+          "snippet": "const После = () => <Mvp />;",
+          "template": [
+            "const После = () => <Mvp",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

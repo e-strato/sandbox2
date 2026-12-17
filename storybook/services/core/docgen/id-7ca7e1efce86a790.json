@@ -1,0 +1,273 @@
+{
+  "components": {
+    "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2": {
+      "id": "архив-сайт-матч-прогнозы-строка-итога-summaryrow-v2",
+      "path": "./src/match/Predictions/SummaryRow/v2/SummaryRow.stories.tsx",
+      "name": "Живая",
+      "description": "Строка итога прогнозов (лаба w-predict-4 v34: PC_SUMV = 'icon', v3–v7): значок события в квадрате, вопрос до двух строк, ниже — время и ответ\nили полоса «кто как ответил»; справа — ✓ +N / ✕ / —, у неотвеченного — «вернуться», у ждущего — +N серым. Все строки одной высоты (64).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SummaryRow",
+        "exportName": "SummaryRow",
+        "filePath": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx",
+        "props": {
+          "x": {
+            "name": "x",
+            "required": true,
+            "type": {
+              "name": "Prediction"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SummaryRowProps",
+              "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+              }
+            ]
+          },
+          "pick": {
+            "name": "pick",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Выбранный исход; нет — не ответил",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "SummaryRowProps",
+              "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+              }
+            ]
+          },
+          "res": {
+            "name": "res",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"no\" | \"gone\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"no\""
+                },
+                {
+                  "value": "\"gone\""
+                }
+              ]
+            },
+            "description": "Решился — итог; нет — ещё ждём",
+            "defaultValue": null,
+            "parent": {
+              "name": "SummaryRowProps",
+              "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+              }
+            ]
+          },
+          "win": {
+            "name": "win",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Какой исход сбылся (у решённого) — по нему полоса «кто как ответил»",
+            "defaultValue": null,
+            "parent": {
+              "name": "SummaryRowProps",
+              "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+              }
+            ]
+          },
+          "due": {
+            "name": "due",
+            "required": false,
+            "type": {
+              "name": "[number, number]"
+            },
+            "description": "Когда решится: [начало отсчёта, конец], мс. Пока идёт — время цифрами и линия вокруг значка уходит по часовой",
+            "defaultValue": null,
+            "parent": {
+              "name": "SummaryRowProps",
+              "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сейчас, мс (контейнер тикает раз в 250 мс)",
+            "defaultValue": {
+              "value": "Date.now()"
+            },
+            "parent": {
+              "name": "SummaryRowProps",
+              "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+              }
+            ]
+          },
+          "onBack": {
+            "name": "onBack",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Не ответил и не решился — строка кнопкой: вернуться к прогнозу",
+            "defaultValue": null,
+            "parent": {
+              "name": "SummaryRowProps",
+              "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Predictions/SummaryRow/v2/SummaryRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "x": {
+          "name": "x",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Prediction"
+          },
+          "table": {
+            "type": {
+              "summary": "Prediction"
+            }
+          }
+        },
+        "pick": {
+          "name": "pick",
+          "description": "Выбранный исход; нет — не ответил",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "res": {
+          "name": "res",
+          "description": "Решился — итог; нет — ещё ждём",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"no\" | \"gone\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "no",
+              "gone"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"no\" | \"gone\""
+            }
+          }
+        },
+        "win": {
+          "name": "win",
+          "description": "Какой исход сбылся (у решённого) — по нему полоса «кто как ответил»",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "due": {
+          "name": "due",
+          "description": "Когда решится: [начало отсчёта, конец], мс. Пока идёт — время цифрами и линия вокруг значка уходит по часовой",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[number, number]"
+          },
+          "table": {
+            "type": {
+              "summary": "[number, number]"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "Сейчас, мс (контейнер тикает раз в 250 мс)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "Date.now()"
+            }
+          }
+        },
+        "onBack": {
+          "name": "onBack",
+          "description": "Не ответил и не решился — строка кнопкой: вернуться к прогнозу",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

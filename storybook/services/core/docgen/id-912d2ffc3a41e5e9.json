@@ -1,0 +1,179 @@
+{
+  "components": {
+    "ядро-атомы-значок-роли-roleicon-v1": {
+      "id": "ядро-атомы-значок-роли-roleicon-v1",
+      "path": "./src/atoms/RoleIcon/v1/RoleIcon.stories.tsx",
+      "name": "RoleIcon",
+      "description": "Значки ролей, как в Доте — цветом позиции (лаба tour-roster v15).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RoleIcon",
+        "exportName": "RoleIcon",
+        "filePath": "src/atoms/RoleIcon/v1/RoleIcon.tsx",
+        "props": {
+          "pos": {
+            "name": "pos",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoleIconProps",
+              "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "14"
+            },
+            "parent": {
+              "name": "RoleIconProps",
+              "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoleIconProps",
+              "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoleIconProps",
+              "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/RoleIcon/v1/RoleIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "pos": {
+          "name": "pos",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "1 | 2 | 3 | 4 | 5",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "14"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "components": {
+    "ядро-фильтр-таблицы-tablefilter-v2": {
+      "id": "ядро-фильтр-таблицы-tablefilter-v2",
+      "name": "TableFilterv2",
+      "path": "./src/common/TableFilter/v2/TableFilter.stories.tsx",
+      "import": "import { SpecCard, SpecGrid } from '@/common/Table/v2/Spec';\nimport { TableFilter } from './TableFilter';",
+      "stories": {
+        "ядро-фильтр-таблицы-tablefilter-v2--кнопка": {
+          "id": "ядро-фильтр-таблицы-tablefilter-v2--кнопка",
+          "name": "Кнопка",
+          "snippet": "const Кнопка = () => (\n  <SpecGrid cols={2}>\n    <SpecCard name=\"Ничего не выбрано\" code=\"count: 0\" rule=\"В шапке виджета справа: значок + «Фильтр», рамкой.\"><Demo /></SpecCard>\n    <SpecCard name=\"Выбрано\" code=\"count: 1\" rule=\"Число выбранных полей — кружком поверх угла кнопки, как уведомление в iOS; ширина кнопки не меняется. Пилюль под шапкой нет.\"><Demo preset /></SpecCard>\n  </SpecGrid>\n);",
+          "template": [
+            "const Кнопка = () => (\n  <SpecGrid cols={2}>\n    <SpecCard name=\"Ничего не выбрано\" code=\"count: 0\" rule=\"В шапке виджета справа: значок + «Фильтр», рамкой.\"><Demo /></SpecCard>\n    <SpecCard name=\"Выбрано\" code=\"count: 1\" rule=\"Число выбранных полей — кружком поверх угла кнопки, как уведомление в iOS; ширина кнопки не меняется. Пилюль под шапкой нет.\"><Demo preset /></SpecCard>\n  </SpecGrid>\n);"
+          ]
+        },
+        "ядро-фильтр-таблицы-tablefilter-v2--попап": {
+          "id": "ядро-фильтр-таблицы-tablefilter-v2--попап",
+          "name": "Открыт · компьютер",
+          "snippet": "const Попап = () => <Demo open preset />;",
+          "template": [
+            "const Попап = () => <Demo open preset />;"
+          ]
+        },
+        "ядро-фильтр-таблицы-tablefilter-v2--шторка": {
+          "id": "ядро-фильтр-таблицы-tablefilter-v2--шторка",
+          "name": "Открыт · телефон",
+          "snippet": "const Шторка = () => <Demo open narrow preset />;",
+          "template": [
+            "const Шторка = () => <Demo open narrow preset />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

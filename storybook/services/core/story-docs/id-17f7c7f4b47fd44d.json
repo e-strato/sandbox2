@@ -1,0 +1,47 @@
+{
+  "components": {
+    "движок-общие-футер-сайта-sitefooter-v3": {
+      "id": "движок-общие-футер-сайта-sitefooter-v3",
+      "name": "SiteFooter",
+      "path": "./src/engine/common/SiteFooter/v3/SiteFooter.stories.tsx",
+      "import": "import { SiteFooter } from './SiteFooter';\nimport { SiteNavProvider } from '@/engine/common/SiteHeader';",
+      "stories": {
+        "движок-общие-футер-сайта-sitefooter-v3--компьютер": {
+          "id": "движок-общие-футер-сайта-sitefooter-v3--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => <SiteFooter />;",
+          "template": [
+            "const Компьютер = () => <SiteFooter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-футер-сайта-sitefooter-v3--телефон": {
+          "id": "движок-общие-футер-сайта-sitefooter-v3--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <SiteFooter />;",
+          "template": [
+            "const Телефон = () => <SiteFooter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

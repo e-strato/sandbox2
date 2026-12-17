@@ -1,0 +1,217 @@
+{
+  "components": {
+    "архив-ядро-таблица-datatable-v4": {
+      "id": "архив-ядро-таблица-datatable-v4",
+      "path": "./src/common/DataTable/v4/DataTable.stories.tsx",
+      "name": "PlayersTable",
+      "description": "Таблица с данными v4 — ячейки из трёх слотов (Cell v4), заголовок и строка v2 и Фильтра v2 (лаба tables-mob v38).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayersTable",
+        "exportName": "PlayersTable",
+        "filePath": "src/common/DataTable/v4/demo.tsx",
+        "props": {
+          "density": {
+            "name": "density",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"compact\" | \"normal\" | \"comfy\"",
+              "value": [
+                {
+                  "value": "\"compact\""
+                },
+                {
+                  "value": "\"normal\""
+                },
+                {
+                  "value": "\"comfy\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'normal'"
+            },
+            "parent": {
+              "name": "PlayersTableProps",
+              "fileName": "src/common/DataTable/v4/demo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v4/demo.tsx"
+              }
+            ]
+          },
+          "narrow": {
+            "name": "narrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayersTableProps",
+              "fileName": "src/common/DataTable/v4/demo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v4/demo.tsx"
+              }
+            ]
+          },
+          "filterOpen": {
+            "name": "filterOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayersTableProps",
+              "fileName": "src/common/DataTable/v4/demo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v4/demo.tsx"
+              }
+            ]
+          },
+          "mine": {
+            "name": "mine",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayersTableProps",
+              "fileName": "src/common/DataTable/v4/demo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v4/demo.tsx"
+              }
+            ]
+          },
+          "phone": {
+            "name": "phone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"tabs\" | \"expand\"",
+              "value": [
+                {
+                  "value": "\"tabs\""
+                },
+                {
+                  "value": "\"expand\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayersTableProps",
+              "fileName": "src/common/DataTable/v4/demo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v4/demo.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "density": {
+          "name": "density",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"compact\" | \"normal\" | \"comfy\"",
+            "name": "enum",
+            "value": [
+              "compact",
+              "normal",
+              "comfy"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"compact\" | \"normal\" | \"comfy\""
+            },
+            "defaultValue": {
+              "summary": "'normal'"
+            }
+          }
+        },
+        "narrow": {
+          "name": "narrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "filterOpen": {
+          "name": "filterOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "mine": {
+          "name": "mine",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "phone": {
+          "name": "phone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"tabs\" | \"expand\"",
+            "name": "enum",
+            "value": [
+              "tabs",
+              "expand"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"tabs\" | \"expand\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

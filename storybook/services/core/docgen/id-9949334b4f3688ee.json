@@ -1,0 +1,220 @@
+{
+  "components": {
+    "архив-сайт-новости-строка-новости-newsrow-v1": {
+      "id": "архив-сайт-новости-строка-новости-newsrow-v1",
+      "path": "./src/news/NewsRow/v1/NewsRow.stories.tsx",
+      "name": "NewsRow",
+      "description": "Ширина — первая колонка «Главного» (338)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NewsRow",
+        "exportName": "NewsRow",
+        "filePath": "src/news/NewsRow/v1/NewsRow.tsx",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+              }
+            ]
+          },
+          "time": {
+            "name": "time",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "«14:36» · «20 авг» · «сейчас»",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+              }
+            ]
+          },
+          "tier1": {
+            "name": "tier1",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+              }
+            ]
+          },
+          "fresh": {
+            "name": "fresh",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Зелёная метка «Новое»",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+              }
+            ]
+          },
+          "parts": {
+            "name": "parts",
+            "required": true,
+            "type": {
+              "name": "Part[]",
+              "element": {
+                "name": "Part"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/NewsRow/v1/NewsRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "time": {
+          "name": "time",
+          "description": "«14:36» · «20 авг» · «сейчас»",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tier1": {
+          "name": "tier1",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "fresh": {
+          "name": "fresh",
+          "description": "Зелёная метка «Новое»",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "parts": {
+          "name": "parts",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Part[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Part"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Part[]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "components": {
+    "движок-матч-медиа-matchmedia-v1": {
+      "id": "движок-матч-медиа-matchmedia-v1",
+      "name": "MatchMedia",
+      "path": "./src/engine/match/MatchMedia/v1/MatchMedia.stories.tsx",
+      "import": "import { MatchMedia } from './MatchMedia';",
+      "stories": {
+        "движок-матч-медиа-matchmedia-v1--идёт": {
+          "id": "движок-матч-медиа-matchmedia-v1--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <MatchMedia state=\"live\" />;",
+          "template": [
+            "const Идёт = () => <MatchMedia",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-медиа-matchmedia-v1--доматча": {
+          "id": "движок-матч-медиа-matchmedia-v1--доматча",
+          "name": "ДоМатча",
+          "snippet": "const ДоМатча = () => <MatchMedia state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <MatchMedia",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-общие-фильтр-турниров-tourfilter-v1": {
+      "id": "движок-общие-фильтр-турниров-tourfilter-v1",
+      "name": "TourFilter",
+      "path": "./src/engine/common/TourFilter/v1/TourFilter.stories.tsx",
+      "import": "import { Segment } from '@/atoms/Segment';\nimport { TourFilter } from './TourFilter';",
+      "stories": {
+        "движок-общие-фильтр-турниров-tourfilter-v1--все": {
+          "id": "движок-общие-фильтр-турниров-tourfilter-v1--все",
+          "name": "Все",
+          "snippet": "const Все = () => <Demo />;",
+          "template": [
+            "const Все = () => <Demo />;"
+          ]
+        },
+        "движок-общие-фильтр-турниров-tourfilter-v1--выбранбренд": {
+          "id": "движок-общие-фильтр-турниров-tourfilter-v1--выбранбренд",
+          "name": "Выбран бренд · плашка",
+          "snippet": "const ВыбранБренд = () => <Demo start={['PGL', 'p10']} />;",
+          "template": [
+            "const ВыбранБренд = () => <Demo start={['PGL', 'p10']} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

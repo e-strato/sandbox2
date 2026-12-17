@@ -1,0 +1,21 @@
+{
+  "components": {
+    "движок-профиль-где-угадываю-лучше-profilebest-v1": {
+      "id": "движок-профиль-где-угадываю-лучше-profilebest-v1",
+      "name": "ProfileBest",
+      "path": "./src/engine/profile/ProfileBest/v1/ProfileBest.stories.tsx",
+      "import": "import { ProfileBest } from './ProfileBest';",
+      "stories": {
+        "движок-профиль-где-угадываю-лучше-profilebest-v1--месяц": {
+          "id": "движок-профиль-где-угадываю-лучше-profilebest-v1--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => <ProfileBest p={profile(\"month\")} />;",
+          "template": [
+            "const Месяц = () => <ProfileBest p={profile(\"month\")} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

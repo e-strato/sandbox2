@@ -1,0 +1,549 @@
+{
+  "components": {
+    "архив-сайт-матч-карта-map-v1": {
+      "id": "архив-сайт-матч-карта-map-v1",
+      "name": "MapTab",
+      "path": "./src/match/Map/v1/Map.stories.tsx",
+      "import": "import { MapTab } from './Map';",
+      "stories": {
+        "архив-сайт-матч-карта-map-v1--драфт": {
+          "id": "архив-сайт-матч-карта-map-v1--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <MapTab height={766} state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--пикиготовы": {
+          "id": "архив-сайт-матч-карта-map-v1--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <MapTab height={766} state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--первые12": {
+          "id": "архив-сайт-матч-карта-map-v1--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <MapTab height={766} state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--live": {
+          "id": "архив-сайт-матч-карта-map-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <MapTab height={766} state=\"live\" />;",
+          "template": [
+            "const Live = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--после": {
+          "id": "архив-сайт-матч-карта-map-v1--после",
+          "name": "После",
+          "snippet": "const После = () => <MapTab height={766} state=\"post\" />;",
+          "template": [
+            "const После = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--наведениенамомент": {
+          "id": "архив-сайт-матч-карта-map-v1--наведениенамомент",
+          "name": "Наведение на момент",
+          "snippet": "const НаведениеНаМомент = () => (\n  <MapTab height={766} state=\"live\" glide={false} defaultMoment={1029} />\n);",
+          "template": [
+            "const НаведениеНаМомент = () => (\n  <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultMoment",
+              "text": " defaultMoment={1029}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "glide",
+                "defaultMoment"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Наведение на график 17:09 — нижний блок показывает этот момент"
+        },
+        "архив-сайт-матч-карта-map-v1--live-map-1": {
+          "id": "архив-сайт-матч-карта-map-v1--live-map-1",
+          "name": "Live · Map 1",
+          "snippet": "const LiveMap1 = () => <MapTab height={766} state=\"live\" map={1} />;",
+          "template": [
+            "const LiveMap1 = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Клик по «Map 1» в шапке во время live — график сыгранной карты 1: полный ряд, без live"
+        },
+        "архив-сайт-матч-карта-map-v1--live-map-2": {
+          "id": "архив-сайт-матч-карта-map-v1--live-map-2",
+          "name": "Live · Map 2",
+          "snippet": "const LiveMap2 = () => <MapTab height={766} state=\"live\" map={2} />;",
+          "template": [
+            "const LiveMap2 = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--после-map-1": {
+          "id": "архив-сайт-матч-карта-map-v1--после-map-1",
+          "name": "После · Map 1",
+          "snippet": "const ПослеMap1 = () => <MapTab height={766} state=\"post\" map={1} />;",
+          "template": [
+            "const ПослеMap1 = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--нетданных": {
+          "id": "архив-сайт-матч-карта-map-v1--нетданных",
+          "name": "Нет данных",
+          "snippet": "const НетДанных = () => (\n  <MapTab height={766} state=\"live\" case=\"nodata\" glide={false} />\n);",
+          "template": [
+            "const НетДанных = () => (\n  <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "case",
+                "glide"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Особый случай «Нет данных»: плашка сверху, вместо графика — «Нет данных о золоте — карта идёт»; высота по содержимому"
+        },
+        "архив-сайт-матч-карта-map-v1--нетданных12": {
+          "id": "архив-сайт-матч-карта-map-v1--нетданных12",
+          "name": "Нет данных · Первые 12′",
+          "snippet": "const НетДанных12 = () => (\n  <MapTab height={766} state=\"live12\" case=\"nodata\" glide={false} />\n);",
+          "template": [
+            "const НетДанных12 = () => (\n  <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "case",
+                "glide"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--неттрансляции": {
+          "id": "архив-сайт-матч-карта-map-v1--неттрансляции",
+          "name": "Нет данных и трансляции",
+          "snippet": "const НетТрансляции = () => <MapTab height={766} state=\"live\" case=\"offline\" />;",
+          "template": [
+            "const НетТрансляции = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Особый случай «Нет данных и трансляции»: только счёт по картам"
+        },
+        "архив-сайт-матч-карта-map-v1--загрузка": {
+          "id": "архив-сайт-матч-карта-map-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <MapTab height={766} state=\"live\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-map-v1--ошибка": {
+          "id": "архив-сайт-матч-карта-map-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <MapTab height={766} state=\"live\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={766}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-движок-команда-турнир-teamtournament-v1": {
+      "id": "архив-движок-команда-турнир-teamtournament-v1",
+      "name": "TeamTournament",
+      "path": "./src/engine/team/TeamTournament/v1/TeamTournament.stories.tsx",
+      "import": "import { TeamTournament } from './TeamTournament';",
+      "stories": {
+        "архив-движок-команда-турнир-teamtournament-v1--spirit": {
+          "id": "архив-движок-команда-турнир-teamtournament-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamTournament t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamTournament t={team('team-spirit')} />;"
+          ]
+        },
+        "архив-движок-команда-турнир-teamtournament-v1--liquid": {
+          "id": "архив-движок-команда-турнир-teamtournament-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamTournament t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamTournament t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

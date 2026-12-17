@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-движок-команда-драфт-teamdraft-v1": {
+      "id": "архив-движок-команда-драфт-teamdraft-v1",
+      "name": "TeamDraft",
+      "path": "./src/engine/team/TeamDraft/v1/TeamDraft.stories.tsx",
+      "import": "import { TeamDraft } from './TeamDraft';",
+      "stories": {
+        "архив-движок-команда-драфт-teamdraft-v1--spirit": {
+          "id": "архив-движок-команда-драфт-teamdraft-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamDraft t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamDraft t={team('team-spirit')} />;"
+          ]
+        },
+        "архив-движок-команда-драфт-teamdraft-v1--liquid": {
+          "id": "архив-движок-команда-драфт-teamdraft-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamDraft t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamDraft t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

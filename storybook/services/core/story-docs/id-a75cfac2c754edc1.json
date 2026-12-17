@@ -1,0 +1,163 @@
+{
+  "components": {
+    "движок-матч-статистика-составы-lineups-v2": {
+      "id": "движок-матч-статистика-составы-lineups-v2",
+      "name": "Lineups",
+      "path": "./src/match/Stats/Lineups/v2/Lineups.stories.tsx",
+      "import": "import { Lineups } from './Lineups';",
+      "stories": {
+        "движок-матч-статистика-составы-lineups-v2--доматча": {
+          "id": "движок-матч-статистика-составы-lineups-v2--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <Lineups state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <Lineups",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-составы-lineups-v2--драфт": {
+          "id": "движок-матч-статистика-составы-lineups-v2--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <Lineups state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <Lineups",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-составы-lineups-v2--пикиготовы": {
+          "id": "движок-матч-статистика-составы-lineups-v2--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <Lineups state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <Lineups",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-составы-lineups-v2--первые12": {
+          "id": "движок-матч-статистика-составы-lineups-v2--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Lineups state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <Lineups",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-составы-lineups-v2--live": {
+          "id": "движок-матч-статистика-составы-lineups-v2--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Lineups state=\"live\" />;",
+          "template": [
+            "const Live = () => <Lineups",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-составы-lineups-v2--после": {
+          "id": "движок-матч-статистика-составы-lineups-v2--после",
+          "name": "После",
+          "snippet": "const После = () => <Lineups state=\"post\" />;",
+          "template": [
+            "const После = () => <Lineups",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

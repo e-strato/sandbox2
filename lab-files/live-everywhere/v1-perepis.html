@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>v1 · Перепись Live</title>
+<!-- Лаба live-everywhere v1 (17.12, задача 327-12; созвон 17.12, блоки 23 и 27): «Live — один компонент везде, мигающая фиолетовая точка; красный — это Dire».
+     Перепись: обход 12 страниц приложения на 1440 (ui-pages/app.html) + текущие версии компонентов (index.ts) по коду; снимки — _shots/.
+     Сверху — как будет атом LiveDot (вид и какой фиолетовый), ниже — все места по шагам переноса. -->
+<link rel="stylesheet" href="../sandbox-cards/_tokens.css" />
+<style>
+  body { margin: 0; padding: var(--space-32); background: var(--w-page); color: var(--c-text); font: var(--type-body-1); }
+  h1 { margin: 0 0 var(--space-8); font: var(--type-title-2); }
+  h2 { margin: var(--space-40) 0 var(--space-12); font: var(--type-subtitle-1); }
+  p { margin: 0 0 var(--space-12); color: var(--c-text-2); max-width: 900px; }
+  .legend { display: flex; flex-wrap: wrap; gap: var(--space-16); margin-bottom: var(--space-8); color: var(--c-text-2); font: var(--type-caption-1); }
+
+  /* атом — как будет: точка 6, мигает 1.4 с; без анимации при prefers-reduced-motion */
+  .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-12); max-width: 1100px; }
+  .opt { padding: var(--pad-card); border-radius: var(--radius-widget); background: var(--w-surface); }
+  .opt h3 { margin: 0 0 var(--space-4); font: var(--type-body-1-strong); }
+  .opt small { display: block; margin-bottom: var(--space-12); color: var(--c-text-3); font: var(--type-caption-2); }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-16); }
+  .live { display: inline-flex; align-items: center; gap: var(--space-6); color: var(--lv); font: var(--type-caption-1-strong); }
+  .live i { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--lv); animation: lv-blink 1.4s ease-in-out infinite; }
+  .live--tab { padding: var(--space-6) var(--space-12); border-radius: var(--radius-10); background: var(--c-control); color: var(--c-text); }
+  .live--chip { padding: var(--space-2) var(--space-8); border-radius: var(--radius-6); background: var(--c-control); color: var(--c-text); font: var(--type-body-1); }
+  @keyframes lv-blink { 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { .live i { animation: none; } }
+  .a { --lv: var(--wts-violet); }
+  .b { --lv: var(--w-violet-glow); }
+
+  /* перепись */
+  table { width: 100%; max-width: 1376px; border-collapse: collapse; }
+  th { padding: var(--space-8) var(--space-12); text-align: left; color: var(--c-text-3); font: var(--type-caption-2-strong); border-bottom: 1px solid var(--c-border); }
+  td:first-child { white-space: nowrap; }
+  td { padding: var(--space-10) var(--space-12); vertical-align: middle; border-bottom: 1px solid var(--c-border); font: var(--type-body-1); }
+  td small { display: block; color: var(--c-text-3); font: var(--type-caption-2); }
+  td img { display: block; max-width: 320px; max-height: 64px; border-radius: var(--radius-6); }
+  .tag { display: inline-flex; align-items: center; gap: var(--space-6); white-space: nowrap; font: var(--type-caption-1-medium); }
+  .tag::before { content: ''; width: 8px; height: 8px; border-radius: var(--radius-full); background: var(--tc); }
+  .red { --tc: var(--w-red); } .vio { --tc: var(--wts-violet); } .vio2 { --tc: var(--w-violet); } .done { color: var(--c-success); }
+  .no-shot { color: var(--c-text-3); font: var(--type-caption-2); }
+</style>
+</head>
+<body>
+<h1>Live везде — перепись</h1>
+<p>Задача 327-12: Live — один компонент везде, мигающая фиолетовая точка; красный в Доте — Dire. Сейчас знак «идёт» сделан двумя способами: красный — токен <code>--c-live</code> (= <code>--w-red</code>), фиолетовый — своя точка и своя мигалка в каждом компоненте. Ниже — как будет атом и все места по шагам переноса.</p>
+<div class="legend"><span class="tag red">красный (--c-live)</span><span class="tag vio">фиолетовый #8b5cf6 (--wts-violet)</span><span class="tag vio2">фиолетовый #6115D8 (--w-violet)</span><span class="done">✓ — уже сделано</span></div>
+
+<h2>1. Атом LiveDot — какой фиолетовый</h2>
+<p>Точка 6, мигает раз в 1,4 с (на «меньше движения» — не мигает). Три вида: точка, точка с подписью, вкладка или метка с точкой. Цвет — один токен <code>--c-live</code>, станет фиолетовым. Выбрать один из двух.</p>
+<div class="opts">
+  <div class="opt a"><h3>A · #8b5cf6</h3><small>--wts-violet — сейчас у строки матчей шапки, MapChip, шапки матча (шаг 1)</small>
+    <div class="row"><span class="live"><i></i></span><span class="live"><i></i>Live</span><span class="live"><i></i>Map 3 · 33′</span><span class="live live--tab"><i></i>Map 3</span><span class="live live--chip"><i></i>Map 3 · 33′</span></div></div>
+  <div class="opt b"><h3>B · #7B55E8</h3><small>--w-violet-glow — акцент портала (цвета GoatScout); #6115D8 на чёрном почти не виден, его не беру</small>
+    <div class="row"><span class="live"><i></i></span><span class="live"><i></i>Live</span><span class="live"><i></i>Map 3 · 33′</span><span class="live live--tab"><i></i>Map 3</span><span class="live live--chip"><i></i>Map 3 · 33′</span></div></div>
+</div>
+
+<h2>2. Где Live сейчас — по шагам переноса</h2>
+<table>
+  <thead><tr><th>Шаг</th><th>Где</th><th>Компонент · версия</th><th>Сейчас</th><th>Снимок</th><th>Что делаем</th></tr></thead>
+  <tbody>
+    <tr><td>а ✓</td><td>Матч — вкладки «Map N»</td><td>MatchPage v40</td><td><span class="tag vio">фиолетовый</span></td><td><img src="_shots/match-tabs-v40.png" alt="" /></td><td class="done">сделано 17.12 → LiveDot</td></tr>
+    <tr><td>а ✓</td><td>Матч — обложка «Идёт · Map 3»</td><td>MatchCover v5</td><td><span class="tag vio">фиолетовый</span></td><td class="no-shot">в обложке до прокрутки</td><td class="done">сделано 17.12 → токен</td></tr>
+    <tr><td>а</td><td>Матч — шапка на телефоне, «Live»</td><td>PageHeader v7 (MatchPageHeader v7)</td><td><span class="tag vio2">#6115D8</span> + кнопка <span class="tag red">красная</span></td><td class="no-shot">телефон</td><td>LiveDot; кнопка «Live» — токен</td></tr>
+    <tr><td>б</td><td>Шапка сайта — строка матчей</td><td>SiteHeader v11</td><td><span class="tag vio">фиолетовый</span>; «Live N» в меню — <span class="tag red">красный</span></td><td><img src="_shots/matches-0.png" alt="" /></td><td>LiveDot; «Live N» — токен</td></tr>
+    <tr><td>б</td><td>Матч — график, точка «сейчас»</td><td>MapGraph v2</td><td><span class="tag vio">фиолетовый</span></td><td><img src="_shots/match-2.png" alt="" /></td><td>своя точка с ореолом — оставить, цвет — токеном</td></tr>
+    <tr><td>б</td><td>Матч — блок команд, идущая карта</td><td>MapTeams v5</td><td><span class="tag vio">фиолетовый</span></td><td class="no-shot">состояние «идёт» в блоке</td><td>LiveDot</td></tr>
+    <tr><td>б</td><td>Матч — «О серии»</td><td>SeriesStats v2</td><td><span class="tag vio">фиолетовый</span></td><td class="no-shot">в «О серии» во время матча</td><td>LiveDot</td></tr>
+    <tr><td>б</td><td>Кнопка «Трансляции» во время матча</td><td>StreamsButton v1</td><td><span class="tag red">красный</span></td><td class="no-shot">кнопка с «Live»</td><td>LiveDot; подложка — токен</td></tr>
+    <tr><td>в</td><td>«Матчи» — метка карты в карточке</td><td>MapChip v1 (атом)</td><td><span class="tag vio">фиолетовый</span></td><td><img src="_shots/matches-1.png" alt="" /></td><td>LiveDot внутри MapChip</td></tr>
+    <tr><td>в</td><td>«Матчи» — баннер «Главные матчи»</td><td>TopBanner v3</td><td><span class="tag red">красный</span></td><td class="no-shot">афиша идущего матча</td><td>LiveDot; рамка — токен</td></tr>
+    <tr><td>в</td><td>«Матчи» — кнопка «Live N» над списком</td><td>Schedule v13</td><td><span class="tag red">красный</span></td><td class="no-shot">кнопка в слайдере</td><td>токен</td></tr>
+    <tr><td>в</td><td>Турнир — обложка «Live · playoffs»</td><td>PageCover v2</td><td><span class="tag red">красный</span> (--c-danger)</td><td><img src="_shots/tournament-tour-ti-1.png" alt="" /></td><td>LiveDot</td></tr>
+    <tr><td>в</td><td>Турнир — сетка, «LIVE» и рамка матча</td><td>Bracket v5</td><td><span class="tag red">красный</span></td><td><img src="_shots/tournament-tour-ti-2.png" alt="" /></td><td>«LIVE» → LiveDot «Live»; рамка — токен</td></tr>
+    <tr><td>в</td><td>«Турниры» — карточка, таблица</td><td>TourCard v1 · ToursTable v2</td><td><span class="tag red">красный</span></td><td class="no-shot">идущий турнир</td><td>LiveDot</td></tr>
+    <tr><td>в</td><td>Турнир — полоса и строка матчей</td><td>LiveStrip v2 · Ticker v2</td><td><span class="tag red">красный</span></td><td class="no-shot">старые блоки турнира</td><td>LiveDot</td></tr>
+    <tr><td>г</td><td>Команда — «Recent matches», «Live»</td><td>TeamMatches v1</td><td><span class="tag red">красный</span></td><td><img src="_shots/team-3.png" alt="" /></td><td>LiveDot «Live»</td></tr>
+    <tr><td>г</td><td>Команда — «Map 3 · 33:30»</td><td>TeamMatches v1</td><td><span class="tag red">красный</span></td><td><img src="_shots/team-5.png" alt="" /></td><td>LiveDot с подписью</td></tr>
+    <tr><td>г</td><td>Старые страницы матча (не движок)</td><td>match/Header v1 · MapTeams v6 · Stats/Series v1</td><td><span class="tag vio">фиолетовый</span></td><td class="no-shot">лабы и песочница</td><td>не трогаем — не в продукте</td></tr>
+  </tbody>
+</table>
+
+<h2>3. Красный, но не Live — решить</h2>
+<p>Не Live и не трогаем: красная точка атрибута «Strength» у героя, красные цифры падения и поражений в списках — у них свой цвет. Ниже — места, которые тоже берут цвет из <code>--c-live</code>. Если просто сменить токен, они станут фиолетовыми. Предлагаю перевести их на <code>--c-danger</code>, чтобы остались красными.</p>
+<table>
+  <thead><tr><th>Где</th><th>Компонент · версия</th><th>Что значит красный</th><th>Предлагаю</th></tr></thead>
+  <tbody>
+    <tr><td>Команда — плитка формы серий</td><td>TeamTiles v1</td><td>поражение</td><td>--c-danger, красный</td></tr>
+    <tr><td>Аватар в шапке — счётчик уведомлений</td><td>SiteHeader v11</td><td>есть новое</td><td>--c-danger, красный</td></tr>
+    <tr><td>Меню — счётчик в строке</td><td>MenuList v2 (атом)</td><td>есть новое</td><td>--c-danger, красный</td></tr>
+    <tr><td>Календарь турниров (телефон) — «сегодня»</td><td>Calendar v13</td><td>сегодняшний день</td><td>--c-danger или белым — решить</td></tr>
+    <tr><td>Время данных — «данные потеряны»</td><td>DataTime v6</td><td>ошибка</td><td>--c-danger, красный</td></tr>
+  </tbody>
+</table>
+</body>
+</html>

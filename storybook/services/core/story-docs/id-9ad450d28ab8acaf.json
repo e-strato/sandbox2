@@ -1,0 +1,37 @@
+{
+  "components": {
+    "архив-движок-герой-шапка-herobanner-v1": {
+      "id": "архив-движок-герой-шапка-herobanner-v1",
+      "name": "HeroBanner",
+      "path": "./src/engine/hero/HeroBanner/v1/HeroBanner.stories.tsx",
+      "import": "import { HeroBanner } from './HeroBanner';",
+      "stories": {
+        "архив-движок-герой-шапка-herobanner-v1--earth-spirit": {
+          "id": "архив-движок-герой-шапка-herobanner-v1--earth-spirit",
+          "name": "Earth Spirit · сила",
+          "snippet": "const EarthSpirit = () => <HeroBanner h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroBanner h={hero('earth_spirit')} />;"
+          ]
+        },
+        "архив-движок-герой-шапка-herobanner-v1--hoodwink": {
+          "id": "архив-движок-герой-шапка-herobanner-v1--hoodwink",
+          "name": "Hoodwink · ловкость",
+          "snippet": "const Hoodwink = () => <HeroBanner h={hero('hoodwink')} />;",
+          "template": [
+            "const Hoodwink = () => <HeroBanner h={hero('hoodwink')} />;"
+          ]
+        },
+        "архив-движок-герой-шапка-herobanner-v1--treant": {
+          "id": "архив-движок-герой-шапка-herobanner-v1--treant",
+          "name": "Treant Protector",
+          "snippet": "const Treant = () => <HeroBanner h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroBanner h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

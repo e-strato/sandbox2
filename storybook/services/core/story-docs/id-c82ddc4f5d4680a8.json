@@ -1,0 +1,37 @@
+{
+  "components": {
+    "движок-турниры-карточка-турнира-tourcard-v1": {
+      "id": "движок-турниры-карточка-турнира-tourcard-v1",
+      "name": "TourCard",
+      "path": "./src/engine/tournaments/TourCard/v1/TourCard.stories.tsx",
+      "import": "import { TourCard } from './TourCard';",
+      "stories": {
+        "движок-турниры-карточка-турнира-tourcard-v1--идёт": {
+          "id": "движок-турниры-карточка-турнира-tourcard-v1--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <TourCard tour={pick('live')} onClose={() => {}} />;",
+          "template": [
+            "const Идёт = () => <TourCard tour={pick('live')} onClose={() => {}} />;"
+          ]
+        },
+        "движок-турниры-карточка-турнира-tourcard-v1--скоро": {
+          "id": "движок-турниры-карточка-турнира-tourcard-v1--скоро",
+          "name": "Скоро",
+          "snippet": "const Скоро = () => <TourCard tour={pick('soon')} onClose={() => {}} />;",
+          "template": [
+            "const Скоро = () => <TourCard tour={pick('soon')} onClose={() => {}} />;"
+          ]
+        },
+        "движок-турниры-карточка-турнира-tourcard-v1--прошёл": {
+          "id": "движок-турниры-карточка-турнира-tourcard-v1--прошёл",
+          "name": "Прошёл",
+          "snippet": "const Прошёл = () => <TourCard tour={pick('done')} onClose={() => {}} />;",
+          "template": [
+            "const Прошёл = () => <TourCard tour={pick('done')} onClose={() => {}} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

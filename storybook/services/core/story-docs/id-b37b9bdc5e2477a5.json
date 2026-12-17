@@ -1,0 +1,490 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-livecard-v1": {
+      "id": "архив-движок-расписание-карточка-матча-livecard-v1",
+      "name": "Demo",
+      "path": "./src/engine/schedule/LiveCard/v1/LiveCard.stories.tsx",
+      "import": "import { LiveCard } from './LiveCard';",
+      "stories": {
+        "архив-движок-расписание-карточка-матча-livecard-v1--доматча": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <LiveCard id=\"f-s3\" />;",
+          "template": [
+            "const ДоМатча = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-s3\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--задержка": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--задержка",
+          "name": "До матча · задержка старта",
+          "snippet": "const Задержка = () => <LiveCard id=\"f-s3\" kase=\"startDelay\" />;",
+          "template": [
+            "const Задержка = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-s3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"startDelay\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--ждёмстарта": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--ждёмстарта",
+          "name": "До матча · ждём старта",
+          "snippet": "const ЖдёмСтарта = () => <LiveCard id=\"f-s3\" kase=\"waiting\" />;",
+          "template": [
+            "const ЖдёмСтарта = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-s3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"waiting\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--перенесён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--перенесён",
+          "name": "До матча · перенесён",
+          "snippet": "const Перенесён = () => <LiveCard id=\"f-s3\" kase=\"delayed\" />;",
+          "template": [
+            "const Перенесён = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-s3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"delayed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--замена": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--замена",
+          "name": "До матча · замена в составе",
+          "snippet": "const Замена = () => <LiveCard id=\"f-s3\" kase=\"subMatch\" />;",
+          "template": [
+            "const Замена = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-s3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"subMatch\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--стендин": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--стендин",
+          "name": "До матча · стенд-ин",
+          "snippet": "const СтендИн = () => <LiveCard id=\"f-s3\" kase=\"subTour\" />;",
+          "template": [
+            "const СтендИн = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-s3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"subTour\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--отменён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--отменён",
+          "name": "До матча · отменён",
+          "snippet": "const Отменён = () => <LiveCard id=\"f-s3\" kase=\"cancel\" />;",
+          "template": [
+            "const Отменён = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-s3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"cancel\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--драфт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <LiveCard id=\"f-draft\" />;",
+          "template": [
+            "const Драфт = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--идёт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <LiveCard id=\"f-1\" />;",
+          "template": [
+            "const Идёт = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-1\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--идётсменаперевеса": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--идётсменаперевеса",
+          "name": "Идёт · смена перевеса",
+          "snippet": "const ИдётСменаПеревеса = () => <LiveCard id=\"f-x\" />;",
+          "template": [
+            "const ИдётСменаПеревеса = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-x\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--междукартами": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--междукартами",
+          "name": "Между картами",
+          "snippet": "const МеждуКартами = () => <LiveCard id=\"f-1\" kase=\"between\" />;",
+          "template": [
+            "const МеждуКартами = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-1\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"between\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--нетданных": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--нетданных",
+          "name": "Идёт · нет данных о золоте",
+          "snippet": "const НетДанных = () => <LiveCard id=\"f-1\" kase=\"nodata\" />;",
+          "template": [
+            "const НетДанных = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-1\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--неттрансляции": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--неттрансляции",
+          "name": "Идёт · нет данных и трансляции",
+          "snippet": "const НетТрансляции = () => <LiveCard id=\"f-1\" kase=\"offline\" />;",
+          "template": [
+            "const НетТрансляции = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-1\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kase",
+              "text": " kase=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "kase"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--завершён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--завершён",
+          "name": "Завершён",
+          "snippet": "const Завершён = () => <LiveCard id=\"f-d1\" />;",
+          "template": [
+            "const Завершён = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-d1\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--загрузка": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <LiveCard id=\"f-1\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-1\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v1--ошибка": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <LiveCard id=\"f-1\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"f-1\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

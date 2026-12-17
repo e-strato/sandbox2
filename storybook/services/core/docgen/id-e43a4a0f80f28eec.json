@@ -1,0 +1,85 @@
+{
+  "components": {
+    "движок-профиль-кошелёк-profilewallet-v1": {
+      "id": "движок-профиль-кошелёк-profilewallet-v1",
+      "path": "./src/engine/profile/ProfileWallet/v1/ProfileWallet.stories.tsx",
+      "name": "ProfileWallet",
+      "description": "Профиль пользователя движка (концепт) — «Кошелёк». Стоит на странице профиля v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProfileWallet",
+        "exportName": "ProfileWallet",
+        "filePath": "src/engine/profile/ProfileWallet/v1/ProfileWallet.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfileWallet/v1/ProfileWallet.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "Series[]",
+              "element": {
+                "name": "Series"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfileWallet/v1/ProfileWallet.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Series[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Series"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Series[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

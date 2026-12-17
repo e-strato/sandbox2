@@ -1,0 +1,130 @@
+{
+  "components": {
+    "движок-матч-карта-maptab-v1": {
+      "id": "движок-матч-карта-maptab-v1",
+      "name": "MapTab",
+      "path": "./src/engine/match/MapTab/v1/MapTab.stories.tsx",
+      "import": "import { MapDraft } from '@/engine/match/MapDraft';\nimport { MapTab } from './MapTab';\nimport { MapGraph } from '@/engine/match/MapGraph';",
+      "stories": {
+        "движок-матч-карта-maptab-v1--драфт": {
+          "id": "движок-матч-карта-maptab-v1--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => (\n  <MapTab\n    state=\"draft\"\n    Graph={MapGraph}\n    Draft={(p) => <MapDraft {...p} step={17} />}\n  />\n);",
+          "template": [
+            "const Драфт = () => (\n  <MapTab",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"draft\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "Graph",
+              "text": "\n    Graph={MapGraph}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "Draft",
+              "text": "\n    Draft={(p) => <MapDraft {...p} step={17} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "Graph",
+                "Draft"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-карта-maptab-v1--драфтготов": {
+          "id": "движок-матч-карта-maptab-v1--драфтготов",
+          "name": "Драфт готов · график раскрывается",
+          "snippet": "const ДрафтГотов = () => (\n  <MapTab\n    state=\"draft\"\n    Graph={MapGraph}\n    Draft={(p) => <MapDraft {...p} step={24} />}\n  />\n);",
+          "template": [
+            "const ДрафтГотов = () => (\n  <MapTab",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"draft\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "Graph",
+              "text": "\n    Graph={MapGraph}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "Draft",
+              "text": "\n    Draft={(p) => <MapDraft {...p} step={24} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "Graph",
+                "Draft"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-карта-maptab-v1--пикиготовы": {
+          "id": "движок-матч-карта-maptab-v1--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => (\n  <MapTab state=\"pre\" Graph={MapGraph} Draft={(p) => <MapDraft {...p} />} />\n);",
+          "template": [
+            "const ПикиГотовы = () => (\n  <MapTab",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "Graph",
+              "text": " Graph={MapGraph}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "Draft",
+              "text": " Draft={(p) => <MapDraft {...p} />}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "Graph",
+                "Draft"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

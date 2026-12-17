@@ -1,0 +1,297 @@
+{
+  "components": {
+    "движок-матч-карта-команды-mapteams-v5": {
+      "id": "движок-матч-карта-команды-mapteams-v5",
+      "path": "./src/engine/match/MapTeams/v5/MapTeams.stories.tsx",
+      "name": "MapTeams",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapTeams",
+        "exportName": "MapTeams",
+        "filePath": "src/engine/match/MapTeams/v5/MapTeams.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+              }
+            ]
+          },
+          "moment": {
+            "name": "moment",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "момент наведения на график — секунда игры; null — «сейчас»",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "«сейчас» — секунда игры; не задано — блок считает сам (live идёт ×6)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+              }
+            ]
+          },
+          "map": {
+            "name": "map",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "номер карты серии 1…N (как вкладка шапки); не задан — карта состояния. Сыгранная карта — её итог",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "особый случай: nodata — идущая карта без хода времени и без «LIVE»; announce · offline · delayed · cancel — блока нет",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+              }
+            ]
+          },
+          "heroes": {
+            "name": "heroes",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "До игры: героев у игроков видно (09.12, драфт движка v2: драфт готов — герои встают в строку). Не задано — только в «Пиках готовы»",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTeamsProps",
+              "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTeams/v5/MapTeams.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "moment": {
+          "name": "moment",
+          "description": "момент наведения на график — секунда игры; null — «сейчас»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "«сейчас» — секунда игры; не задано — блок считает сам (live идёт ×6)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "map": {
+          "name": "map",
+          "description": "номер карты серии 1…N (как вкладка шапки); не задан — карта состояния. Сыгранная карта — её итог",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "особый случай: nodata — идущая карта без хода времени и без «LIVE»; announce · offline · delayed · cancel — блока нет",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "heroes": {
+          "name": "heroes",
+          "description": "До игры: героев у игроков видно (09.12, драфт движка v2: драфт готов — герои встают в строку). Не задано — только в «Пиках готовы»",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

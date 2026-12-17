@@ -1,0 +1,30 @@
+{
+  "components": {
+    "движок-страницы-профиль-v1-·-концепт": {
+      "id": "движок-страницы-профиль-v1-·-концепт",
+      "name": "ProfilePage",
+      "path": "./src/engine/pages/Profile/v1/ProfilePage.stories.tsx",
+      "import": "import { ProfilePage } from './ProfilePage';",
+      "stories": {
+        "движок-страницы-профиль-v1-·-концепт--профиль": {
+          "id": "движок-страницы-профиль-v1-·-концепт--профиль",
+          "name": "Профиль",
+          "snippet": "const Профиль = () => <ProfilePage />;",
+          "template": [
+            "const Профиль = () => <ProfilePage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,187 @@
+{
+  "components": {
+    "архив-сайт-турнир-шапка-турнира-header-v1": {
+      "id": "архив-сайт-турнир-шапка-турнира-header-v1",
+      "path": "./src/tournament/Header/v1/TourHeader.stories.tsx",
+      "name": "TourHeader",
+      "description": "Шапка турнира (лаба gs-tournament v46 .th): «‹», лого, название и подпись; справа строкой — тир, даты, команд, призовой, организатор, тип, победитель / патч. Прилипает под шапкой сайта.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TourHeader",
+        "exportName": "TourHeader",
+        "filePath": "src/tournament/Header/v1/TourHeader.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourHeaderProps",
+              "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+              }
+            ]
+          },
+          "onBack": {
+            "name": "onBack",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «‹» — назад",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourHeaderProps",
+              "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных (по умолчанию ready)",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "TourHeaderProps",
+              "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Повторить» в состоянии error",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourHeaderProps",
+              "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Header/v1/TourHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "onBack": {
+          "name": "onBack",
+          "description": "Нажали «‹» — назад",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных (по умолчанию ready)",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "«Повторить» в состоянии error",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

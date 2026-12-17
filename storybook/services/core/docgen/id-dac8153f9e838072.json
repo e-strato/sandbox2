@@ -1,0 +1,231 @@
+{
+  "components": {
+    "ядро-атомы-упоминание-mention-v1": {
+      "id": "ядро-атомы-упоминание-mention-v1",
+      "path": "./src/atoms/Mention/v1/Mention.stories.tsx",
+      "name": "Mention",
+      "description": "Упоминание в тексте (лаба widget-news v65–v68, «плашкой»): команда — лого 13 + название, игрок — квадратик 11 (герой / фото) + ник; плашка на строке текста, на базовой линии.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Mention",
+        "exportName": "Mention",
+        "filePath": "src/atoms/Mention/v1/Mention.tsx",
+        "props": {
+          "kind": {
+            "name": "kind",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"team\" | \"player\"",
+              "value": [
+                {
+                  "value": "\"team\""
+                },
+                {
+                  "value": "\"player\""
+                }
+              ]
+            },
+            "description": "team — команда (лого) · player — игрок (герой / фото / буква), ссылка на страницу игрока",
+            "defaultValue": null,
+            "parent": {
+              "name": "MentionProps",
+              "fileName": "src/atoms/Mention/v1/Mention.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Mention/v1/Mention.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Как написано в тексте",
+            "defaultValue": null,
+            "parent": {
+              "name": "MentionProps",
+              "fileName": "src/atoms/Mention/v1/Mention.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Mention/v1/Mention.tsx"
+              }
+            ]
+          },
+          "img": {
+            "name": "img",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Лого команды / герой / фото игрока; нет — у команды просто плашка, у игрока буква",
+            "defaultValue": null,
+            "parent": {
+              "name": "MentionProps",
+              "fileName": "src/atoms/Mention/v1/Mention.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Mention/v1/Mention.tsx"
+              }
+            ]
+          },
+          "photo": {
+            "name": "photo",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Картинка — фото игрока (лицо сверху), а не герой",
+            "defaultValue": null,
+            "parent": {
+              "name": "MentionProps",
+              "fileName": "src/atoms/Mention/v1/Mention.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Mention/v1/Mention.tsx"
+              }
+            ]
+          },
+          "letter": {
+            "name": "letter",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Буква без картинки (игрок)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MentionProps",
+              "fileName": "src/atoms/Mention/v1/Mention.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Mention/v1/Mention.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#'"
+            },
+            "parent": {
+              "name": "MentionProps",
+              "fileName": "src/atoms/Mention/v1/Mention.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Mention/v1/Mention.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "kind": {
+          "name": "kind",
+          "description": "team — команда (лого) · player — игрок (герой / фото / буква), ссылка на страницу игрока",
+          "type": {
+            "required": true,
+            "raw": "\"team\" | \"player\"",
+            "name": "enum",
+            "value": [
+              "team",
+              "player"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"team\" | \"player\""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Как написано в тексте",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "img": {
+          "name": "img",
+          "description": "Лого команды / герой / фото игрока; нет — у команды просто плашка, у игрока буква",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "photo": {
+          "name": "photo",
+          "description": "Картинка — фото игрока (лицо сверху), а не герой",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "letter": {
+          "name": "letter",
+          "description": "Буква без картинки (игрок)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

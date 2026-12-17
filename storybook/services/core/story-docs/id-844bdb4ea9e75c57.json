@@ -1,0 +1,30 @@
+{
+  "components": {
+    "движок-расписание-главные-матчи-topbanner-v4": {
+      "id": "движок-расписание-главные-матчи-topbanner-v4",
+      "name": "Demo",
+      "path": "./src/engine/schedule/TopBanner/v4/TopBanner.stories.tsx",
+      "import": "import { TopBanner } from './TopBanner';",
+      "stories": {
+        "движок-расписание-главные-матчи-topbanner-v4--подборка": {
+          "id": "движок-расписание-главные-матчи-topbanner-v4--подборка",
+          "name": "Подборка",
+          "snippet": "const Подборка = () => <TopBanner />;",
+          "template": [
+            "const Подборка = () => <TopBanner",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

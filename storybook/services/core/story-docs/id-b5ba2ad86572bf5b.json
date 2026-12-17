@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-герой-кто-играл-heroplayers-v1": {
+      "id": "движок-герой-кто-играл-heroplayers-v1",
+      "name": "HeroPlayers",
+      "path": "./src/engine/hero/HeroPlayers/v1/HeroPlayers.stories.tsx",
+      "import": "import { HeroPlayers } from './HeroPlayers';",
+      "stories": {
+        "движок-герой-кто-играл-heroplayers-v1--earth-spirit": {
+          "id": "движок-герой-кто-играл-heroplayers-v1--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroPlayers h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroPlayers h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-кто-играл-heroplayers-v1--treant": {
+          "id": "движок-герой-кто-играл-heroplayers-v1--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroPlayers h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroPlayers h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

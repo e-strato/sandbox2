@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-герой-кто-играл-heroplayers-v1": {
+      "id": "движок-герой-кто-играл-heroplayers-v1",
+      "path": "./src/engine/hero/HeroPlayers/v1/HeroPlayers.stories.tsx",
+      "name": "HeroPlayers",
+      "description": "Страница героя движка (концепт) — «Кто играл». Стоит на странице героя v1. Герои — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroPlayers",
+        "exportName": "HeroPlayers",
+        "filePath": "src/engine/hero/HeroPlayers/v1/HeroPlayers.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroPlayersProps",
+              "fileName": "src/engine/hero/HeroPlayers/v1/HeroPlayers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroPlayers/v1/HeroPlayers.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

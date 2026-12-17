@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-игрок-матчи-playermatches-v1": {
+      "id": "движок-игрок-матчи-playermatches-v1",
+      "name": "PlayerMatches",
+      "path": "./src/engine/player/PlayerMatches/v1/PlayerMatches.stories.tsx",
+      "import": "import { PlayerMatches } from './PlayerMatches';",
+      "stories": {
+        "движок-игрок-матчи-playermatches-v1--pro": {
+          "id": "движок-игрок-матчи-playermatches-v1--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerMatches p={player('pro')} />;",
+          "template": [
+            "const Pro = () => <PlayerMatches p={player('pro')} />;"
+          ]
+        },
+        "движок-игрок-матчи-playermatches-v1--pub": {
+          "id": "движок-игрок-матчи-playermatches-v1--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerMatches p={player('pub')} />;",
+          "template": [
+            "const Pub = () => <PlayerMatches p={player('pub')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

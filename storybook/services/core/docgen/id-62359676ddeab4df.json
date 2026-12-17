@@ -1,0 +1,49 @@
+{
+  "components": {
+    "движок-профиль-где-угадываю-лучше-profilebest-v1": {
+      "id": "движок-профиль-где-угадываю-лучше-profilebest-v1",
+      "path": "./src/engine/profile/ProfileBest/v1/ProfileBest.stories.tsx",
+      "name": "ProfileBest",
+      "description": "Профиль пользователя движка (концепт) — «Где угадываю лучше». Стоит на странице профиля v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProfileBest",
+        "exportName": "ProfileBest",
+        "filePath": "src/engine/profile/ProfileBest/v1/ProfileBest.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfileBest/v1/ProfileBest.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

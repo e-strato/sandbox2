@@ -1,0 +1,21 @@
+{
+  "components": {
+    "ядро-атомы-значок-роли-roleicon-v1": {
+      "id": "ядро-атомы-значок-роли-roleicon-v1",
+      "name": "RoleIcon",
+      "path": "./src/atoms/RoleIcon/v1/RoleIcon.stories.tsx",
+      "import": "import { RoleIcon } from './RoleIcon';",
+      "stories": {
+        "ядро-атомы-значок-роли-roleicon-v1--все": {
+          "id": "ядро-атомы-значок-роли-roleicon-v1--все",
+          "name": "Все",
+          "snippet": "const Все = () => <div style={{ display: 'flex', gap: 12 }}>{([1, 2, 3, 4, 5] as const).map((p) => <RoleIcon key={p} pos={p} size={20} />)}</div>;",
+          "template": [
+            "const Все = () => <div style={{ display: 'flex', gap: 12 }}>{([1, 2, 3, 4, 5] as const).map((p) => <RoleIcon key={p} pos={p} size={20} />)}</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

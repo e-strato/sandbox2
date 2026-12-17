@@ -1,0 +1,173 @@
+{
+  "components": {
+    "архив-движок-матч-драфт-mapdraft-v2": {
+      "id": "архив-движок-матч-драфт-mapdraft-v2",
+      "name": "MapDraft",
+      "path": "./src/engine/match/MapDraft/v2/MapDraft.stories.tsx",
+      "import": "import { MapDraft } from './MapDraft';",
+      "stories": {
+        "архив-движок-матч-драфт-mapdraft-v2--идёт": {
+          "id": "архив-движок-матч-драфт-mapdraft-v2--идёт",
+          "name": "Идёт сам",
+          "snippet": "const Идёт = () => <MapDraft state=\"draft\" />;",
+          "template": [
+            "const Идёт = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-драфт-mapdraft-v2--додрафта": {
+          "id": "архив-движок-матч-драфт-mapdraft-v2--додрафта",
+          "name": "До драфта",
+          "snippet": "const ДоДрафта = () => <MapDraft state=\"draft\" step={-1} />;",
+          "template": [
+            "const ДоДрафта = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={-1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-драфт-mapdraft-v2--середина": {
+          "id": "архив-движок-матч-драфт-mapdraft-v2--середина",
+          "name": "Середина · ход 18",
+          "snippet": "const Середина = () => <MapDraft state=\"draft\" step={17} />;",
+          "template": [
+            "const Середина = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={17}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-драфт-mapdraft-v2--готов": {
+          "id": "архив-движок-матч-драфт-mapdraft-v2--готов",
+          "name": "Драфт готов · «Герои выбраны»",
+          "snippet": "const Готов = () => <MapDraft state=\"draft\" step={24} />;",
+          "template": [
+            "const Готов = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-драфт-mapdraft-v2--сгорелрезерв": {
+          "id": "архив-движок-матч-драфт-mapdraft-v2--сгорелрезерв",
+          "name": "Сгорел резерв · случайный герой",
+          "snippet": "const СгорелРезерв = () => (\n  <MapDraft state=\"draft\" step={24} random={{ i: 23, key: 'techies' }} />\n);",
+          "template": [
+            "const СгорелРезерв = () => (\n  <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={24}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "random",
+              "text": " random={{ i: 23, key: 'techies' }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "step",
+                "random"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

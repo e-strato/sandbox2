@@ -1,0 +1,88 @@
+{
+  "components": {
+    "движок-общие-шапка-страницы-matchpageheader-v7": {
+      "id": "движок-общие-шапка-страницы-matchpageheader-v7",
+      "name": "MatchPageHeader",
+      "path": "./src/engine/common/PageHeader/v7/MatchPageHeader.stories.tsx",
+      "import": "import { MatchPageHeader } from './MatchPageHeader';",
+      "stories": {
+        "движок-общие-шапка-страницы-matchpageheader-v7--доматча": {
+          "id": "движок-общие-шапка-страницы-matchpageheader-v7--доматча",
+          "name": "ДоМатча",
+          "snippet": "const ДоМатча = () => <MatchPageHeader state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <MatchPageHeader",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-страницы-matchpageheader-v7--идёт": {
+          "id": "движок-общие-шапка-страницы-matchpageheader-v7--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <MatchPageHeader state=\"live\" />;",
+          "template": [
+            "const Идёт = () => <MatchPageHeader",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-страницы-matchpageheader-v7--прошёл": {
+          "id": "движок-общие-шапка-страницы-matchpageheader-v7--прошёл",
+          "name": "Прошёл",
+          "snippet": "const Прошёл = () => <MatchPageHeader state=\"post\" />;",
+          "template": [
+            "const Прошёл = () => <MatchPageHeader",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

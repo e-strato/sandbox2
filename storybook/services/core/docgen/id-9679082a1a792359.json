@@ -1,0 +1,290 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-stats-v1": {
+      "id": "архив-сайт-матч-статистика-stats-v1",
+      "path": "./src/match/Stats/v1/Stats.stories.tsx",
+      "name": "Stats",
+      "description": "Вкладка «Статистика» страницы матча (лаба gs-match-2/v86-draft.html, вкладка «Статистика»; порядок — w-stats-2/_wsg.js, WSG_ST = 2):\nдо матча — «О матче», «Составы», «На турнире»; идёт — «Эта серия», «До серии», «Составы», «На турнире»; после — сверху «MVP серии».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Stats",
+        "exportName": "Stats",
+        "filePath": "src/match/Stats/v1/Stats.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "Состояние матча",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatsProps",
+              "fileName": "src/match/Stats/v1/Stats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/v1/Stats.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "Особый случай (лаба ?case=): анонс, перенос, отмена — вкладка как до матча, отмена — «Шансы» вместо «О матче»; нет данных / трансляции — как идёт",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "StatsProps",
+              "fileName": "src/match/Stats/v1/Stats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/v1/Stats.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — заглушки блоков · error — «Не удалось загрузить» и «Повторить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "StatsProps",
+              "fileName": "src/match/Stats/v1/Stats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/v1/Stats.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Повторить» (status = error)",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatsProps",
+              "fileName": "src/match/Stats/v1/Stats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/v1/Stats.tsx"
+              }
+            ]
+          },
+          "series": {
+            "name": "series",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Блок «Эта серия» (драфты и мини-карта по картам). false — без него (движок, задача 50-36, 18.11)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "StatsProps",
+              "fileName": "src/match/Stats/v1/Stats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/v1/Stats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "Состояние матча",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "Особый случай (лаба ?case=): анонс, перенос, отмена — вкладка как до матча, отмена — «Шансы» вместо «О матче»; нет данных / трансляции — как идёт",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — заглушки блоков · error — «Не удалось загрузить» и «Повторить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "Нажали «Повторить» (status = error)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "series": {
+          "name": "series",
+          "description": "Блок «Эта серия» (драфты и мини-карта по картам). false — без него (движок, задача 50-36, 18.11)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

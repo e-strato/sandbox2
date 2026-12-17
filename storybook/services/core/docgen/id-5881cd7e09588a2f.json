@@ -1,0 +1,209 @@
+{
+  "components": {
+    "ядро-атомы-баллы-points-v2": {
+      "id": "ядро-атомы-баллы-points-v2",
+      "path": "./src/atoms/Points/v2/Points.stories.tsx",
+      "name": "Points",
+      "description": "Баллы за прогнозы: монета и число моноширинными цифрами.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Points",
+        "exportName": "Points",
+        "filePath": "src/atoms/Points/v2/Points.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PointsProps",
+              "fileName": "src/atoms/Points/v2/Points.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Points/v2/Points.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "md — в шапке (13), lg — баланс в карточке кошелька (26)",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "PointsProps",
+              "fileName": "src/atoms/Points/v2/Points.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Points/v2/Points.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"up\"",
+              "value": [
+                {
+                  "value": "\"up\""
+                }
+              ]
+            },
+            "description": "up — баллы только что выросли: число ярче (кошелёк в шапке). Дирижёр 04.12, сверка ДС",
+            "defaultValue": null,
+            "parent": {
+              "name": "PointsProps",
+              "fileName": "src/atoms/Points/v2/Points.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Points/v2/Points.tsx"
+              }
+            ]
+          },
+          "block": {
+            "name": "block",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Блоком (своя строка), а не в тексте — сверка ДС 07.12",
+            "defaultValue": null,
+            "parent": {
+              "name": "PointsProps",
+              "fileName": "src/atoms/Points/v2/Points.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Points/v2/Points.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PointsProps",
+              "fileName": "src/atoms/Points/v2/Points.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Points/v2/Points.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "md — в шапке (13), lg — баланс в карточке кошелька (26)",
+          "type": {
+            "required": false,
+            "raw": "\"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "up — баллы только что выросли: число ярче (кошелёк в шапке). Дирижёр 04.12, сверка ДС",
+          "type": {
+            "required": false,
+            "raw": "\"up\"",
+            "name": "enum",
+            "value": [
+              "up"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"up\""
+            }
+          }
+        },
+        "block": {
+          "name": "block",
+          "description": "Блоком (своя строка), а не в тексте — сверка ДС 07.12",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

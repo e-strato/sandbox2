@@ -1,0 +1,181 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-о-матче-about-v1": {
+      "id": "архив-сайт-матч-статистика-о-матче-about-v1",
+      "path": "./src/match/Stats/About/v1/About.stories.tsx",
+      "name": "About",
+      "description": "«О матче» есть только до матча (До матча, Драфт, Пики готовы) — данные одни",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "About",
+        "exportName": "About",
+        "filePath": "src/match/Stats/About/v1/About.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "AboutData"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{\n  sub: t('match:aboutData.sub', { tour: 'The International 2026' }),\n  teams: [{team: 9823272,name: teamName(9823272)},{team: 10136357,name: teamName(10136357)}],\n  big: [\"42%\",\"58%\"], bigNote: t('match:aboutData.bigNote'), bigBest: 1, bar: 42, barBest: 1,\n  rows: [\n    {icon: \"map\",side: \"b\",label: t('match:aboutData.mapsWon'),a: \"58%\",b: \"77%\",best: 1,chip: {side: \"b\",team: 10136357,value: \"57%\"},bar: 43,barBest: 1},\n    {icon: \"flame\",side: \"b\",label: t('match:aboutData.form'),a: \"3–2\",b: \"5–0\",best: 1,chip: {side: \"b\",team: 10136357,value: \"63%\"},bar: 37,barBest: 1},\n    {icon: \"flag\",side: \"b\",label: t('match:aboutData.firstMap'),a: t('match:pred.nOfN', { a: 1, b: 4 }),b: t('match:pred.nOfN', { a: 3, b: 4 }),best: 1,chip: {side: \"b\",team: 10136357,value: \"67%\"},bar: 33,barBest: 1},\n    {icon: \"trophy\",side: \"b\",label: t('match:aboutData.series'),a: \"4–3\",b: \"5–1\",best: 1,chip: {side: \"b\",team: 10136357,value: \"59%\"},bar: 41,barBest: 1},\n    {icon: \"clock\",side: \"a\",label: t('match:aboutData.avgWin'),a: \"41:09\",b: \"55:38\",best: 0,chip: {side: \"a\",team: 9823272,value: \"57%\"},bar: 57,barBest: 0},\n  ],\n  sum: {team: 10136357,note: t('match:aboutData.sumNote'),title: t('match:aboutData.favorite', { team: teamName(10136357) }),text: t('match:aboutData.vs', { a: '58%', b: '42%' })},\n}"
+            },
+            "parent": {
+              "name": "AboutProps",
+              "fileName": "src/match/Stats/About/v1/About.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/About/v1/About.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "AboutProps",
+              "fileName": "src/match/Stats/About/v1/About.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/About/v1/About.tsx"
+              }
+            ]
+          },
+          "chances": {
+            "name": "chances",
+            "required": false,
+            "type": {
+              "name": "ChancesData"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{\n  sub: t('match:aboutData.chancesSub'), teams: STATS_ABOUT.teams, big: STATS_ABOUT.big, bigBest: STATS_ABOUT.bigBest,\n  rows: STATS_ABOUT.rows.map((r) => ({ label: r.label.split(' · ')[0], value: [r.a, r.b][r.best], team: STATS_ABOUT.teams[r.best].team, vs: t('match:aboutData.against', { v: [r.a, r.b][1 - r.best] }) })),\n  sum: { ...STATS_ABOUT.sum, note: t('match:aboutData.chancesNote') },\n}"
+            },
+            "parent": {
+              "name": "AboutProps",
+              "fileName": "src/match/Stats/About/v1/About.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/About/v1/About.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AboutData"
+          },
+          "table": {
+            "type": {
+              "summary": "AboutData"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  sub: t('match:aboutData.sub', { tour: 'The International 2026' }),\n  teams: [\n    {\n      team: 9823272,\n      name: teamName(9823272)\n    },\n    {\n      team: 10136357,\n      name: teamName(10136357)\n    }\n  ],\n  big: [\n    '42%',\n    '58%'\n  ],\n  bigNote: t('match:aboutData.bigNote'),\n  bigBest: 1,\n  bar: 42,\n  barBest: 1,\n  rows: [\n    {\n      icon: 'map',\n      side: 'b',\n      label: t('match:aboutData.mapsWon'),\n      a: '58%',\n      b: '77%',\n      best: 1,\n      chip: {\n        side: 'b',\n        team: 10136357,\n        value: '57%'\n      },\n      bar: 43,\n      barBest: 1\n    },\n    {\n      icon: 'flame',\n      side: 'b',\n      label: t('match:aboutData.form'),\n      a: '3\\u20132',\n      b: '5\\u20130',\n      best: 1,\n      chip: {\n        side: 'b',\n        team: 10136357,\n        value: '63%'\n      },\n      bar: 37,\n      barBest: 1\n    },\n    {\n      icon: 'flag',\n      side: 'b',\n      label: t('match:aboutData.firstMap'),\n      a: t('match:pred.nOfN', {\n        a: 1,\n        b: 4\n      }),\n      b: t('match:pred.nOfN', {\n        a: 3,\n        b: 4\n      }),\n      best: 1,\n      chip: {\n        side: 'b',\n        team: 10136357,\n        value: '67%'\n      },\n      bar: 33,\n      barBest: 1\n    },\n    {\n      icon: 'trophy',\n      side: 'b',\n      label: t('match:aboutData.series'),\n      a: '4\\u20133',\n      b: '5\\u20131',\n      best: 1,\n      chip: {\n        side: 'b',\n        team: 10136357,\n        value: '59%'\n      },\n      bar: 41,\n      barBest: 1\n    },\n    {\n      icon: 'clock',\n      side: 'a',\n      label: t('match:aboutData.avgWin'),\n      a: '41:09',\n      b: '55:38',\n      best: 0,\n      chip: {\n        side: 'a',\n        team: 9823272,\n        value: '57%'\n      },\n      bar: 57,\n      barBest: 0\n    }\n  ],\n  sum: {\n    team: 10136357,\n    note: t('match:aboutData.sumNote'),\n    title: t('match:aboutData.favorite', { team: teamName(10136357) }),\n    text: t('match:aboutData.vs', {\n      a: '58%',\n      b: '42%'\n    })\n  }\n}"
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "chances": {
+          "name": "chances",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ChancesData"
+          },
+          "table": {
+            "type": {
+              "summary": "ChancesData"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  sub: t('match:aboutData.chancesSub'),\n  teams: STATS_ABOUT.teams,\n  big: STATS_ABOUT.big,\n  bigBest: STATS_ABOUT.bigBest,\n  rows: STATS_ABOUT.rows.map(r => ({\n    label: r.label.split(' \\xB7 ')[0],\n    value: [\n      r.a,\n      r.b\n    ][r.best],\n    team: STATS_ABOUT.teams[r.best].team,\n    vs: t('match:aboutData.against', {\n      v: [\n        r.a,\n        r.b\n      ][1 - r.best]\n    })\n  })),\n  sum: {\n    ...STATS_ABOUT.sum,\n    note: t('match:aboutData.chancesNote')\n  }\n}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

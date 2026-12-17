@@ -1,0 +1,298 @@
+{
+  "components": {
+    "архив-сайт-турнир-статистика-героев-herostats-v2": {
+      "id": "архив-сайт-турнир-статистика-героев-herostats-v2",
+      "path": "./src/tournament/HeroStats/v2/HeroStats.stories.tsx",
+      "name": "HeroStats",
+      "description": "⚠️ Устарело (дирижёр 17.11) → Ядро/Таблица/DataTable v4 (пример «Статистика героев»). Не использовать в новых страницах.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroStats",
+        "exportName": "HeroStats",
+        "filePath": "src/tournament/HeroStats/v2/HeroStats.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"n\" | \"p\" | \"pv\" | \"pwr\" | \"pt\" | \"r\" | \"rv\" | \"rwr\" | \"d\" | \"dv\" | \"dwr\" | \"b\" | \"bt\" | \"pb\" | \"pbt\"",
+              "value": [
+                {
+                  "value": "\"n\""
+                },
+                {
+                  "value": "\"p\""
+                },
+                {
+                  "value": "\"pv\""
+                },
+                {
+                  "value": "\"pwr\""
+                },
+                {
+                  "value": "\"pt\""
+                },
+                {
+                  "value": "\"r\""
+                },
+                {
+                  "value": "\"rv\""
+                },
+                {
+                  "value": "\"rwr\""
+                },
+                {
+                  "value": "\"d\""
+                },
+                {
+                  "value": "\"dv\""
+                },
+                {
+                  "value": "\"dwr\""
+                },
+                {
+                  "value": "\"b\""
+                },
+                {
+                  "value": "\"bt\""
+                },
+                {
+                  "value": "\"pb\""
+                },
+                {
+                  "value": "\"pbt\""
+                }
+              ]
+            },
+            "description": "Сортировка по умолчанию — «Пик + бан · Всего»",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          },
+          "dir": {
+            "name": "dir",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | -1",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "-1"
+                }
+              ]
+            },
+            "description": "Направление: −1 — по убыванию, 1 — по возрастанию",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных (по умолчанию ready)",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Повторить» в состоянии error",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "Сортировка по умолчанию — «Пик + бан · Всего»",
+          "type": {
+            "required": false,
+            "raw": "\"n\" | \"p\" | \"pv\" | \"pwr\" | \"pt\" | \"r\" | \"rv\" | \"rwr\" | \"d\" | \"dv\" | \"dwr\" | \"b\" | \"bt\" | \"pb\" | \"pbt\"",
+            "name": "enum",
+            "value": [
+              "n",
+              "p",
+              "pv",
+              "pwr",
+              "pt",
+              "r",
+              "rv",
+              "rwr",
+              "d",
+              "dv",
+              "dwr",
+              "b",
+              "bt",
+              "pb",
+              "pbt"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"n\" | \"p\" | \"pv\" | \"pwr\" | \"pt\" | \"r\" | \"rv\" | \"rwr\" | \"d\" | \"dv\" | \"dwr\" | \"b\" | \"bt\" | \"pb\" | \"pbt\""
+            }
+          }
+        },
+        "dir": {
+          "name": "dir",
+          "description": "Направление: −1 — по убыванию, 1 — по возрастанию",
+          "type": {
+            "required": false,
+            "raw": "1 | -1",
+            "name": "enum",
+            "value": [
+              1,
+              -1
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | -1"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных (по умолчанию ready)",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "«Повторить» в состоянии error",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

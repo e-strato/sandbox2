@@ -1,0 +1,149 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-строка-row-v2": {
+      "id": "архив-сайт-общие-новости-строка-row-v2",
+      "path": "./src/common/News/Row/v2/NewsRow.stories.tsx",
+      "name": "NewsRow",
+      "description": "Строка новости (лаба widget-news v73: n2-r): время и Tier сверху, заголовок с упоминаниями до 3 строк, «Подробнее», картинка 56 справа у части строк.\n«Подробнее» — суть печатается по словам на месте (reveal: 'type'), строка остаётся раскрытой.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NewsRow",
+        "exportName": "NewsRow",
+        "filePath": "src/common/News/Row/v2/NewsRow.tsx",
+        "props": {
+          "item": {
+            "name": "item",
+            "required": true,
+            "type": {
+              "name": "NewsItem"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "«Сейчас» для времени (мс); виджет обновляет раз в 20 с",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+              }
+            ]
+          },
+          "seen": {
+            "name": "seen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Новая новость уже просмотрена — метка «Новое» гаснет",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Сразу раскрыта (для витрины): суть напечатана целиком",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsRowProps",
+              "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Row/v2/NewsRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "item": {
+          "name": "item",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "NewsItem"
+          },
+          "table": {
+            "type": {
+              "summary": "NewsItem"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "«Сейчас» для времени (мс); виджет обновляет раз в 20 с",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "seen": {
+          "name": "seen",
+          "description": "Новая новость уже просмотрена — метка «Новое» гаснет",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Сразу раскрыта (для витрины): суть напечатана целиком",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

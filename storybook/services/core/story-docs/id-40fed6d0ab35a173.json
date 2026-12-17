@@ -1,0 +1,141 @@
+{
+  "components": {
+    "архив-движок-страницы-турнир-v7": {
+      "id": "архив-движок-страницы-турнир-v7",
+      "name": "TournamentPage",
+      "path": "./src/engine/pages/Tournament/v7/TournamentPage.stories.tsx",
+      "import": "import { TournamentPage } from './TournamentPage';",
+      "stories": {
+        "архив-движок-страницы-турнир-v7--universe": {
+          "id": "архив-движок-страницы-турнир-v7--universe",
+          "name": "Universe Ep. 7 · Зритель",
+          "snippet": "const Universe = () => <TournamentPage tour=\"ep7\" who=\"fan\" />;",
+          "template": [
+            "const Universe = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-турнир-v7--universe-ed": {
+          "id": "архив-движок-страницы-турнир-v7--universe-ed",
+          "name": "Universe Ep. 7 · Редактор",
+          "snippet": "const UniverseEd = () => <TournamentPage tour=\"ep7\" who=\"ed\" />;",
+          "template": [
+            "const UniverseEd = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"ed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-турнир-v7--ti": {
+          "id": "архив-движок-страницы-турнир-v7--ti",
+          "name": "TI 2026 · Зритель",
+          "snippet": "const TI = () => <TournamentPage tour=\"ti\" who=\"fan\" />;",
+          "template": [
+            "const TI = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-турнир-v7--ti-ed": {
+          "id": "архив-движок-страницы-турнир-v7--ti-ed",
+          "name": "TI 2026 · Редактор",
+          "snippet": "const TIEd = () => <TournamentPage tour=\"ti\" who=\"ed\" />;",
+          "template": [
+            "const TIEd = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"ed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

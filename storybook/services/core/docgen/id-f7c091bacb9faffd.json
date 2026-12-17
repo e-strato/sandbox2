@@ -1,0 +1,334 @@
+{
+  "components": {
+    "ядро-атомы-подсказка-tooltip-v1": {
+      "id": "ядро-атомы-подсказка-tooltip-v1",
+      "path": "./src/atoms/Tooltip/v1/Tooltip.stories.tsx",
+      "name": "Tooltip",
+      "description": "Подсказка при наведении и фокусе (Radix Tooltip; вид — как у вкладок матча .tabs__tab[data-tip], самый частый в ui/).\nКлавиатура: показ по фокусу, Esc закрывает; aria-describedby ставит Radix.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tooltip",
+        "exportName": "Tooltip",
+        "filePath": "src/atoms/Tooltip/v1/Tooltip.tsx",
+        "props": {
+          "content": {
+            "name": "content",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Текст подсказки",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Элемент, на который наводят (один, умеющий ref: button, a…)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"right\" | \"bottom\" | \"left\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'bottom'"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'center'"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          },
+          "delay": {
+            "name": "delay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Задержка показа, мс (как в лабе — сразу)",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Управляемое открытие (истории, особые случаи)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tooltip/v1/Tooltip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "content": {
+          "name": "content",
+          "description": "Текст подсказки",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Элемент, на который наводят (один, умеющий ref: button, a…)",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"right\" | \"bottom\" | \"left\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "right",
+              "bottom",
+              "left"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"right\" | \"bottom\" | \"left\""
+            },
+            "defaultValue": {
+              "summary": "'bottom'"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        },
+        "delay": {
+          "name": "delay",
+          "description": "Задержка показа, мс (как в лабе — сразу)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Управляемое открытие (истории, особые случаи)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

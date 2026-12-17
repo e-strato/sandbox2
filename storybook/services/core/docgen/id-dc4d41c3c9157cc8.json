@@ -1,0 +1,108 @@
+{
+  "components": {
+    "архив-движок-страницы-вход-v1": {
+      "id": "архив-движок-страницы-вход-v1",
+      "path": "./src/engine/pages/Login/v1/LoginPage.stories.tsx",
+      "name": "LoginPage",
+      "description": "Страница входа v1 — закрытая бета (лаба login v10). Ни к чему не подключена.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoginPage",
+        "exportName": "LoginPage",
+        "filePath": "src/engine/pages/Login/v1/LoginPage.tsx",
+        "props": {
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"login\" | \"code\" | \"creds\"",
+              "value": [
+                {
+                  "value": "\"login\""
+                },
+                {
+                  "value": "\"code\""
+                },
+                {
+                  "value": "\"creds\""
+                }
+              ]
+            },
+            "description": "с какого шага открыть (для историй и песочницы)",
+            "defaultValue": {
+              "value": "'login'"
+            },
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v1/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v1/LoginPage.tsx"
+              }
+            ]
+          },
+          "onDone": {
+            "name": "onDone",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "вошёл или зарегистрировался — дальше открывается сайт",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v1/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v1/LoginPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "step": {
+          "name": "step",
+          "description": "с какого шага открыть (для историй и песочницы)",
+          "type": {
+            "required": false,
+            "raw": "\"login\" | \"code\" | \"creds\"",
+            "name": "enum",
+            "value": [
+              "login",
+              "code",
+              "creds"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"login\" | \"code\" | \"creds\""
+            },
+            "defaultValue": {
+              "summary": "'login'"
+            }
+          }
+        },
+        "onDone": {
+          "name": "onDone",
+          "description": "вошёл или зарегистрировался — дальше открывается сайт",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

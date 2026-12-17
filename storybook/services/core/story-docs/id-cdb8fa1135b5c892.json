@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-игрок-состав-playerroster-v1": {
+      "id": "движок-игрок-состав-playerroster-v1",
+      "name": "PlayerRoster",
+      "path": "./src/engine/player/PlayerRoster/v1/PlayerRoster.stories.tsx",
+      "import": "import { PlayerRoster } from './PlayerRoster';",
+      "stories": {
+        "движок-игрок-состав-playerroster-v1--pro": {
+          "id": "движок-игрок-состав-playerroster-v1--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerRoster p={player('pro')} />;",
+          "template": [
+            "const Pro = () => <PlayerRoster p={player('pro')} />;"
+          ]
+        },
+        "движок-игрок-состав-playerroster-v1--pub": {
+          "id": "движок-игрок-состав-playerroster-v1--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerRoster p={player('pub')} />;",
+          "template": [
+            "const Pub = () => <PlayerRoster p={player('pub')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,108 @@
+{
+  "components": {
+    "ядро-атомы-kda-kda-v1": {
+      "id": "ядро-атомы-kda-kda-v1",
+      "name": "Kda",
+      "path": "./src/atoms/Kda/v1/Kda.stories.tsx",
+      "import": "import { Kda } from './Kda';",
+      "stories": {
+        "ядро-атомы-kda-kda-v1--послекарты": {
+          "id": "ядро-атомы-kda-kda-v1--послекарты",
+          "name": "После карты",
+          "snippet": "const ПослеКарты = () => <Kda k={10} d={1} a={10} />;",
+          "template": [
+            "const ПослеКарты = () => <Kda",
+            {
+              "kind": "attr",
+              "arg": "k",
+              "text": " k={10}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "d",
+              "text": " d={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "a",
+              "text": " a={10}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "k",
+                "d",
+                "a"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-kda-kda-v1--идёткарта": {
+          "id": "ядро-атомы-kda-kda-v1--идёткарта",
+          "name": "Идёт карта (помощь неизвестна)",
+          "snippet": "const ИдётКарта = () => <Kda k={4} d={2} a={null} />;",
+          "template": [
+            "const ИдётКарта = () => <Kda",
+            {
+              "kind": "attr",
+              "arg": "k",
+              "text": " k={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "d",
+              "text": " d={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "a",
+              "text": " a={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "k",
+                "d",
+                "a"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-kda-kda-v1--нетданных": {
+          "id": "ядро-атомы-kda-kda-v1--нетданных",
+          "name": "Нет данных",
+          "snippet": "const НетДанных = () => <Kda />;",
+          "template": [
+            "const НетДанных = () => <Kda",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

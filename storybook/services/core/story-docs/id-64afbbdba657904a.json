@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-движок-турниры-избранные-featured-v1": {
+      "id": "архив-движок-турниры-избранные-featured-v1",
+      "name": "Featured",
+      "path": "./src/engine/tournaments/Featured/v1/Featured.stories.tsx",
+      "import": "import { Featured } from './Featured';",
+      "stories": {
+        "архив-движок-турниры-избранные-featured-v1--компьютер": {
+          "id": "архив-движок-турниры-избранные-featured-v1--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => <Featured tours={tourRows()} />;",
+          "template": [
+            "const Компьютер = () => <Featured tours={tourRows()} />;"
+          ]
+        },
+        "архив-движок-турниры-избранные-featured-v1--телефон": {
+          "id": "архив-движок-турниры-избранные-featured-v1--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <Featured tours={tourRows()} />;",
+          "template": [
+            "const Телефон = () => <Featured tours={tourRows()} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

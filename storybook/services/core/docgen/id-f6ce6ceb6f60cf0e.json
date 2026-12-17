@@ -1,0 +1,574 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-news-v2": {
+      "id": "архив-сайт-общие-новости-news-v2",
+      "path": "./src/common/News/v2/News.stories.tsx",
+      "name": "News",
+      "description": "Виджет «Новости» в правой колонке (лаба widget-news v73 → NW2; на матче — w-match-news MN = 'side' v15–v26).\nМатч и турнир — один компонент: на матче сегмент «лого · Все» в шапке, компактная шапка, размытие по краям и «Все новости» подложкой; на турнире — ссылка «Все новости ›» в шапке.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "News",
+        "exportName": "News",
+        "filePath": "src/common/News/v2/News.tsx",
+        "props": {
+          "teams": {
+            "name": "teams",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Команды матча (id из базы): лента — их новости, в шапке сегмент «лого команд · Все». Нет — лента турнира",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "tour": {
+            "name": "tour",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Турнир страницы (id): у его новостей «Tier 1», у игроков — их частый герой на нём",
+            "defaultValue": {
+              "value": "'ti-2026'"
+            },
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "scope": {
+            "name": "scope",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"m\" | \"a\"",
+              "value": [
+                {
+                  "value": "\"m\""
+                },
+                {
+                  "value": "\"a\""
+                }
+              ]
+            },
+            "description": "Сегмент при открытии (только с teams): m — новости матча, a — все",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 99 more ... | undefined"
+            },
+            "description": "v2 (01.12, дирижёр: «у каких-то виджетов не было иконок — добавить»): иконка шапки, как у всех виджетов правой колонки; по умолчанию — «Новости» (значок notes), синяя",
+            "defaultValue": {
+              "value": "'notes'"
+            },
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\"",
+              "value": [
+                {
+                  "value": "\"grey\""
+                },
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"yellow\""
+                },
+                {
+                  "value": "\"purple\""
+                },
+                {
+                  "value": "\"blue\""
+                },
+                {
+                  "value": "\"indigo\""
+                },
+                {
+                  "value": "\"cyan\""
+                },
+                {
+                  "value": "\"teal\""
+                },
+                {
+                  "value": "\"green\""
+                },
+                {
+                  "value": "\"red\""
+                },
+                {
+                  "value": "\"orange\""
+                },
+                {
+                  "value": "\"sand\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'blue'"
+            },
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Ширина карточки: 320 на матче, 340 на турнире",
+            "defaultValue": {
+              "value": "320"
+            },
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "compact": {
+            "name": "compact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Шапка 44 без черты, сегмент у правого края, первая новость ближе к шапке (на матче)",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "dock": {
+            "name": "dock",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "«Все новости ›» подложкой из-под карточки; иначе — ссылкой в шапке",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "fade": {
+            "name": "fade",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Размытие ленты по краям, пока есть куда листать",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "freshAfter": {
+            "name": "freshAfter",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Через сколько мс приходит новая новость (плашка «Новая новость ↑»); null — не приходит",
+            "defaultValue": {
+              "value": "3000"
+            },
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "pillTeams": {
+            "name": "pillTeams",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Лого в плашке «Новая новость» (в лабе — PARIVISION и Team Spirit)",
+            "defaultValue": {
+              "value": "['PARIVISION', 'Team Spirit']"
+            },
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — шапка как есть, строки заглушками · error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsProps",
+              "fileName": "src/common/News/v2/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/v2/News.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "teams": {
+          "name": "teams",
+          "description": "Команды матча (id из базы): лента — их новости, в шапке сегмент «лого команд · Все». Нет — лента турнира",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "tour": {
+          "name": "tour",
+          "description": "Турнир страницы (id): у его новостей «Tier 1», у игроков — их частый герой на нём",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'ti-2026'"
+            }
+          }
+        },
+        "scope": {
+          "name": "scope",
+          "description": "Сегмент при открытии (только с teams): m — новости матча, a — все",
+          "type": {
+            "required": false,
+            "raw": "\"m\" | \"a\"",
+            "name": "enum",
+            "value": [
+              "m",
+              "a"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"m\" | \"a\""
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "v2 (01.12, дирижёр: «у каких-то виджетов не было иконок — добавить»): иконка шапки, как у всех виджетов правой колонки; по умолчанию — «Новости» (значок notes), синяя",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 99 more ... | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 99 more ... | undefined"
+            },
+            "defaultValue": {
+              "summary": "'notes'"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\"",
+            "name": "enum",
+            "value": [
+              "grey",
+              "gold",
+              "yellow",
+              "purple",
+              "blue",
+              "indigo",
+              "cyan",
+              "teal",
+              "green",
+              "red",
+              "orange",
+              "sand"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\""
+            },
+            "defaultValue": {
+              "summary": "'blue'"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Ширина карточки: 320 на матче, 340 на турнире",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "320"
+            }
+          }
+        },
+        "compact": {
+          "name": "compact",
+          "description": "Шапка 44 без черты, сегмент у правого края, первая новость ближе к шапке (на матче)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "dock": {
+          "name": "dock",
+          "description": "«Все новости ›» подложкой из-под карточки; иначе — ссылкой в шапке",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "fade": {
+          "name": "fade",
+          "description": "Размытие ленты по краям, пока есть куда листать",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "freshAfter": {
+          "name": "freshAfter",
+          "description": "Через сколько мс приходит новая новость (плашка «Новая новость ↑»); null — не приходит",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "3000"
+            }
+          }
+        },
+        "pillTeams": {
+          "name": "pillTeams",
+          "description": "Лого в плашке «Новая новость» (в лабе — PARIVISION и Team Spirit)",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "['PARIVISION', 'Team Spirit']"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — шапка как есть, строки заглушками · error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

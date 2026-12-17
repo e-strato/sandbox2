@@ -1,0 +1,63 @@
+{
+  "components": {
+    "архив-движок-турнир-участники-roster-v2": {
+      "id": "архив-движок-турнир-участники-roster-v2",
+      "name": "Roster",
+      "path": "./src/engine/tournament/Roster/v2/Roster.stories.tsx",
+      "import": "import { Roster } from './Roster';",
+      "stories": {
+        "архив-движок-турнир-участники-roster-v2--ti": {
+          "id": "архив-движок-турнир-участники-roster-v2--ti",
+          "name": "TI 2026",
+          "snippet": "const TI = () => <Roster tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <Roster",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-участники-roster-v2--universe": {
+          "id": "архив-движок-турнир-участники-roster-v2--universe",
+          "name": "Universe Ep. 7",
+          "snippet": "const Universe = () => <Roster tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <Roster",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

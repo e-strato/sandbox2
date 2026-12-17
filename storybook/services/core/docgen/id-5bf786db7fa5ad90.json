@@ -1,0 +1,206 @@
+{
+  "components": {
+    "ядро-атомы-нет-данных-emptystate-v1": {
+      "id": "ядро-атомы-нет-данных-emptystate-v1",
+      "path": "./src/atoms/EmptyState/v1/EmptyState.stories.tsx",
+      "name": "EmptyState",
+      "description": "Пусто / нет данных: «Нет данных» в news/Tournaments (.tours__nodata), «Нет данных о золоте — карта идёт» в MapGraph (.map-graph__empty).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EmptyState",
+        "exportName": "EmptyState",
+        "filePath": "src/atoms/EmptyState/v1/EmptyState.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Главная строка (дирижёр 12.11: чего нет в базе — «Нет данных», а не выдуманное)",
+            "defaultValue": {
+              "value": "t('common:noData')"
+            },
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Подпись ниже, мельче и тусклее",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Заполнить родителя и встать по центру (как в графике MapGraph); нет — строка с отступом 24 сверху и снизу (как в news/Tournaments)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "lg — крупно, с большими полями: пустой список на всю страницу (сверка ДС 07.12)",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EmptyState/v1/EmptyState.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Главная строка (дирижёр 12.11: чего нет в базе — «Нет данных», а не выдуманное)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "t('common:noData')"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Подпись ниже, мельче и тусклее",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "Заполнить родителя и встать по центру (как в графике MapGraph); нет — строка с отступом 24 сверху и снизу (как в news/Tournaments)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "lg — крупно, с большими полями: пустой список на всю страницу (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "raw": "\"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

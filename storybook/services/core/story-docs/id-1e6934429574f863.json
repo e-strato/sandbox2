@@ -1,0 +1,70 @@
+{
+  "components": {
+    "ядро-атомы-плитки-времени-timetiles-v1": {
+      "id": "ядро-атомы-плитки-времени-timetiles-v1",
+      "name": "TimeTiles",
+      "path": "./src/atoms/TimeTiles/v1/TimeTiles.stories.tsx",
+      "import": "import { TimeTiles } from './TimeTiles';",
+      "stories": {
+        "ядро-атомы-плитки-времени-timetiles-v1--обычные": {
+          "id": "ядро-атомы-плитки-времени-timetiles-v1--обычные",
+          "name": "Обычные",
+          "snippet": "const Обычные = () => <TimeTiles text=\"18:00\" />;",
+          "template": [
+            "const Обычные = () => <TimeTiles",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"18:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-плитки-времени-timetiles-v1--зачёркнуты": {
+          "id": "ядро-атомы-плитки-времени-timetiles-v1--зачёркнуты",
+          "name": "Зачёркнуты · отменён",
+          "snippet": "const Зачёркнуты = () => <TimeTiles text=\"18:00\" struck />;",
+          "template": [
+            "const Зачёркнуты = () => <TimeTiles",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"18:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "struck",
+              "text": " struck",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "struck"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

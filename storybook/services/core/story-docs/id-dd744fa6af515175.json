@@ -1,0 +1,37 @@
+{
+  "components": {
+    "архив-движок-турниры-календарь-calendar-v12": {
+      "id": "архив-движок-турниры-календарь-calendar-v12",
+      "name": "Calendar",
+      "path": "./src/engine/tournaments/Calendar/v12/Calendar.stories.tsx",
+      "import": "import { Calendar } from './Calendar';",
+      "stories": {
+        "архив-движок-турниры-календарь-calendar-v12--месяц": {
+          "id": "архив-движок-турниры-календарь-calendar-v12--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => <Demo mode=\"month\" />;",
+          "template": [
+            "const Месяц = () => <Demo mode=\"month\" />;"
+          ]
+        },
+        "архив-движок-турниры-календарь-calendar-v12--год": {
+          "id": "архив-движок-турниры-календарь-calendar-v12--год",
+          "name": "Год",
+          "snippet": "const Год = () => <Demo mode=\"year\" />;",
+          "template": [
+            "const Год = () => <Demo mode=\"year\" />;"
+          ]
+        },
+        "архив-движок-турниры-календарь-calendar-v12--телефон": {
+          "id": "архив-движок-турниры-календарь-calendar-v12--телефон",
+          "name": "Телефон · месяц",
+          "snippet": "const Телефон = () => <Demo mode=\"month\" />;",
+          "template": [
+            "const Телефон = () => <Demo mode=\"month\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

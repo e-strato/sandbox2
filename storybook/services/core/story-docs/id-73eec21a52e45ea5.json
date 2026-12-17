@@ -1,0 +1,37 @@
+{
+  "components": {
+    "архив-движок-расписание-панель-schedulebar-v2": {
+      "id": "архив-движок-расписание-панель-schedulebar-v2",
+      "name": "ScheduleBarV2",
+      "path": "./src/engine/schedule/ScheduleBar/v2/ScheduleBar.stories.tsx",
+      "import": "import { ScheduleBarV2 } from './ScheduleBar';",
+      "stories": {
+        "архив-движок-расписание-панель-schedulebar-v2--компьютер": {
+          "id": "архив-движок-расписание-панель-schedulebar-v2--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => <Demo />;",
+          "template": [
+            "const Компьютер = () => <Demo />;"
+          ]
+        },
+        "архив-движок-расписание-панель-schedulebar-v2--ещё": {
+          "id": "архив-движок-расписание-панель-schedulebar-v2--ещё",
+          "name": "Турниры не влезли — «ещё»",
+          "snippet": "const Ещё = () => <Demo more={5} />;",
+          "template": [
+            "const Ещё = () => <Demo more={5} />;"
+          ]
+        },
+        "архив-движок-расписание-панель-schedulebar-v2--телефон": {
+          "id": "архив-движок-расписание-панель-schedulebar-v2--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <Demo />;",
+          "template": [
+            "const Телефон = () => <Demo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

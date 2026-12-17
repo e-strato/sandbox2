@@ -1,0 +1,14 @@
+{
+  "components": {
+    "архив-сайт-матч-прогнозы-счётчик-counter-v1": {
+      "id": "архив-сайт-матч-прогнозы-счётчик-counter-v1",
+      "path": "./src/match/Predictions/Counter/v1/DeckCounter.stories.tsx",
+      "name": "Живой",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"Живой\" component.\nsrc/match/Predictions/Counter/v1/DeckCounter.stories.tsx: (6:0)\n> 6 | const meta: Meta<typeof Живой> = { tags: ['архив'], title: 'Архив/Сайт/Матч/Прогнозы/Счётчик/Counter v1', component: Живой, parameters: { layout: 'padded' },\n    | ^\n\n./src/match/Predictions/Counter/v1/DeckCounter.stories.tsx:\nimport type { Meta, StoryObj } from '@storybook/react-vite'\nimport { useState } from 'react'\nimport { DeckCounter, type DeckCounterProps } from './DeckCounter'\n\nfunction Живой(p: DeckCounterProps) { const [i, set] = useState(p.index); return <DeckCounter {...p} index={i} onNav={(d) => set((i + d + p.total) % p.total)} /> }\nconst meta: Meta<typeof Живой> = { tags: ['архив'], title: 'Архив/Сайт/Матч/Прогнозы/Счётчик/Counter v1', component: Живой, parameters: { layout: 'padded' },\n  argTypes: { index: { control: 'number', description: 'Номер открытой карточки, с 0' }, total: { control: 'number', description: 'Сколько карточек в колоде' }, loop: { control: 'boolean', description: 'По кругу: с последней — на первую, стрелки не гаснут (по умолчанию да)' }, onNav: { description: 'Нажали стрелку: −1 / 1' } }, decorators: [(St) => <div style={{ display: 'flex', padding: 0, background: 'color-mix(in srgb, var(--w-fg) 8%, var(--w-bg))' }}><St /></div>] }\nexport default meta\ntype S = StoryObj<typeof Живой>\n\nexport const ПоКругу: S = { name: 'По кругу', args: { index: 0, total: 3 } }\nexport const Третья: S = { name: '3 / 3', args: { index: 2, total: 3 } }\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "components": {
+    "архив-движок-общие-трансферы-transfers-v1": {
+      "id": "архив-движок-общие-трансферы-transfers-v1",
+      "path": "./src/engine/common/Transfers/v1/Transfers.stories.tsx",
+      "name": "Transfers",
+      "description": "Трансферы движка v1 — правая колонка 320 (лаба transfers-lp v8, задача 118-11). Страницы: список турниров (все), команда (её переходы).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Transfers",
+        "exportName": "Transfers",
+        "filePath": "src/engine/common/Transfers/v1/Transfers.tsx",
+        "props": {
+          "team": {
+            "name": "team",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "id команды — только её переходы (страница команды); нет — все трансферы Доты",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/engine/common/Transfers/v1/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Transfers/v1/Transfers.tsx"
+              }
+            ]
+          },
+          "limit": {
+            "name": "limit",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сколько строк (дальше — «Все трансферы»)",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/engine/common/Transfers/v1/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Transfers/v1/Transfers.tsx"
+              }
+            ]
+          },
+          "allHref": {
+            "name": "allHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Адрес страницы трансферов (её пока нет)",
+            "defaultValue": {
+              "value": "'#transfers'"
+            },
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/engine/common/Transfers/v1/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Transfers/v1/Transfers.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "team": {
+          "name": "team",
+          "description": "id команды — только её переходы (страница команды); нет — все трансферы Доты",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "limit": {
+          "name": "limit",
+          "description": "Сколько строк (дальше — «Все трансферы»)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "allHref": {
+          "name": "allHref",
+          "description": "Адрес страницы трансферов (её пока нет)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#transfers'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

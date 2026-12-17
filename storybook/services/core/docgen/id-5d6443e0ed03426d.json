@@ -1,0 +1,104 @@
+{
+  "components": {
+    "движок-страницы-профиль-v1-·-концепт": {
+      "id": "движок-страницы-профиль-v1-·-концепт",
+      "path": "./src/engine/pages/Profile/v1/ProfilePage.stories.tsx",
+      "name": "ProfilePage",
+      "description": "Страница профиля пользователя движка — ‼️ концепт (лаба user-profile v9). Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProfilePage",
+        "exportName": "ProfilePage",
+        "filePath": "src/engine/pages/Profile/v1/ProfilePage.tsx",
+        "props": {
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "ProfilePageProps",
+              "fileName": "src/engine/pages/Profile/v1/ProfilePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Profile/v1/ProfilePage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProfilePageProps",
+              "fileName": "src/engine/pages/Profile/v1/ProfilePage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Profile/v1/ProfilePage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        }
+      }
+    }
+  }
+}

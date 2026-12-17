@@ -1,0 +1,337 @@
+{
+  "components": {
+    "движок-общие-список-listpage-v1": {
+      "id": "движок-общие-список-listpage-v1",
+      "path": "./src/engine/common/ListPage/v1/ListPage.stories.tsx",
+      "name": "ListPage",
+      "description": "Каркас страниц-списков v1 — «Команды», «Игроки», «Герои» (сверка ДС 07.12: своей истории не было). Вместо таблицы — заглушка; сами списки — в «Страницах».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ListPage",
+        "exportName": "ListPage",
+        "filePath": "src/engine/common/ListPage/v1/ListPage.tsx",
+        "props": {
+          "section": {
+            "name": "section",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\"",
+              "value": [
+                {
+                  "value": "\"matches\""
+                },
+                {
+                  "value": "\"tournaments\""
+                },
+                {
+                  "value": "\"teams\""
+                },
+                {
+                  "value": "\"players\""
+                },
+                {
+                  "value": "\"heroes\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "crumb": {
+            "name": "crumb",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "about": {
+            "name": "about",
+            "required": true,
+            "type": {
+              "name": "{ k: string; v: string; }[]",
+              "element": {
+                "name": "{ k: string; v: string; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "aside": {
+            "name": "aside",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => undefined"
+            },
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "section": {
+          "name": "section",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\"",
+            "name": "enum",
+            "value": [
+              "matches",
+              "tournaments",
+              "teams",
+              "players",
+              "heroes"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\""
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "crumb": {
+          "name": "crumb",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "about": {
+          "name": "about",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ k: string; v: string; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ k: string; v: string; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ k: string; v: string; }[]"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "aside": {
+          "name": "aside",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            },
+            "defaultValue": {
+              "summary": "() => undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

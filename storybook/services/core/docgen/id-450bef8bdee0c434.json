@@ -1,0 +1,149 @@
+{
+  "components": {
+    "ядро-атомы-счёт-серии-scorebadge-v1": {
+      "id": "ядро-атомы-счёт-серии-scorebadge-v1",
+      "path": "./src/atoms/ScoreBadge/v1/ScoreBadge.stories.tsx",
+      "name": "ScoreBadge",
+      "description": "Счёт серии бейджем — квадрат 24 с числом, без подписи (карточка матча, созвон 09.12, 238). В Figma атома пока нет (tags: no-figma).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ScoreBadge",
+        "exportName": "ScoreBadge",
+        "filePath": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number | null"
+            },
+            "description": "Число (карты, выигранные в серии); null — матч не начался: «—» без подложки",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreBadgeProps",
+              "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+              }
+            ]
+          },
+          "muted": {
+            "name": "muted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Тише: проигравшая команда",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreBadgeProps",
+              "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подсказка: что за число («Карты»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreBadgeProps",
+              "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreBadgeProps",
+              "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/ScoreBadge/v1/ScoreBadge.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Число (карты, выигранные в серии); null — матч не начался: «—» без подложки",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "number | null"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null"
+            }
+          }
+        },
+        "muted": {
+          "name": "muted",
+          "description": "Тише: проигравшая команда",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Подсказка: что за число («Карты»)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

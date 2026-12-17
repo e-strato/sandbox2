@@ -1,0 +1,95 @@
+{
+  "components": {
+    "ядро-таблица-шахматка-crosstable-v1": {
+      "id": "ядро-таблица-шахматка-crosstable-v1",
+      "name": "UniverseCross",
+      "path": "./src/common/DataTable/v5/CrossTable.stories.tsx",
+      "import": "import { UniverseCross } from './examples';",
+      "stories": {
+        "ядро-таблица-шахматка-crosstable-v1--группаa": {
+          "id": "ядро-таблица-шахматка-crosstable-v1--группаa",
+          "name": "Группа A",
+          "snippet": "const ГруппаA = () => <UniverseCross group={0} />;",
+          "template": [
+            "const ГруппаA = () => <UniverseCross",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-таблица-шахматка-crosstable-v1--группаb": {
+          "id": "ядро-таблица-шахматка-crosstable-v1--группаb",
+          "name": "Группа B",
+          "snippet": "const ГруппаB = () => <UniverseCross group={1} />;",
+          "template": [
+            "const ГруппаB = () => <UniverseCross",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-таблица-шахматка-crosstable-v1--телефон": {
+          "id": "ядро-таблица-шахматка-crosstable-v1--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <UniverseCross group={0} narrow />;",
+          "template": [
+            "const Телефон = () => <UniverseCross",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group",
+                "narrow"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

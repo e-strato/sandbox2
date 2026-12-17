@@ -1,0 +1,116 @@
+{
+  "components": {
+    "архив-ядро-атомы-аватар-avatar-v1": {
+      "id": "архив-ядро-атомы-аватар-avatar-v1",
+      "path": "./src/atoms/Avatar/v1/Avatar.stories.tsx",
+      "name": "Avatar",
+      "description": "Аватар пользователя — круг 32: картинка или буква.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Avatar",
+        "exportName": "Avatar",
+        "filePath": "src/atoms/Avatar/v1/Avatar.tsx",
+        "props": {
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Адрес картинки (герой Доты и т. п.); нет — буква",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v1/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v1/Avatar.tsx"
+              }
+            ]
+          },
+          "letter": {
+            "name": "letter",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Буква без картинки",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v1/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v1/Avatar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v1/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v1/Avatar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "src": {
+          "name": "src",
+          "description": "Адрес картинки (герой Доты и т. п.); нет — буква",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "letter": {
+          "name": "letter",
+          "description": "Буква без картинки",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

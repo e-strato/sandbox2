@@ -1,0 +1,231 @@
+{
+  "components": {
+    "архив-движок-матч-о-серии-seriesstory-v14": {
+      "id": "архив-движок-матч-о-серии-seriesstory-v14",
+      "path": "./src/engine/match/SeriesStory/v14/SeriesStory.stories.tsx",
+      "name": "SeriesStory",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SeriesStory",
+        "exportName": "SeriesStory",
+        "filePath": "src/engine/match/SeriesStory/v14/SeriesStory.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesStoryProps",
+              "fileName": "src/engine/match/SeriesStory/v14/SeriesStory.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStory/v14/SeriesStory.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "SeriesStoryProps",
+              "fileName": "src/engine/match/SeriesStory/v14/SeriesStory.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStory/v14/SeriesStory.tsx"
+              }
+            ]
+          },
+          "stakes": {
+            "name": "stakes",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"headline\" | \"path\" | \"columns\" | \"dumbbell\" | \"fork\" | \"matrix\"",
+              "value": [
+                {
+                  "value": "\"headline\""
+                },
+                {
+                  "value": "\"path\""
+                },
+                {
+                  "value": "\"columns\""
+                },
+                {
+                  "value": "\"dumbbell\""
+                },
+                {
+                  "value": "\"fork\""
+                },
+                {
+                  "value": "\"matrix\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'fork'"
+            },
+            "parent": {
+              "name": "SeriesStoryProps",
+              "fileName": "src/engine/match/SeriesStory/v14/SeriesStory.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStory/v14/SeriesStory.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "stakes": {
+          "name": "stakes",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"headline\" | \"path\" | \"columns\" | \"dumbbell\" | \"fork\" | \"matrix\"",
+            "name": "enum",
+            "value": [
+              "headline",
+              "path",
+              "columns",
+              "dumbbell",
+              "fork",
+              "matrix"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"headline\" | \"path\" | \"columns\" | \"dumbbell\" | \"fork\" | \"matrix\""
+            },
+            "defaultValue": {
+              "summary": "'fork'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

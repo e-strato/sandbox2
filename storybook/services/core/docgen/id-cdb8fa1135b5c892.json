@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-игрок-состав-playerroster-v1": {
+      "id": "движок-игрок-состав-playerroster-v1",
+      "path": "./src/engine/player/PlayerRoster/v1/PlayerRoster.stories.tsx",
+      "name": "PlayerRoster",
+      "description": "Страница игрока движка (концепт) — «Состав». Стоит на странице игрока v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerRoster",
+        "exportName": "PlayerRoster",
+        "filePath": "src/engine/player/PlayerRoster/v1/PlayerRoster.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "PlayerView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerRosterProps",
+              "fileName": "src/engine/player/PlayerRoster/v1/PlayerRoster.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerRoster/v1/PlayerRoster.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayerView"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayerView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

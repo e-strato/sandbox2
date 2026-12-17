@@ -1,0 +1,436 @@
+{
+  "components": {
+    "архив-движок-расписание-панель-schedulebar-v2": {
+      "id": "архив-движок-расписание-панель-schedulebar-v2",
+      "path": "./src/engine/schedule/ScheduleBar/v2/ScheduleBar.stories.tsx",
+      "name": "ScheduleBarV2",
+      "description": "Строка фильтров расписания, v2 — по голосовому начальника 16.11:\n45-31 — игры первым элементом, только значки (все одного вида, MLBB тоже); можно включить несколько; «Все» — все игры.\n44-30 — три сегмента Live · Скоро · Итоги с числами (до 15 · до 100 · 2–3 тысячи — «2,4k»).\n46-32 — турниры маленькими карточками ниже, в том же блоке, без выпадашки; даты и времени в строке нет.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ScheduleBarV2",
+        "exportName": "ScheduleBarV2",
+        "filePath": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx",
+        "props": {
+          "games": {
+            "name": "games",
+            "required": true,
+            "type": {
+              "name": "GameId[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"cs2\" | \"dota2\" | \"lol\" | \"mlbb\" | \"val\"",
+                "value": [
+                  {
+                    "value": "\"cs2\""
+                  },
+                  {
+                    "value": "\"dota2\""
+                  },
+                  {
+                    "value": "\"lol\""
+                  },
+                  {
+                    "value": "\"mlbb\""
+                  },
+                  {
+                    "value": "\"val\""
+                  }
+                ]
+              }
+            },
+            "description": "Выбранные игры; пусто — все",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "onGames": {
+            "name": "onGames",
+            "required": true,
+            "type": {
+              "name": "(g: GameId[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "tab": {
+            "name": "tab",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"live\" | \"soon\" | \"done\"",
+              "value": [
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"soon\""
+                },
+                {
+                  "value": "\"done\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "counts": {
+            "name": "counts",
+            "required": true,
+            "type": {
+              "name": "Record<Tab, number>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "onTab": {
+            "name": "onTab",
+            "required": true,
+            "type": {
+              "name": "(t: Tab) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "tours": {
+            "name": "tours",
+            "required": true,
+            "type": {
+              "name": "TourCardItem[]",
+              "element": {
+                "name": "TourCardItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "more": {
+            "name": "more",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "onMore": {
+            "name": "onMore",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "onTour": {
+            "name": "onTour",
+            "required": true,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Матчей во вкладке по всем турнирам — у карточки «Все турниры»",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScheduleBarV2Props",
+              "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/ScheduleBar/v2/ScheduleBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "games": {
+          "name": "games",
+          "description": "Выбранные игры; пусто — все",
+          "type": {
+            "required": true,
+            "raw": "GameId[]",
+            "name": "array",
+            "value": {
+              "raw": "\"cs2\" | \"dota2\" | \"lol\" | \"mlbb\" | \"val\"",
+              "name": "enum",
+              "value": [
+                "cs2",
+                "dota2",
+                "lol",
+                "mlbb",
+                "val"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "GameId[]"
+            }
+          }
+        },
+        "onGames": {
+          "name": "onGames",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(g: GameId[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(g: GameId[]) => void"
+            }
+          }
+        },
+        "tab": {
+          "name": "tab",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"live\" | \"soon\" | \"done\"",
+            "name": "enum",
+            "value": [
+              "live",
+              "soon",
+              "done"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"live\" | \"soon\" | \"done\""
+            }
+          }
+        },
+        "counts": {
+          "name": "counts",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Record<Tab, number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<Tab, number>"
+            }
+          }
+        },
+        "onTab": {
+          "name": "onTab",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(t: Tab) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: Tab) => void"
+            }
+          }
+        },
+        "tours": {
+          "name": "tours",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TourCardItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourCardItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourCardItem[]"
+            }
+          }
+        },
+        "more": {
+          "name": "more",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onMore": {
+          "name": "onMore",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onTour": {
+          "name": "onTour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "Матчей во вкладке по всем турнирам — у карточки «Все турниры»",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

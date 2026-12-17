@@ -1,0 +1,84 @@
+{
+  "components": {
+    "архив-ядро-атомы-тег-entitytag-v1": {
+      "id": "архив-ядро-атомы-тег-entitytag-v1",
+      "name": "EntityTag",
+      "path": "./src/atoms/EntityTag/v1/EntityTag.stories.tsx",
+      "import": "import { EntityTag } from './EntityTag';\nimport { PosIcon } from '@/atoms/PosIcon';",
+      "stories": {
+        "архив-ядро-атомы-тег-entitytag-v1--команда": {
+          "id": "архив-ядро-атомы-тег-entitytag-v1--команда",
+          "name": "Команда",
+          "snippet": "const Команда = () => <EntityTag kind=\"team\" id=\"team-spirit\" size=\"m\" />;",
+          "template": [
+            "const Команда = () => <EntityTag",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"team\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"m\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-тег-entitytag-v1--всевиды": {
+          "id": "архив-ядро-атомы-тег-entitytag-v1--всевиды",
+          "name": "Все виды и размеры",
+          "snippet": "const ВсеВиды = () => (\n  <div style={grid}>\n    <span />{SIZES.map((z) => <span key={z} style={cap}>{z.toUpperCase()} · {z === 's' ? 16 : z === 'm' ? 18 : 22}</span>)}<span style={cap}>Нет картинки</span>\n    {KINDS.map(([k, id, none]) => [\n      <span key={k} style={cap}>{{ team: 'Команда', player: 'Игрок', tour: 'Турнир', hero: 'Герой' }[k]}</span>,\n      ...SIZES.map((z) => <span key={k + z}><EntityTag kind={k} id={id} size={z} /></span>),\n      <span key={k + 'n'}><EntityTag kind={k} id={none} /></span>,\n    ])}\n  </div>\n);",
+          "template": [
+            "const ВсеВиды = () => (\n  <div style={grid}>\n    <span />{SIZES.map((z) => <span key={z} style={cap}>{z.toUpperCase()} · {z === 's' ? 16 : z === 'm' ? 18 : 22}</span>)}<span style={cap}>Нет картинки</span>\n    {KINDS.map(([k, id, none]) => [\n      <span key={k} style={cap}>{{ team: 'Команда', player: 'Игрок', tour: 'Турнир', hero: 'Герой' }[k]}</span>,\n      ...SIZES.map((z) => <span key={k + z}><EntityTag kind={k} id={id} size={z} /></span>),\n      <span key={k + 'n'}><EntityTag kind={k} id={none} /></span>,\n    ])}\n  </div>\n);"
+          ]
+        },
+        "архив-ядро-атомы-тег-entitytag-v1--справа": {
+          "id": "архив-ядро-атомы-тег-entitytag-v1--справа",
+          "name": "Справа — по месту",
+          "snippet": "const Справа = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"team-spirit\" end=\"#1\" /><EntityTag kind=\"team\" id=\"parivision\" end=\"4–1\" /><EntityTag kind=\"player\" id=\"yatoro\" end={<PosIcon pos={1} />} /><EntityTag kind=\"tour\" id=\"ti-2026\" label=\"TI 2026\" end=\"Плей-офф\" /></div>;",
+          "template": [
+            "const Справа = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"team-spirit\" end=\"#1\" /><EntityTag kind=\"team\" id=\"parivision\" end=\"4–1\" /><EntityTag kind=\"player\" id=\"yatoro\" end={<PosIcon pos={1} />} /><EntityTag kind=\"tour\" id=\"ti-2026\" label=\"TI 2026\" end=\"Плей-офф\" /></div>;"
+          ]
+        },
+        "архив-ядро-атомы-тег-entitytag-v1--состояния": {
+          "id": "архив-ядро-атомы-тег-entitytag-v1--состояния",
+          "name": "Тише и без ссылки",
+          "snippet": "const Состояния = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"parivision\" muted /><EntityTag kind=\"tour\" id=\"ti-2026\" plain /><span style={cap}>тише — проиграла · без ссылки — своя страница, тег внутри карточки-ссылки</span></div>;",
+          "template": [
+            "const Состояния = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"parivision\" muted /><EntityTag kind=\"tour\" id=\"ti-2026\" plain /><span style={cap}>тише — проиграла · без ссылки — своя страница, тег внутри карточки-ссылки</span></div>;"
+          ]
+        },
+        "архив-ядро-атомы-тег-entitytag-v1--втексте": {
+          "id": "архив-ядро-атомы-тег-entitytag-v1--втексте",
+          "name": "В тексте",
+          "snippet": "const ВТексте = () => <p style={{ maxWidth: 620, lineHeight: 1.9, margin: 0 }}><EntityTag kind=\"team\" id=\"team-spirit\" size=\"s\" /> обыграла <EntityTag kind=\"team\" id=\"parivision\" size=\"s\" /> 2:1 в плей-офф <EntityTag kind=\"tour\" id=\"ti-2026\" size=\"s\" />. Лучшим стал <EntityTag kind=\"player\" id=\"yatoro\" size=\"s\" /> на <EntityTag kind=\"hero\" id=\"lina\" size=\"s\" />.</p>;",
+          "template": [
+            "const ВТексте = () => <p style={{ maxWidth: 620, lineHeight: 1.9, margin: 0 }}><EntityTag kind=\"team\" id=\"team-spirit\" size=\"s\" /> обыграла <EntityTag kind=\"team\" id=\"parivision\" size=\"s\" /> 2:1 в плей-офф <EntityTag kind=\"tour\" id=\"ti-2026\" size=\"s\" />. Лучшим стал <EntityTag kind=\"player\" id=\"yatoro\" size=\"s\" /> на <EntityTag kind=\"hero\" id=\"lina\" size=\"s\" />.</p>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

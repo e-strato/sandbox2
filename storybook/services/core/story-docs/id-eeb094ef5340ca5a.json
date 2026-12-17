@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-герой-шапка-heroheader-v1": {
+      "id": "движок-герой-шапка-heroheader-v1",
+      "name": "HeroHeader",
+      "path": "./src/engine/hero/HeroHeader/v1/HeroHeader.stories.tsx",
+      "import": "import { HeroHeader } from './HeroHeader';",
+      "stories": {
+        "движок-герой-шапка-heroheader-v1--earth-spirit": {
+          "id": "движок-герой-шапка-heroheader-v1--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroHeader h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroHeader h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-шапка-heroheader-v1--treant": {
+          "id": "движок-герой-шапка-heroheader-v1--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroHeader h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroHeader h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

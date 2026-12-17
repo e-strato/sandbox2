@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-игрок-шапка-playerheader-v1": {
+      "id": "движок-игрок-шапка-playerheader-v1",
+      "path": "./src/engine/player/PlayerHeader/v1/PlayerHeader.stories.tsx",
+      "name": "PlayerHeader",
+      "description": "Страница игрока движка (концепт) — «Шапка». Стоит на странице игрока v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerHeader",
+        "exportName": "PlayerHeader",
+        "filePath": "src/engine/player/PlayerHeader/v1/PlayerHeader.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "PlayerView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerHeaderProps",
+              "fileName": "src/engine/player/PlayerHeader/v1/PlayerHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerHeader/v1/PlayerHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayerView"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayerView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

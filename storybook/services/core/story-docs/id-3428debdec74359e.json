@@ -1,0 +1,61 @@
+{
+  "components": {
+    "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2": {
+      "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2",
+      "name": "OutcomeButton",
+      "path": "./src/match/Predictions/OutcomeButton/v2/OutcomeButton.stories.tsx",
+      "import": "import { OutcomeButton } from './OutcomeButton';",
+      "stories": {
+        "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--да": {
+          "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--да",
+          "name": "Да",
+          "snippet": "const Да = (a) => <OutcomeButton {...a} outcome={yes()} side=\"y\" />;",
+          "template": [
+            "const Да = (a) => <OutcomeButton {...a} outcome={yes()} side=\"y\" />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--нет": {
+          "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--нет",
+          "name": "Нет",
+          "snippet": "const Нет = (a) => <OutcomeButton {...a} outcome={no()} side=\"n\" />;",
+          "template": [
+            "const Нет = (a) => <OutcomeButton {...a} outcome={no()} side=\"n\" />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--команда": {
+          "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--команда",
+          "name": "Команда (лого)",
+          "snippet": "const Команда = (a) => <OutcomeButton {...a} outcome={team()} side=\"y\" />;",
+          "template": [
+            "const Команда = (a) => <OutcomeButton {...a} outcome={team()} side=\"y\" />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--втораякоманда": {
+          "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--втораякоманда",
+          "name": "Команда другой стороны",
+          "snippet": "const ВтораяКоманда = (a) => <OutcomeButton {...a} outcome={team2()} side=\"n\" />;",
+          "template": [
+            "const ВтораяКоманда = (a) => <OutcomeButton {...a} outcome={team2()} side=\"n\" />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--выбрана": {
+          "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--выбрана",
+          "name": "Выбрана",
+          "snippet": "const Выбрана = (a) => <OutcomeButton {...a} outcome={team()} side=\"y\" />;",
+          "template": [
+            "const Выбрана = (a) => <OutcomeButton {...a} outcome={team()} side=\"y\" />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--другая": {
+          "id": "архив-сайт-матч-прогнозы-кнопка-исхода-outcomebutton-v2--другая",
+          "name": "Выбран другой исход",
+          "snippet": "const Другая = (a) => <OutcomeButton {...a} outcome={no()} side=\"n\" />;",
+          "template": [
+            "const Другая = (a) => <OutcomeButton {...a} outcome={no()} side=\"n\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

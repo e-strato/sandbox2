@@ -1,0 +1,64 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-до-серии-before-v1": {
+      "id": "архив-сайт-матч-статистика-до-серии-before-v1",
+      "name": "Before",
+      "path": "./src/match/Stats/Before/v1/Before.stories.tsx",
+      "import": "import { Before } from './Before';",
+      "stories": {
+        "архив-сайт-матч-статистика-до-серии-before-v1--первые12": {
+          "id": "архив-сайт-матч-статистика-до-серии-before-v1--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Before />;",
+          "template": [
+            "const Первые12 = () => <Before",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-до-серии-before-v1--live": {
+          "id": "архив-сайт-матч-статистика-до-серии-before-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Before />;",
+          "template": [
+            "const Live = () => <Before",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-до-серии-before-v1--после": {
+          "id": "архив-сайт-матч-статистика-до-серии-before-v1--после",
+          "name": "После",
+          "snippet": "const После = () => <Before />;",
+          "template": [
+            "const После = () => <Before",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

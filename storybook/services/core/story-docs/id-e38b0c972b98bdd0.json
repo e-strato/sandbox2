@@ -1,0 +1,37 @@
+{
+  "components": {
+    "движок-игрок-обложка-playercover-v1": {
+      "id": "движок-игрок-обложка-playercover-v1",
+      "name": "PlayerCover",
+      "path": "./src/engine/player/PlayerCover/v1/PlayerCover.stories.tsx",
+      "import": "import { PlayerCover } from './PlayerCover';",
+      "stories": {
+        "движок-игрок-обложка-playercover-v1--a": {
+          "id": "движок-игрок-обложка-playercover-v1--a",
+          "name": "Профи",
+          "snippet": "const A = () => <PlayerCover p={player('pro')} />;",
+          "template": [
+            "const A = () => <PlayerCover p={player('pro')} />;"
+          ]
+        },
+        "движок-игрок-обложка-playercover-v1--b": {
+          "id": "движок-игрок-обложка-playercover-v1--b",
+          "name": "Пабы",
+          "snippet": "const B = () => <PlayerCover p={player('pub')} />;",
+          "template": [
+            "const B = () => <PlayerCover p={player('pub')} />;"
+          ]
+        },
+        "движок-игрок-обложка-playercover-v1--телефон": {
+          "id": "движок-игрок-обложка-playercover-v1--телефон",
+          "name": "Телефон · Профи",
+          "snippet": "const Телефон = () => <PlayerCover p={player('pro')} />;",
+          "template": [
+            "const Телефон = () => <PlayerCover p={player('pro')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

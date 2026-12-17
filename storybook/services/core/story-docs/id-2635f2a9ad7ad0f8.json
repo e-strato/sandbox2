@@ -1,0 +1,151 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-сайта-siteheader-v7": {
+      "id": "архив-движок-общие-шапка-сайта-siteheader-v7",
+      "name": "SiteHeader",
+      "path": "./src/engine/common/SiteHeader/v7/SiteHeader.stories.tsx",
+      "import": "import { SiteHeader } from './SiteHeader';",
+      "stories": {
+        "архив-движок-общие-шапка-сайта-siteheader-v7--вошёл": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v7--вошёл",
+          "name": "Вошёл",
+          "snippet": "const Вошёл = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const Вошёл = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v7--всесостояния": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v7--всесостояния",
+          "name": "Все состояния строки",
+          "snippet": "const ВсеСостояния = () => (\n  <SiteHeader\n    active=\"matches\"\n    matches={[{\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l1',\n      a: 'parivision',\n      b: 'team-spirit',\n      state: 'live',\n      start: at(13),\n      score: [1, 1],\n      map: 3,\n      min: 33,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l2',\n      a: 'natus-vincere',\n      b: 'the-mongolz',\n      state: 'live',\n      start: at(13),\n      score: [1, 0],\n      game: 'cs2',\n      map: 2,\n      round: 17,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l3',\n      a: 'betboom-team',\n      b: 'og',\n      state: 'live',\n      start: at(14),\n      score: [0, 0],\n      map: 1,\n      min: 6,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l4',\n      a: 'team-liquid',\n      b: 'team-falcons',\n      state: 'live',\n      start: at(12),\n      score: [1, 0],\n      phase: 'draft',\n      map: 2,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l5',\n      a: 'team-resilience',\n      b: 'lgd-gaming',\n      state: 'live',\n      start: at(12),\n      score: [1, 0],\n      phase: 'break',\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 's1',\n      a: 'team-yandex',\n      b: 'nigma-galaxy',\n      state: 'soon',\n      start: at(23),\n      score: null,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 's2',\n      a: 'tundra-esports',\n      b: 'vici-gaming',\n      state: 'soon',\n      start: at(25),\n      score: null,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'm1',\n      a: 'aurora-gaming',\n      b: '1w-team',\n      state: 'soon',\n      start: at(19),\n      score: null,\n      moved: { to: at(24 + 42) },\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'm2',\n      a: 'heroic',\n      b: 'team-tidebound',\n      state: 'soon',\n      start: at(20),\n      score: null,\n      game: 'cs2',\n      moved: { to: null },\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'd1',\n      a: 'team-liquid',\n      b: 'team-falcons',\n      state: 'done',\n      start: at(9),\n      score: [2, 1],\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'd2',\n      a: 'betboom-team',\n      b: '1w-team',\n      state: 'done',\n      start: at(10),\n      score: [2, 1],\n    }]}\n  />\n);",
+          "template": [
+            "const ВсеСостояния = () => (\n  <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active=\"matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matches",
+              "text": "\n    matches={[{\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l1',\n      a: 'parivision',\n      b: 'team-spirit',\n      state: 'live',\n      start: at(13),\n      score: [1, 1],\n      map: 3,\n      min: 33,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l2',\n      a: 'natus-vincere',\n      b: 'the-mongolz',\n      state: 'live',\n      start: at(13),\n      score: [1, 0],\n      game: 'cs2',\n      map: 2,\n      round: 17,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l3',\n      a: 'betboom-team',\n      b: 'og',\n      state: 'live',\n      start: at(14),\n      score: [0, 0],\n      map: 1,\n      min: 6,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l4',\n      a: 'team-liquid',\n      b: 'team-falcons',\n      state: 'live',\n      start: at(12),\n      score: [1, 0],\n      phase: 'draft',\n      map: 2,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'l5',\n      a: 'team-resilience',\n      b: 'lgd-gaming',\n      state: 'live',\n      start: at(12),\n      score: [1, 0],\n      phase: 'break',\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 's1',\n      a: 'team-yandex',\n      b: 'nigma-galaxy',\n      state: 'soon',\n      start: at(23),\n      score: null,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 's2',\n      a: 'tundra-esports',\n      b: 'vici-gaming',\n      state: 'soon',\n      start: at(25),\n      score: null,\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'm1',\n      a: 'aurora-gaming',\n      b: '1w-team',\n      state: 'soon',\n      start: at(19),\n      score: null,\n      moved: { to: at(24 + 42) },\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'm2',\n      a: 'heroic',\n      b: 'team-tidebound',\n      state: 'soon',\n      start: at(20),\n      score: null,\n      game: 'cs2',\n      moved: { to: null },\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'd1',\n      a: 'team-liquid',\n      b: 'team-falcons',\n      state: 'done',\n      start: at(9),\n      score: [2, 1],\n    }, {\n      tour: 'ti-2026',\n      stage: 'Плей-офф',\n      bo: 3,\n      id: 'd2',\n      a: 'betboom-team',\n      b: '1w-team',\n      state: 'done',\n      start: at(10),\n      score: [2, 1],\n    }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "matches"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `at` could not be resolved statically."
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v7--гость": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v7--гость",
+          "name": "Гость",
+          "snippet": "const Гость = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const Гость = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v7--безстроки": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v7--безстроки",
+          "name": "Без бегущей строки",
+          "snippet": "const БезСтроки = () => <SiteHeader active=\"matches\" ticker={false} />;",
+          "template": [
+            "const БезСтроки = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ticker",
+              "text": " ticker={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "ticker"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v7--скрытсчёт": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v7--скрытсчёт",
+          "name": "Скрывать счёт",
+          "snippet": "const СкрытСчёт = (a) => { setHeaderPrefs({ ticker: true, spoil: true }); return <SiteHeader {...a} /> };",
+          "template": [
+            "const СкрытСчёт = (a) => { setHeaderPrefs({ ticker: true, spoil: true }); return <SiteHeader {...a} /> };"
+          ],
+          "warning": "Incomplete snippet: `at` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,483 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-livecard-v3": {
+      "id": "архив-движок-расписание-карточка-матча-livecard-v3",
+      "name": "Demo",
+      "path": "./src/engine/schedule/LiveCard/v3/LiveCard.stories.tsx",
+      "import": "import { LiveCard } from './LiveCard';",
+      "stories": {
+        "архив-движок-расписание-карточка-матча-livecard-v3--порасписанию": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--порасписанию",
+          "name": "ПоРасписанию",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (29:28)\n> 29 | export const ПоРасписанию = st('scheduled', 'До матча · по расписанию')\n     |                             ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--большесуток": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--большесуток",
+          "name": "БольшеСуток",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (30:27)\n> 30 | export const БольшеСуток = st('pre_24h_before', 'До матча · больше суток')\n     |                            ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--меньшесуток": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--меньшесуток",
+          "name": "МеньшеСуток",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (31:27)\n> 31 | export const МеньшеСуток = st('pre_24h_after', 'До матча · меньше суток')\n     |                            ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--задержка": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--задержка",
+          "name": "Задержка",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (32:24)\n> 32 | export const Задержка = st('start_delay', 'До матча · задержка старта')\n     |                         ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--ждёмстарта": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--ждёмстарта",
+          "name": "ЖдёмСтарта",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (33:26)\n> 33 | export const ЖдёмСтарта = st('waiting_start', 'До матча · ждём старта')\n     |                           ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--перенесён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--перенесён",
+          "name": "Перенесён",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (34:25)\n> 34 | export const Перенесён = st('postponed', 'До матча · перенесён')\n     |                          ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--перенесёнбездаты": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--перенесёнбездаты",
+          "name": "ПеренесёнБезДаты",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (35:32)\n> 35 | export const ПеренесёнБезДаты = st('postponed_unknown_date', 'До матча · перенесён, дата уточняется')\n     |                                 ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--неизвестно": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--неизвестно",
+          "name": "Неизвестно",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (36:26)\n> 36 | export const Неизвестно = st('unknown', 'До матча · соперник, формат и дата неизвестны')\n     |                           ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--замена": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--замена",
+          "name": "Замена",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (37:22)\n> 37 | export const Замена = st('replacement', 'До матча · замена объявлена')\n     |                       ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--заменапрошла": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--заменапрошла",
+          "name": "ЗаменаПрошла",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (38:28)\n> 38 | export const ЗаменаПрошла = st('replacement_applied', 'До матча · замена прошла')\n     |                             ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--стендин": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--стендин",
+          "name": "СтендИн",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (39:23)\n> 39 | export const СтендИн = st('standin_applied', 'До матча · стенд-ин')\n     |                        ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--драфт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--драфт",
+          "name": "Драфт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (41:21)\n> 41 | export const Драфт = st('draft', 'Во время · драфт')\n     |                      ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--идёт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--идёт",
+          "name": "Идёт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (42:20)\n> 42 | export const Идёт = st('live_after_event', 'Во время · идёт')\n     |                     ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--лента": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--лента",
+          "name": "Лента",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (43:21)\n> 43 | export const Лента = st('event_feed', 'Во время · лента событий')\n     |                      ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--сменаперевеса": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--сменаперевеса",
+          "name": "СменаПеревеса",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (44:29)\n> 44 | export const СменаПеревеса = st('lead_flip', 'Во время · смена перевеса')\n     |                              ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--нетзолота": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--нетзолота",
+          "name": "НетЗолота",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (45:25)\n> 45 | export const НетЗолота = st('missing_gold', 'Во время · нет данных о золоте')\n     |                          ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--частьпоказателей": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--частьпоказателей",
+          "name": "ЧастьПоказателей",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (46:32)\n> 46 | export const ЧастьПоказателей = st('partial_stats', 'Во время · часть показателей неизвестна')\n     |                                 ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--пауза": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--пауза",
+          "name": "Пауза",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (47:21)\n> 47 | export const Пауза = st('paused', 'Во время · пауза карты')\n     |                      ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--перерыв": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--перерыв",
+          "name": "Перерыв",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (48:23)\n> 48 | export const Перерыв = st('between_maps', 'Во время · между картами')\n     |                        ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--картадва": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--картадва",
+          "name": "КартаДва",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (49:24)\n> 49 | export const КартаДва = st('map_two', 'Во время · карта 2')\n     |                         ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--завершён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--завершён",
+          "name": "Завершён",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (51:24)\n> 51 | export const Завершён = st('finished', 'После · завершён')\n     |                         ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--отменён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--отменён",
+          "name": "Отменён",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (52:23)\n> 52 | export const Отменён = st('cancelled', 'После · отменён без результата')\n     |                        ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--техрешение": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--техрешение",
+          "name": "ТехРешение",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (53:26)\n> 53 | export const ТехРешение = st('technical_forfeit', 'После · тех. решение')\n     |                           ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--скрытидёт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--скрытидёт",
+          "name": "СкрытИдёт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (55:25)\n> 55 | export const СкрытИдёт = st('lead_flip', 'Скрывать счёт · идёт', true)\n     |                          ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--скрытзавершён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--скрытзавершён",
+          "name": "СкрытЗавершён",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (56:29)\n> 56 | export const СкрытЗавершён = st('finished', 'Скрывать счёт · завершён', true)\n     |                              ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--csдоматча": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--csдоматча",
+          "name": "CsДоМатча",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (59:25)\n> 59 | export const CsДоМатча = og('scheduled', 'CS2 · до матча', 'cs2')\n     |                          ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--csидёт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--csидёт",
+          "name": "CsИдёт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (60:22)\n> 60 | export const CsИдёт = og('live_after_event', 'CS2 · идёт · раунды', 'cs2')\n     |                       ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--csпауза": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--csпауза",
+          "name": "CsПауза",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (61:23)\n> 61 | export const CsПауза = og('paused', 'CS2 · тактическая пауза', 'cs2')\n     |                        ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--csперерыв": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--csперерыв",
+          "name": "CsПерерыв",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (62:25)\n> 62 | export const CsПерерыв = og('between_maps', 'CS2 · между картами', 'cs2')\n     |                          ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--csзавершён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--csзавершён",
+          "name": "CsЗавершён",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (63:26)\n> 63 | export const CsЗавершён = og('finished', 'CS2 · завершён', 'cs2')\n     |                           ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--csнетданных": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--csнетданных",
+          "name": "CsНетДанных",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (64:27)\n> 64 | export const CsНетДанных = og('live_after_event', 'CS2 · идёт · нет данных о раундах (стенд)', 'cs2', false)\n     |                            ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--csскрытьсчёт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--csскрытьсчёт",
+          "name": "CS2 · скрывать счёт",
+          "snippet": "const CsСкрытьСчёт = () => (\n  <LiveCard fixture=\"live_after_event\" game=\"cs2\" spoil />\n);",
+          "template": [
+            "const CsСкрытьСчёт = () => (\n  <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"live_after_event\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"cs2\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spoil",
+              "text": " spoil",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "game",
+                "spoil"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--lolидёт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--lolидёт",
+          "name": "LolИдёт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (66:23)\n> 66 | export const LolИдёт = og('live_after_event', 'LoL · идёт', 'lol')\n     |                        ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--lolперерыв": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--lolперерыв",
+          "name": "LolПерерыв",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (67:26)\n> 67 | export const LolПерерыв = og('between_maps', 'LoL · между играми', 'lol')\n     |                           ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--lolзавершён": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--lolзавершён",
+          "name": "LolЗавершён",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (68:27)\n> 68 | export const LolЗавершён = og('finished', 'LoL · завершён', 'lol')\n     |                            ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--lolпауза": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--lolпауза",
+          "name": "LolПауза",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (69:24)\n> 69 | export const LolПауза = og('paused', 'LoL · пауза', 'lol')\n     |                         ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--lolскрытьсчёт": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--lolскрытьсчёт",
+          "name": "LoL · скрывать счёт",
+          "snippet": "const LolСкрытьСчёт = () => (\n  <LiveCard fixture=\"live_after_event\" game=\"lol\" spoil />\n);",
+          "template": [
+            "const LolСкрытьСчёт = () => (\n  <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"live_after_event\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"lol\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spoil",
+              "text": " spoil",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "game",
+                "spoil"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--наведение": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--наведение",
+          "name": "Наведение",
+          "snippet": "const Наведение = () => <LiveCard fixture=\"lead_flip\" forceState=\"hover\" />;",
+          "template": [
+            "const Наведение = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"lead_flip\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "forceState",
+              "text": " forceState=\"hover\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "forceState"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--фокус": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--фокус",
+          "name": "Фокус",
+          "snippet": "const Фокус = () => <LiveCard fixture=\"lead_flip\" forceState=\"focus\" />;",
+          "template": [
+            "const Фокус = () => <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"lead_flip\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "forceState",
+              "text": " forceState=\"focus\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "forceState"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--наведениедоматча": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--наведениедоматча",
+          "name": "Наведение · до матча",
+          "snippet": "const НаведениеДоМатча = () => (\n  <LiveCard fixture=\"scheduled\" forceState=\"hover\" />\n);",
+          "template": [
+            "const НаведениеДоМатча = () => (\n  <LiveCard",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"scheduled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "forceState",
+              "text": " forceState=\"hover\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "forceState"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--загрузка": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--загрузка",
+          "name": "Загрузка",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (76:24)\n> 76 | export const Загрузка = st('loading', 'Загрузка')\n     |                         ^"
+          }
+        },
+        "архив-движок-расписание-карточка-матча-livecard-v3--ошибка": {
+          "id": "архив-движок-расписание-карточка-матча-livecard-v3--ошибка",
+          "name": "Ошибка",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v3/LiveCard.stories.tsx: (77:22)\n> 77 | export const Ошибка = st('error', 'Ошибка · «Повторить»')\n     |                       ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

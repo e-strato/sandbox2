@@ -1,0 +1,184 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-matchcard-v2": {
+      "id": "архив-движок-расписание-карточка-матча-matchcard-v2",
+      "path": "./src/engine/schedule/MatchCard/v2/MatchCard.stories.tsx",
+      "name": "MatchCard",
+      "description": "Карточка матча расписания — концепт gs-schedule v17 (раскладка esTools «Matches · Schedule», вид tile2, плотный), собрана на атомах ui/.\n‼️ Голосовое 16.11, 43-29: карточку не трогаем — начальник даст свою в двух вариантах. Здесь — та же, что в концепте.\nСлева на чёрной подложке: турнир · Bo › стадия / две команды (лого, имя, форма 5 точек, счёт серии) / колонки Модель · Кэф · Лайв · Ценность / статус, напомнить, время, трансляция · разбор · чат.\nУ идущего матча в пустом месте — текущая карта: убийства, золото, башни, перевес графиком. Справа на сером — время крупно.\nТелефон (уже 800): колонки Модель и Кэф, без стадии, без лайв-карты, справа уже.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchCard",
+        "exportName": "MatchCard",
+        "filePath": "src/engine/schedule/MatchCard/v2/MatchCard.tsx",
+        "props": {
+          "m": {
+            "name": "m",
+            "required": true,
+            "type": {
+              "name": "SchedMatch"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCardProps",
+              "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+              }
+            ]
+          },
+          "reminded": {
+            "name": "reminded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "«Напомнить о старте» включено",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCardProps",
+              "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+              }
+            ]
+          },
+          "onRemind": {
+            "name": "onRemind",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCardProps",
+              "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(m: SchedMatch) => void"
+            },
+            "description": "Клик по карточке — страница матча; по турниру — страница турнира",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCardProps",
+              "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+              }
+            ]
+          },
+          "onTour": {
+            "name": "onTour",
+            "required": false,
+            "type": {
+              "name": "(tour: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCardProps",
+              "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/MatchCard/v2/MatchCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "m": {
+          "name": "m",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SchedMatch"
+          },
+          "table": {
+            "type": {
+              "summary": "SchedMatch"
+            }
+          }
+        },
+        "reminded": {
+          "name": "reminded",
+          "description": "«Напомнить о старте» включено",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onRemind": {
+          "name": "onRemind",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "Клик по карточке — страница матча; по турниру — страница турнира",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: SchedMatch) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: SchedMatch) => void"
+            }
+          }
+        },
+        "onTour": {
+          "name": "onTour",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(tour: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(tour: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

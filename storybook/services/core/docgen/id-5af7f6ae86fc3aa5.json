@@ -1,0 +1,94 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-до-серии-before-v1": {
+      "id": "архив-сайт-матч-статистика-до-серии-before-v1",
+      "path": "./src/match/Stats/Before/v1/Before.stories.tsx",
+      "name": "Before",
+      "description": "«До серии» — когда матч начался (Первые 12′, Live, После); текст во всех одинаковый",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Before",
+        "exportName": "Before",
+        "filePath": "src/match/Stats/Before/v1/Before.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "t('match:before.title')"
+            },
+            "parent": {
+              "name": "BeforeProps",
+              "fileName": "src/match/Stats/Before/v1/Before.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/Before/v1/Before.tsx"
+              }
+            ]
+          },
+          "sub": {
+            "name": "sub",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "t('match:before.sub', { tour: 'The International 2026' })"
+            },
+            "parent": {
+              "name": "BeforeProps",
+              "fileName": "src/match/Stats/Before/v1/Before.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/Before/v1/Before.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "t('match:before.title')"
+            }
+          }
+        },
+        "sub": {
+          "name": "sub",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "t('match:before.sub', { tour: 'The International 2026' })"
+            }
+          }
+        }
+      }
+    }
+  }
+}

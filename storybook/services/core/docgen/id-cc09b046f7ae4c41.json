@@ -1,0 +1,218 @@
+{
+  "components": {
+    "движок-матч-карта-лог-событий-eventlog-v4": {
+      "id": "движок-матч-карта-лог-событий-eventlog-v4",
+      "path": "./src/engine/match/EventLog/v4/EventLog.stories.tsx",
+      "name": "EventLog",
+      "description": "Лог событий карты слева от графика — время, значок, что случилось; наведение — момент на графике. Как на странице матча движка (Live, 1440).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EventLog",
+        "exportName": "EventLog",
+        "filePath": "src/engine/match/EventLog/v4/EventLog.tsx",
+        "props": {
+          "map": {
+            "name": "map",
+            "required": true,
+            "type": {
+              "name": "MapData"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventLogProps",
+              "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventLogProps",
+              "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+              }
+            ]
+          },
+          "moment": {
+            "name": "moment",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "EventLogProps",
+              "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+              }
+            ]
+          },
+          "onMoment": {
+            "name": "onMoment",
+            "required": false,
+            "type": {
+              "name": "(t: number | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventLogProps",
+              "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Не используется с v4: лог закрывается кнопкой над графиком (оставлено для совместимости)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventLogProps",
+              "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+              }
+            ]
+          },
+          "onToggle": {
+            "name": "onToggle",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventLogProps",
+              "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/EventLog/v4/EventLog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "map": {
+          "name": "map",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "MapData"
+          },
+          "table": {
+            "type": {
+              "summary": "MapData"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "moment": {
+          "name": "moment",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "onMoment": {
+          "name": "onMoment",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: number | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: number | null) => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Не используется с v4: лог закрывается кнопкой над графиком (оставлено для совместимости)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2": {
+      "id": "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2",
+      "name": "MiniGraph",
+      "path": "./src/engine/schedule/LiveCard/MiniGraph/v2/MiniGraph.stories.tsx",
+      "import": "import { MiniGraph } from './MiniGraph';",
+      "stories": {
+        "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2--идёт": {
+          "id": "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <MiniGraph m={M('f-1')} />;",
+          "template": [
+            "const Идёт = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={M('f-1')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `M` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2--сменаперевеса": {
+          "id": "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2--сменаперевеса",
+          "name": "Смена перевеса",
+          "snippet": "const СменаПеревеса = () => <MiniGraph m={M('f-x')} />;",
+          "template": [
+            "const СменаПеревеса = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={M('f-x')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `M` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2--завершён": {
+          "id": "архив-движок-расписание-карточка-матча-мини-график-minigraph-v2--завершён",
+          "name": "Завершён",
+          "snippet": "const Завершён = () => <MiniGraph m={M('f-d1')} />;",
+          "template": [
+            "const Завершён = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={M('f-d1')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `M` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

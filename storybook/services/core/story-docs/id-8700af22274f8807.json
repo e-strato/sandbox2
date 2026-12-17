@@ -1,0 +1,88 @@
+{
+  "components": {
+    "движок-матч-о-серии-seriesstats-v3": {
+      "id": "движок-матч-о-серии-seriesstats-v3",
+      "name": "SeriesStats",
+      "path": "./src/engine/match/SeriesStats/v3/SeriesStats.stories.tsx",
+      "import": "import { SeriesStats } from './SeriesStats';",
+      "stories": {
+        "движок-матч-о-серии-seriesstats-v3--доматча": {
+          "id": "движок-матч-о-серии-seriesstats-v3--доматча",
+          "name": "ДоМатча",
+          "snippet": "const ДоМатча = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v3--идёт": {
+          "id": "движок-матч-о-серии-seriesstats-v3--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <SeriesStats state=\"live\" />;",
+          "template": [
+            "const Идёт = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v3--после": {
+          "id": "движок-матч-о-серии-seriesstats-v3--после",
+          "name": "После",
+          "snippet": "const После = () => <SeriesStats state=\"post\" />;",
+          "template": [
+            "const После = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-герой-противостояния-heromatchups-v1": {
+      "id": "движок-герой-противостояния-heromatchups-v1",
+      "name": "HeroMatchups",
+      "path": "./src/engine/hero/HeroMatchups/v1/HeroMatchups.stories.tsx",
+      "import": "import { HeroMatchups } from './HeroMatchups';",
+      "stories": {
+        "движок-герой-противостояния-heromatchups-v1--earth-spirit": {
+          "id": "движок-герой-противостояния-heromatchups-v1--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroMatchups h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroMatchups h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-противостояния-heromatchups-v1--treant": {
+          "id": "движок-герой-противостояния-heromatchups-v1--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroMatchups h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroMatchups h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,129 @@
+{
+  "components": {
+    "ядро-атомы-возможные-позиции-poscandidates-v1": {
+      "id": "ядро-атомы-возможные-позиции-poscandidates-v1",
+      "path": "./src/atoms/PosCandidates/v1/PosCandidates.stories.tsx",
+      "name": "PosCandidates",
+      "description": "Возможные позиции героя — значки ролей в ряд на подложке: самая вероятная — цветом, остальные приглушённо; позиция ясна (≥ 90 %) — один значок.\nПодсказка — проценты по позициям. Драфт движка, под пиком (лаба match-draft v19, 09.12). В Figma атома пока нет (tags: no-figma).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PosCandidates",
+        "exportName": "PosCandidates",
+        "filePath": "src/atoms/PosCandidates/v1/PosCandidates.tsx",
+        "props": {
+          "roles": {
+            "name": "roles",
+            "required": true,
+            "type": {
+              "name": "{ pos: 1 | 2 | 3 | 4 | 5; p: number; }[] | null",
+              "element": {
+                "name": "{ pos: 1 | 2 | 3 | 4 | 5; p: number; }"
+              }
+            },
+            "description": "Возможные позиции героя по убыванию вероятности (p — 0…1); null — пока неизвестно (пустая подложка)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PosCandidatesProps",
+              "fileName": "src/atoms/PosCandidates/v1/PosCandidates.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PosCandidates/v1/PosCandidates.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сколько показать, если позиция не ясна (по умолчанию 4)",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "PosCandidatesProps",
+              "fileName": "src/atoms/PosCandidates/v1/PosCandidates.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PosCandidates/v1/PosCandidates.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PosCandidatesProps",
+              "fileName": "src/atoms/PosCandidates/v1/PosCandidates.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PosCandidates/v1/PosCandidates.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "roles": {
+          "name": "roles",
+          "description": "Возможные позиции героя по убыванию вероятности (p — 0…1); null — пока неизвестно (пустая подложка)",
+          "type": {
+            "required": true,
+            "raw": "{ pos: 1 | 2 | 3 | 4 | 5; p: number; }[] | null",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ pos: 1 | 2 | 3 | 4 | 5; p: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ pos: 1 | 2 | 3 | 4 | 5; p: number; }[] | null"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Сколько показать, если позиция не ясна (по умолчанию 4)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

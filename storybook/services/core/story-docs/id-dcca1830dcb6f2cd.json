@@ -1,0 +1,21 @@
+{
+  "components": {
+    "движок-профиль-баллы-по-матчам-profilegraph-v2": {
+      "id": "движок-профиль-баллы-по-матчам-profilegraph-v2",
+      "name": "ProfileGraph",
+      "path": "./src/engine/profile/ProfileGraph/v2/ProfileGraph.stories.tsx",
+      "import": "import { ProfileGraph } from './ProfileGraph';",
+      "stories": {
+        "движок-профиль-баллы-по-матчам-profilegraph-v2--месяц": {
+          "id": "движок-профиль-баллы-по-матчам-profilegraph-v2--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => <ProfileGraph p={profile(\"all\")} smooth />;",
+          "template": [
+            "const Месяц = () => <ProfileGraph p={profile(\"all\")} smooth />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

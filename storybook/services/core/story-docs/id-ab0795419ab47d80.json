@@ -1,0 +1,74 @@
+{
+  "components": {
+    "ядро-особые-ячейка-героя-драфта-drafthero-v1": {
+      "id": "ядро-особые-ячейка-героя-драфта-drafthero-v1",
+      "name": "DraftHero",
+      "path": "./src/common/DraftHero/v1/DraftHero.stories.tsx",
+      "import": "import { DraftHero } from './DraftHero';",
+      "stories": {
+        "ядро-особые-ячейка-героя-драфта-drafthero-v1--все": {
+          "id": "ядро-особые-ячейка-героя-драфта-drafthero-v1--все",
+          "name": "Все состояния",
+          "snippet": "const Все = (a) => <div style={{ display: 'flex', gap: 8 }}>\n  <DraftHero {...a} state=\"wait\" /><DraftHero {...a} state=\"pick\" side=\"radiant\" /><DraftHero {...a} state=\"pick\" side=\"dire\" /><DraftHero {...a} state=\"ban\" /></div>;",
+          "template": [
+            "const Все = (a) => <div style={{ display: 'flex', gap: 8 }}>\n  <DraftHero {...a} state=\"wait\" /><DraftHero {...a} state=\"pick\" side=\"radiant\" /><DraftHero {...a} state=\"pick\" side=\"dire\" /><DraftHero {...a} state=\"ban\" /></div>;"
+          ]
+        },
+        "ядро-особые-ячейка-героя-драфта-drafthero-v1--ход": {
+          "id": "ядро-особые-ячейка-героя-драфта-drafthero-v1--ход",
+          "name": "Ход — вспышка",
+          "snippet": "const Ход = () => (\n  <DraftHero hero=\"sven\" state=\"pick\" size={24} side=\"radiant\" fresh />\n);",
+          "template": [
+            "const Ход = () => (\n  <DraftHero",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"sven\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pick\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"radiant\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fresh",
+              "text": " fresh",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "state",
+                "size",
+                "side",
+                "fresh"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,112 @@
+{
+  "components": {
+    "архив-ядро-таблица-datatable-v4": {
+      "id": "архив-ядро-таблица-datatable-v4",
+      "name": "PlayersTable",
+      "path": "./src/common/DataTable/v4/DataTable.stories.tsx",
+      "import": "import { PlayersTable } from './demo';",
+      "stories": {
+        "архив-ядро-таблица-datatable-v4--компьютер": {
+          "id": "архив-ядро-таблица-datatable-v4--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => <PlayersTable />;",
+          "template": [
+            "const Компьютер = () => <PlayersTable",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-таблица-datatable-v4--мойигрок": {
+          "id": "архив-ядро-таблица-datatable-v4--мойигрок",
+          "name": "Мой игрок",
+          "snippet": "const МойИгрок = () => <PlayersTable mine=\"yatoro\" />;",
+          "template": [
+            "const МойИгрок = () => <PlayersTable",
+            {
+              "kind": "attr",
+              "arg": "mine",
+              "text": " mine=\"yatoro\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mine"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-таблица-datatable-v4--телефон": {
+          "id": "архив-ядро-таблица-datatable-v4--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <PlayersTable narrow />;",
+          "template": [
+            "const Телефон = () => <PlayersTable",
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "narrow"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-таблица-datatable-v4--телефонфильтр": {
+          "id": "архив-ядро-таблица-datatable-v4--телефонфильтр",
+          "name": "Телефон · фильтр",
+          "snippet": "const ТелефонФильтр = () => <PlayersTable narrow filterOpen />;",
+          "template": [
+            "const ТелефонФильтр = () => <PlayersTable",
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "filterOpen",
+              "text": " filterOpen",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "narrow",
+                "filterOpen"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

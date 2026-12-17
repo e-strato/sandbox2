@@ -1,0 +1,85 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-мини-график-minigraph-v1": {
+      "id": "архив-движок-расписание-карточка-матча-мини-график-minigraph-v1",
+      "path": "./src/engine/schedule/LiveCard/MiniGraph/v1/MiniGraph.stories.tsx",
+      "name": "MiniGraph",
+      "description": "Мини-график перевеса в языке графика страницы матча: плавная линия, выше нуля — Radiant (зелёный), ниже — Dire (красный),\nсетка по золоту 1k / 2k / 5k с подписями справа, шкала минут 5′ (10′ на длинной карте) снизу. Время и перевес — не на графике (они в строке под ним и в таблице).\nПеренесено из лабы «(A) Главная — живые карточки» v87 (08.12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MiniGraph",
+        "exportName": "MiniGraph",
+        "filePath": "src/engine/schedule/LiveCard/MiniGraph/v1/MiniGraph.tsx",
+        "props": {
+          "m": {
+            "name": "m",
+            "required": true,
+            "type": {
+              "name": "LiveMatch"
+            },
+            "description": "Матч: ряд перевеса по золоту m.g (точка на 30 с карты) и время карты m.t, с",
+            "defaultValue": null,
+            "parent": {
+              "name": "MiniGraphProps",
+              "fileName": "src/engine/schedule/LiveCard/MiniGraph/v1/MiniGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/MiniGraph/v1/MiniGraph.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Высота, px. Не задана — график берёт всю высоту места (ResizeObserver)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MiniGraphProps",
+              "fileName": "src/engine/schedule/LiveCard/MiniGraph/v1/MiniGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/MiniGraph/v1/MiniGraph.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "m": {
+          "name": "m",
+          "description": "Матч: ряд перевеса по золоту m.g (точка на 30 с карты) и время карты m.t, с",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LiveMatch"
+          },
+          "table": {
+            "type": {
+              "summary": "LiveMatch"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "Высота, px. Не задана — график берёт всю высоту места (ResizeObserver)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

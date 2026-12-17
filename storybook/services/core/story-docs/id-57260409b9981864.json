@@ -1,0 +1,95 @@
+{
+  "components": {
+    "архив-движок-турнир-бегущая-строка-ticker-v2": {
+      "id": "архив-движок-турнир-бегущая-строка-ticker-v2",
+      "name": "Ticker",
+      "path": "./src/engine/tournament/Ticker/v2/Ticker.stories.tsx",
+      "import": "import { Ticker } from './Ticker';",
+      "stories": {
+        "архив-движок-турнир-бегущая-строка-ticker-v2--ti": {
+          "id": "архив-движок-турнир-бегущая-строка-ticker-v2--ti",
+          "name": "TI 2026 · идёт",
+          "snippet": "const TI = () => <Ticker tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <Ticker",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-бегущая-строка-ticker-v2--universe": {
+          "id": "архив-движок-турнир-бегущая-строка-ticker-v2--universe",
+          "name": "Universe Ep. 7 · прошёл",
+          "snippet": "const Universe = () => <Ticker tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <Ticker",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-бегущая-строка-ticker-v2--ссылки": {
+          "id": "архив-движок-турнир-бегущая-строка-ticker-v2--ссылки",
+          "name": "Матч — ссылка",
+          "snippet": "const Ссылки = () => <Ticker tour=\"ti\" matchHref={(m) => '#' + m.id} />;",
+          "template": [
+            "const Ссылки = () => <Ticker",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchHref",
+              "text": " matchHref={(m) => '#' + m.id}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "matchHref"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,187 @@
+{
+  "components": {
+    "архив-сайт-турнир-формат-format-v1": {
+      "id": "архив-сайт-турнир-формат-format-v1",
+      "path": "./src/tournament/Format/v1/Format.stories.tsx",
+      "name": "Format",
+      "description": "«Формат» (лаба gs-tournament/_ours.js, TN_FMT 'steps'): этапы шагами по датам — пройденные залиты, правила одной строкой; «Правила тай-брейков ›».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Format",
+        "exportName": "Format",
+        "filePath": "src/tournament/Format/v1/Format.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatProps",
+              "fileName": "src/tournament/Format/v1/Format.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Format/v1/Format.tsx"
+              }
+            ]
+          },
+          "onRules": {
+            "name": "onRules",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Правила тай-брейков ›»",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatProps",
+              "fileName": "src/tournament/Format/v1/Format.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Format/v1/Format.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных (по умолчанию ready)",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "FormatProps",
+              "fileName": "src/tournament/Format/v1/Format.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Format/v1/Format.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Повторить» в состоянии error",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatProps",
+              "fileName": "src/tournament/Format/v1/Format.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/tournament/Format/v1/Format.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "onRules": {
+          "name": "onRules",
+          "description": "Нажали «Правила тай-брейков ›»",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных (по умолчанию ready)",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "«Повторить» в состоянии error",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

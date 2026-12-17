@@ -1,0 +1,30 @@
+{
+  "components": {
+    "ядро-атомы-знак-live-livedot-v1": {
+      "id": "ядро-атомы-знак-live-livedot-v1",
+      "name": "LiveDot",
+      "path": "./src/atoms/LiveDot/v1/LiveDot.stories.tsx",
+      "import": "import { LiveDot } from './LiveDot';",
+      "stories": {
+        "ядро-атомы-знак-live-livedot-v1--точка": {
+          "id": "ядро-атомы-знак-live-livedot-v1--точка",
+          "name": "Точка",
+          "snippet": "const Точка = () => <LiveDot />;",
+          "template": [
+            "const Точка = () => <LiveDot",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

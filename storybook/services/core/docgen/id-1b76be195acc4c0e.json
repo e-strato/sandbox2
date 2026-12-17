@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-команда-состав-teamroster-v1": {
+      "id": "движок-команда-состав-teamroster-v1",
+      "path": "./src/engine/team/TeamRoster/v1/TeamRoster.stories.tsx",
+      "name": "TeamRoster",
+      "description": "Страница команды движка (концепт) — «Состав». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamRoster",
+        "exportName": "TeamRoster",
+        "filePath": "src/engine/team/TeamRoster/v1/TeamRoster.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamRosterProps",
+              "fileName": "src/engine/team/TeamRoster/v1/TeamRoster.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamRoster/v1/TeamRoster.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

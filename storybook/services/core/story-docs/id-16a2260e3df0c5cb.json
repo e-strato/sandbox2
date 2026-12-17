@@ -1,0 +1,121 @@
+{
+  "components": {
+    "ядро-особые-всплывашка-таблицы-tablepopover-v1": {
+      "id": "ядро-особые-всплывашка-таблицы-tablepopover-v1",
+      "name": "TablePopover",
+      "path": "./src/common/TablePopover/v1/TablePopover.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { TablePopover } from './TablePopover';",
+      "stories": {
+        "ядро-особые-всплывашка-таблицы-tablepopover-v1--настройки": {
+          "id": "ядро-особые-всплывашка-таблицы-tablepopover-v1--настройки",
+          "name": "Настройки",
+          "snippet": "const Настройки = () => (\n  <TablePopover\n    kind=\"settings\"\n    defaultOpen\n    label=\"Настройки\"\n    trigger={<Button iconOnly icon=\"settings\" aria-label=\"Настройки\" />}\n  >\n    Колонки…\n  </TablePopover>\n);",
+          "template": [
+            "const Настройки = () => (\n  <TablePopover",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"settings\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n    defaultOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Настройки\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={<Button iconOnly icon=\"settings\" aria-label=\"Настройки\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "defaultOpen",
+                "label",
+                "trigger",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Колонки…",
+              "space": "\n    "
+            },
+            "\n  </TablePopover>\n);"
+          ]
+        },
+        "ядро-особые-всплывашка-таблицы-tablepopover-v1--фильтр": {
+          "id": "ядро-особые-всплывашка-таблицы-tablepopover-v1--фильтр",
+          "name": "Фильтр",
+          "snippet": "const Фильтр = () => (\n  <TablePopover\n    kind=\"filter\"\n    defaultOpen\n    label=\"Фильтр\"\n    trigger={<Button>Фильтр</Button>}\n  >\n    Итог · Герой…\n  </TablePopover>\n);",
+          "template": [
+            "const Фильтр = () => (\n  <TablePopover",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"filter\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n    defaultOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Фильтр\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={<Button>Фильтр</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "defaultOpen",
+                "label",
+                "trigger",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Итог · Герой…",
+              "space": "\n    "
+            },
+            "\n  </TablePopover>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

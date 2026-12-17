@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2": {
+      "id": "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2",
+      "name": "NewsPill",
+      "path": "./src/common/News/Pill/v2/NewsPill.stories.tsx",
+      "import": "import { NewsPill } from './NewsPill';",
+      "stories": {
+        "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2--видна": {
+          "id": "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2--видна",
+          "name": "Видна",
+          "snippet": "const Видна = (a) => <NewsPill {...a} logos={[logoOf('PARIVISION'), logoOf('Team Spirit')].filter(Boolean) as string[]} />;",
+          "template": [
+            "const Видна = (a) => <NewsPill {...a} logos={[logoOf('PARIVISION'), logoOf('Team Spirit')].filter(Boolean) as string[]} />;"
+          ]
+        },
+        "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2--несколько": {
+          "id": "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2--несколько",
+          "name": "Несколько новых",
+          "snippet": "const Несколько = (a) => <NewsPill {...a} logos={[logoOf('PARIVISION'), logoOf('Team Spirit')].filter(Boolean) as string[]} />;",
+          "template": [
+            "const Несколько = (a) => <NewsPill {...a} logos={[logoOf('PARIVISION'), logoOf('Team Spirit')].filter(Boolean) as string[]} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

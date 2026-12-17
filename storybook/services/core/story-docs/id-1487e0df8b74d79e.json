@@ -1,0 +1,21 @@
+{
+  "components": {
+    "ядро-таблица-заголовок-headcell-v2": {
+      "id": "ядро-таблица-заголовок-headcell-v2",
+      "name": "HeadCellv2",
+      "path": "./src/common/Table/HeadCell/v2/HeadCell.stories.tsx",
+      "import": "import { HeadCell } from './HeadCell';\nimport { Mini, SpecCard, SpecGrid } from '@/common/Table/v2/Spec';",
+      "stories": {
+        "ядро-таблица-заголовок-headcell-v2--состояния": {
+          "id": "ядро-таблица-заголовок-headcell-v2--состояния",
+          "name": "Состояния",
+          "snippet": "const Состояния = () => (\n  <SpecGrid cols={4}>\n    {S.map((s) => <SpecCard key={s.name} name={s.name} code={s.code} rule={s.rule}><Mini width={110} head={<tr><HeadCell {...s.p}>{s.t}</HeadCell></tr>}>{null}</Mini></SpecCard>)}\n  </SpecGrid>\n);",
+          "template": [
+            "const Состояния = () => (\n  <SpecGrid cols={4}>\n    {S.map((s) => <SpecCard key={s.name} name={s.name} code={s.code} rule={s.rule}><Mini width={110} head={<tr><HeadCell {...s.p}>{s.t}</HeadCell></tr>}>{null}</Mini></SpecCard>)}\n  </SpecGrid>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

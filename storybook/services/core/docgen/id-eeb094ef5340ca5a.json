@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-герой-шапка-heroheader-v1": {
+      "id": "движок-герой-шапка-heroheader-v1",
+      "path": "./src/engine/hero/HeroHeader/v1/HeroHeader.stories.tsx",
+      "name": "HeroHeader",
+      "description": "Страница героя движка (концепт) — «Шапка». Стоит на странице героя v1. Герои — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroHeader",
+        "exportName": "HeroHeader",
+        "filePath": "src/engine/hero/HeroHeader/v1/HeroHeader.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroHeaderProps",
+              "fileName": "src/engine/hero/HeroHeader/v1/HeroHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroHeader/v1/HeroHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

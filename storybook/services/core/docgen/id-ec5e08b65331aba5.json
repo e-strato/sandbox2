@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-игрок-матчи-playermatches-v1": {
+      "id": "движок-игрок-матчи-playermatches-v1",
+      "path": "./src/engine/player/PlayerMatches/v1/PlayerMatches.stories.tsx",
+      "name": "PlayerMatches",
+      "description": "Страница игрока движка (концепт) — «Матчи». Стоит на странице игрока v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerMatches",
+        "exportName": "PlayerMatches",
+        "filePath": "src/engine/player/PlayerMatches/v1/PlayerMatches.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "PlayerView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerMatchesProps",
+              "fileName": "src/engine/player/PlayerMatches/v1/PlayerMatches.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerMatches/v1/PlayerMatches.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayerView"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayerView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

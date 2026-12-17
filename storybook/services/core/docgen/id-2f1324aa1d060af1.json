@@ -1,0 +1,242 @@
+{
+  "components": {
+    "архив-сайт-новости-турниры-tournaments-v2": {
+      "id": "архив-сайт-новости-турниры-tournaments-v2",
+      "path": "./src/news/Tournaments/v2/Tournaments.stories.tsx",
+      "name": "Tournaments",
+      "description": "Колонка 340 на чёрном фоне страницы — как правая колонка новостей",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tournaments",
+        "exportName": "Tournaments",
+        "filePath": "src/news/Tournaments/v2/Tournaments.tsx",
+        "props": {
+          "fluid": {
+            "name": "fluid",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Растянуть на ширину колонки (по умолчанию да; нет — 320, как карточка виджета)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TournamentsProps",
+              "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Открыть сразу турнир по id базы (ti-2026); нет — список",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentsProps",
+              "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+              }
+            ]
+          },
+          "onArchive": {
+            "name": "onArchive",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Архив ›» в шапке списка (в лабе ничего не делает)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentsProps",
+              "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentsProps",
+              "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — шапка как есть, строки заглушками · error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "TournamentsProps",
+              "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentsProps",
+              "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Tournaments/v2/Tournaments.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "fluid": {
+          "name": "fluid",
+          "description": "Растянуть на ширину колонки (по умолчанию да; нет — 320, как карточка виджета)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Открыть сразу турнир по id базы (ti-2026); нет — список",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onArchive": {
+          "name": "onArchive",
+          "description": "«Архив ›» в шапке списка (в лабе ничего не делает)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — шапка как есть, строки заглушками · error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

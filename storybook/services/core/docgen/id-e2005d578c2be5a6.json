@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-движок-игрок-динамика-playertrend-v2": {
+      "id": "архив-движок-игрок-динамика-playertrend-v2",
+      "path": "./src/engine/player/PlayerTrend/v2/PlayerTrend.stories.tsx",
+      "name": "PlayerTrend",
+      "description": "Страница игрока движка (концепт) — «Динамика» v2: колонки снизу вверх — высота как сыграл, цвет исход; навёл — карточка карты с «Открыть матч» (лаба player-trend v11). Стоит на странице игрока v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerTrend",
+        "exportName": "PlayerTrend",
+        "filePath": "src/engine/player/PlayerTrend/v2/PlayerTrend.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "PlayerView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerTrendProps",
+              "fileName": "src/engine/player/PlayerTrend/v2/PlayerTrend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerTrend/v2/PlayerTrend.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayerView"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayerView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

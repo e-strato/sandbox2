@@ -1,0 +1,63 @@
+{
+  "components": {
+    "ядро-атомы-сторона-карты-sidetag-v1": {
+      "id": "ядро-атомы-сторона-карты-sidetag-v1",
+      "name": "SideTag",
+      "path": "./src/atoms/SideTag/v1/SideTag.stories.tsx",
+      "import": "import { SideTag } from './SideTag';",
+      "stories": {
+        "ядро-атомы-сторона-карты-sidetag-v1--radiant": {
+          "id": "ядро-атомы-сторона-карты-sidetag-v1--radiant",
+          "name": "Radiant",
+          "snippet": "const Radiant = () => <SideTag side=\"radiant\" />;",
+          "template": [
+            "const Radiant = () => <SideTag",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"radiant\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-сторона-карты-sidetag-v1--dire": {
+          "id": "ядро-атомы-сторона-карты-sidetag-v1--dire",
+          "name": "Dire",
+          "snippet": "const Dire = () => <SideTag side=\"dire\" />;",
+          "template": [
+            "const Dire = () => <SideTag",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"dire\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

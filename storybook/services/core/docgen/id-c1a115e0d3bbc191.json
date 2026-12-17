@@ -1,0 +1,141 @@
+{
+  "components": {
+    "движок-страницы-команда-v2-·-концепт": {
+      "id": "движок-страницы-команда-v2-·-концепт",
+      "path": "./src/engine/pages/Team/v2/TeamPage.stories.tsx",
+      "name": "TeamPage",
+      "description": "Страница команды движка — ‼️ концепт (лаба team-page v36). Команды TI 2026 из базы. Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamPage",
+        "exportName": "TeamPage",
+        "filePath": "src/engine/pages/Team/v2/TeamPage.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v2/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v2/TeamPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v2/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v2/TeamPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => undefined"
+            },
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v2/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v2/TeamPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            },
+            "defaultValue": {
+              "summary": "() => undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

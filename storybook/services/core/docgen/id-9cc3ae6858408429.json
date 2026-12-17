@@ -1,0 +1,17 @@
+{
+  "components": {
+    "движок-матч-карта-разбор-razbor-v1": {
+      "id": "движок-матч-карта-разбор-razbor-v1",
+      "path": "./src/engine/match/Razbor/v1/Razbor.stories.tsx",
+      "name": "Razborv1",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Razbor",
+        "exportName": "Razbor",
+        "filePath": "src/engine/match/Razbor/v1/Razbor.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

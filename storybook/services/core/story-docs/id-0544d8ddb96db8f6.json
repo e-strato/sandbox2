@@ -1,0 +1,290 @@
+{
+  "components": {
+    "ядро-атомы-карточка-виджета-widget-v1": {
+      "id": "ядро-атомы-карточка-виджета-widget-v1",
+      "name": "Widget",
+      "path": "./src/atoms/Widget/v1/Widget.stories.tsx",
+      "import": "import { Segment } from '../../Segment';\nimport { Widget } from './Widget';",
+      "stories": {
+        "ядро-атомы-карточка-виджета-widget-v1--обычнаякарточка": {
+          "id": "ядро-атомы-карточка-виджета-widget-v1--обычнаякарточка",
+          "name": "Обычная",
+          "snippet": "const ОбычнаяКарточка = () => (\n  <Widget title=\"Новости\">\n    <div style={{ height: 120 }} />\n  </Widget>\n);",
+          "template": [
+            "const ОбычнаяКарточка = () => (\n  <Widget",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Новости\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={{ height: 120 }} />",
+              "space": "\n    "
+            },
+            "\n  </Widget>\n);"
+          ]
+        },
+        "ядро-атомы-карточка-виджета-widget-v1--сдействием": {
+          "id": "ядро-атомы-карточка-виджета-widget-v1--сдействием",
+          "name": "С сегментом в шапке",
+          "snippet": "const СДействием = () => (\n  <Widget\n    title=\"Новости\"\n    actions={<Segment value=\"m\" options={[{ value: 'm', label: 'Матч' }, { value: 'a', label: 'Все' }]} />}\n  >\n    <div style={{ height: 120 }} />\n  </Widget>\n);",
+          "template": [
+            "const СДействием = () => (\n  <Widget",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Новости\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<Segment value=\"m\" options={[{ value: 'm', label: 'Матч' }, { value: 'a', label: 'Все' }]} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={{ height: 120 }} />",
+              "space": "\n    "
+            },
+            "\n  </Widget>\n);"
+          ]
+        },
+        "ядро-атомы-карточка-виджета-widget-v1--безшапки": {
+          "id": "ядро-атомы-карточка-виджета-widget-v1--безшапки",
+          "name": "Без шапки",
+          "snippet": "const БезШапки = () => (\n  <Widget title={undefined}>\n    <div style={{ height: 120 }} />\n  </Widget>\n);",
+          "template": [
+            "const БезШапки = () => (\n  <Widget",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={{ height: 120 }} />",
+              "space": "\n    "
+            },
+            "\n  </Widget>\n);"
+          ]
+        },
+        "ядро-атомы-карточка-виджета-widget-v1--черта": {
+          "id": "ядро-атомы-карточка-виджета-widget-v1--черта",
+          "name": "Шапка 48 с чертой",
+          "snippet": "const Черта = () => (\n  <Widget title=\"Игроки по позициям\" head=\"line\" fluid>\n    <div style={{ height: 120 }} />\n  </Widget>\n);",
+          "template": [
+            "const Черта = () => (\n  <Widget",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Игроки по позициям\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": " head=\"line\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fluid",
+              "text": " fluid",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "head",
+                "fluid",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={{ height: 120 }} />",
+              "space": "\n    "
+            },
+            "\n  </Widget>\n);"
+          ]
+        },
+        "ядро-атомы-карточка-виджета-widget-v1--карточкатурнира": {
+          "id": "ядро-атомы-карточка-виджета-widget-v1--карточкатурнира",
+          "name": "Карточка страницы турнира",
+          "snippet": "const КарточкаТурнира = () => (\n  <Widget\n    title=\"Групповой этап\"\n    head=\"card\"\n    fluid\n    sub=\"05 – 08.10.2025 · Bo2 · 2 лучших — в плей-офф\"\n  >\n    <div style={{ height: 120 }} />\n  </Widget>\n);",
+          "template": [
+            "const КарточкаТурнира = () => (\n  <Widget",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Групповой этап\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": "\n    head=\"card\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fluid",
+              "text": "\n    fluid",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": "\n    sub=\"05 – 08.10.2025 · Bo2 · 2 лучших — в плей-офф\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "head",
+                "fluid",
+                "sub",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={{ height: 120 }} />",
+              "space": "\n    "
+            },
+            "\n  </Widget>\n);"
+          ]
+        },
+        "ядро-атомы-карточка-виджета-widget-v1--сиконкой": {
+          "id": "ядро-атомы-карточка-виджета-widget-v1--сиконкой",
+          "name": "С иконкой (правая колонка)",
+          "snippet": "const СИконкой = () => (\n  <Widget title=\"Трансферы\" head=\"card\" fluid icon=\"wd-transfers\" tone=\"blue\">\n    <div style={{ height: 120 }} />\n  </Widget>\n);",
+          "template": [
+            "const СИконкой = () => (\n  <Widget",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Трансферы\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": " head=\"card\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fluid",
+              "text": " fluid",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"wd-transfers\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"blue\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "head",
+                "fluid",
+                "icon",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={{ height: 120 }} />",
+              "space": "\n    "
+            },
+            "\n  </Widget>\n);"
+          ],
+          "description": "Правая колонка движка (лаба side-icons v21): иконка в плитке цвета по смыслу и мягкое свечение; подписи у шапки нет"
+        },
+        "ядро-атомы-карточка-виджета-widget-v1--цветаиконок": {
+          "id": "ядро-атомы-карточка-виджета-widget-v1--цветаиконок",
+          "name": "Цвета иконок",
+          "snippet": "const ЦветаИконок = () => <div className=\"eng-surface\" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 300px)', gap: 16 }}>\n  {([['На TI 2026', 'wd-trophy', 'gold'], ['Кошелёк', 'wd-wallet', 'purple'], ['Активность', 'wd-calendar', 'purple'], ['Состав', 'wd-groups', 'green'], ['Лучший KDA', 'wd-swords', 'red'], ['Лучший винрейт', 'wd-percent', 'teal'],\n    ['Больше всех очков', 'wd-stars', 'yellow'], ['Чаще всех в игре', 'wd-fire', 'orange'], ['Стороны', 'wd-sides', 'cyan'], ['Команды', 'wd-shield', 'indigo'], ['Карьера', 'wd-career', 'sand'], ['Последние матчи', 'wd-history', 'grey']] as const)\n    .map(([t, i, c]) => <Widget key={t} head=\"card\" fluid title={t} icon={i} tone={c}><div style={{ height: 40 }} /></Widget>)}</div>;",
+          "template": [
+            "const ЦветаИконок = () => <div className=\"eng-surface\" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 300px)', gap: 16 }}>\n  {([['На TI 2026', 'wd-trophy', 'gold'], ['Кошелёк', 'wd-wallet', 'purple'], ['Активность', 'wd-calendar', 'purple'], ['Состав', 'wd-groups', 'green'], ['Лучший KDA', 'wd-swords', 'red'], ['Лучший винрейт', 'wd-percent', 'teal'],\n    ['Больше всех очков', 'wd-stars', 'yellow'], ['Чаще всех в игре', 'wd-fire', 'orange'], ['Стороны', 'wd-sides', 'cyan'], ['Команды', 'wd-shield', 'indigo'], ['Карьера', 'wd-career', 'sand'], ['Последние матчи', 'wd-history', 'grey']] as const)\n    .map(([t, i, c]) => <Widget key={t} head=\"card\" fluid title={t} icon={i} tone={c}><div style={{ height: 40 }} /></Widget>)}</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

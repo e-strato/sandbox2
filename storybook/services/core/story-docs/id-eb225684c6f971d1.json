@@ -1,0 +1,55 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-подробнее-more-v1": {
+      "id": "архив-сайт-общие-новости-подробнее-more-v1",
+      "name": "NewsMore",
+      "path": "./src/common/News/More/v1/NewsMore.stories.tsx",
+      "import": "import { NewsMore } from './NewsMore';",
+      "stories": {
+        "архив-сайт-общие-новости-подробнее-more-v1--обычная": {
+          "id": "архив-сайт-общие-новости-подробнее-more-v1--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => <NewsMore />;",
+          "template": [
+            "const Обычная = () => <NewsMore",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-общие-новости-подробнее-more-v1--нажата": {
+          "id": "архив-сайт-общие-новости-подробнее-more-v1--нажата",
+          "name": "Нажата",
+          "snippet": "const Нажата = () => <NewsMore open />;",
+          "template": [
+            "const Нажата = () => <NewsMore",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

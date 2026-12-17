@@ -1,0 +1,432 @@
+{
+  "components": {
+    "архив-движок-общие-обложка-pagecover-v2": {
+      "id": "архив-движок-общие-обложка-pagecover-v2",
+      "path": "./src/engine/common/PageCover/v2/PageCover.stories.tsx",
+      "name": "PageCover",
+      "description": "Шапка-обложка страницы движка v1 (лаба page-banner v22, задача 154-33; созвон 26.11, блок 52 «при заходе крупнее, при прокрутке меньше»; дирижёр 26.11 «переносим в продукт»).\nПри заходе — обложка 140: фон — та же картинка, сильно размытая и затемнённая (у каждой страницы свой цвет); слева лого / фото 72 (герой — арт без рамки),\nпервая строка — только название (+ тег / тир / иконка), вторая — до 3 ярлыков высотой 26; справа «О …». Под обложкой — плитки с цифрами (24, главная 26).\nПрокрутка: обложка доходит до шапки сайта, прилипает и за 140 px плавно сжимается до обычной прилипшей шапки (60: лого 36, имя 20, ярлыки и плитки складываются,\nфон — как у прилипшей PageHeader v6, тень). Высоту, на которую сжалась, добирает отступ снизу — страница не прыгает. React на прокрутке не перерисовывается — только --p.\nНиз прилипшей обложки пишет в --page-head-bottom (под ним липнут шапки таблиц, как у PageHeader v6).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PageCover",
+        "exportName": "PageCover",
+        "filePath": "src/engine/common/PageCover/v2/PageCover.tsx",
+        "props": {
+          "crumbs": {
+            "name": "crumbs",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Хлебные крошки — над обложкой, уходят при прокрутке",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "pic": {
+            "name": "pic",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Картинка: лого / фото — слева, она же размыта фоном. У героя (art) — арт во весь рост слева без рамки",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "round": {
+            "name": "round",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Фото игрока — кругом",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "art": {
+            "name": "art",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Значок перед названием — атомом (герой — HeroIcon look=\"icon\"), сверка ДС 04.12",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "cls": {
+            "name": "cls",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Класс на обложку (герой — цвет атрибута: is-str, is-agi, is-int, is-all)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Первая строка — только название",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "tags": {
+            "name": "tags",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Рядом с названием — тег команды, тир турнира",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "chips": {
+            "name": "chips",
+            "required": true,
+            "type": {
+              "name": "ReactNode[]",
+              "element": {
+                "name": "ReactNode"
+              }
+            },
+            "description": "Вторая строка — до 3 ярлыков: первым главное (место на турнире, команда, ранг, статус, атрибут), дальше 2 факта. Тег (EntityTag) — сам по себе, без ярлыка вокруг",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "tiles": {
+            "name": "tiles",
+            "required": false,
+            "type": {
+              "name": "CoverKv[]",
+              "element": {
+                "name": "CoverKv"
+              }
+            },
+            "description": "v2 (дирижёр 02.12: «пока на всех страницах уберём этот блок»): плитки под обложкой не выводим; данные страницы ещё передают — для будущего виджета цифр (лаба cover-tiles, Claude-B)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "about": {
+            "name": "about",
+            "required": true,
+            "type": {
+              "name": "{ label: string; body: ReactNode; }"
+            },
+            "description": "Кнопка «О …» со всплывашкой",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          },
+          "nav": {
+            "name": "nav",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Сегмент разделов страницы (якоря «Группы · Плей-офф · Участники · Герои») — в строке обложки перед «О …»: обложка прилипает — сегмент на виду, как вкладки шапки матча (страница турнира v10, лаба tournament-formats v11)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageCoverProps",
+              "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/PageCover/v2/PageCover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "crumbs": {
+          "name": "crumbs",
+          "description": "Хлебные крошки — над обложкой, уходят при прокрутке",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "pic": {
+          "name": "pic",
+          "description": "Картинка: лого / фото — слева, она же размыта фоном. У героя (art) — арт во весь рост слева без рамки",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "round": {
+          "name": "round",
+          "description": "Фото игрока — кругом",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "art": {
+          "name": "art",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Значок перед названием — атомом (герой — HeroIcon look=\"icon\"), сверка ДС 04.12",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "cls": {
+          "name": "cls",
+          "description": "Класс на обложку (герой — цвет атрибута: is-str, is-agi, is-int, is-all)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Первая строка — только название",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tags": {
+          "name": "tags",
+          "description": "Рядом с названием — тег команды, тир турнира",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "chips": {
+          "name": "chips",
+          "description": "Вторая строка — до 3 ярлыков: первым главное (место на турнире, команда, ранг, статус, атрибут), дальше 2 факта. Тег (EntityTag) — сам по себе, без ярлыка вокруг",
+          "type": {
+            "required": true,
+            "raw": "ReactNode[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ReactNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode[]"
+            }
+          }
+        },
+        "tiles": {
+          "name": "tiles",
+          "description": "v2 (дирижёр 02.12: «пока на всех страницах уберём этот блок»): плитки под обложкой не выводим; данные страницы ещё передают — для будущего виджета цифр (лаба cover-tiles, Claude-B)",
+          "type": {
+            "required": false,
+            "raw": "CoverKv[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CoverKv"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CoverKv[]"
+            }
+          }
+        },
+        "about": {
+          "name": "about",
+          "description": "Кнопка «О …» со всплывашкой",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ label: string; body: ReactNode; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ label: string; body: ReactNode; }"
+            }
+          }
+        },
+        "nav": {
+          "name": "nav",
+          "description": "Сегмент разделов страницы (якоря «Группы · Плей-офф · Участники · Герои») — в строке обложки перед «О …»: обложка прилипает — сегмент на виду, как вкладки шапки матча (страница турнира v10, лаба tournament-formats v11)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

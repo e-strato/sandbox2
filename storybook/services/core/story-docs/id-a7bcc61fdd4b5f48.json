@@ -1,0 +1,233 @@
+{
+  "components": {
+    "движок-общие-сайдбар-sidepanel-v1": {
+      "id": "движок-общие-сайдбар-sidepanel-v1",
+      "name": "SidePanel",
+      "path": "./src/engine/common/SidePanel/v1/SidePanel.stories.tsx",
+      "import": "import { SidePanel } from './SidePanel';",
+      "stories": {
+        "движок-общие-сайдбар-sidepanel-v1--обычный": {
+          "id": "движок-общие-сайдбар-sidepanel-v1--обычный",
+          "name": "Обычный",
+          "snippet": "const Обычный = () => (\n  <SidePanel\n    onClose={() => {}}\n    title=\"Yatoro\"\n    sub=\"Team Spirit · Radiant\"\n    cta={{ href: '#', label: 'Страница игрока' }}\n  >\n    <Body />\n  </SidePanel>\n);",
+          "template": [
+            "const Обычный = () => (\n  <SidePanel",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Yatoro\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": "\n    sub=\"Team Spirit · Radiant\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta={{ href: '#', label: 'Страница игрока' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClose",
+                "title",
+                "sub",
+                "cta",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Body />",
+              "space": "\n    "
+            },
+            "\n  </SidePanel>\n);"
+          ],
+          "warning": "Incomplete snippet: `Body` could not be resolved statically."
+        },
+        "движок-общие-сайдбар-sidepanel-v1--сназад": {
+          "id": "движок-общие-сайдбар-sidepanel-v1--сназад",
+          "name": "С «назад»",
+          "snippet": "const СНазад = () => (\n  <SidePanel\n    onClose={() => {}}\n    title=\"Phantom Lancer\"\n    sub=\"Этот матч — Yatoro\"\n    onBack={() => {}}\n    cta={{ href: '#', label: 'Страница героя' }}\n  >\n    <Body />\n  </SidePanel>\n);",
+          "template": [
+            "const СНазад = () => (\n  <SidePanel",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Phantom Lancer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": "\n    sub=\"Этот матч — Yatoro\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": "\n    onBack={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta={{ href: '#', label: 'Страница героя' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClose",
+                "title",
+                "sub",
+                "onBack",
+                "cta",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Body />",
+              "space": "\n    "
+            },
+            "\n  </SidePanel>\n);"
+          ],
+          "warning": "Incomplete snippet: `Body` could not be resolved statically."
+        },
+        "движок-общие-сайдбар-sidepanel-v1--безстраницы": {
+          "id": "движок-общие-сайдбар-sidepanel-v1--безстраницы",
+          "name": "Страницы нет",
+          "snippet": "const БезСтраницы = () => (\n  <SidePanel\n    onClose={() => {}}\n    title=\"PARIVISION\"\n    sub=\"Dire · Map 2\"\n    cta={{ label: 'Страница команды' }}\n  >\n    <Body />\n  </SidePanel>\n);",
+          "template": [
+            "const БезСтраницы = () => (\n  <SidePanel",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"PARIVISION\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": "\n    sub=\"Dire · Map 2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta={{ label: 'Страница команды' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClose",
+                "title",
+                "sub",
+                "cta",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Body />",
+              "space": "\n    "
+            },
+            "\n  </SidePanel>\n);"
+          ],
+          "warning": "Incomplete snippet: `Body` could not be resolved statically."
+        },
+        "движок-общие-сайдбар-sidepanel-v1--безкнопки": {
+          "id": "движок-общие-сайдбар-sidepanel-v1--безкнопки",
+          "name": "Без кнопки (день)",
+          "snippet": "const БезКнопки = () => (\n  <SidePanel onClose={() => {}} title=\"21 августа, сегодня\" sub=\"5 турниров\">\n    <Body />\n  </SidePanel>\n);",
+          "template": [
+            "const БезКнопки = () => (\n  <SidePanel",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"21 августа, сегодня\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"5 турниров\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClose",
+                "title",
+                "sub",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Body />",
+              "space": "\n    "
+            },
+            "\n  </SidePanel>\n);"
+          ],
+          "warning": "Incomplete snippet: `Body` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

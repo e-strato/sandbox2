@@ -1,0 +1,116 @@
+{
+  "components": {
+    "ядро-атомы-перевес-строкой-advantagebar-v1": {
+      "id": "ядро-атомы-перевес-строкой-advantagebar-v1",
+      "path": "./src/atoms/AdvantageBar/v1/AdvantageBar.stories.tsx",
+      "name": "AdvantageBar",
+      "description": "Перевес строкой: две доли цветами сторон (Radiant слева, Dire справа), граница — со скосом, проценты внутри; доля меняется плавно.\nДрафт движка — перевес по драфту (лаба match-draft v19, 09.12). В Figma атома пока нет (tags: no-figma).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AdvantageBar",
+        "exportName": "AdvantageBar",
+        "filePath": "src/atoms/AdvantageBar/v1/AdvantageBar.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Доля левой стороны, % (0–100); правая — остаток",
+            "defaultValue": null,
+            "parent": {
+              "name": "AdvantageBarProps",
+              "fileName": "src/atoms/AdvantageBar/v1/AdvantageBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AdvantageBar/v1/AdvantageBar.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись для экранного диктора («Перевес по драфту 64 % — 36 %»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "AdvantageBarProps",
+              "fileName": "src/atoms/AdvantageBar/v1/AdvantageBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AdvantageBar/v1/AdvantageBar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AdvantageBarProps",
+              "fileName": "src/atoms/AdvantageBar/v1/AdvantageBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AdvantageBar/v1/AdvantageBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Доля левой стороны, % (0–100); правая — остаток",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Подпись для экранного диктора («Перевес по драфту 64 % — 36 %»)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

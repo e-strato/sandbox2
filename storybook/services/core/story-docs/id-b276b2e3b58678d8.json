@@ -1,0 +1,163 @@
+{
+  "components": {
+    "движок-матч-статистика-на-турнире-tournament-v2": {
+      "id": "движок-матч-статистика-на-турнире-tournament-v2",
+      "name": "Tournament",
+      "path": "./src/match/Stats/Tournament/v2/Tournament.stories.tsx",
+      "import": "import { Tournament } from './Tournament';",
+      "stories": {
+        "движок-матч-статистика-на-турнире-tournament-v2--доматча": {
+          "id": "движок-матч-статистика-на-турнире-tournament-v2--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <Tournament state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-на-турнире-tournament-v2--драфт": {
+          "id": "движок-матч-статистика-на-турнире-tournament-v2--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <Tournament state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-на-турнире-tournament-v2--пикиготовы": {
+          "id": "движок-матч-статистика-на-турнире-tournament-v2--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <Tournament state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-на-турнире-tournament-v2--первые12": {
+          "id": "движок-матч-статистика-на-турнире-tournament-v2--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Tournament state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-на-турнире-tournament-v2--live": {
+          "id": "движок-матч-статистика-на-турнире-tournament-v2--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Tournament state=\"live\" />;",
+          "template": [
+            "const Live = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-статистика-на-турнире-tournament-v2--после": {
+          "id": "движок-матч-статистика-на-турнире-tournament-v2--после",
+          "name": "После",
+          "snippet": "const После = () => <Tournament state=\"post\" />;",
+          "template": [
+            "const После = () => <Tournament",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

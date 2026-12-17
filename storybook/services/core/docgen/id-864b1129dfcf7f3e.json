@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-герой-противостояния-heromatchups-v1": {
+      "id": "движок-герой-противостояния-heromatchups-v1",
+      "path": "./src/engine/hero/HeroMatchups/v1/HeroMatchups.stories.tsx",
+      "name": "HeroMatchups",
+      "description": "Страница героя движка (концепт) — «Противостояния». Стоит на странице героя v1. Герои — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroMatchups",
+        "exportName": "HeroMatchups",
+        "filePath": "src/engine/hero/HeroMatchups/v1/HeroMatchups.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroMatchupsProps",
+              "fileName": "src/engine/hero/HeroMatchups/v1/HeroMatchups.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroMatchups/v1/HeroMatchups.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

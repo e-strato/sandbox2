@@ -1,0 +1,109 @@
+{
+  "components": {
+    "архив-ядро-атомы-лого-команды-teamlogo-v1": {
+      "id": "архив-ядро-атомы-лого-команды-teamlogo-v1",
+      "name": "TeamLogo",
+      "path": "./src/atoms/TeamLogo/v1/TeamLogo.stories.tsx",
+      "import": "import { TeamLogo } from './TeamLogo';",
+      "stories": {
+        "архив-ядро-атомы-лого-команды-teamlogo-v1--spirit": {
+          "id": "архив-ядро-атомы-лого-команды-teamlogo-v1--spirit",
+          "name": "Spirit",
+          "snippet": "const Spirit = () => <TeamLogo team=\"Team Spirit\" size={32} />;",
+          "template": [
+            "const Spirit = () => <TeamLogo",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"Team Spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-лого-команды-teamlogo-v1--мелкое": {
+          "id": "архив-ядро-атомы-лого-команды-teamlogo-v1--мелкое",
+          "name": "Мелкое",
+          "snippet": "const Мелкое = () => <TeamLogo team=\"PARIVISION\" size={16} />;",
+          "template": [
+            "const Мелкое = () => <TeamLogo",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"PARIVISION\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={16}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-лого-команды-teamlogo-v1--нетлого": {
+          "id": "архив-ядро-атомы-лого-команды-teamlogo-v1--нетлого",
+          "name": "Нет в базе",
+          "snippet": "const НетЛого = () => <TeamLogo team=\"XYZ\" size={24} />;",
+          "template": [
+            "const НетЛого = () => <TeamLogo",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"XYZ\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

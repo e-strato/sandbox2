@@ -1,0 +1,89 @@
+{
+  "components": {
+    "ядро-атомы-нет-данных-emptystate-v1": {
+      "id": "ядро-атомы-нет-данных-emptystate-v1",
+      "name": "EmptyState",
+      "path": "./src/atoms/EmptyState/v1/EmptyState.stories.tsx",
+      "import": "import { EmptyState } from './EmptyState';",
+      "stories": {
+        "ядро-атомы-нет-данных-emptystate-v1--обычное": {
+          "id": "ядро-атомы-нет-данных-emptystate-v1--обычное",
+          "name": "Обычное",
+          "snippet": "const Обычное = () => <EmptyState />;",
+          "template": [
+            "const Обычное = () => <EmptyState",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Как в виджете «Турниры» новостей"
+        },
+        "ядро-атомы-нет-данных-emptystate-v1--сподписью": {
+          "id": "ядро-атомы-нет-данных-emptystate-v1--сподписью",
+          "name": "С подписью",
+          "snippet": "const СПодписью = () => (\n  <EmptyState hint=\"Таблицы и сетки турнира в базе пока нет\" />\n);",
+          "template": [
+            "const СПодписью = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": " hint=\"Таблицы и сетки турнира в базе пока нет\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hint"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-нет-данных-emptystate-v1--навесьблок": {
+          "id": "ядро-атомы-нет-данных-emptystate-v1--навесьблок",
+          "name": "На весь блок",
+          "snippet": "const НаВесьБлок = () => (\n  <EmptyState fill title=\"Нет данных о золоте — карта идёт\" />\n);",
+          "template": [
+            "const НаВесьБлок = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Нет данных о золоте — карта идёт\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fill",
+                "title"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Как в графике карты: на всю высоту, по центру"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

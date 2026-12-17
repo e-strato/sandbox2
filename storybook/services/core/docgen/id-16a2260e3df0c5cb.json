@@ -1,0 +1,401 @@
+{
+  "components": {
+    "ядро-особые-всплывашка-таблицы-tablepopover-v1": {
+      "id": "ядро-особые-всплывашка-таблицы-tablepopover-v1",
+      "path": "./src/common/TablePopover/v1/TablePopover.stories.tsx",
+      "name": "TablePopover",
+      "description": "Особый компонент «Всплывашка таблицы» (DECISIONS 04.12): оболочка «Настроек таблицы» и «Фильтра таблицы».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TablePopover",
+        "exportName": "TablePopover",
+        "filePath": "src/common/TablePopover/v1/TablePopover.tsx",
+        "props": {
+          "trigger": {
+            "name": "trigger",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Кнопка, что открывает (один элемент, умеющий ref)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Содержимое всплывашки",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/TablePopover/v1/TablePopover.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"right\" | \"bottom\" | \"left\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись для скринридера, если в содержимом нет заголовка",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Фокус внутрь при открытии (по умолчанию да). false — фокус остаётся на кнопке, кольца на первом пункте нет (меню «Мои игры»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/v1/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Popover/v1/Popover.tsx"
+              }
+            ]
+          },
+          "kind": {
+            "name": "kind",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"settings\" | \"filter\"",
+              "value": [
+                {
+                  "value": "\"settings\""
+                },
+                {
+                  "value": "\"filter\""
+                }
+              ]
+            },
+            "description": "settings — «Настройки таблицы» (шестерёнка: колонки, сведения), 440; filter — «Фильтр таблицы», 380, рамка и глубокая тень",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePopoverProps",
+              "fileName": "src/common/TablePopover/v1/TablePopover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/TablePopover/v1/TablePopover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "trigger": {
+          "name": "trigger",
+          "description": "Кнопка, что открывает (один элемент, умеющий ref)",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Содержимое всплывашки",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"right\" | \"bottom\" | \"left\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "right",
+              "bottom",
+              "left"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"right\" | \"bottom\" | \"left\""
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Подпись для скринридера, если в содержимом нет заголовка",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "Фокус внутрь при открытии (по умолчанию да). false — фокус остаётся на кнопке, кольца на первом пункте нет (меню «Мои игры»)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "kind": {
+          "name": "kind",
+          "description": "settings — «Настройки таблицы» (шестерёнка: колонки, сведения), 440; filter — «Фильтр таблицы», 380, рамка и глубокая тень",
+          "type": {
+            "required": true,
+            "raw": "\"settings\" | \"filter\"",
+            "name": "enum",
+            "value": [
+              "settings",
+              "filter"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"settings\" | \"filter\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

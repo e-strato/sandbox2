@@ -1,0 +1,127 @@
+{
+  "components": {
+    "архив-сайт-турнир-формат-format-v1": {
+      "id": "архив-сайт-турнир-формат-format-v1",
+      "name": "Format",
+      "path": "./src/tournament/Format/v1/Format.stories.tsx",
+      "import": "import { Format } from './Format';",
+      "stories": {
+        "архив-сайт-турнир-формат-format-v1--universe": {
+          "id": "архив-сайт-турнир-формат-format-v1--universe",
+          "name": "Universe Ep. 7 · прошёл",
+          "snippet": "const Universe = () => <Format tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <Format",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-формат-format-v1--ti": {
+          "id": "архив-сайт-турнир-формат-format-v1--ti",
+          "name": "TI 2026 · идёт",
+          "snippet": "const TI = () => <Format tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <Format",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-формат-format-v1--загрузка": {
+          "id": "архив-сайт-турнир-формат-format-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Format tour=\"ti\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Format",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-формат-format-v1--ошибка": {
+          "id": "архив-сайт-турнир-формат-format-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Format tour=\"ti\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Format",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

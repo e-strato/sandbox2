@@ -1,0 +1,159 @@
+{
+  "components": {
+    "архив-сайт-турнир-игроки-по-позициям-positions-v3": {
+      "id": "архив-сайт-турнир-игроки-по-позициям-positions-v3",
+      "name": "Positions",
+      "path": "./src/tournament/Positions/v3/Positions.stories.tsx",
+      "import": "import { Positions } from './Positions';",
+      "stories": {
+        "архив-сайт-турнир-игроки-по-позициям-positions-v3--universe": {
+          "id": "архив-сайт-турнир-игроки-по-позициям-positions-v3--universe",
+          "name": "Universe Ep. 7",
+          "snippet": "const Universe = () => <Positions tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <Positions",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-игроки-по-позициям-positions-v3--ti": {
+          "id": "архив-сайт-турнир-игроки-по-позициям-positions-v3--ti",
+          "name": "TI 2026",
+          "snippet": "const TI = () => <Positions tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <Positions",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-игроки-по-позициям-positions-v3--поз3": {
+          "id": "архив-сайт-турнир-игроки-по-позициям-positions-v3--поз3",
+          "name": "TI 2026 · позиция 3",
+          "snippet": "const Поз3 = () => <Positions tour=\"ti\" pos={3} />;",
+          "template": [
+            "const Поз3 = () => <Positions",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pos",
+              "text": " pos={3}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "pos"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-игроки-по-позициям-positions-v3--загрузка": {
+          "id": "архив-сайт-турнир-игроки-по-позициям-positions-v3--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Positions tour=\"ti\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Positions",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-турнир-игроки-по-позициям-positions-v3--ошибка": {
+          "id": "архив-сайт-турнир-игроки-по-позициям-positions-v3--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Positions tour=\"ti\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Positions",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

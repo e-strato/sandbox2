@@ -1,0 +1,486 @@
+{
+  "components": {
+    "архив-сайт-матч-прогнозы-predictions-v2": {
+      "id": "архив-сайт-матч-прогнозы-predictions-v2",
+      "name": "Predictions",
+      "path": "./src/match/Predictions/v2/Predictions.stories.tsx",
+      "import": "import { Predictions } from './Predictions';",
+      "stories": {
+        "архив-сайт-матч-прогнозы-predictions-v2--пришлособытие": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--пришлособытие",
+          "name": "Пришло событие (по умолчанию)",
+          "snippet": "const ПришлоСобытие = () => (\n  <Predictions state=\"live\" viewer=\"in\" scenario=\"one\" />\n);",
+          "template": [
+            "const ПришлоСобытие = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"one\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--колода": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--колода",
+          "name": "Колода · накопились 3",
+          "snippet": "const Колода = () => <Predictions state=\"live\" viewer=\"in\" scenario=\"many\" />;",
+          "template": [
+            "const Колода = () => <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"many\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--ответил": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--ответил",
+          "name": "Ответил",
+          "snippet": "const Ответил = () => (\n  <Predictions\n    state=\"live\"\n    viewer=\"in\"\n    scenario=\"many\"\n    init={{ pick: { rosh: 0 } }}\n  />\n);",
+          "template": [
+            "const Ответил = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": "\n    viewer=\"in\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": "\n    scenario=\"many\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ pick: { rosh: 0 } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--закрыл": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--закрыл",
+          "name": "Закрыл",
+          "snippet": "const Закрыл = () => (\n  <Predictions\n    state=\"live\"\n    viewer=\"in\"\n    scenario=\"many\"\n    init={{ skip: { rosh: true }, i: 1 }}\n  />\n);",
+          "template": [
+            "const Закрыл = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": "\n    viewer=\"in\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": "\n    scenario=\"many\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ skip: { rosh: true }, i: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--всеотвечены": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--всеотвечены",
+          "name": "Все отвечены — решаются",
+          "snippet": "const ВсеОтвечены = () => (\n  <Predictions state=\"live\" viewer=\"in\" scenario=\"done\" />\n);",
+          "template": [
+            "const ВсеОтвечены = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"done\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--итог": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--итог",
+          "name": "Итог",
+          "snippet": "const Итог = () => (\n  <Predictions\n    state=\"live\"\n    viewer=\"in\"\n    scenario=\"many\"\n    init={{ pick: { rosh: 0, map: 1 }, skip: { die: true }, allDone: true, resAgo: 20000 }}\n  />\n);",
+          "template": [
+            "const Итог = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": "\n    viewer=\"in\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": "\n    scenario=\"many\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ pick: { rosh: 0, map: 1 }, skip: { die: true }, allDone: true, resAgo: 20000 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--ждёмсобытие": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--ждёмсобытие",
+          "name": "Ждём событие",
+          "snippet": "const ЖдёмСобытие = () => (\n  <Predictions state=\"live\" viewer=\"in\" scenario=\"wait\" />\n);",
+          "template": [
+            "const ЖдёмСобытие = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"wait\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--гость": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--гость",
+          "name": "Гость (как у вошедшего)",
+          "snippet": "const Гость = () => <Predictions state=\"live\" viewer=\"guest\" scenario=\"one\" />;",
+          "template": [
+            "const Гость = () => <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"one\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--доматча": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--доматча",
+          "name": "ДоМатча",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Predictions/v2/Predictions.stories.tsx: (31:23)\n> 31 | export const ДоМатча = byState(0)\n     |                        ^"
+          }
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--драфт": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--драфт",
+          "name": "Драфт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Predictions/v2/Predictions.stories.tsx: (32:21)\n> 32 | export const Драфт = byState(1)\n     |                      ^"
+          }
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--пикиготовы": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--пикиготовы",
+          "name": "ПикиГотовы",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Predictions/v2/Predictions.stories.tsx: (33:26)\n> 33 | export const ПикиГотовы = byState(2)\n     |                           ^"
+          }
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--первые12": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--первые12",
+          "name": "Первые12",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Predictions/v2/Predictions.stories.tsx: (34:24)\n> 34 | export const Первые12 = byState(3)\n     |                         ^"
+          }
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--live": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--live",
+          "name": "Live",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Predictions/v2/Predictions.stories.tsx: (35:20)\n> 35 | export const Live = byState(4)\n     |                     ^"
+          }
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--после": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--после",
+          "name": "После",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/match/Predictions/v2/Predictions.stories.tsx: (36:21)\n> 36 | export const После = byState(5)\n     |                      ^"
+          }
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--загрузка": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => (\n  <Predictions state=\"live\" viewer=\"in\" scenario=\"one\" status=\"loading\" />\n);",
+          "template": [
+            "const Загрузка = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"one\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-сайт-матч-прогнозы-predictions-v2--ошибка": {
+          "id": "архив-сайт-матч-прогнозы-predictions-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => (\n  <Predictions state=\"live\" viewer=\"in\" scenario=\"one\" status=\"error\" />\n);",
+          "template": [
+            "const Ошибка = () => (\n  <Predictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "scenario",
+              "text": " scenario=\"one\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "viewer",
+                "scenario",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

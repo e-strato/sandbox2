@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-команда-состав-teamroster-v1": {
+      "id": "движок-команда-состав-teamroster-v1",
+      "name": "TeamRoster",
+      "path": "./src/engine/team/TeamRoster/v1/TeamRoster.stories.tsx",
+      "import": "import { TeamRoster } from './TeamRoster';",
+      "stories": {
+        "движок-команда-состав-teamroster-v1--spirit": {
+          "id": "движок-команда-состав-teamroster-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamRoster t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamRoster t={team('team-spirit')} />;"
+          ]
+        },
+        "движок-команда-состав-teamroster-v1--liquid": {
+          "id": "движок-команда-состав-teamroster-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamRoster t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamRoster t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

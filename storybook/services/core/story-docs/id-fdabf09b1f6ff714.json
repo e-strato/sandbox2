@@ -1,0 +1,355 @@
+{
+  "components": {
+    "ядро-атомы-кнопка-button-v4": {
+      "id": "ядро-атомы-кнопка-button-v4",
+      "name": "Button",
+      "path": "./src/atoms/Button/v4/Button.stories.tsx",
+      "import": "import { Button } from './Button';",
+      "stories": {
+        "ядро-атомы-кнопка-button-v4--песочница": {
+          "id": "ядро-атомы-кнопка-button-v4--песочница",
+          "name": "Песочница",
+          "snippet": "const Песочница = () => (\n  <Button variant=\"secondary\" size=\"s\">\n    Мои прогнозы\n  </Button>\n);",
+          "template": [
+            "const Песочница = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"s\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Мои прогнозы",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "ядро-атомы-кнопка-button-v4--размеры": {
+          "id": "ядро-атомы-кнопка-button-v4--размеры",
+          "name": "Размеры",
+          "snippet": "const Размеры = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '40px repeat(4, max-content)', gap: '14px 20px', alignItems: 'center' }}>\n    {SIZES.map((s) => [cap(s), <Button key={s + 1} size={s}>Показать ещё</Button>, <Button key={s + 2} size={s} iconStart=\"plus\">Добавить</Button>,\n      <Button key={s + 3} size={s} iconEnd=\"chevron-right\">Все турниры</Button>, <Button key={s + 4} size={s} icon=\"reset\" aria-label=\"Обновить\" />])}\n  </div>\n);",
+          "template": [
+            "const Размеры = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '40px repeat(4, max-content)', gap: '14px 20px', alignItems: 'center' }}>\n    {SIZES.map((s) => [cap(s), <Button key={s + 1} size={s}>Показать ещё</Button>, <Button key={s + 2} size={s} iconStart=\"plus\">Добавить</Button>,\n      <Button key={s + 3} size={s} iconEnd=\"chevron-right\">Все турниры</Button>, <Button key={s + 4} size={s} icon=\"reset\" aria-label=\"Обновить\" />])}\n  </div>\n);"
+          ],
+          "description": "Сетка: размер × (текст · иконка слева · иконка справа · только иконка)"
+        },
+        "ядро-атомы-кнопка-button-v4--виды": {
+          "id": "ядро-атомы-кнопка-button-v4--виды",
+          "name": "Виды",
+          "snippet": "const Виды = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '80px repeat(4, max-content)', gap: '14px 20px', alignItems: 'center' }}>\n    {(['primary', 'secondary', 'tonal', 'outline', 'ghost', 'chip', 'radiant', 'dire'] as ButtonVariant[]).map((v) => [cap(v), <Button key={v + 1} variant={v}>Показать ещё</Button>,\n      <Button key={v + 2} variant={v} iconStart=\"plus\">Добавить</Button>, <Button key={v + 3} variant={v} iconEnd=\"chevron-right\">Все турниры</Button>, <Button key={v + 4} variant={v} icon=\"reset\" aria-label=\"Обновить\" />])}\n  </div>\n);",
+          "template": [
+            "const Виды = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: '80px repeat(4, max-content)', gap: '14px 20px', alignItems: 'center' }}>\n    {(['primary', 'secondary', 'tonal', 'outline', 'ghost', 'chip', 'radiant', 'dire'] as ButtonVariant[]).map((v) => [cap(v), <Button key={v + 1} variant={v}>Показать ещё</Button>,\n      <Button key={v + 2} variant={v} iconStart=\"plus\">Добавить</Button>, <Button key={v + 3} variant={v} iconEnd=\"chevron-right\">Все турниры</Button>, <Button key={v + 4} variant={v} icon=\"reset\" aria-label=\"Обновить\" />])}\n  </div>\n);"
+          ],
+          "description": "Все виды размера sm"
+        },
+        "ядро-атомы-кнопка-button-v4--primary": {
+          "id": "ядро-атомы-кнопка-button-v4--primary",
+          "name": "Primary",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v4/Button.stories.tsx: (57:26)\n> 57 | export const Primary: S = ряд({ variant: 'primary', iconStart: 'plus', children: 'Добавить' })\n     |                           ^"
+          }
+        },
+        "ядро-атомы-кнопка-button-v4--secondary": {
+          "id": "ядро-атомы-кнопка-button-v4--secondary",
+          "name": "Secondary",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v4/Button.stories.tsx: (58:28)\n> 58 | export const Secondary: S = ряд({ variant: 'secondary', size: 'm', children: 'Показать ещё 16 из 40' })\n     |                             ^"
+          }
+        },
+        "ядро-атомы-кнопка-button-v4--secondaryиконка": {
+          "id": "ядро-атомы-кнопка-button-v4--secondaryиконка",
+          "name": "Secondary · иконка",
+          "snippet": "const SecondaryИконка = () => (\n  <Button variant=\"secondary\" size=\"s\">\n    Мои прогнозы\n  </Button>\n);",
+          "template": [
+            "const SecondaryИконка = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"s\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Мои прогнозы",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "warning": "Incomplete snippet: `...ряд({ variant: 'secondary', icon: 'close', 'aria-label': 'Закрыть' })` could not be resolved statically."
+        },
+        "ядро-атомы-кнопка-button-v4--tonal": {
+          "id": "ядро-атомы-кнопка-button-v4--tonal",
+          "name": "Tonal",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v4/Button.stories.tsx: (60:24)\n> 60 | export const Tonal: S = ряд({ variant: 'tonal', iconStart: 'reset', children: 'Сбросить' })\n     |                         ^"
+          }
+        },
+        "ядро-атомы-кнопка-button-v4--outline": {
+          "id": "ядро-атомы-кнопка-button-v4--outline",
+          "name": "Outline",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v4/Button.stories.tsx: (61:26)\n> 61 | export const Outline: S = ряд({ variant: 'outline', children: 'Войти' })\n     |                           ^"
+          }
+        },
+        "ядро-атомы-кнопка-button-v4--outlineменю": {
+          "id": "ядро-атомы-кнопка-button-v4--outlineменю",
+          "name": "Outline · меню",
+          "snippet": "const OutlineМеню = () => (\n  <Button variant=\"secondary\" size=\"s\">\n    Мои прогнозы\n  </Button>\n);",
+          "template": [
+            "const OutlineМеню = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"s\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Мои прогнозы",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "warning": "Incomplete snippet: `...ряд({ variant: 'outline', iconEnd: 'chevron-down', children: 'Dota 2' })` could not be resolved statically."
+        },
+        "ядро-атомы-кнопка-button-v4--ghost": {
+          "id": "ядро-атомы-кнопка-button-v4--ghost",
+          "name": "Ghost",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v4/Button.stories.tsx: (63:24)\n> 63 | export const Ghost: S = ряд({ variant: 'ghost', children: 'Pos 1' })\n     |                         ^"
+          }
+        },
+        "ядро-атомы-кнопка-button-v4--ghostиконка": {
+          "id": "ядро-атомы-кнопка-button-v4--ghostиконка",
+          "name": "Ghost · иконка",
+          "snippet": "const GhostИконка = () => (\n  <Button variant=\"secondary\" size=\"s\">\n    Мои прогнозы\n  </Button>\n);",
+          "template": [
+            "const GhostИконка = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"s\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Мои прогнозы",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "warning": "Incomplete snippet: `...ряд({ variant: 'ghost', icon: 'chevron-left', 'aria-label': 'Назад' })` could not be resolved statically."
+        },
+        "ядро-атомы-кнопка-button-v4--link": {
+          "id": "ядро-атомы-кнопка-button-v4--link",
+          "name": "Link",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v4/Button.stories.tsx: (65:23)\n> 65 | export const Link: S = ряд({ variant: 'link', iconEnd: 'chevron-right', children: 'Архив' })\n     |                        ^"
+          }
+        },
+        "ядро-атомы-кнопка-button-v4--linkмелкая": {
+          "id": "ядро-атомы-кнопка-button-v4--linkмелкая",
+          "name": "Link · мелкая",
+          "snippet": "const LinkМелкая = () => (\n  <Button variant=\"secondary\" size=\"s\">\n    Мои прогнозы\n  </Button>\n);",
+          "template": [
+            "const LinkМелкая = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"s\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Мои прогнозы",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "warning": "Incomplete snippet: `...ряд({ variant: 'link', size: 'xs', children: 'Все новости ›' })` could not be resolved statically."
+        },
+        "ядро-атомы-кнопка-button-v4--chip": {
+          "id": "ядро-атомы-кнопка-button-v4--chip",
+          "name": "Chip",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v4/Button.stories.tsx: (67:23)\n> 67 | export const Chip: S = ряд({ variant: 'chip', children: 'Трансферы' })\n     |                        ^"
+          }
+        },
+        "ядро-атомы-кнопка-button-v4--данет": {
+          "id": "ядро-атомы-кнопка-button-v4--данет",
+          "name": "Да / Нет",
+          "snippet": "const ДаНет = () => <div style={{ display: 'grid', gap: 16, width: 760 }}><Состояния variant=\"yes\" size=\"l\">Да</Состояния><Состояния variant=\"no\" size=\"l\">Нет</Состояния></div>;",
+          "template": [
+            "const ДаНет = () => <div style={{ display: 'grid', gap: 16, width: 760 }}><Состояния variant=\"yes\" size=\"l\">Да</Состояния><Состояния variant=\"no\" size=\"l\">Нет</Состояния></div>;"
+          ]
+        },
+        "ядро-атомы-кнопка-button-v4--стороны": {
+          "id": "ядро-атомы-кнопка-button-v4--стороны",
+          "name": "Radiant / Dire",
+          "snippet": "const Стороны = () => <div style={{ display: 'grid', gap: 16, width: 760 }}><Состояния variant=\"radiant\" size=\"l\">Team Spirit · Radiant</Состояния><Состояния variant=\"dire\" size=\"l\">PARIVISION · Dire</Состояния></div>;",
+          "template": [
+            "const Стороны = () => <div style={{ display: 'grid', gap: 16, width: 760 }}><Состояния variant=\"radiant\" size=\"l\">Team Spirit · Radiant</Состояния><Состояния variant=\"dire\" size=\"l\">PARIVISION · Dire</Состояния></div>;"
+          ]
+        },
+        "ядро-атомы-кнопка-button-v4--ссылкой": {
+          "id": "ядро-атомы-кнопка-button-v4--ссылкой",
+          "name": "Ссылкой (a)",
+          "snippet": "const Ссылкой = () => (\n  <Button variant=\"link\" size=\"xs\" href=\"#\">\n    Все новости ›\n  </Button>\n);",
+          "template": [
+            "const Ссылкой = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"link\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xs\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Все новости ›",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "С href — ссылка того же вида"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

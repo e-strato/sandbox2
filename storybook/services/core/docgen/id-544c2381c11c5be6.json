@@ -1,0 +1,391 @@
+{
+  "components": {
+    "архив-ядро-атомы-кнопка-button-v2": {
+      "id": "архив-ядро-атомы-кнопка-button-v2",
+      "path": "./src/atoms/Button/v2/Button.stories.tsx",
+      "name": "Button",
+      "description": "Кнопка (образец — shadcn/ui Button): `<Button variant=\"secondary\" size=\"xl\">Показать ещё</Button>`. С `href` — ссылка того же вида.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/atoms/Button/v2/Button.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"tonal\" | \"outline\" | \"ghost\" | \"link\" | \"chip\" | \"yes\" | \"no\" | \"radiant\" | \"dire\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"tonal\""
+                },
+                {
+                  "value": "\"outline\""
+                },
+                {
+                  "value": "\"ghost\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"chip\""
+                },
+                {
+                  "value": "\"yes\""
+                },
+                {
+                  "value": "\"no\""
+                },
+                {
+                  "value": "\"radiant\""
+                },
+                {
+                  "value": "\"dire\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'secondary'"
+            },
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v2/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v2/Button.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"icon-xs\" | \"icon-sm\" | \"icon-md\" | \"icon-lg\"",
+              "value": [
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                },
+                {
+                  "value": "\"2xl\""
+                },
+                {
+                  "value": "\"icon-xs\""
+                },
+                {
+                  "value": "\"icon-sm\""
+                },
+                {
+                  "value": "\"icon-md\""
+                },
+                {
+                  "value": "\"icon-lg\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v2/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v2/Button.tsx"
+              }
+            ]
+          },
+          "pressed": {
+            "name": "pressed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Выбрана / нажата (переключатель): aria-pressed. Не задано — обычная кнопка",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v2/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v2/Button.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hover\" | \"focus\"",
+              "value": [
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"focus\""
+                }
+              ]
+            },
+            "description": "Только для историй: показать наведение / фокус без мыши",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v2/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v2/Button.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "((string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Promise<...>) & (string | ... 7 more ... | Iterable<...>)) | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v2/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v2/Button.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/react-i18next/index.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v2/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v2/Button.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/atoms/Button/v2/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v2/Button.tsx"
+              },
+              {
+                "name": "AnchorHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "ButtonHTMLAttributes",
+              "AnchorHTMLAttributes"
+            ],
+            "count": 292
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"tonal\" | \"outline\" | \"ghost\" | \"link\" | \"chip\" | \"yes\" | \"no\" | \"radiant\" | \"dire\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "tonal",
+              "outline",
+              "ghost",
+              "link",
+              "chip",
+              "yes",
+              "no",
+              "radiant",
+              "dire"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"tonal\" | \"outline\" | \"ghost\" | \"link\" | \"chip\" | \"yes\" | \"no\" | \"radiant\" | \"dire\""
+            },
+            "defaultValue": {
+              "summary": "'secondary'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"icon-xs\" | \"icon-sm\" | \"icon-md\" | \"icon-lg\"",
+            "name": "enum",
+            "value": [
+              "xs",
+              "sm",
+              "md",
+              "lg",
+              "xl",
+              "2xl",
+              "icon-xs",
+              "icon-sm",
+              "icon-md",
+              "icon-lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"icon-xs\" | \"icon-sm\" | \"icon-md\" | \"icon-lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "pressed": {
+          "name": "pressed",
+          "description": "Выбрана / нажата (переключатель): aria-pressed. Не задано — обычная кнопка",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Только для историй: показать наведение / фокус без мыши",
+          "type": {
+            "required": false,
+            "raw": "\"hover\" | \"focus\"",
+            "name": "enum",
+            "value": [
+              "hover",
+              "focus"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hover\" | \"focus\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "((string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Promise<...>) & (string | ... 7 more ... | Iterable<...>)) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Promise<...>) & (string | ... 7 more ... | Iterable<...>)) | null | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

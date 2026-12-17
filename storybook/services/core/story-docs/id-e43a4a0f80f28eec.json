@@ -1,0 +1,21 @@
+{
+  "components": {
+    "движок-профиль-кошелёк-profilewallet-v1": {
+      "id": "движок-профиль-кошелёк-profilewallet-v1",
+      "name": "ProfileWallet",
+      "path": "./src/engine/profile/ProfileWallet/v1/ProfileWallet.stories.tsx",
+      "import": "import { ProfileWallet } from './ProfileWallet';",
+      "stories": {
+        "движок-профиль-кошелёк-profilewallet-v1--месяц": {
+          "id": "движок-профиль-кошелёк-profilewallet-v1--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => <ProfileWallet p={profile(\"month\")} open={openSeries()} />;",
+          "template": [
+            "const Месяц = () => <ProfileWallet p={profile(\"month\")} open={openSeries()} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

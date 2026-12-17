@@ -1,0 +1,85 @@
+{
+  "components": {
+    "ядро-атомы-метка-линии-lanetag-v1": {
+      "id": "ядро-атомы-метка-линии-lanetag-v1",
+      "path": "./src/atoms/LaneTag/v1/LaneTag.stories.tsx",
+      "name": "LaneTag",
+      "description": "Метка линии у игрока: «mid ▲61%» (лаба w-bottom/_wb.js, WB_LANE = 'text').",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LaneTag",
+        "exportName": "LaneTag",
+        "filePath": "src/atoms/LaneTag/v1/LaneTag.tsx",
+        "props": {
+          "lane": {
+            "name": "lane",
+            "required": false,
+            "type": {
+              "name": "{ line: \"easy\" | \"mid\" | \"hard\"; pct: number; up: boolean; } | null | undefined"
+            },
+            "description": "линия, шанс выиграть её по драфту, %, и выигрывает ли (▲ зелёным / ▼ красным). Нет — «—» серым (до драфта)",
+            "defaultValue": null,
+            "parent": {
+              "name": "LaneTagProps",
+              "fileName": "src/atoms/LaneTag/v1/LaneTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/LaneTag/v1/LaneTag.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LaneTagProps",
+              "fileName": "src/atoms/LaneTag/v1/LaneTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/LaneTag/v1/LaneTag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "lane": {
+          "name": "lane",
+          "description": "линия, шанс выиграть её по драфту, %, и выигрывает ли (▲ зелёным / ▼ красным). Нет — «—» серым (до драфта)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ line: \"easy\" | \"mid\" | \"hard\"; pct: number; up: boolean; } | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "{ line: \"easy\" | \"mid\" | \"hard\"; pct: number; up: boolean; } | null | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

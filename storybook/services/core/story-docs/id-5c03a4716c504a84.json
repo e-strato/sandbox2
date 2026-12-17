@@ -1,0 +1,85 @@
+{
+  "components": {
+    "архив-сайт-новости-строка-матчей-matchbar-v1": {
+      "id": "архив-сайт-новости-строка-матчей-matchbar-v1",
+      "name": "MatchBar",
+      "path": "./src/news/MatchBar/v1/MatchBar.stories.tsx",
+      "import": "import { MatchBar } from './MatchBar';",
+      "stories": {
+        "архив-сайт-новости-строка-матчей-matchbar-v1--обычная": {
+          "id": "архив-сайт-новости-строка-матчей-matchbar-v1--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => <MatchBar matches={newsData().MM} onPick={(id) => console.log('матч', id)} />;",
+          "template": [
+            "const Обычная = () => <MatchBar matches={newsData().MM} onPick={(id) => console.log('матч', id)} />;"
+          ]
+        },
+        "архив-сайт-новости-строка-матчей-matchbar-v1--загрузка": {
+          "id": "архив-сайт-новости-строка-матчей-matchbar-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <MatchBar matches={[]} status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <MatchBar",
+            {
+              "kind": "attr",
+              "arg": "matches",
+              "text": " matches={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matches",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-строка-матчей-matchbar-v1--ошибка": {
+          "id": "архив-сайт-новости-строка-матчей-matchbar-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <MatchBar matches={[]} status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <MatchBar",
+            {
+              "kind": "attr",
+              "arg": "matches",
+              "text": " matches={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matches",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,95 @@
+{
+  "components": {
+    "архив-движок-турнир-строка-матчей-livestrip-v2": {
+      "id": "архив-движок-турнир-строка-матчей-livestrip-v2",
+      "name": "LiveStrip",
+      "path": "./src/engine/tournament/LiveStrip/v2/LiveStrip.stories.tsx",
+      "import": "import { LiveStrip } from './LiveStrip';",
+      "stories": {
+        "архив-движок-турнир-строка-матчей-livestrip-v2--ti": {
+          "id": "архив-движок-турнир-строка-матчей-livestrip-v2--ti",
+          "name": "TI 2026 · идёт",
+          "snippet": "const TI = () => <LiveStrip tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <LiveStrip",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-строка-матчей-livestrip-v2--universe": {
+          "id": "архив-движок-турнир-строка-матчей-livestrip-v2--universe",
+          "name": "Universe Ep. 7 · прошёл",
+          "snippet": "const Universe = () => <LiveStrip tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <LiveStrip",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-строка-матчей-livestrip-v2--ссылки": {
+          "id": "архив-движок-турнир-строка-матчей-livestrip-v2--ссылки",
+          "name": "Плашка — ссылка на матч",
+          "snippet": "const Ссылки = () => <LiveStrip tour=\"ti\" matchHref={(m) => '#' + m.id} />;",
+          "template": [
+            "const Ссылки = () => <LiveStrip",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchHref",
+              "text": " matchHref={(m) => '#' + m.id}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "matchHref"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

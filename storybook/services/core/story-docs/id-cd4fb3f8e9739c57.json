@@ -1,0 +1,21 @@
+{
+  "components": {
+    "движок-профиль-итоги-profiletotals-v2": {
+      "id": "движок-профиль-итоги-profiletotals-v2",
+      "name": "ProfileTotals",
+      "path": "./src/engine/profile/ProfileTotals/v2/ProfileTotals.stories.tsx",
+      "import": "import { ProfileTotals } from './ProfileTotals';",
+      "stories": {
+        "движок-профиль-итоги-profiletotals-v2--месяц": {
+          "id": "движок-профиль-итоги-profiletotals-v2--месяц",
+          "name": "Месяц",
+          "snippet": "const Месяц = () => <ProfileTotals p={profile(\"month\")} />;",
+          "template": [
+            "const Месяц = () => <ProfileTotals p={profile(\"month\")} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,227 @@
+{
+  "components": {
+    "движок-расписание-карточки-турниров-tourcards-v1": {
+      "id": "движок-расписание-карточки-турниров-tourcards-v1",
+      "path": "./src/engine/schedule/TourCards/v1/TourCards.stories.tsx",
+      "name": "TourCardsv1",
+      "description": "Турниры маленькими карточками — выбор турнира одним нажатием, без выпадашки (голосовое 16.11, 46-32: «турниры таким же контролом, на который я могу кликнуть; в два уровня не делаем»).\nКарточка: лого, короткое имя, тир, статус (идёт / с даты / завершён) и число матчей во вкладке. Выбранная — акцентом. Не влезают — прокрутка вбок.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TourCards",
+        "exportName": "TourCards",
+        "filePath": "src/engine/schedule/TourCards/v1/TourCards.tsx",
+        "props": {
+          "tours": {
+            "name": "tours",
+            "required": true,
+            "type": {
+              "name": "TourCardItem[]",
+              "element": {
+                "name": "TourCardItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardsProps",
+              "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+              }
+            ]
+          },
+          "more": {
+            "name": "more",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сколько спрятано (не Tier 1 при нескольких играх) — карточка «Ещё N» в конце",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "TourCardsProps",
+              "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+              }
+            ]
+          },
+          "onMore": {
+            "name": "onMore",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardsProps",
+              "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardsProps",
+              "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardsProps",
+              "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Матчей во вкладке всего — у «Все турниры»",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardsProps",
+              "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TourCards/v1/TourCards.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tours": {
+          "name": "tours",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TourCardItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourCardItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourCardItem[]"
+            }
+          }
+        },
+        "more": {
+          "name": "more",
+          "description": "Сколько спрятано (не Tier 1 при нескольких играх) — карточка «Ещё N» в конце",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "onMore": {
+          "name": "onMore",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "Матчей во вкладке всего — у «Все турниры»",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

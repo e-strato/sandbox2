@@ -1,0 +1,449 @@
+{
+  "components": {
+    "ядро-атомы-аватар-avatar-v3": {
+      "id": "ядро-атомы-аватар-avatar-v3",
+      "path": "./src/atoms/Avatar/v3/Avatar.stories.tsx",
+      "name": "Avatar",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Avatar",
+        "exportName": "Avatar",
+        "filePath": "src/atoms/Avatar/v3/Avatar.tsx",
+        "props": {
+          "kind": {
+            "name": "kind",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"team\" | \"tour\" | \"player\" | \"hero\" | \"user\"",
+              "value": [
+                {
+                  "value": "\"team\""
+                },
+                {
+                  "value": "\"tour\""
+                },
+                {
+                  "value": "\"player\""
+                },
+                {
+                  "value": "\"hero\""
+                },
+                {
+                  "value": "\"user\""
+                }
+              ]
+            },
+            "description": "Чья картинка: team, tour — лого целиком (contain); player — фото по верху; hero — иконка мини-карты; user — круг",
+            "defaultValue": {
+              "value": "'user'"
+            },
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "id, имя или тег — как в базе (для user не нужен)",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Своя картинка вместо картинки из базы",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "letter": {
+            "name": "letter",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Буква или подпись без картинки (user — буква, team — тег)",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сторона квадрата, px; нет — размер задаёт место, где стоит атом",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Скругление, px; нет — по виду: user круг, остальные без скругления. У player не действует — фото всегда круг",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "fallback": {
+            "name": "fallback",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"text\" | \"icon\"",
+              "value": [
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"icon\""
+                }
+              ]
+            },
+            "description": "Без картинки: text — буквы (тег команды, первые буквы турнира), icon — значок вида. У player не действует — голова персонажа позиции",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись картинки; имя рядом текстом — передай \"\"",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "hover": {
+            "name": "hover",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Подсветка рамкой при наведении — для кликабельного аватара (сверка ДС 07.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "muted": {
+            "name": "muted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Серый и бледный — неактивная сторона (сверка ДС 07.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "pos": {
+            "name": "pos",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Игрок: позиция 1–5 — какой головой заменить фото, если его нет; нет — голова 5",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Avatar/v3/Avatar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "kind": {
+          "name": "kind",
+          "description": "Чья картинка: team, tour — лого целиком (contain); player — фото по верху; hero — иконка мини-карты; user — круг",
+          "type": {
+            "required": false,
+            "raw": "\"team\" | \"tour\" | \"player\" | \"hero\" | \"user\"",
+            "name": "enum",
+            "value": [
+              "team",
+              "tour",
+              "player",
+              "hero",
+              "user"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"team\" | \"tour\" | \"player\" | \"hero\" | \"user\""
+            },
+            "defaultValue": {
+              "summary": "'user'"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "id, имя или тег — как в базе (для user не нужен)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "Своя картинка вместо картинки из базы",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "letter": {
+          "name": "letter",
+          "description": "Буква или подпись без картинки (user — буква, team — тег)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Сторона квадрата, px; нет — размер задаёт место, где стоит атом",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "Скругление, px; нет — по виду: user круг, остальные без скругления. У player не действует — фото всегда круг",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "fallback": {
+          "name": "fallback",
+          "description": "Без картинки: text — буквы (тег команды, первые буквы турнира), icon — значок вида. У player не действует — голова персонажа позиции",
+          "type": {
+            "required": false,
+            "raw": "\"text\" | \"icon\"",
+            "name": "enum",
+            "value": [
+              "text",
+              "icon"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"text\" | \"icon\""
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "Подпись картинки; имя рядом текстом — передай \"\"",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hover": {
+          "name": "hover",
+          "description": "Подсветка рамкой при наведении — для кликабельного аватара (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "muted": {
+          "name": "muted",
+          "description": "Серый и бледный — неактивная сторона (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "pos": {
+          "name": "pos",
+          "description": "Игрок: позиция 1–5 — какой головой заменить фото, если его нет; нет — голова 5",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

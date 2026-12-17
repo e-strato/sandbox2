@@ -1,0 +1,250 @@
+{
+  "components": {
+    "ядро-особые-ячейка-героя-драфта-drafthero-v1": {
+      "id": "ядро-особые-ячейка-героя-драфта-drafthero-v1",
+      "path": "./src/common/DraftHero/v1/DraftHero.stories.tsx",
+      "name": "DraftHero",
+      "description": "Особый компонент «Ячейка героя драфта» (DECISIONS 04.12): пул героев на странице матча, вкладка драфта.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DraftHero",
+        "exportName": "DraftHero",
+        "filePath": "src/common/DraftHero/v1/DraftHero.tsx",
+        "props": {
+          "hero": {
+            "name": "hero",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "Герой — id OpenDota или ключ базы",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"wait\" | \"pick\" | \"ban\"",
+              "value": [
+                {
+                  "value": "\"wait\""
+                },
+                {
+                  "value": "\"pick\""
+                },
+                {
+                  "value": "\"ban\""
+                }
+              ]
+            },
+            "description": "wait — ещё не взят (серый) · pick — взят (цветной, рамка цветом стороны) · ban — забанен (серый, крест)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"radiant\" | \"dire\"",
+              "value": [
+                {
+                  "value": "\"radiant\""
+                },
+                {
+                  "value": "\"dire\""
+                }
+              ]
+            },
+            "description": "Сторона пика: рамка и вспышка её цветом",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          },
+          "fresh": {
+            "name": "fresh",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Ход только что сделан: вспышка ~1,2 с (бан — на миг в цвете, потом серый, крест проявляется)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "24"
+            },
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "hero": {
+          "name": "hero",
+          "description": "Герой — id OpenDota или ключ базы",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "wait — ещё не взят (серый) · pick — взят (цветной, рамка цветом стороны) · ban — забанен (серый, крест)",
+          "type": {
+            "required": true,
+            "raw": "\"wait\" | \"pick\" | \"ban\"",
+            "name": "enum",
+            "value": [
+              "wait",
+              "pick",
+              "ban"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"wait\" | \"pick\" | \"ban\""
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "Сторона пика: рамка и вспышка её цветом",
+          "type": {
+            "required": false,
+            "raw": "\"radiant\" | \"dire\"",
+            "name": "enum",
+            "value": [
+              "radiant",
+              "dire"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"radiant\" | \"dire\""
+            }
+          }
+        },
+        "fresh": {
+          "name": "fresh",
+          "description": "Ход только что сделан: вспышка ~1,2 с (бан — на миг в цвете, потом серый, крест проявляется)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "24"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

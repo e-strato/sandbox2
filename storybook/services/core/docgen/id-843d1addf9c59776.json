@@ -1,0 +1,154 @@
+{
+  "components": {
+    "архив-ядро-атомы-лого-команды-teamlogo-v1": {
+      "id": "архив-ядро-атомы-лого-команды-teamlogo-v1",
+      "path": "./src/atoms/TeamLogo/v1/TeamLogo.stories.tsx",
+      "name": "TeamLogo",
+      "description": "Лого команды — из единой базы (DB.team).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamLogo",
+        "exportName": "TeamLogo",
+        "filePath": "src/atoms/TeamLogo/v1/TeamLogo.tsx",
+        "props": {
+          "team": {
+            "name": "team",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись картинки. Имя команды рядом текстом — передай \"\" (картинка-украшение, скринридер не читает имя дважды). По умолчанию — имя команды",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v1/TeamLogo.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "team": {
+          "name": "team",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "Подпись картинки. Имя команды рядом текстом — передай \"\" (картинка-украшение, скринридер не читает имя дважды). По умолчанию — имя команды",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

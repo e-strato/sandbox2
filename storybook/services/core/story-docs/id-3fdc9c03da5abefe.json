@@ -1,0 +1,172 @@
+{
+  "components": {
+    "ядро-атомы-плашка-события-eventchip-v1": {
+      "id": "ядро-атомы-плашка-события-eventchip-v1",
+      "name": "EventChip",
+      "path": "./src/atoms/EventChip/v1/EventChip.stories.tsx",
+      "import": "import { EventChip } from './EventChip';",
+      "stories": {
+        "ядро-атомы-плашка-события-eventchip-v1--важное": {
+          "id": "ядро-атомы-плашка-события-eventchip-v1--важное",
+          "name": "Важное",
+          "snippet": "const Важное = () => (\n  <EventChip icon=\"ev-barracks\" side=\"dire\" tone=\"strong\">\n    PARI сломали бараки\n  </EventChip>\n);",
+          "template": [
+            "const Важное = () => (\n  <EventChip",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"ev-barracks\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"dire\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"strong\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "side",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    PARI сломали бараки",
+              "space": "\n    "
+            },
+            "\n  </EventChip>\n);"
+          ]
+        },
+        "ядро-атомы-плашка-события-eventchip-v1--обычное": {
+          "id": "ядро-атомы-плашка-события-eventchip-v1--обычное",
+          "name": "Обычное",
+          "snippet": "const Обычное = () => (\n  <EventChip icon=\"ev-tower\" side=\"radiant\">\n    Spirit снесли башню\n  </EventChip>\n);",
+          "template": [
+            "const Обычное = () => (\n  <EventChip",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"ev-tower\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"radiant\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "side",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Spirit снесли башню",
+              "space": "\n    "
+            },
+            "\n  </EventChip>\n);"
+          ]
+        },
+        "ядро-атомы-плашка-события-eventchip-v1--проходное": {
+          "id": "ядро-атомы-плашка-события-eventchip-v1--проходное",
+          "name": "Проходное",
+          "snippet": "const Проходное = () => (\n  <EventChip icon=\"bolt\" tone=\"quiet\">\n    Победитель — в финал\n  </EventChip>\n);",
+          "template": [
+            "const Проходное = () => (\n  <EventChip",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"bolt\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"quiet\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Победитель — в финал",
+              "space": "\n    "
+            },
+            "\n  </EventChip>\n);"
+          ]
+        },
+        "ядро-атомы-плашка-события-eventchip-v1--кнопка": {
+          "id": "ядро-атомы-плашка-события-eventchip-v1--кнопка",
+          "name": "Кнопка",
+          "snippet": "const Кнопка = () => <EventChip onClick={() => {}}>Все · 9</EventChip>;",
+          "template": [
+            "const Кнопка = () => <EventChip",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Все · 9"
+            },
+            "</EventChip>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

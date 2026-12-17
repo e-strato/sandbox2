@@ -1,0 +1,483 @@
+{
+  "components": {
+    "архив-сайт-матч-шапка-матча-header-v1": {
+      "id": "архив-сайт-матч-шапка-матча-header-v1",
+      "name": "Живая",
+      "path": "./src/match/Header/v1/Header.stories.tsx",
+      "import": "import { Header } from './Header';",
+      "stories": {
+        "архив-сайт-матч-шапка-матча-header-v1--доматча": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <Header state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--драфт": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <Header state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--пикиготовы": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <Header state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--первые12": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Header state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--live": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Header state=\"live\" />;",
+          "template": [
+            "const Live = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--после": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--после",
+          "name": "После",
+          "snippet": "const После = () => <Header state=\"post\" />;",
+          "template": [
+            "const После = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--выбранастатистика": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--выбранастатистика",
+          "name": "Выбрана Статистика",
+          "snippet": "const ВыбранаСтатистика = () => <Header state=\"live\" value={0} />;",
+          "template": [
+            "const ВыбранаСтатистика = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--анонс": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--анонс",
+          "name": "Анонс · До матча",
+          "snippet": "const Анонс = () => <Header state=\"pre0\" case=\"announce\" />;",
+          "template": [
+            "const Анонс = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"announce\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--перенос": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--перенос",
+          "name": "Перенос · До матча",
+          "snippet": "const Перенос = () => <Header state=\"pre0\" case=\"delayed\" />;",
+          "template": [
+            "const Перенос = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"delayed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--отмена": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--отмена",
+          "name": "Отмена · До матча",
+          "snippet": "const Отмена = () => <Header state=\"pre0\" case=\"cancel\" />;",
+          "template": [
+            "const Отмена = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"cancel\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--нетданных-live": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--нетданных-live",
+          "name": "Нет данных · Live",
+          "snippet": "const НетДанныхLive = () => <Header state=\"live\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанныхLive = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--нетданных12": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--нетданных12",
+          "name": "Нет данных · Первые 12′",
+          "snippet": "const НетДанных12 = () => <Header state=\"live12\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанных12 = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--безтрансляции-live": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--безтрансляции-live",
+          "name": "Нет данных и трансляции · Live",
+          "snippet": "const БезТрансляцииLive = () => <Header state=\"live\" case=\"offline\" />;",
+          "template": [
+            "const БезТрансляцииLive = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--безтрансляции12": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--безтрансляции12",
+          "name": "Нет данных и трансляции · Первые 12′",
+          "snippet": "const БезТрансляции12 = () => <Header state=\"live12\" case=\"offline\" />;",
+          "template": [
+            "const БезТрансляции12 = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--загрузка": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Header state=\"live\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-шапка-матча-header-v1--ошибка": {
+          "id": "архив-сайт-матч-шапка-матча-header-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Header state=\"live\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,85 @@
+{
+  "components": {
+    "ядро-атомы-переключатель-switch-v1": {
+      "id": "ядро-атомы-переключатель-switch-v1",
+      "name": "Switch",
+      "path": "./src/atoms/Switch/v1/Switch.stories.tsx",
+      "import": "import { Switch } from './Switch';",
+      "stories": {
+        "ядро-атомы-переключатель-switch-v1--выключен": {
+          "id": "ядро-атомы-переключатель-switch-v1--выключен",
+          "name": "Выключен",
+          "snippet": "const Выключен = () => <Switch checked={false} label=\"Строка матчей\" />;",
+          "template": [
+            "const Выключен = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Строка матчей\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-переключатель-switch-v1--включён": {
+          "id": "ядро-атомы-переключатель-switch-v1--включён",
+          "name": "Включён",
+          "snippet": "const Включён = () => <Switch checked label=\"Строка матчей\" />;",
+          "template": [
+            "const Включён = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Строка матчей\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-переключатель-switch-v1--живой": {
+          "id": "ядро-атомы-переключатель-switch-v1--живой",
+          "name": "Нажми",
+          "snippet": "const Живой = () => { const [on, set] = useState(false); return <Switch checked={on} onChange={set} label=\"Строка матчей\" /> };",
+          "template": [
+            "const Живой = () => { const [on, set] = useState(false); return <Switch checked={on} onChange={set} label=\"Строка матчей\" /> };"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

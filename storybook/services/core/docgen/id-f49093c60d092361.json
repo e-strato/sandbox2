@@ -1,0 +1,303 @@
+{
+  "components": {
+    "ядро-таблица-шахматка-crosstable-v1": {
+      "id": "ядро-таблица-шахматка-crosstable-v1",
+      "path": "./src/common/DataTable/v5/CrossTable.stories.tsx",
+      "name": "UniverseCross",
+      "description": "Шахматка — CrossTable (дирижёр 17.11, лаба tables-zones v9): круговая система, клетка — счёт плиткой, первые двое — зона выхода. Собрана из частей общей таблицы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "UniverseCross",
+        "exportName": "UniverseCross",
+        "filePath": "src/common/DataTable/v5/examples.tsx",
+        "props": {
+          "group": {
+            "name": "group",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "look": {
+            "name": "look",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"plate\" | \"fill\" | \"pill\" | \"text\"",
+              "value": [
+                {
+                  "value": "\"plate\""
+                },
+                {
+                  "value": "\"fill\""
+                },
+                {
+                  "value": "\"pill\""
+                },
+                {
+                  "value": "\"text\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "zoneLook": {
+            "name": "zoneLook",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"line\" | \"thick\" | \"dash\" | \"dots\" | \"label\" | \"none\" | \"band4\" | \"band8\" | \"band-label\" | \"band-cut\" | \"black24\" | \"black32\" | \"black24-2\" | \"black28-strong\" | \"inset24\" | \"inset32\" | \"inset24-2\" | \"inset28-strong\" | \"edge24\" | \"edge32\" | \"edge24-2\" | \"edge28-strong\"",
+              "value": [
+                {
+                  "value": "\"line\""
+                },
+                {
+                  "value": "\"thick\""
+                },
+                {
+                  "value": "\"dash\""
+                },
+                {
+                  "value": "\"dots\""
+                },
+                {
+                  "value": "\"label\""
+                },
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"band4\""
+                },
+                {
+                  "value": "\"band8\""
+                },
+                {
+                  "value": "\"band-label\""
+                },
+                {
+                  "value": "\"band-cut\""
+                },
+                {
+                  "value": "\"black24\""
+                },
+                {
+                  "value": "\"black32\""
+                },
+                {
+                  "value": "\"black24-2\""
+                },
+                {
+                  "value": "\"black28-strong\""
+                },
+                {
+                  "value": "\"inset24\""
+                },
+                {
+                  "value": "\"inset32\""
+                },
+                {
+                  "value": "\"inset24-2\""
+                },
+                {
+                  "value": "\"inset28-strong\""
+                },
+                {
+                  "value": "\"edge24\""
+                },
+                {
+                  "value": "\"edge32\""
+                },
+                {
+                  "value": "\"edge24-2\""
+                },
+                {
+                  "value": "\"edge28-strong\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "toneLook": {
+            "name": "toneLook",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bg\" | \"place\" | \"both\" | \"off\"",
+              "value": [
+                {
+                  "value": "\"bg\""
+                },
+                {
+                  "value": "\"place\""
+                },
+                {
+                  "value": "\"both\""
+                },
+                {
+                  "value": "\"off\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          },
+          "narrow": {
+            "name": "narrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DataTable/v5/examples.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "group": {
+          "name": "group",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "look": {
+          "name": "look",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"plate\" | \"fill\" | \"pill\" | \"text\"",
+            "name": "enum",
+            "value": [
+              "plate",
+              "fill",
+              "pill",
+              "text"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"plate\" | \"fill\" | \"pill\" | \"text\""
+            }
+          }
+        },
+        "zoneLook": {
+          "name": "zoneLook",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"line\" | \"thick\" | \"dash\" | \"dots\" | \"label\" | \"none\" | \"band4\" | \"band8\" | \"band-label\" | \"band-cut\" | \"black24\" | \"black32\" | \"black24-2\" | \"black28-strong\" | \"inset24\" | \"inset32\" | \"inset24-2\" | \"inset28-strong\" | \"edge24\" | \"edge32\" | \"edge24-2\" | \"edge28-strong\"",
+            "name": "enum",
+            "value": [
+              "line",
+              "thick",
+              "dash",
+              "dots",
+              "label",
+              "none",
+              "band4",
+              "band8",
+              "band-label",
+              "band-cut",
+              "black24",
+              "black32",
+              "black24-2",
+              "black28-strong",
+              "inset24",
+              "inset32",
+              "inset24-2",
+              "inset28-strong",
+              "edge24",
+              "edge32",
+              "edge24-2",
+              "edge28-strong"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"line\" | \"thick\" | \"dash\" | \"dots\" | \"label\" | \"none\" | \"band4\" | \"band8\" | \"band-label\" | \"band-cut\" | \"black24\" | \"black32\" | \"black24-2\" | \"black28-strong\" | \"inset24\" | \"inset32\" | \"inset24-2\" | \"inset28-strong\" | \"edge24\" | \"edge32\" | \"edge24-2\" | \"edge28-strong\""
+            }
+          }
+        },
+        "toneLook": {
+          "name": "toneLook",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"bg\" | \"place\" | \"both\" | \"off\"",
+            "name": "enum",
+            "value": [
+              "bg",
+              "place",
+              "both",
+              "off"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bg\" | \"place\" | \"both\" | \"off\""
+            }
+          }
+        },
+        "narrow": {
+          "name": "narrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

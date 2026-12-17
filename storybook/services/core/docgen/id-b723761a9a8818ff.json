@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-команда-кто-драфтит-похоже-teamsimilar-v1": {
+      "id": "движок-команда-кто-драфтит-похоже-teamsimilar-v1",
+      "path": "./src/engine/team/TeamSimilar/v1/TeamSimilar.stories.tsx",
+      "name": "TeamSimilar",
+      "description": "Страница команды движка (концепт) — «Кто драфтит похоже». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamSimilar",
+        "exportName": "TeamSimilar",
+        "filePath": "src/engine/team/TeamSimilar/v1/TeamSimilar.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamSimilarProps",
+              "fileName": "src/engine/team/TeamSimilar/v1/TeamSimilar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamSimilar/v1/TeamSimilar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

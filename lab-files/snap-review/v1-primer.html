@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сверка снимков — пример</title>
+<!-- Страница сверки (дирижёр 17.12): генерирует `node ui/tools/snap.mjs review ui/.snap/base ui/.snap/review` → calls/snapdiff/index.html.
+     Только истории, разошедшиеся с эталоном: эталон · сейчас · разница. Отметки — в браузере; «Скопировать итог» — текст для агента. Эталон страница не трогает. -->
+<script>try{const t=(localStorage.getItem('calls-theme-v')||'').replace(/"/g,'');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#F2F2F7;--card:#FFF;--line:rgba(60,60,67,.14);--t:#000;--m:rgba(60,60,67,.6);--fill:rgba(118,118,128,.12);--ok:#248A3D;--okb:rgba(52,199,89,.16);--bad:#D70015;--badb:rgba(255,59,48,.14);--acc:#007AFF} /* вне-токенов: страница созвонов (calls/), не продукт */
+:root[data-theme=dark]{--bg:#000;--card:#1C1C1E;--line:rgba(84,84,88,.6);--t:#FFF;--m:rgba(235,235,245,.6);--fill:rgba(118,118,128,.24);--ok:#30D158;--okb:rgba(48,209,88,.18);--bad:#FF453A;--badb:rgba(255,69,58,.18);--acc:#0A84FF} /* вне-токенов: страница созвонов (calls/), не продукт */
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:15px/1.45 "SF Pro Rounded",ui-rounded,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased} /* вне-токенов: страница созвонов (calls/), не продукт */
+.wrap{max-width:1180px;margin:0 auto;padding:32px 20px 120px}h1{font-size:28px;margin:0 0 6px}.lead{color:var(--m);margin:0 0 16px} /* вне-токенов: страница созвонов (calls/), не продукт */
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 16px}.seg{display:inline-flex;background:var(--fill);border-radius:10px;padding:2px} /* вне-токенов: страница созвонов (calls/), не продукт */
+.seg button,.btn{border:0;background:none;color:var(--t);font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12)} /* вне-токенов: страница созвонов (calls/), не продукт */
+.btn{background:var(--acc);color:#fff;margin-left:auto}.cnt{color:var(--m);font-size:14px} /* вне-токенов: страница созвонов (calls/), не продукт */
+.row{background:var(--card);border-radius:16px;padding:14px 16px;margin:0 0 12px}.row.ok{box-shadow:inset 4px 0 0 var(--ok)}.row.bad{box-shadow:inset 4px 0 0 var(--bad)} /* вне-токенов: страница созвонов (calls/), не продукт */
+.hd{display:flex;align-items:baseline;gap:10px;margin:0 0 10px}.hd b{font-size:15px}.hd .id{color:var(--m);font-size:12px}.pct{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--m);font-size:13px;white-space:nowrap} /* вне-токенов: страница созвонов (calls/), не продукт */
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.shots figure{margin:0}.shots img{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;display:block;background:#000} /* вне-токенов: страница созвонов (calls/), не продукт */
+figcaption{font-size:12px;color:var(--m);margin-top:4px} /* вне-токенов: страница созвонов (calls/), не продукт */
+.act{display:flex;gap:8px;margin-top:10px;align-items:center}.act button{border:1px solid var(--line);background:var(--card);color:var(--t);font:inherit;font-size:14px;padding:6px 12px;border-radius:10px;cursor:pointer} /* вне-токенов: страница созвонов (calls/), не продукт */
+.act button[data-v=ok][aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:transparent}.act button[data-v=bad][aria-pressed=true]{background:var(--badb);color:var(--bad);border-color:transparent} /* вне-токенов: страница созвонов (calls/), не продукт */
+.act input{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--t);font:inherit;font-size:14px;padding:6px 10px;border-radius:10px}.act a{color:var(--acc);font-size:13px;text-decoration:none} /* вне-токенов: страница созвонов (calls/), не продукт */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;flex-direction:column;z-index:20}.lb.on{display:flex}.lb .t{color:#fff;padding:12px 16px;display:flex;gap:12px;align-items:center;font-size:14px}.lb .t b{font-size:16px} /* вне-токенов: страница созвонов (calls/), не продукт */
+.lb .t .k{margin-left:auto;color:rgba(255,255,255,.6)}.lb .im{flex:1;overflow:auto;display:flex;justify-content:center;align-items:flex-start}.lb img{max-width:100%;display:block} /* вне-токенов: страница созвонов (calls/), не продукт */
+kbd{display:inline-block;min-width:20px;padding:1px 5px;border:1px solid rgba(255,255,255,.4);border-radius:5px;font:12px/1.4 ui-monospace,monospace;text-align:center} /* вне-токенов: страница созвонов (calls/), не продукт */
+.empty{background:var(--card);border-radius:16px;padding:40px;text-align:center;color:var(--m)} /* вне-токенов: страница созвонов (calls/), не продукт */
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>Сверка снимков с эталоном</h1>
+<p class="lead" id="lead"></p>
+<div class="bar">
+  <div class="seg" id="filt"><button data-f="all" aria-pressed="true">Все</button><button data-f="todo">Не отмечены</button><button data-f="ok">Так и надо</button><button data-f="bad">Баги</button></div>
+  <span class="cnt" id="cnt"></span>
+  <button class="btn" id="copy">Скопировать итог</button>
+</div>
+<div id="list"></div>
+</main>
+<div class="lb" id="lb"><div class="t"><b id="lbn"></b><span id="lbt"></span><span class="k"><kbd>←</kbd> <kbd>→</kbd> эталон / сейчас / разница · <kbd>↑</kbd> <kbd>↓</kbd> история · <kbd>Esc</kbd></span></div><div class="im"><img id="lbi" alt=""></div></div>
+<script>
+const D = {"when": "17.12 · пример", "total": 504, "rows": [{"id": "s1", "title": "Движок/Страницы/Юридическая · Конфиденциальность", "pct": 3.2, "size": false}, {"id": "s2", "title": "Движок/Турнир/Участники/Строка состава · Состав", "pct": 0.37, "size": false}, {"id": "s3", "title": "Движок/Страницы/Герой v2 · концепт · Earth Spirit", "pct": 40.91, "size": true}]}
+const KEY = 'snapdiff-' + D.when, M = JSON.parse(localStorage.getItem(KEY) || '{}'), save = () => localStorage.setItem(KEY, JSON.stringify(M))
+const K = ['base', 'now', 'diff'], KN = { base: 'Эталон', now: 'Сейчас', diff: 'Разница (красным)' }
+const e = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+document.getElementById('lead').textContent = `Сверено ${D.total} историй с эталоном, разошлись ${D.rows.length}. Собрано ${D.when}. Отметь каждую: «так и надо» — эталон обновим, «баг» — заведём задачу. Отметки хранятся в браузере.`
+let F = 'all'
+function draw() {
+  const L = D.rows.filter((r) => F === 'all' || (F === 'todo' ? !M[r.id]?.v : M[r.id]?.v === F))
+  document.getElementById('cnt').textContent = `отмечено ${D.rows.filter((r) => M[r.id]?.v).length} из ${D.rows.length}`
+  document.getElementById('list').innerHTML = !D.rows.length ? '<div class="empty">Все снимки совпадают с эталоном.</div>' : L.map((r) => `<div class="row ${M[r.id]?.v || ''}" data-id="${e(r.id)}">
+<div class="hd"><b>${e(r.title)}</b><span class="id">${e(r.id)}</span><span class="pct">${r.pct}%${r.size ? ' · другой размер' : ''}</span></div>
+<div class="shots">${K.map((k, i) => `<figure><img loading="lazy" src="_img/${encodeURIComponent(r.id)}-${k}.png" data-i="${i}" alt=""><figcaption>${KN[k]}</figcaption></figure>`).join('')}</div>
+<div class="act"><button data-v="ok" aria-pressed="${M[r.id]?.v === 'ok'}">✓ Так и надо</button><button data-v="bad" aria-pressed="${M[r.id]?.v === 'bad'}">✗ Баг</button>
+<input placeholder="Что не так (для бага)" value="${e(M[r.id]?.note || '')}"><a href="http://localhost:6007/?path=/story/${encodeURIComponent(r.id)}" target="_blank">Storybook ↗</a></div></div>`).join('')
+}
+draw()
+document.getElementById('filt').onclick = (ev) => { const b = ev.target.closest('button'); if (!b) return; F = b.dataset.f; for (const x of ev.currentTarget.children) x.setAttribute('aria-pressed', x === b); draw() }
+document.getElementById('list').addEventListener('click', (ev) => {
+  const row = ev.target.closest('.row'); if (!row) return; const id = row.dataset.id
+  const b = ev.target.closest('button[data-v]'); if (b) { M[id] = { ...M[id], v: M[id]?.v === b.dataset.v ? '' : b.dataset.v }; save(); draw(); return }
+  const im = ev.target.closest('img[data-i]'); if (im) open(D.rows.findIndex((r) => r.id === id), +im.dataset.i)
+})
+document.getElementById('list').addEventListener('input', (ev) => { const row = ev.target.closest('.row'); if (row && ev.target.tagName === 'INPUT') { M[row.dataset.id] = { ...M[row.dataset.id], note: ev.target.value }; save() } })
+const lb = document.getElementById('lb'); let R = 0, I = 0
+function open(r, i) { R = r; I = i; lb.classList.add('on'); show() }
+function show() { const r = D.rows[R]; document.getElementById('lbi').src = `_img/${encodeURIComponent(r.id)}-${K[I]}.png`; document.getElementById('lbn').textContent = KN[K[I]]; document.getElementById('lbt').textContent = `${r.title} · ${r.pct}%` }
+lb.onclick = (ev) => { if (ev.target === lb || ev.target.closest('.t')) lb.classList.remove('on') }
+addEventListener('keydown', (ev) => {
+  if (!lb.classList.contains('on')) return
+  if (ev.key === 'Escape') lb.classList.remove('on')
+  else if (ev.key === 'ArrowRight') { I = (I + 1) % 3; show() } else if (ev.key === 'ArrowLeft') { I = (I + 2) % 3; show() }
+  else if (ev.key === 'ArrowDown') { R = Math.min(D.rows.length - 1, R + 1); show() } else if (ev.key === 'ArrowUp') { R = Math.max(0, R - 1); show() } else return
+  ev.preventDefault()
+})
+document.getElementById('copy').onclick = async () => {
+  const ok = D.rows.filter((r) => M[r.id]?.v === 'ok'), bad = D.rows.filter((r) => M[r.id]?.v === 'bad'), todo = D.rows.filter((r) => !M[r.id]?.v)
+  const t = [`Сверка снимков ${D.when}: так и надо ${ok.length}, баги ${bad.length}, не отмечено ${todo.length}.`,
+    ok.length ? 'Обновить эталон: ' + ok.map((r) => r.id).join(', ') : '',
+    ...bad.map((r) => `Баг: ${r.id} (${r.title})${M[r.id]?.note ? ' — ' + M[r.id].note : ''}`)].filter(Boolean).join('\n')
+  try { await navigator.clipboard.writeText(t) } catch { prompt('Скопируй итог', t) }
+  const b = document.getElementById('copy'); b.textContent = 'Скопировано'; setTimeout(() => (b.textContent = 'Скопировать итог'), 1500)
+}
+</script>
+</body>
+</html>

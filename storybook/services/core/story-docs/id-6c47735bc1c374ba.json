@@ -1,0 +1,88 @@
+{
+  "components": {
+    "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком": {
+      "id": "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком",
+      "name": "DataTime",
+      "path": "./src/engine/common/DataTime/v6/DataTime.stories.tsx",
+      "import": "import { DataTime } from './DataTime';",
+      "stories": {
+        "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--вовремя": {
+          "id": "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--вовремя",
+          "name": "Вовремя",
+          "snippet": "const Вовремя = () => <DataTime status=\"ok\" />;",
+          "template": [
+            "const Вовремя = () => <DataTime",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--задержка": {
+          "id": "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--задержка",
+          "name": "Задержка",
+          "snippet": "const Задержка = () => <DataTime status=\"lag\" />;",
+          "template": [
+            "const Задержка = () => <DataTime",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"lag\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--пропали": {
+          "id": "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком--пропали",
+          "name": "Пропали",
+          "snippet": "const Пропали = () => <DataTime status=\"lost\" />;",
+          "template": [
+            "const Пропали = () => <DataTime",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"lost\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

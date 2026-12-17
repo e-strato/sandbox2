@@ -1,0 +1,88 @@
+{
+  "components": {
+    "архив-движок-страницы-команда-v1-·-концепт": {
+      "id": "архив-движок-страницы-команда-v1-·-концепт",
+      "name": "TeamPage",
+      "path": "./src/engine/pages/Team/v1/TeamPage.stories.tsx",
+      "import": "import { TeamPage } from './TeamPage';",
+      "stories": {
+        "архив-движок-страницы-команда-v1-·-концепт--spirit": {
+          "id": "архив-движок-страницы-команда-v1-·-концепт--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamPage id=\"team-spirit\" />;",
+          "template": [
+            "const Spirit = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-команда-v1-·-концепт--parivision": {
+          "id": "архив-движок-страницы-команда-v1-·-концепт--parivision",
+          "name": "PARIVISION",
+          "snippet": "const Parivision = () => <TeamPage id=\"parivision\" />;",
+          "template": [
+            "const Parivision = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"parivision\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-команда-v1-·-концепт--liquid": {
+          "id": "архив-движок-страницы-команда-v1-·-концепт--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamPage id=\"team-liquid\" />;",
+          "template": [
+            "const Liquid = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"team-liquid\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

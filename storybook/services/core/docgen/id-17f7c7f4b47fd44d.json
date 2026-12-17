@@ -1,0 +1,17 @@
+{
+  "components": {
+    "движок-общие-футер-сайта-sitefooter-v3": {
+      "id": "движок-общие-футер-сайта-sitefooter-v3",
+      "path": "./src/engine/common/SiteFooter/v3/SiteFooter.stories.tsx",
+      "name": "SiteFooter",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SiteFooter",
+        "exportName": "SiteFooter",
+        "filePath": "src/engine/common/SiteFooter/v3/SiteFooter.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-сайта-siteheader-v6": {
+      "id": "архив-движок-общие-шапка-сайта-siteheader-v6",
+      "name": "SiteHeader",
+      "path": "./src/engine/common/SiteHeader/v6/SiteHeader.stories.tsx",
+      "import": "import { SiteHeader } from './SiteHeader';",
+      "stories": {
+        "архив-движок-общие-шапка-сайта-siteheader-v6--вошёл": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--вошёл",
+          "name": "Вошёл",
+          "snippet": "const Вошёл = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const Вошёл = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v6--гость": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--гость",
+          "name": "Гость",
+          "snippet": "const Гость = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const Гость = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v6--матч": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--матч",
+          "name": "Страница матча",
+          "snippet": "const Матч = () => <SiteHeader active=\"matches\" />;",
+          "template": [
+            "const Матч = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v6--турнир": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--турнир",
+          "name": "Страница турнира",
+          "snippet": "const Турнир = () => <SiteHeader active=\"tournaments\" />;",
+          "template": [
+            "const Турнир = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"tournaments\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v6--непрочитанное": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--непрочитанное",
+          "name": "Непрочитанное · 2",
+          "snippet": "const Непрочитанное = () => <SiteHeader active=\"matches\" unread={2} />;",
+          "template": [
+            "const Непрочитанное = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "unread",
+              "text": " unread={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "unread"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v6--безстроки": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--безстроки",
+          "name": "Без бегущей строки",
+          "snippet": "const БезСтроки = () => <SiteHeader active=\"matches\" ticker={false} />;",
+          "template": [
+            "const БезСтроки = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ticker",
+              "text": " ticker={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "ticker"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v6--профиль": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--профиль",
+          "name": "Страница профиля · меню аватара",
+          "snippet": "const Профиль = () => <SiteHeader active=\"profile\" unread={2} />;",
+          "template": [
+            "const Профиль = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"profile\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "unread",
+              "text": " unread={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "unread"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-шапка-сайта-siteheader-v6--скрытсчёт": {
+          "id": "архив-движок-общие-шапка-сайта-siteheader-v6--скрытсчёт",
+          "name": "Скрывать счёт",
+          "snippet": "const СкрытСчёт = (a) => { setHeaderPrefs({ ticker: true, spoil: true }); return <SiteHeader {...a} /> };",
+          "template": [
+            "const СкрытСчёт = (a) => { setHeaderPrefs({ ticker: true, spoil: true }); return <SiteHeader {...a} /> };"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,212 @@
+{
+  "components": {
+    "архив-сайт-новости-сторис-stories-v2": {
+      "id": "архив-сайт-новости-сторис-stories-v2",
+      "path": "./src/news/Stories/v2/Stories.stories.tsx",
+      "name": "Stories",
+      "description": "Сторис правой колонки новостей: линия кружков 52 px с белым кольцом, внутри — рисунок-сцена; прокрутка вбок.\nКлик — просмотр (4 с на кадр, после последнего — следующий хайлайт); просмотренные — серое кольцо.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Stories",
+        "exportName": "Stories",
+        "filePath": "src/news/Stories/v2/Stories.tsx",
+        "props": {
+          "stories": {
+            "name": "stories",
+            "required": false,
+            "type": {
+              "name": "Story[]",
+              "element": {
+                "name": "Story"
+              }
+            },
+            "description": "Хайлайты; по умолчанию — из базы (события TI 2026)",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoriesProps",
+              "fileName": "src/news/Stories/v2/Stories.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Stories/v2/Stories.tsx"
+              }
+            ]
+          },
+          "openAt": {
+            "name": "openAt",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Открыть просмотр сразу на этом хайлайте (для истории)",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoriesProps",
+              "fileName": "src/news/Stories/v2/Stories.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Stories/v2/Stories.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoriesProps",
+              "fileName": "src/news/Stories/v2/Stories.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Stories/v2/Stories.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — кружки заглушками · error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "StoriesProps",
+              "fileName": "src/news/Stories/v2/Stories.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Stories/v2/Stories.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoriesProps",
+              "fileName": "src/news/Stories/v2/Stories.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Stories/v2/Stories.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "stories": {
+          "name": "stories",
+          "description": "Хайлайты; по умолчанию — из базы (события TI 2026)",
+          "type": {
+            "required": false,
+            "raw": "Story[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Story"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Story[]"
+            }
+          }
+        },
+        "openAt": {
+          "name": "openAt",
+          "description": "Открыть просмотр сразу на этом хайлайте (для истории)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — кружки заглушками · error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

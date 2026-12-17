@@ -1,0 +1,142 @@
+{
+  "components": {
+    "ядро-атомы-хлебные-крошки-breadcrumbs-v2": {
+      "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2",
+      "path": "./src/atoms/Breadcrumbs/v2/Breadcrumbs.stories.tsx",
+      "name": "Breadcrumbs",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumbs",
+        "exportName": "Breadcrumbs",
+        "filePath": "src/atoms/Breadcrumbs/v2/Breadcrumbs.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "Crumb[]",
+              "element": {
+                "name": "Crumb"
+              }
+            },
+            "description": "Путь до текущей страницы; последний пункт — текущая страница, без ссылки",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/atoms/Breadcrumbs/v2/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Breadcrumbs/v2/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "separator": {
+            "name": "separator",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"›\" | \"/\"",
+              "value": [
+                {
+                  "value": "\"›\""
+                },
+                {
+                  "value": "\"/\""
+                }
+              ]
+            },
+            "description": "Разделитель: › (по умолчанию) или /",
+            "defaultValue": {
+              "value": "'›'"
+            },
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/atoms/Breadcrumbs/v2/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Breadcrumbs/v2/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/atoms/Breadcrumbs/v2/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Breadcrumbs/v2/Breadcrumbs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Путь до текущей страницы; последний пункт — текущая страница, без ссылки",
+          "type": {
+            "required": true,
+            "raw": "Crumb[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Crumb"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Crumb[]"
+            }
+          }
+        },
+        "separator": {
+          "name": "separator",
+          "description": "Разделитель: › (по умолчанию) или /",
+          "type": {
+            "required": false,
+            "raw": "\"›\" | \"/\"",
+            "name": "enum",
+            "value": [
+              "›",
+              "/"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"›\" | \"/\""
+            },
+            "defaultValue": {
+              "summary": "'›'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

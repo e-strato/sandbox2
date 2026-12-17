@@ -1,0 +1,174 @@
+{
+  "components": {
+    "ядро-атомы-значок-позиции-posicon-v1": {
+      "id": "ядро-атомы-значок-позиции-posicon-v1",
+      "path": "./src/atoms/PosIcon/v1/PosIcon.stories.tsx",
+      "name": "PosIcon",
+      "description": "Позиция игрока 1–5 значком: квадрат цвета позиции, знак чёрный.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PosIcon",
+        "exportName": "PosIcon",
+        "filePath": "src/atoms/PosIcon/v1/PosIcon.tsx",
+        "props": {
+          "pos": {
+            "name": "pos",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PosIconProps",
+              "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+              }
+            ]
+          },
+          "muted": {
+            "name": "muted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PosIconProps",
+              "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+              }
+            ]
+          },
+          "badge": {
+            "name": "badge",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PosIconProps",
+              "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PosIconProps",
+              "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PosIcon/v1/PosIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "pos": {
+          "name": "pos",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "1 | 2 | 3 | 4 | 5",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5"
+            }
+          }
+        },
+        "muted": {
+          "name": "muted",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "badge": {
+          "name": "badge",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

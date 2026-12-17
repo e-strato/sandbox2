@@ -1,0 +1,21 @@
+{
+  "components": {
+    "ядро-таблица-строка-row-v2": {
+      "id": "ядро-таблица-строка-row-v2",
+      "name": "Rowv2",
+      "path": "./src/common/Table/Row/v2/Row.stories.tsx",
+      "import": "import { Cell } from '@/common/Table/Cell';\nimport { Mini, SpecCard, SpecGrid } from '@/common/Table/v2/Spec';\nimport { Row, RowDetails } from './Row';",
+      "stories": {
+        "ядро-таблица-строка-row-v2--состояния": {
+          "id": "ядро-таблица-строка-row-v2--состояния",
+          "name": "Состояния",
+          "snippet": "const Состояния = () => (\n  <SpecGrid cols={2}>\n    {S.map((s) => <SpecCard key={s.name} name={s.name} code={s.code} rule={s.rule}><Mini width={360}><Row state={s.st} forceState={s.hover ? 'hover' : undefined}>{cells}</Row></Mini></SpecCard>)}\n    <SpecCard name=\"Раскрытая (телефон)\" code=\"state: 'open' + RowDetails\" rule=\"Если колонки не влезают и вкладок мало — нажал на строку, снизу остальное сеткой «подпись — значение».\" wide>\n      <Mini width={360}><Row state=\"open\" expandable>{cells}</Row><RowDetails span={4} items={[{ k: 'a', label: 'Карт', value: 18 }, { k: 'b', label: 'В–П', value: '11–7' }, { k: 'c', label: 'GPM', value: 850 }]} /></Mini>\n    </SpecCard>\n  </SpecGrid>\n);",
+          "template": [
+            "const Состояния = () => (\n  <SpecGrid cols={2}>\n    {S.map((s) => <SpecCard key={s.name} name={s.name} code={s.code} rule={s.rule}><Mini width={360}><Row state={s.st} forceState={s.hover ? 'hover' : undefined}>{cells}</Row></Mini></SpecCard>)}\n    <SpecCard name=\"Раскрытая (телефон)\" code=\"state: 'open' + RowDetails\" rule=\"Если колонки не влезают и вкладок мало — нажал на строку, снизу остальное сеткой «подпись — значение».\" wide>\n      <Mini width={360}><Row state=\"open\" expandable>{cells}</Row><RowDetails span={4} items={[{ k: 'a', label: 'Карт', value: 18 }, { k: 'b', label: 'В–П', value: '11–7' }, { k: 'c', label: 'GPM', value: 850 }]} /></Mini>\n    </SpecCard>\n  </SpecGrid>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

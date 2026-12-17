@@ -1,0 +1,298 @@
+{
+  "components": {
+    "ядро-атомы-список-меню-menulist-v3": {
+      "id": "ядро-атомы-список-меню-menulist-v3",
+      "name": "MenuRow",
+      "path": "./src/atoms/MenuList/v3/MenuList.stories.tsx",
+      "import": "import { Flag } from '@/atoms/Flag';\nimport { MenuGroup, MenuRow, MenuScreen } from './MenuList';",
+      "stories": {
+        "ядро-атомы-список-меню-menulist-v3--ссылка": {
+          "id": "ядро-атомы-список-меню-menulist-v3--ссылка",
+          "name": "Ссылка",
+          "snippet": "const Ссылка = () => <MenuRow label=\"Профиль\" end=\"chevron\" />;",
+          "template": [
+            "const Ссылка = () => <MenuRow",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Профиль\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": " end=\"chevron\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "end"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--значение": {
+          "id": "ядро-атомы-список-меню-menulist-v3--значение",
+          "name": "Значение",
+          "snippet": "const Значение = () => (\n  <MenuRow label=\"Язык\" value={<>{FL('ru')}Русский</>} end=\"chevron\" />\n);",
+          "template": [
+            "const Значение = () => (\n  <MenuRow",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Язык\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={<>{FL('ru')}Русский</>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": " end=\"chevron\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "end"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `FL` could not be resolved statically."
+        },
+        "ядро-атомы-список-меню-menulist-v3--переключатель": {
+          "id": "ядро-атомы-список-меню-menulist-v3--переключатель",
+          "name": "Переключатель",
+          "snippet": "const Переключатель = () => { const [on, set] = useState(true); return <MenuGroup title=\"Отображение\"><MenuRow label=\"Строка матчей\" end=\"switch\" checked={on} onChange={set} /><MenuRow label=\"Скрывать счёт\" end=\"switch\" checked={!on} onChange={(v) => set(!v)} /></MenuGroup> };",
+          "template": [
+            "const Переключатель = () => { const [on, set] = useState(true); return <MenuGroup title=\"Отображение\"><MenuRow label=\"Строка матчей\" end=\"switch\" checked={on} onChange={set} /><MenuRow label=\"Скрывать счёт\" end=\"switch\" checked={!on} onChange={(v) => set(!v)} /></MenuGroup> };"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--выбор": {
+          "id": "ядро-атомы-список-меню-menulist-v3--выбор",
+          "name": "Выбор ✓ и недоступная",
+          "snippet": "const Выбор = () => <MenuGroup><MenuRow label=\"Русский\" start={FL('ru')} end=\"check\" checked /><MenuRow label=\"English\" start={FL('gb')} end=\"check\" /><MenuRow label=\"Polski\" start={FL('pl')} disabled=\"скоро\" /></MenuGroup>;",
+          "template": [
+            "const Выбор = () => <MenuGroup><MenuRow label=\"Русский\" start={FL('ru')} end=\"check\" checked /><MenuRow label=\"English\" start={FL('gb')} end=\"check\" /><MenuRow label=\"Polski\" start={FL('pl')} disabled=\"скоро\" /></MenuGroup>;"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--наведение": {
+          "id": "ядро-атомы-список-меню-menulist-v3--наведение",
+          "name": "Наведение",
+          "snippet": "const Наведение = () => <MenuRow label=\"Язык\" end=\"chevron\" state=\"hover\" />;",
+          "template": [
+            "const Наведение = () => <MenuRow",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Язык\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": " end=\"chevron\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"hover\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "end",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--фокус": {
+          "id": "ядро-атомы-список-меню-menulist-v3--фокус",
+          "name": "Фокус с клавиатуры",
+          "snippet": "const Фокус = () => <MenuRow label=\"Язык\" end=\"chevron\" state=\"focus\" />;",
+          "template": [
+            "const Фокус = () => <MenuRow",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Язык\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": " end=\"chevron\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"focus\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "end",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--недоступна": {
+          "id": "ядро-атомы-список-меню-menulist-v3--недоступна",
+          "name": "Недоступна",
+          "snippet": "const Недоступна = () => <MenuRow label=\"Polski\" disabled=\"скоро\" />;",
+          "template": [
+            "const Недоступна = () => <MenuRow",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Polski\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled=\"скоро\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--группы": {
+          "id": "ядро-атомы-список-меню-menulist-v3--группы",
+          "name": "Группы через черту",
+          "snippet": "const Группы = () => { const [on, set] = useState(true); return <><MenuGroup><MenuRow label=\"Строка матчей\" end=\"switch\" checked={on} onChange={set} /><MenuRow label=\"Скрывать счёт\" end=\"switch\" checked={!on} onChange={(v) => set(!v)} /></MenuGroup><MenuGroup><MenuRow label=\"Язык\" value={<>{FL('ru')}Русский</>} end=\"chevron\" /></MenuGroup><MenuGroup><MenuRow label=\"Выйти\" tone=\"danger\" /></MenuGroup></> };",
+          "template": [
+            "const Группы = () => { const [on, set] = useState(true); return <><MenuGroup><MenuRow label=\"Строка матчей\" end=\"switch\" checked={on} onChange={set} /><MenuRow label=\"Скрывать счёт\" end=\"switch\" checked={!on} onChange={(v) => set(!v)} /></MenuGroup><MenuGroup><MenuRow label=\"Язык\" value={<>{FL('ru')}Русский</>} end=\"chevron\" /></MenuGroup><MenuGroup><MenuRow label=\"Выйти\" tone=\"danger\" /></MenuGroup></> };"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--действие": {
+          "id": "ядро-атомы-список-меню-menulist-v3--действие",
+          "name": "Действие",
+          "snippet": "const Действие = () => <MenuRow label=\"Выйти\" tone=\"danger\" />;",
+          "template": [
+            "const Действие = () => <MenuRow",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Выйти\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--число": {
+          "id": "ядро-атомы-список-меню-menulist-v3--число",
+          "name": "Число",
+          "snippet": "const Число = () => <MenuRow label=\"Профиль\" badge={2} end=\"chevron\" />;",
+          "template": [
+            "const Число = () => <MenuRow",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Профиль\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": " badge={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": " end=\"chevron\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "badge",
+                "end"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-список-меню-menulist-v3--экран": {
+          "id": "ядро-атомы-список-меню-menulist-v3--экран",
+          "name": "Экран внутри меню",
+          "snippet": "const Экран = () => <MenuScreen title=\"Язык\" onBack={() => {}}><MenuGroup><MenuRow label=\"Русский\" start={FL('ru')} end=\"check\" checked /><MenuRow label=\"English\" start={FL('gb')} end=\"check\" /><MenuRow label=\"Español\" start={FL('es')} end=\"check\" /></MenuGroup></MenuScreen>;",
+          "template": [
+            "const Экран = () => <MenuScreen title=\"Язык\" onBack={() => {}}><MenuGroup><MenuRow label=\"Русский\" start={FL('ru')} end=\"check\" checked /><MenuRow label=\"English\" start={FL('gb')} end=\"check\" /><MenuRow label=\"Español\" start={FL('es')} end=\"check\" /></MenuGroup></MenuScreen>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

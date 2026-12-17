@@ -1,0 +1,131 @@
+{
+  "components": {
+    "engine-tournament-tourstages-v1-tourstages": {
+      "id": "engine-tournament-tourstages-v1-tourstages",
+      "name": "TourStages",
+      "path": "./src/engine/tournament/TourStages/v1/TourStages.stories.tsx",
+      "import": "import { TourStages } from './TourStages';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "engine-tournament-tourstages-v1-tourstages--три-swiss": {
+          "id": "engine-tournament-tourstages-v1-tourstages--три-swiss",
+          "name": "Три Swiss · CS2 Major",
+          "snippet": "const ТриSwiss = () => (\n  <TourStages sec={sec('cs-austin', 'groups')} onMatch={fn()} />\n);",
+          "template": [
+            "const ТриSwiss = () => (\n  <TourStages",
+            {
+              "kind": "attr",
+              "arg": "sec",
+              "text": " sec={sec('cs-austin', 'groups')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMatch",
+              "text": " onMatch={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sec",
+                "onMatch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `sec` could not be resolved statically."
+        },
+        "engine-tournament-tourstages-v1-tourstages--gsl": {
+          "id": "engine-tournament-tourstages-v1-tourstages--gsl",
+          "name": "GSL-группы · Dota",
+          "snippet": "const GSL = () => <TourStages sec={sec('dota-slam9', 'groups')} />;",
+          "template": [
+            "const GSL = () => <TourStages",
+            {
+              "kind": "attr",
+              "arg": "sec",
+              "text": " sec={sec('dota-slam9', 'groups')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sec"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `sec` could not be resolved statically."
+        },
+        "engine-tournament-tourstages-v1-tourstages--плейофф": {
+          "id": "engine-tournament-tourstages-v1-tourstages--плейофф",
+          "name": "За посев · последний шанс · сетка на 6",
+          "snippet": "const ПлейОфф = () => <TourStages sec={sec('dota-slam9', 'playoffs')} />;",
+          "template": [
+            "const ПлейОфф = () => <TourStages",
+            {
+              "kind": "attr",
+              "arg": "sec",
+              "text": " sec={sec('dota-slam9', 'playoffs')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sec"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `sec` could not be resolved statically."
+        },
+        "engine-tournament-tourstages-v1-tourstages--плейин": {
+          "id": "engine-tournament-tourstages-v1-tourstages--плейин",
+          "name": "Плей-ин колонкой в Swiss · LoL",
+          "snippet": "const ПлейИн = () => (\n  <TourStages sec={sec('lol-worlds', 'groups')} onMatch={fn()} />\n);",
+          "template": [
+            "const ПлейИн = () => (\n  <TourStages",
+            {
+              "kind": "attr",
+              "arg": "sec",
+              "text": " sec={sec('lol-worlds', 'groups')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMatch",
+              "text": " onMatch={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sec",
+                "onMatch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `sec` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

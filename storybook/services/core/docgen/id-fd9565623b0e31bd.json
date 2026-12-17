@@ -1,0 +1,265 @@
+{
+  "components": {
+    "ядро-таблица-ячейка-cell-v4": {
+      "id": "ядро-таблица-ячейка-cell-v4",
+      "path": "./src/common/Table/Cell/v4/Cell.stories.tsx",
+      "name": "Cellv4",
+      "description": "Ячейка таблицы (<td>) v3: [левый слот] [центральный] [правый слот]. Высота — от плотности таблицы, поля 8, у края 16.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Cell",
+        "exportName": "Cell",
+        "filePath": "src/common/Table/Cell/v4/Cell.tsx",
+        "props": {
+          "spec": {
+            "name": "spec",
+            "required": true,
+            "type": {
+              "name": "CellSpec"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CellProps",
+              "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+              }
+            ]
+          },
+          "sorted": {
+            "name": "sorted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CellProps",
+              "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+              }
+            ]
+          },
+          "hover": {
+            "name": "hover",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"col\" | \"hit\" | \"dim\"",
+              "value": [
+                {
+                  "value": "\"col\""
+                },
+                {
+                  "value": "\"hit\""
+                },
+                {
+                  "value": "\"dim\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CellProps",
+              "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+              }
+            ]
+          },
+          "pinLeft": {
+            "name": "pinLeft",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CellProps",
+              "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CellProps",
+              "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CellProps",
+              "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "Record<string, string | number>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CellProps",
+              "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Cell/v4/Cell.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "spec": {
+          "name": "spec",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CellSpec"
+          },
+          "table": {
+            "type": {
+              "summary": "CellSpec"
+            }
+          }
+        },
+        "sorted": {
+          "name": "sorted",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "hover": {
+          "name": "hover",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"col\" | \"hit\" | \"dim\"",
+            "name": "enum",
+            "value": [
+              "col",
+              "hit",
+              "dim"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"col\" | \"hit\" | \"dim\""
+            }
+          }
+        },
+        "pinLeft": {
+          "name": "pinLeft",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, string | number>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

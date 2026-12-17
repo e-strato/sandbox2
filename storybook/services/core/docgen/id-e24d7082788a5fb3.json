@@ -1,0 +1,186 @@
+{
+  "components": {
+    "архив-движок-турнир-статистика-героев-herostats-v2": {
+      "id": "архив-движок-турнир-статистика-героев-herostats-v2",
+      "path": "./src/engine/tournament/HeroStats/v2/HeroStats.stories.tsx",
+      "name": "HeroStats",
+      "description": "Движок v2 — процент первым и подсвечен, «Пикрейт», порядок: пикрейт, пики, баны, Radiant, Dire (созвон 20.11, 90-29). На общей таблице (сайт пока на старой — Сайт/Турнир) (Ядро/Таблица/Правила).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroStats",
+        "exportName": "HeroStats",
+        "filePath": "src/engine/tournament/HeroStats/v2/HeroStats.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          },
+          "narrow": {
+            "name": "narrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Принудительно телефон (для историй); иначе — по ширине",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroStatsProps",
+              "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/HeroStats/v2/HeroStats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "narrow": {
+          "name": "narrow",
+          "description": "Принудительно телефон (для историй); иначе — по ширине",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

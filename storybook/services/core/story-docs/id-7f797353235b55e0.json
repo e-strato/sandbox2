@@ -1,0 +1,295 @@
+{
+  "components": {
+    "архив-движок-страницы-расписание-v5": {
+      "id": "архив-движок-страницы-расписание-v5",
+      "name": "SchedulePageV5",
+      "path": "./src/engine/pages/Schedule/v5/SchedulePage.stories.tsx",
+      "import": "import { SchedulePageV5 } from './SchedulePage';",
+      "stories": {
+        "архив-движок-страницы-расписание-v5--компьютер": {
+          "id": "архив-движок-страницы-расписание-v5--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => <SchedulePageV5 state=\"ok\" />;",
+          "template": [
+            "const Компьютер = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--телефон": {
+          "id": "архив-движок-страницы-расписание-v5--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <SchedulePageV5 state=\"ok\" />;",
+          "template": [
+            "const Телефон = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--завершённые": {
+          "id": "архив-движок-страницы-расписание-v5--завершённые",
+          "name": "Завершённые",
+          "snippet": "const Завершённые = () => <SchedulePageV5 tab=\"done\" />;",
+          "template": [
+            "const Завершённые = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab=\"done\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--ничегонеидёт": {
+          "id": "архив-движок-страницы-расписание-v5--ничегонеидёт",
+          "name": "Ничего не идёт",
+          "snippet": "const НичегоНеИдёт = () => <SchedulePageV5 state=\"nolive\" tab=\"live\" />;",
+          "template": [
+            "const НичегоНеИдёт = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"nolive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tab",
+              "text": " tab=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "tab"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--матчейнет": {
+          "id": "архив-движок-страницы-расписание-v5--матчейнет",
+          "name": "Матчей нет",
+          "snippet": "const МатчейНет = () => <SchedulePageV5 state=\"empty\" />;",
+          "template": [
+            "const МатчейНет = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"empty\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--загрузка": {
+          "id": "архив-движок-страницы-расписание-v5--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <SchedulePageV5 state=\"skel\" />;",
+          "template": [
+            "const Загрузка = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"skel\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--нетсети": {
+          "id": "архив-движок-страницы-расписание-v5--нетсети",
+          "name": "Нет сети",
+          "snippet": "const НетСети = () => <SchedulePageV5 state=\"offline\" />;",
+          "template": [
+            "const НетСети = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--источникотстаёт": {
+          "id": "архив-движок-страницы-расписание-v5--источникотстаёт",
+          "name": "Источник отстаёт",
+          "snippet": "const ИсточникОтстаёт = () => <SchedulePageV5 state=\"stale\" />;",
+          "template": [
+            "const ИсточникОтстаёт = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"stale\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--всеигры": {
+          "id": "архив-движок-страницы-расписание-v5--всеигры",
+          "name": "Все игры · турниры Tier 1",
+          "snippet": "const ВсеИгры = () => <SchedulePageV5 games={[]} />;",
+          "template": [
+            "const ВсеИгры = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "games",
+              "text": " games={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "games"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--двеигры": {
+          "id": "архив-движок-страницы-расписание-v5--двеигры",
+          "name": "Dota 2 + CS2",
+          "snippet": "const ДвеИгры = () => <SchedulePageV5 games={['dota2', 'cs2']} />;",
+          "template": [
+            "const ДвеИгры = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "games",
+              "text": " games={['dota2', 'cs2']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "games"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-расписание-v5--телефонвсеигры": {
+          "id": "архив-движок-страницы-расписание-v5--телефонвсеигры",
+          "name": "Телефон · все игры",
+          "snippet": "const ТелефонВсеИгры = () => <SchedulePageV5 games={[]} />;",
+          "template": [
+            "const ТелефонВсеИгры = () => <SchedulePageV5",
+            {
+              "kind": "attr",
+              "arg": "games",
+              "text": " games={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "games"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-команда-на-турнире-teamtotals-v1": {
+      "id": "движок-команда-на-турнире-teamtotals-v1",
+      "path": "./src/engine/team/TeamTotals/v1/TeamTotals.stories.tsx",
+      "name": "TeamTotals",
+      "description": "Страница команды движка (концепт) — «На турнире». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamTotals",
+        "exportName": "TeamTotals",
+        "filePath": "src/engine/team/TeamTotals/v1/TeamTotals.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamTotalsProps",
+              "fileName": "src/engine/team/TeamTotals/v1/TeamTotals.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamTotals/v1/TeamTotals.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

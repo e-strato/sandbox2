@@ -1,0 +1,295 @@
+{
+  "components": {
+    "движок-матч-mvp-матча-mvp-v3": {
+      "id": "движок-матч-mvp-матча-mvp-v3",
+      "path": "./src/match/Mvp/v3/Mvp.stories.tsx",
+      "name": "Mvp",
+      "description": "Живой: наклон за мышью, сегмент «Матч · Турнир»",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Mvp",
+        "exportName": "Mvp",
+        "filePath": "src/match/Mvp/v3/Mvp.tsx",
+        "props": {
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Иконка перед заголовком, как у виджетов правой колонки движка (лаба side-icons v21); на сайте — нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "MvpProps",
+              "fileName": "src/match/Mvp/v3/Mvp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Mvp/v3/Mvp.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "Виджет есть только после матча (лаба: GS_MVP_POST)",
+            "defaultValue": {
+              "value": "'post'"
+            },
+            "parent": {
+              "name": "MvpProps",
+              "fileName": "src/match/Mvp/v3/Mvp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Mvp/v3/Mvp.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "Гость: «Турнир» — «Взять в фэнтези» с ценой; вошёл — у игрока из своего состава «В твоём составе»",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "MvpProps",
+              "fileName": "src/match/Mvp/v3/Mvp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Mvp/v3/Mvp.tsx"
+              }
+            ]
+          },
+          "tab": {
+            "name": "tab",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Открытый вид сегмента: 0 — «Матч», 1 — «Турнир»",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "MvpProps",
+              "fileName": "src/match/Mvp/v3/Mvp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Mvp/v3/Mvp.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — шапка и заглушки игрока и сегмента · error — «Не удалось загрузить» и «Повторить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "MvpProps",
+              "fileName": "src/match/Mvp/v3/Mvp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Mvp/v3/Mvp.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Повторить» (status = error)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MvpProps",
+              "fileName": "src/match/Mvp/v3/Mvp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Mvp/v3/Mvp.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "icon": {
+          "name": "icon",
+          "description": "Иконка перед заголовком, как у виджетов правой колонки движка (лаба side-icons v21); на сайте — нет",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "Виджет есть только после матча (лаба: GS_MVP_POST)",
+          "type": {
+            "required": false,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            },
+            "defaultValue": {
+              "summary": "'post'"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "Гость: «Турнир» — «Взять в фэнтези» с ценой; вошёл — у игрока из своего состава «В твоём составе»",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "tab": {
+          "name": "tab",
+          "description": "Открытый вид сегмента: 0 — «Матч», 1 — «Турнир»",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — шапка и заглушки игрока и сегмента · error — «Не удалось загрузить» и «Повторить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "Нажали «Повторить» (status = error)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

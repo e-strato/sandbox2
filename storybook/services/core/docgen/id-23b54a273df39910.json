@@ -1,0 +1,242 @@
+{
+  "components": {
+    "архив-ядро-атомы-фото-игрока-playerphoto-v1": {
+      "id": "архив-ядро-атомы-фото-игрока-playerphoto-v1",
+      "path": "./src/atoms/PlayerPhoto/v1/PlayerPhoto.stories.tsx",
+      "name": "PlayerPhoto",
+      "description": "Фото игрока из единой базы (DB.player → photo): квадрат с подложкой; с позицией — номер в уголке (лаба «Составы», w-stats .wst-pa).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerPhoto",
+        "exportName": "PlayerPhoto",
+        "filePath": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx",
+        "props": {
+          "player": {
+            "name": "player",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "id, ник или Steam id игрока — как в базе",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerPhotoProps",
+              "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "сторона квадрата, px",
+            "defaultValue": {
+              "value": "40"
+            },
+            "parent": {
+              "name": "PlayerPhotoProps",
+              "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "скругление, px",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "PlayerPhotoProps",
+              "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+              }
+            ]
+          },
+          "pos": {
+            "name": "pos",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "позиция 1–5 — номер в уголке снизу слева",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerPhotoProps",
+              "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+              }
+            ]
+          },
+          "crop": {
+            "name": "crop",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"center\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"center\""
+                }
+              ]
+            },
+            "description": "кадрирование: top — по верху (лицо, как в «Составах»), center — по центру",
+            "defaultValue": {
+              "value": "'top'"
+            },
+            "parent": {
+              "name": "PlayerPhotoProps",
+              "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerPhotoProps",
+              "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/PlayerPhoto/v1/PlayerPhoto.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "player": {
+          "name": "player",
+          "description": "id, ник или Steam id игрока — как в базе",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "сторона квадрата, px",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "40"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "скругление, px",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        },
+        "pos": {
+          "name": "pos",
+          "description": "позиция 1–5 — номер в уголке снизу слева",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "crop": {
+          "name": "crop",
+          "description": "кадрирование: top — по верху (лицо, как в «Составах»), center — по центру",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"center\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "center"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"center\""
+            },
+            "defaultValue": {
+              "summary": "'top'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

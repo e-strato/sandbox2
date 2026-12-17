@@ -1,0 +1,46 @@
+{
+  "components": {
+    "ядро-атомы-значок-события-eventicon-v2": {
+      "id": "ядро-атомы-значок-события-eventicon-v2",
+      "name": "EventIcon",
+      "path": "./src/atoms/EventIcon/v2/EventIcon.stories.tsx",
+      "import": "import { EventIcon } from './EventIcon';",
+      "stories": {
+        "ядро-атомы-значок-события-eventicon-v2--обычный": {
+          "id": "ядро-атомы-значок-события-eventicon-v2--обычный",
+          "name": "Обычный",
+          "snippet": "const Обычный = () => <EventIcon ev=\"Рошан\" />;",
+          "template": [
+            "const Обычный = () => <EventIcon",
+            {
+              "kind": "attr",
+              "arg": "ev",
+              "text": " ev=\"Рошан\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "ev"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-значок-события-eventicon-v2--все": {
+          "id": "ядро-атомы-значок-события-eventicon-v2--все",
+          "name": "Все",
+          "snippet": "const Все = () => (\n  <div style={{ display: 'grid', gap: 8, color: 'var(--w-muted-fg)', font: 'var(--type-caption-1)' }}>\n    {ALL.map(([k, t]) => <span key={k} style={{ display: 'flex', alignItems: 'center', gap: 8 }}><EventIcon kind={k} />{t}</span>)}\n  </div>\n);",
+          "template": [
+            "const Все = () => (\n  <div style={{ display: 'grid', gap: 8, color: 'var(--w-muted-fg)', font: 'var(--type-caption-1)' }}>\n    {ALL.map(([k, t]) => <span key={k} style={{ display: 'flex', alignItems: 'center', gap: 8 }}><EventIcon kind={k} />{t}</span>)}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

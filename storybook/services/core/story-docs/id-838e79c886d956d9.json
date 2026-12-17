@@ -1,0 +1,63 @@
+{
+  "components": {
+    "движок-страницы-игрок-v2-·-концепт": {
+      "id": "движок-страницы-игрок-v2-·-концепт",
+      "name": "PlayerPage",
+      "path": "./src/engine/pages/Player/v2/PlayerPage.stories.tsx",
+      "import": "import { PlayerPage } from './PlayerPage';",
+      "stories": {
+        "движок-страницы-игрок-v2-·-концепт--pro": {
+          "id": "движок-страницы-игрок-v2-·-концепт--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerPage who=\"pro\" />;",
+          "template": [
+            "const Pro = () => <PlayerPage",
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"pro\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-игрок-v2-·-концепт--pub": {
+          "id": "движок-страницы-игрок-v2-·-концепт--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerPage who=\"pub\" />;",
+          "template": [
+            "const Pub = () => <PlayerPage",
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"pub\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

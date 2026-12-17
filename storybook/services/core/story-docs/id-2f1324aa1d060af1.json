@@ -1,0 +1,156 @@
+{
+  "components": {
+    "архив-сайт-новости-турниры-tournaments-v2": {
+      "id": "архив-сайт-новости-турниры-tournaments-v2",
+      "name": "Tournaments",
+      "path": "./src/news/Tournaments/v2/Tournaments.stories.tsx",
+      "import": "import { Tournaments } from './Tournaments';",
+      "stories": {
+        "архив-сайт-новости-турниры-tournaments-v2--обычный": {
+          "id": "архив-сайт-новости-турниры-tournaments-v2--обычный",
+          "name": "Обычный",
+          "snippet": "const Обычный = () => <Tournaments />;",
+          "template": [
+            "const Обычный = () => <Tournaments",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-турниры-tournaments-v2--турнироткрыт": {
+          "id": "архив-сайт-новости-турниры-tournaments-v2--турнироткрыт",
+          "name": "Турнир открыт",
+          "snippet": "const ТурнирОткрыт = () => <Tournaments open=\"ti-2026\" />;",
+          "template": [
+            "const ТурнирОткрыт = () => <Tournaments",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open=\"ti-2026\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-турниры-tournaments-v2--скоро": {
+          "id": "архив-сайт-новости-турниры-tournaments-v2--скоро",
+          "name": "Турнир скоро",
+          "snippet": "const Скоро = () => <Tournaments open=\"blast-slam-9\" />;",
+          "template": [
+            "const Скоро = () => <Tournaments",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open=\"blast-slam-9\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-турниры-tournaments-v2--нетданных": {
+          "id": "архив-сайт-новости-турниры-tournaments-v2--нетданных",
+          "name": "Нет данных",
+          "snippet": "const НетДанных = () => <Tournaments open=\"epl-masters-3\" />;",
+          "template": [
+            "const НетДанных = () => <Tournaments",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open=\"epl-masters-3\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "В базе нет таблицы / сетки — «Нет данных» (в лабе пустая карточка)"
+        },
+        "архив-сайт-новости-турниры-tournaments-v2--загрузка": {
+          "id": "архив-сайт-новости-турниры-tournaments-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Tournaments status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Tournaments",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-турниры-tournaments-v2--ошибка": {
+          "id": "архив-сайт-новости-турниры-tournaments-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Tournaments status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Tournaments",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

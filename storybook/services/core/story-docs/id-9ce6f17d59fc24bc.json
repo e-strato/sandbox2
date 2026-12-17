@@ -1,0 +1,88 @@
+{
+  "components": {
+    "ядро-атомы-состояние-виджета-widgetstatus-v1": {
+      "id": "ядро-атомы-состояние-виджета-widgetstatus-v1",
+      "name": "StatusError",
+      "path": "./src/atoms/WidgetStatus/v1/WidgetStatus.stories.tsx",
+      "import": "import { SkeletonLines, StatusError } from './WidgetStatus';",
+      "stories": {
+        "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибка": {
+          "id": "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <StatusError />;",
+          "template": [
+            "const Ошибка = () => <StatusError",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкапоцентру": {
+          "id": "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкапоцентру",
+          "name": "Ошибка по центру",
+          "snippet": "const ОшибкаПоЦентру = () => <StatusError fill />;",
+          "template": [
+            "const ОшибкаПоЦентру = () => <StatusError",
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fill"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкавстроку": {
+          "id": "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкавстроку",
+          "name": "Ошибка в строку",
+          "snippet": "const ОшибкаВСтроку = () => <StatusError inline />;",
+          "template": [
+            "const ОшибкаВСтроку = () => <StatusError",
+            {
+              "kind": "attr",
+              "arg": "inline",
+              "text": " inline",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "inline"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-состояние-виджета-widgetstatus-v1--загрузка": {
+          "id": "ядро-атомы-состояние-виджета-widgetstatus-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <SkeletonLines n={5} widths={['100%', '80%', '90%', '60%', '75%']} />;",
+          "template": [
+            "const Загрузка = () => <SkeletonLines n={5} widths={['100%', '80%', '90%', '60%', '75%']} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

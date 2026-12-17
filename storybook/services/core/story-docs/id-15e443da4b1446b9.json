@@ -1,0 +1,21 @@
+{
+  "components": {
+    "ядро-таблица-зоны-·-новые-части": {
+      "id": "ядро-таблица-зоны-·-новые-части",
+      "name": "Зоны·новыечасти",
+      "path": "./src/common/DataTable/v5/Parts.stories.tsx",
+      "import": "import { Cell, HeadCell, Row, RowDivider } from '@/common/Table';\nimport { Mini, SpecCard, SpecGrid } from '@/common/Table/v2/Spec';\nimport { UniverseCross } from './examples';",
+      "stories": {
+        "ядро-таблица-зоны-·-новые-части--новыечасти": {
+          "id": "ядро-таблица-зоны-·-новые-части--новыечасти",
+          "name": "Новые части",
+          "snippet": "const НовыеЧасти = () => <Parts />;",
+          "template": [
+            "const НовыеЧасти = () => <Parts />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

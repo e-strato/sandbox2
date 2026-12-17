@@ -1,0 +1,63 @@
+{
+  "components": {
+    "ядро-атомы-подсказка-«i»-infotip-v1": {
+      "id": "ядро-атомы-подсказка-«i»-infotip-v1",
+      "name": "InfoTip",
+      "path": "./src/atoms/InfoTip/v1/InfoTip.stories.tsx",
+      "import": "import { InfoTip } from './InfoTip';",
+      "stories": {
+        "ядро-атомы-подсказка-«i»-infotip-v1--обычная": {
+          "id": "ядро-атомы-подсказка-«i»-infotip-v1--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => (\n  <InfoTip data={{ title: 'Групповой этап', rows: [['Команд', '10'], ['Даты', '05 – 08.10'], ['Формат', 'Bo2']], legend: [{ mark: 'up', text: 'В плей-офф' }, { mark: 'down', text: 'Выбывают' }] }} />\n);",
+          "template": [
+            "const Обычная = () => (\n  <InfoTip",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={{ title: 'Групповой этап', rows: [['Команд', '10'], ['Даты', '05 – 08.10'], ['Формат', 'Bo2']], legend: [{ mark: 'up', text: 'В плей-офф' }, { mark: 'down', text: 'Выбывают' }] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-подсказка-«i»-infotip-v1--спримечанием": {
+          "id": "ядро-атомы-подсказка-«i»-infotip-v1--спримечанием",
+          "name": "СПримечанием",
+          "snippet": "const СПримечанием = () => (\n  <InfoTip data={{ title: 'Статистика героев', rows: [['Карт', '48'], ['Героев', '96']], note: 'Пикрейт — пики и баны, % карт' }} />\n);",
+          "template": [
+            "const СПримечанием = () => (\n  <InfoTip",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={{ title: 'Статистика героев', rows: [['Карт', '48'], ['Героев', '96']], note: 'Пикрейт — пики и баны, % карт' }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

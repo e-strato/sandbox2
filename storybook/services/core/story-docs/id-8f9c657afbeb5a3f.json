@@ -1,0 +1,88 @@
+{
+  "components": {
+    "движок-страницы-герой-v2-·-концепт": {
+      "id": "движок-страницы-герой-v2-·-концепт",
+      "name": "HeroPage",
+      "path": "./src/engine/pages/Hero/v2/HeroPage.stories.tsx",
+      "import": "import { HeroPage } from './HeroPage';",
+      "stories": {
+        "движок-страницы-герой-v2-·-концепт--earth-spirit": {
+          "id": "движок-страницы-герой-v2-·-концепт--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroPage id=\"earth_spirit\" />;",
+          "template": [
+            "const EarthSpirit = () => <HeroPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"earth_spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-герой-v2-·-концепт--hoodwink": {
+          "id": "движок-страницы-герой-v2-·-концепт--hoodwink",
+          "name": "Hoodwink · берут чаще всех",
+          "snippet": "const Hoodwink = () => <HeroPage id=\"hoodwink\" />;",
+          "template": [
+            "const Hoodwink = () => <HeroPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"hoodwink\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-герой-v2-·-концепт--treant": {
+          "id": "движок-страницы-герой-v2-·-концепт--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroPage id=\"treant\" />;",
+          "template": [
+            "const Treant = () => <HeroPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"treant\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

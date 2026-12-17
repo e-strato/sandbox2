@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-строка-row-v2": {
+      "id": "архив-сайт-общие-новости-строка-row-v2",
+      "name": "NewsRow",
+      "path": "./src/common/News/Row/v2/NewsRow.stories.tsx",
+      "import": "import { NewsRow } from './NewsRow';",
+      "stories": {
+        "архив-сайт-общие-новости-строка-row-v2--обычная": {
+          "id": "архив-сайт-общие-новости-строка-row-v2--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = (a) => <NewsRow {...a} item={pick('cs-707633')} />;",
+          "template": [
+            "const Обычная = (a) => <NewsRow {...a} item={pick('cs-707633')} />;"
+          ]
+        },
+        "архив-сайт-общие-новости-строка-row-v2--игрокфото": {
+          "id": "архив-сайт-общие-новости-строка-row-v2--игрокфото",
+          "name": "Игрок с фото, без Tier",
+          "snippet": "const ИгрокФото = (a) => <NewsRow {...a} item={pick('cs-707635')} />;",
+          "template": [
+            "const ИгрокФото = (a) => <NewsRow {...a} item={pick('cs-707635')} />;"
+          ]
+        },
+        "архив-сайт-общие-новости-строка-row-v2--скартинкой": {
+          "id": "архив-сайт-общие-новости-строка-row-v2--скартинкой",
+          "name": "С картинкой",
+          "snippet": "const СКартинкой = (a) => <NewsRow {...a} item={pick('cs-707490')} />;",
+          "template": [
+            "const СКартинкой = (a) => <NewsRow {...a} item={pick('cs-707490')} />;"
+          ]
+        },
+        "архив-сайт-общие-новости-строка-row-v2--новая": {
+          "id": "архив-сайт-общие-новости-строка-row-v2--новая",
+          "name": "Новая",
+          "snippet": "const Новая = (a) => <NewsRow {...a} item={{ ...feed().fresh!, ts: Date.now() }} now={Date.now()} />;",
+          "template": [
+            "const Новая = (a) => <NewsRow {...a} item={{ ...feed().fresh!, ts: Date.now() }} now={Date.now()} />;"
+          ]
+        },
+        "архив-сайт-общие-новости-строка-row-v2--раскрыта": {
+          "id": "архив-сайт-общие-новости-строка-row-v2--раскрыта",
+          "name": "Раскрыта («Подробнее»)",
+          "snippet": "const Раскрыта = (a) => <NewsRow {...a} item={pick('cs-707622')} />;",
+          "template": [
+            "const Раскрыта = (a) => <NewsRow {...a} item={pick('cs-707622')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

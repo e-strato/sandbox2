@@ -1,0 +1,430 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-сайта-siteheader-v4": {
+      "id": "архив-движок-общие-шапка-сайта-siteheader-v4",
+      "path": "./src/engine/common/SiteHeader/v4/SiteHeader.stories.tsx",
+      "name": "SiteHeader",
+      "description": "Ширина — как на страницах лабы при окне 1440: 1440 − поля 2×32 = 1376\nv4: над меню — бегущая строка матчей (лаба ticker-header v2, 122-1)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SiteHeader",
+        "exportName": "SiteHeader",
+        "filePath": "src/engine/common/SiteHeader/v4/SiteHeader.tsx",
+        "props": {
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\" | \"\"",
+              "value": [
+                {
+                  "value": "\"matches\""
+                },
+                {
+                  "value": "\"tournaments\""
+                },
+                {
+                  "value": "\"teams\""
+                },
+                {
+                  "value": "\"players\""
+                },
+                {
+                  "value": "\"heroes\""
+                },
+                {
+                  "value": "\"\""
+                }
+              ]
+            },
+            "description": "Раздел, где стоит страница; нет — ничего не подсвечено (профиль)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "Вошёл — аватар; гость — «Войти»",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "avatar": {
+            "name": "avatar",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Картинка аватара (путь в базе лабы)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "unread": {
+            "name": "unread",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Непрочитанное — числом на углу аватара (по умолчанию из configureSiteNav)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "live": {
+            "name": "live",
+            "required": false,
+            "type": {
+              "name": "SchedMatch[]",
+              "element": {
+                "name": "SchedMatch"
+              }
+            },
+            "description": "Идущие матчи (по умолчанию — из расписания)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onNavigate": {
+            "name": "onNavigate",
+            "required": false,
+            "type": {
+              "name": "(s: SiteSection) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onHome": {
+            "name": "onHome",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onSearch": {
+            "name": "onSearch",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onLogin": {
+            "name": "onLogin",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "onProfile": {
+            "name": "onProfile",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v3/SiteHeader.tsx"
+              }
+            ]
+          },
+          "ticker": {
+            "name": "ticker",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v4/SiteHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "active": {
+          "name": "active",
+          "description": "Раздел, где стоит страница; нет — ничего не подсвечено (профиль)",
+          "type": {
+            "required": false,
+            "raw": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\" | \"\"",
+            "name": "enum",
+            "value": [
+              "matches",
+              "tournaments",
+              "teams",
+              "players",
+              "heroes",
+              ""
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"matches\" | \"tournaments\" | \"teams\" | \"players\" | \"heroes\" | \"\""
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "Вошёл — аватар; гость — «Войти»",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            }
+          }
+        },
+        "avatar": {
+          "name": "avatar",
+          "description": "Картинка аватара (путь в базе лабы)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "unread": {
+          "name": "unread",
+          "description": "Непрочитанное — числом на углу аватара (по умолчанию из configureSiteNav)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "live": {
+          "name": "live",
+          "description": "Идущие матчи (по умолчанию — из расписания)",
+          "type": {
+            "required": false,
+            "raw": "SchedMatch[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SchedMatch"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SchedMatch[]"
+            }
+          }
+        },
+        "onNavigate": {
+          "name": "onNavigate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(s: SiteSection) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(s: SiteSection) => void"
+            }
+          }
+        },
+        "onHome": {
+          "name": "onHome",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSearch": {
+          "name": "onSearch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onLogin": {
+          "name": "onLogin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onProfile": {
+          "name": "onProfile",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "ticker": {
+          "name": "ticker",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

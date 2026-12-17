@@ -1,0 +1,48 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1": {
+      "id": "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1",
+      "path": "./src/engine/schedule/LiveCard/EventFeed/v1/EventFeed.stories.tsx",
+      "name": "EventFeed",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EventFeed",
+        "exportName": "EventFeed",
+        "filePath": "src/engine/schedule/LiveCard/EventFeed/v1/EventFeed.tsx",
+        "props": {
+          "m": {
+            "name": "m",
+            "required": true,
+            "type": {
+              "name": "LiveMatch"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/EventFeed/v1/EventFeed.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "m": {
+          "name": "m",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LiveMatch"
+          },
+          "table": {
+            "type": {
+              "summary": "LiveMatch"
+            }
+          }
+        }
+      }
+    }
+  }
+}

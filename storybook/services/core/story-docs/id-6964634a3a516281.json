@@ -1,0 +1,70 @@
+{
+  "components": {
+    "архив-сайт-новости-заголовок-страницы-pagehead-v1": {
+      "id": "архив-сайт-новости-заголовок-страницы-pagehead-v1",
+      "name": "PageHead",
+      "path": "./src/news/PageHead/v1/PageHead.stories.tsx",
+      "import": "import { PageHead } from './PageHead';",
+      "stories": {
+        "архив-сайт-новости-заголовок-страницы-pagehead-v1--обычный": {
+          "id": "архив-сайт-новости-заголовок-страницы-pagehead-v1--обычный",
+          "name": "Обычный",
+          "snippet": "const Обычный = () => <PageHead note=\"cybersport.ru · 10–21 августа\" />;",
+          "template": [
+            "const Обычный = () => <PageHead",
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": " note=\"cybersport.ru · 10–21 августа\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "note"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-заголовок-страницы-pagehead-v1--игрыоткрыты": {
+          "id": "архив-сайт-новости-заголовок-страницы-pagehead-v1--игрыоткрыты",
+          "name": "Список игр открыт",
+          "snippet": "const ИгрыОткрыты = () => (\n  <PageHead note=\"cybersport.ru · 10–21 августа\" defaultOpen />\n);",
+          "template": [
+            "const ИгрыОткрыты = () => (\n  <PageHead",
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": " note=\"cybersport.ru · 10–21 августа\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": " defaultOpen",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "note",
+                "defaultOpen"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

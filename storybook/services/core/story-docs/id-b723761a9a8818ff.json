@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-команда-кто-драфтит-похоже-teamsimilar-v1": {
+      "id": "движок-команда-кто-драфтит-похоже-teamsimilar-v1",
+      "name": "TeamSimilar",
+      "path": "./src/engine/team/TeamSimilar/v1/TeamSimilar.stories.tsx",
+      "import": "import { TeamSimilar } from './TeamSimilar';",
+      "stories": {
+        "движок-команда-кто-драфтит-похоже-teamsimilar-v1--spirit": {
+          "id": "движок-команда-кто-драфтит-похоже-teamsimilar-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamSimilar t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamSimilar t={team('team-spirit')} />;"
+          ]
+        },
+        "движок-команда-кто-драфтит-похоже-teamsimilar-v1--liquid": {
+          "id": "движок-команда-кто-драфтит-похоже-teamsimilar-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamSimilar t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamSimilar t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

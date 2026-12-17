@@ -1,0 +1,124 @@
+{
+  "components": {
+    "движок-общие-сравнение-двух-сторон-statcompare-v1": {
+      "id": "движок-общие-сравнение-двух-сторон-statcompare-v1",
+      "path": "./src/engine/common/StatCompare/v1/StatCompare.stories.tsx",
+      "name": "StatCompare",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatCompare",
+        "exportName": "StatCompare",
+        "filePath": "src/engine/common/StatCompare/v1/StatCompare.tsx",
+        "props": {
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "CompareRow[]",
+              "element": {
+                "name": "CompareRow"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatCompareProps",
+              "fileName": "src/engine/common/StatCompare/v1/StatCompare.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatCompare/v1/StatCompare.tsx"
+              }
+            ]
+          },
+          "head": {
+            "name": "head",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatCompareProps",
+              "fileName": "src/engine/common/StatCompare/v1/StatCompare.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatCompare/v1/StatCompare.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatCompareProps",
+              "fileName": "src/engine/common/StatCompare/v1/StatCompare.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatCompare/v1/StatCompare.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CompareRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CompareRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CompareRow[]"
+            }
+          }
+        },
+        "head": {
+          "name": "head",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

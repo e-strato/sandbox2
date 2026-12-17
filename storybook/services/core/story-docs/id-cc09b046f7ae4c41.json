@@ -1,0 +1,130 @@
+{
+  "components": {
+    "движок-матч-карта-лог-событий-eventlog-v4": {
+      "id": "движок-матч-карта-лог-событий-eventlog-v4",
+      "name": "EventLog",
+      "path": "./src/engine/match/EventLog/v4/EventLog.stories.tsx",
+      "import": "import { EventLog } from './EventLog';\nimport { MAP_OF_STATE } from '@/match/data/gold';",
+      "stories": {
+        "движок-матч-карта-лог-событий-eventlog-v4--live": {
+          "id": "движок-матч-карта-лог-событий-eventlog-v4--live",
+          "name": "Live · 33′",
+          "snippet": "const Live = () => (\n  <EventLog\n    map={MAP_OF_STATE.live.map}\n    now={MAP_OF_STATE.live.t}\n    moment={null}\n  />\n);",
+          "template": [
+            "const Live = () => (\n  <EventLog",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={MAP_OF_STATE.live.map}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={MAP_OF_STATE.live.t}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "moment",
+              "text": "\n    moment={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "now",
+                "moment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-карта-лог-событий-eventlog-v4--первые12": {
+          "id": "движок-матч-карта-лог-событий-eventlog-v4--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => (\n  <EventLog\n    map={MAP_OF_STATE.live12.map}\n    now={MAP_OF_STATE.live12.t}\n    moment={null}\n  />\n);",
+          "template": [
+            "const Первые12 = () => (\n  <EventLog",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={MAP_OF_STATE.live12.map}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={MAP_OF_STATE.live12.t}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "moment",
+              "text": "\n    moment={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "now",
+                "moment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-карта-лог-событий-eventlog-v4--после": {
+          "id": "движок-матч-карта-лог-событий-eventlog-v4--после",
+          "name": "После карты",
+          "snippet": "const После = () => (\n  <EventLog\n    map={MAP_OF_STATE.post.map}\n    now={MAP_OF_STATE.post.t}\n    moment={null}\n  />\n);",
+          "template": [
+            "const После = () => (\n  <EventLog",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={MAP_OF_STATE.post.map}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={MAP_OF_STATE.post.t}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "moment",
+              "text": "\n    moment={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "now",
+                "moment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,218 @@
+{
+  "components": {
+    "ядро-атомы-позиция-position-v1": {
+      "id": "ядро-атомы-позиция-position-v1",
+      "path": "./src/atoms/Position/v1/Position.stories.tsx",
+      "name": "Position",
+      "description": "Позиция игрока 1–5 — плашка в углу иконки героя (лаба gs-match-2/_dr3.js + w-bottom/_wb.css: wb-r3).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Position",
+        "exportName": "Position",
+        "filePath": "src/atoms/Position/v1/Position.tsx",
+        "props": {
+          "pos": {
+            "name": "pos",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PositionProps",
+              "fileName": "src/atoms/Position/v1/Position.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Position/v1/Position.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"warn\" | \"bad\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"bad\""
+                }
+              ]
+            },
+            "description": "Цвет цифры: ok — подходит (зелёный), warn — спорно, bad — не подходит / отсчёт (сверка ДС 07.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PositionProps",
+              "fileName": "src/atoms/Position/v1/Position.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Position/v1/Position.tsx"
+              }
+            ]
+          },
+          "num": {
+            "name": "num",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Цифры моноширинные, жирнее, шире — для меняющихся чисел (отсчёт возрождения)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PositionProps",
+              "fileName": "src/atoms/Position/v1/Position.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Position/v1/Position.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                }
+              ]
+            },
+            "description": "sm — 12 вместо 14 (иконка героя 24 на телефоне)",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "PositionProps",
+              "fileName": "src/atoms/Position/v1/Position.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Position/v1/Position.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PositionProps",
+              "fileName": "src/atoms/Position/v1/Position.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Position/v1/Position.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "pos": {
+          "name": "pos",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Цвет цифры: ok — подходит (зелёный), warn — спорно, bad — не подходит / отсчёт (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"warn\" | \"bad\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "warn",
+              "bad"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"warn\" | \"bad\""
+            }
+          }
+        },
+        "num": {
+          "name": "num",
+          "description": "Цифры моноширинные, жирнее, шире — для меняющихся чисел (отсчёт возрождения)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "sm — 12 вместо 14 (иконка героя 24 на телефоне)",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

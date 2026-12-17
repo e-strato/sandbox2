@@ -1,0 +1,98 @@
+{
+  "components": {
+    "ядро-атомы-сторона-карты-sidetag-v1": {
+      "id": "ядро-атомы-сторона-карты-sidetag-v1",
+      "path": "./src/atoms/SideTag/v1/SideTag.stories.tsx",
+      "name": "SideTag",
+      "description": "Сторона карты плашкой — «Radiant» зелёным, «Dire» красным, подложка цветом стороны (драфт движка, лаба match-draft v19, 09.12).\nПодсказка — что за сторона. В Figma атома пока нет (tags: no-figma).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SideTag",
+        "exportName": "SideTag",
+        "filePath": "src/atoms/SideTag/v1/SideTag.tsx",
+        "props": {
+          "side": {
+            "name": "side",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"radiant\" | \"dire\"",
+              "value": [
+                {
+                  "value": "\"radiant\""
+                },
+                {
+                  "value": "\"dire\""
+                }
+              ]
+            },
+            "description": "Сторона команды на карте",
+            "defaultValue": null,
+            "parent": {
+              "name": "SideTagProps",
+              "fileName": "src/atoms/SideTag/v1/SideTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SideTag/v1/SideTag.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SideTagProps",
+              "fileName": "src/atoms/SideTag/v1/SideTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SideTag/v1/SideTag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "side": {
+          "name": "side",
+          "description": "Сторона команды на карте",
+          "type": {
+            "required": true,
+            "raw": "\"radiant\" | \"dire\"",
+            "name": "enum",
+            "value": [
+              "radiant",
+              "dire"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"radiant\" | \"dire\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

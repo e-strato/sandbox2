@@ -1,0 +1,198 @@
+{
+  "components": {
+    "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2": {
+      "id": "архив-сайт-общие-новости-плашка-«новая-новость»-pill-v2",
+      "path": "./src/common/News/Pill/v2/NewsPill.stories.tsx",
+      "name": "NewsPill",
+      "description": "Плашка «Новая новость ↑» (лаба widget-news v69 calm + v73 pl: 'logos'): новая новость не сдвигает ленту — встаёт выше видимого, сверху въезжает плашка; нажал — лента уезжает к ней.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NewsPill",
+        "exportName": "NewsPill",
+        "filePath": "src/common/News/Pill/v2/NewsPill.tsx",
+        "props": {
+          "on": {
+            "name": "on",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Видна (въезжает сверху)",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsPillProps",
+              "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+              }
+            ]
+          },
+          "logos": {
+            "name": "logos",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Лого команд стопкой слева",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "NewsPillProps",
+              "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+              }
+            ]
+          },
+          "count": {
+            "name": "count",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сколько новых: 1 — «Новая новость», больше — «N новых»",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "NewsPillProps",
+              "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Свой текст вместо «Новая новость» (прогнозы движка, 18.11: «Новый прогноз»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsPillProps",
+              "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsPillProps",
+              "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/News/Pill/v2/NewsPill.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "on": {
+          "name": "on",
+          "description": "Видна (въезжает сверху)",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "logos": {
+          "name": "logos",
+          "description": "Лого команд стопкой слева",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "count": {
+          "name": "count",
+          "description": "Сколько новых: 1 — «Новая новость», больше — «N новых»",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "Свой текст вместо «Новая новость» (прогнозы движка, 18.11: «Новый прогноз»)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

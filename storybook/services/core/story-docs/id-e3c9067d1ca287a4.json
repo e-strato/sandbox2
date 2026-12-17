@@ -1,0 +1,152 @@
+{
+  "components": {
+    "ядро-атомы-метка-tier-tiertag-v2": {
+      "id": "ядро-атомы-метка-tier-tiertag-v2",
+      "name": "TierTag",
+      "path": "./src/atoms/TierTag/v2/TierTag.stories.tsx",
+      "import": "import { TierTag } from './TierTag';",
+      "stories": {
+        "ядро-атомы-метка-tier-tiertag-v2--tier-1": {
+          "id": "ядро-атомы-метка-tier-tiertag-v2--tier-1",
+          "name": "Tier 1",
+          "snippet": "const Tier1 = () => <TierTag tier={1} />;",
+          "template": [
+            "const Tier1 = () => <TierTag",
+            {
+              "kind": "attr",
+              "arg": "tier",
+              "text": " tier={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tier"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-метка-tier-tiertag-v2--tier-2": {
+          "id": "ядро-атомы-метка-tier-tiertag-v2--tier-2",
+          "name": "Tier 2",
+          "snippet": "const Tier2 = () => <TierTag tier={2} />;",
+          "template": [
+            "const Tier2 = () => <TierTag",
+            {
+              "kind": "attr",
+              "arg": "tier",
+              "text": " tier={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tier"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-метка-tier-tiertag-v2--tier-3": {
+          "id": "ядро-атомы-метка-tier-tiertag-v2--tier-3",
+          "name": "Tier 3",
+          "snippet": "const Tier3 = () => <TierTag tier={3} />;",
+          "template": [
+            "const Tier3 = () => <TierTag",
+            {
+              "kind": "attr",
+              "arg": "tier",
+              "text": " tier={3}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tier"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-метка-tier-tiertag-v2--серая": {
+          "id": "ядро-атомы-метка-tier-tiertag-v2--серая",
+          "name": "Серая",
+          "snippet": "const Серая = () => <TierTag tier={1} fill={false} />;",
+          "template": [
+            "const Серая = () => <TierTag",
+            {
+              "kind": "attr",
+              "arg": "tier",
+              "text": " tier={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tier",
+                "fill"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-метка-tier-tiertag-v2--маленькая": {
+          "id": "ядро-атомы-метка-tier-tiertag-v2--маленькая",
+          "name": "Маленькая",
+          "snippet": "const Маленькая = () => <TierTag tier={1} size=\"sm\" />;",
+          "template": [
+            "const Маленькая = () => <TierTag",
+            {
+              "kind": "attr",
+              "arg": "tier",
+              "text": " tier={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tier",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "ядро-атомы-флаг-flag-v1": {
+      "id": "ядро-атомы-флаг-flag-v1",
+      "name": "Flag",
+      "path": "./src/atoms/Flag/v1/Flag.stories.tsx",
+      "import": "import { Flag } from './Flag';",
+      "stories": {
+        "ядро-атомы-флаг-flag-v1--россия": {
+          "id": "ядро-атомы-флаг-flag-v1--россия",
+          "name": "Россия",
+          "snippet": "const Россия = () => <Flag src={img('widget-participants/img/flag-ru.png')} />;",
+          "template": [
+            "const Россия = () => <Flag src={img('widget-participants/img/flag-ru.png')} />;"
+          ]
+        },
+        "ядро-атомы-флаг-flag-v1--нет": {
+          "id": "ядро-атомы-флаг-flag-v1--нет",
+          "name": "Нет флага",
+          "snippet": "const Нет = () => <Flag />;",
+          "template": [
+            "const Нет = () => <Flag",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

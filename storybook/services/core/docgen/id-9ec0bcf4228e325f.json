@@ -1,0 +1,147 @@
+{
+  "components": {
+    "движок-расписание-значок-игры-gameicon-v1": {
+      "id": "движок-расписание-значок-игры-gameicon-v1",
+      "path": "./src/engine/schedule/GameIcon/v1/GameIcon.stories.tsx",
+      "name": "GameIcon",
+      "description": "Значок игры — в фильтре расписания и на карточках турниров.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GameIcon",
+        "exportName": "GameIcon",
+        "filePath": "src/engine/schedule/GameIcon/v1/GameIcon.tsx",
+        "props": {
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"dota2\" | \"cs2\" | \"lol\" | \"val\" | \"mlbb\"",
+              "value": [
+                {
+                  "value": "\"dota2\""
+                },
+                {
+                  "value": "\"cs2\""
+                },
+                {
+                  "value": "\"lol\""
+                },
+                {
+                  "value": "\"val\""
+                },
+                {
+                  "value": "\"mlbb\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GameIconProps",
+              "fileName": "src/engine/schedule/GameIcon/v1/GameIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/GameIcon/v1/GameIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "GameIconProps",
+              "fileName": "src/engine/schedule/GameIcon/v1/GameIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/GameIcon/v1/GameIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GameIconProps",
+              "fileName": "src/engine/schedule/GameIcon/v1/GameIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/GameIcon/v1/GameIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "game": {
+          "name": "game",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"dota2\" | \"cs2\" | \"lol\" | \"val\" | \"mlbb\"",
+            "name": "enum",
+            "value": [
+              "dota2",
+              "cs2",
+              "lol",
+              "val",
+              "mlbb"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dota2\" | \"cs2\" | \"lol\" | \"val\" | \"mlbb\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

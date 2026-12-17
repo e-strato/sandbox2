@@ -1,0 +1,88 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-эта-серия-series-v1": {
+      "id": "архив-сайт-матч-статистика-эта-серия-series-v1",
+      "name": "Series",
+      "path": "./src/match/Stats/Series/v1/Series.stories.tsx",
+      "import": "import { Series } from './Series';",
+      "stories": {
+        "архив-сайт-матч-статистика-эта-серия-series-v1--первые12": {
+          "id": "архив-сайт-матч-статистика-эта-серия-series-v1--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Series state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <Series",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-эта-серия-series-v1--live": {
+          "id": "архив-сайт-матч-статистика-эта-серия-series-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Series state=\"live\" />;",
+          "template": [
+            "const Live = () => <Series",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-статистика-эта-серия-series-v1--после": {
+          "id": "архив-сайт-матч-статистика-эта-серия-series-v1--после",
+          "name": "После",
+          "snippet": "const После = () => <Series state=\"post\" />;",
+          "template": [
+            "const После = () => <Series",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

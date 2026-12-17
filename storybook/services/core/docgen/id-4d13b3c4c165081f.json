@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-герой-обложка-herocover-v1": {
+      "id": "движок-герой-обложка-herocover-v1",
+      "path": "./src/engine/hero/HeroCover/v1/HeroCover.stories.tsx",
+      "name": "HeroCover",
+      "description": "Шапка-обложка героя (PageCover v1, лаба page-banner v22, 154-33; вместо HeroBanner v1): арт во весь рост слева без рамки, иконка мини-карты перед названием;\nярлыки — атрибут (точкой его цвета), тип атаки, главная роль; плитки — винрейт и пикрейт в пабликах, три атрибута с приростом;\n«О герое» — роли, здоровье, мана, урон, броня, скорость, дальность. Нет данных героя — обычная HeroHeader.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroCover",
+        "exportName": "HeroCover",
+        "filePath": "src/engine/hero/HeroCover/v1/HeroCover.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroCoverProps",
+              "fileName": "src/engine/hero/HeroCover/v1/HeroCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroCover/v1/HeroCover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

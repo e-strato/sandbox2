@@ -1,0 +1,45 @@
+{
+  "components": {
+    "ядро-таблица-ячейка-cell-v4": {
+      "id": "ядро-таблица-ячейка-cell-v4",
+      "name": "Cellv4",
+      "path": "./src/common/Table/Cell/v4/Cell.stories.tsx",
+      "import": "import { Cell, SlotView } from './Cell';\nimport { Mini, SpecCard, SpecGrid } from '@/common/Table/v2/Spec';\nimport { Row } from '@/common/Table/Row';",
+      "stories": {
+        "ядро-таблица-ячейка-cell-v4--слоты": {
+          "id": "ядро-таблица-ячейка-cell-v4--слоты",
+          "name": "Слоты",
+          "snippet": "const Слоты = () => <Slots />;",
+          "template": [
+            "const Слоты = () => <Slots />;"
+          ]
+        },
+        "ядро-таблица-ячейка-cell-v4--сборки": {
+          "id": "ядро-таблица-ячейка-cell-v4--сборки",
+          "name": "Сборки",
+          "snippet": "const Сборки = () => <Built />;",
+          "template": [
+            "const Сборки = () => <Built />;"
+          ]
+        },
+        "ядро-таблица-ячейка-cell-v4--конструктор": {
+          "id": "ядро-таблица-ячейка-cell-v4--конструктор",
+          "name": "Конструктор",
+          "snippet": "const Конструктор = (a) => <div style={{ width: 420 }}><Builder {...a} /></div>;",
+          "template": [
+            "const Конструктор = (a) => <div style={{ width: 420 }}><Builder {...a} /></div>;"
+          ]
+        },
+        "ядро-таблица-ячейка-cell-v4--состояния": {
+          "id": "ядро-таблица-ячейка-cell-v4--состояния",
+          "name": "Состояния",
+          "snippet": "const Состояния = () => (\n  <SpecGrid cols={4}>\n    {STATES.map((x) => (\n      <SpecCard key={x.name} name={x.name} code={x.code} rule={x.rule}>\n        <Mini width={120}>{x.even && <Row><Cell spec={{ main: { t: 'num', value: 1 } }} /></Row>}<Row forceState={x.rowHover ? 'hover' : undefined}><Cell spec={{ main: { t: 'num', value: 850 } }} sorted={x.sorted} hover={x.hover} /></Row></Mini>\n      </SpecCard>\n    ))}\n  </SpecGrid>\n);",
+          "template": [
+            "const Состояния = () => (\n  <SpecGrid cols={4}>\n    {STATES.map((x) => (\n      <SpecCard key={x.name} name={x.name} code={x.code} rule={x.rule}>\n        <Mini width={120}>{x.even && <Row><Cell spec={{ main: { t: 'num', value: 1 } }} /></Row>}<Row forceState={x.rowHover ? 'hover' : undefined}><Cell spec={{ main: { t: 'num', value: 850 } }} sorted={x.sorted} hover={x.hover} /></Row></Mini>\n      </SpecCard>\n    ))}\n  </SpecGrid>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

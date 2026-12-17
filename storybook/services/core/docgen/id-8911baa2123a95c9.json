@@ -1,0 +1,108 @@
+{
+  "components": {
+    "движок-страницы-вход-v2": {
+      "id": "движок-страницы-вход-v2",
+      "path": "./src/engine/pages/Login/v2/LoginPage.stories.tsx",
+      "name": "LoginPage",
+      "description": "Страница входа v2 — закрытая бета, вход только через Telegram (лаба login v11, задача 204-10). Ни к чему не подключена.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoginPage",
+        "exportName": "LoginPage",
+        "filePath": "src/engine/pages/Login/v2/LoginPage.tsx",
+        "props": {
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"login\" | \"code\" | \"tg\"",
+              "value": [
+                {
+                  "value": "\"login\""
+                },
+                {
+                  "value": "\"code\""
+                },
+                {
+                  "value": "\"tg\""
+                }
+              ]
+            },
+            "description": "с какого шага открыть (для историй и песочницы)",
+            "defaultValue": {
+              "value": "'login'"
+            },
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+              }
+            ]
+          },
+          "onDone": {
+            "name": "onDone",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "вошёл или зарегистрировался — дальше открывается сайт",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "step": {
+          "name": "step",
+          "description": "с какого шага открыть (для историй и песочницы)",
+          "type": {
+            "required": false,
+            "raw": "\"login\" | \"code\" | \"tg\"",
+            "name": "enum",
+            "value": [
+              "login",
+              "code",
+              "tg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"login\" | \"code\" | \"tg\""
+            },
+            "defaultValue": {
+              "summary": "'login'"
+            }
+          }
+        },
+        "onDone": {
+          "name": "onDone",
+          "description": "вошёл или зарегистрировался — дальше открывается сайт",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-команда-плитки-teamtiles-v1": {
+      "id": "движок-команда-плитки-teamtiles-v1",
+      "name": "TeamTiles",
+      "path": "./src/engine/team/TeamTiles/v1/TeamTiles.stories.tsx",
+      "import": "import { TeamTiles } from './TeamTiles';",
+      "stories": {
+        "движок-команда-плитки-teamtiles-v1--spirit": {
+          "id": "движок-команда-плитки-teamtiles-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamTiles t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamTiles t={team('team-spirit')} />;"
+          ]
+        },
+        "движок-команда-плитки-teamtiles-v1--liquid": {
+          "id": "движок-команда-плитки-teamtiles-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamTiles t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamTiles t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

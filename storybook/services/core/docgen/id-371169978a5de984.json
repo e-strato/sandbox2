@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-движок-команда-турнир-teamtournament-v1": {
+      "id": "архив-движок-команда-турнир-teamtournament-v1",
+      "path": "./src/engine/team/TeamTournament/v1/TeamTournament.stories.tsx",
+      "name": "TeamTournament",
+      "description": "Страница команды движка (концепт) — «Турнир». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamTournament",
+        "exportName": "TeamTournament",
+        "filePath": "src/engine/team/TeamTournament/v1/TeamTournament.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamTournamentProps",
+              "fileName": "src/engine/team/TeamTournament/v1/TeamTournament.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamTournament/v1/TeamTournament.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

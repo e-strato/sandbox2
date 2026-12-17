@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-движок-команда-шапка-teamheader-v1": {
+      "id": "архив-движок-команда-шапка-teamheader-v1",
+      "name": "TeamHeader",
+      "path": "./src/engine/team/TeamHeader/v1/TeamHeader.stories.tsx",
+      "import": "import { TeamHeader } from './TeamHeader';",
+      "stories": {
+        "архив-движок-команда-шапка-teamheader-v1--spirit": {
+          "id": "архив-движок-команда-шапка-teamheader-v1--spirit",
+          "name": "Team Spirit · идёт матч",
+          "snippet": "const Spirit = () => <TeamHeader t={team('team-spirit')} />;",
+          "template": [
+            "const Spirit = () => <TeamHeader t={team('team-spirit')} />;"
+          ]
+        },
+        "архив-движок-команда-шапка-teamheader-v1--liquid": {
+          "id": "архив-движок-команда-шапка-teamheader-v1--liquid",
+          "name": "Team Liquid",
+          "snippet": "const Liquid = () => <TeamHeader t={team('team-liquid')} />;",
+          "template": [
+            "const Liquid = () => <TeamHeader t={team('team-liquid')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

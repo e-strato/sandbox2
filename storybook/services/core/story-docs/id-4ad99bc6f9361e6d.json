@@ -1,0 +1,78 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-все-герои-heroboard-v1": {
+      "id": "движок-расписание-карточка-матча-все-герои-heroboard-v1",
+      "name": "HeroBoard",
+      "path": "./src/engine/schedule/LiveCard/HeroBoard/v1/HeroBoard.stories.tsx",
+      "import": "import { HeroBoard } from './HeroBoard';\nimport { heroesOf, bansOf } from '@/engine/schedule/liveData';",
+      "stories": {
+        "движок-расписание-карточка-матча-все-герои-heroboard-v1--идёт": {
+          "id": "движок-расписание-карточка-матча-все-герои-heroboard-v1--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => (\n  <HeroBoard picks={[heroesOf(m, 0), heroesOf(m, 1)]} bans={bansOf(m).flat()} />\n);",
+          "template": [
+            "const Идёт = () => (\n  <HeroBoard",
+            {
+              "kind": "attr",
+              "arg": "picks",
+              "text": " picks={[heroesOf(m, 0), heroesOf(m, 1)]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "bans",
+              "text": " bans={bansOf(m).flat()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "picks",
+                "bans"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `m` could not be resolved statically."
+        },
+        "движок-расписание-карточка-матча-все-герои-heroboard-v1--додрафта": {
+          "id": "движок-расписание-карточка-матча-все-герои-heroboard-v1--додрафта",
+          "name": "До драфта",
+          "snippet": "const ДоДрафта = () => <HeroBoard picks={[[], []]} bans={[]} />;",
+          "template": [
+            "const ДоДрафта = () => <HeroBoard",
+            {
+              "kind": "attr",
+              "arg": "picks",
+              "text": " picks={[[], []]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "bans",
+              "text": " bans={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "picks",
+                "bans"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

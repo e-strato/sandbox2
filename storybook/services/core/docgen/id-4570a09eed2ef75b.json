@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-движок-команда-шапка-teamheader-v1": {
+      "id": "архив-движок-команда-шапка-teamheader-v1",
+      "path": "./src/engine/team/TeamHeader/v1/TeamHeader.stories.tsx",
+      "name": "TeamHeader",
+      "description": "‼️ Устарело (07.12): на страницах сайта не стоит — архив.  Страница команды движка (концепт) — «Шапка». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamHeader",
+        "exportName": "TeamHeader",
+        "filePath": "src/engine/team/TeamHeader/v1/TeamHeader.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamHeaderProps",
+              "fileName": "src/engine/team/TeamHeader/v1/TeamHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamHeader/v1/TeamHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "components": {
+    "движок-герой-обложка-herocover-v1": {
+      "id": "движок-герой-обложка-herocover-v1",
+      "name": "HeroCover",
+      "path": "./src/engine/hero/HeroCover/v1/HeroCover.stories.tsx",
+      "import": "import { HeroCover } from './HeroCover';",
+      "stories": {
+        "движок-герой-обложка-herocover-v1--a": {
+          "id": "движок-герой-обложка-herocover-v1--a",
+          "name": "Earth Spirit",
+          "snippet": "const A = () => <HeroCover h={hero('earth_spirit')} />;",
+          "template": [
+            "const A = () => <HeroCover h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-обложка-herocover-v1--b": {
+          "id": "движок-герой-обложка-herocover-v1--b",
+          "name": "Hoodwink",
+          "snippet": "const B = () => <HeroCover h={hero('hoodwink')} />;",
+          "template": [
+            "const B = () => <HeroCover h={hero('hoodwink')} />;"
+          ]
+        },
+        "движок-герой-обложка-herocover-v1--телефон": {
+          "id": "движок-герой-обложка-herocover-v1--телефон",
+          "name": "Телефон · Earth Spirit",
+          "snippet": "const Телефон = () => <HeroCover h={hero('earth_spirit')} />;",
+          "template": [
+            "const Телефон = () => <HeroCover h={hero('earth_spirit')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

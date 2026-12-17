@@ -1,0 +1,91 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1": {
+      "id": "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1",
+      "name": "EventFeed",
+      "path": "./src/engine/schedule/LiveCard/EventFeed/v1/EventFeed.stories.tsx",
+      "import": "import { EventFeed } from './EventFeed';",
+      "stories": {
+        "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1--идёт": {
+          "id": "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <EventFeed m={M('f-1')} />;",
+          "template": [
+            "const Идёт = () => <EventFeed",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={M('f-1')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `M` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1--доматча": {
+          "id": "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <EventFeed m={M('f-s3')} />;",
+          "template": [
+            "const ДоМатча = () => <EventFeed",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={M('f-s3')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `M` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1--завершён": {
+          "id": "архив-движок-расписание-карточка-матча-лента-событий-eventfeed-v1--завершён",
+          "name": "Завершён",
+          "snippet": "const Завершён = () => <EventFeed m={M('f-d1')} />;",
+          "template": [
+            "const Завершён = () => <EventFeed",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={M('f-d1')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `M` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

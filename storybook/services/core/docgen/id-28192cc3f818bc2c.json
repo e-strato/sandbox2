@@ -1,0 +1,90 @@
+{
+  "components": {
+    "движок-игрок-активность-playeractivity-v1": {
+      "id": "движок-игрок-активность-playeractivity-v1",
+      "path": "./src/engine/player/PlayerActivity/v1/PlayerActivity.stories.tsx",
+      "name": "PlayerActivity",
+      "description": "Страница игрока движка (концепт) — «Активность». Стоит на странице игрока v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerActivity",
+        "exportName": "PlayerActivity",
+        "filePath": "src/engine/player/PlayerActivity/v1/PlayerActivity.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "PlayerView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerActivityProps",
+              "fileName": "src/engine/player/PlayerActivity/v1/PlayerActivity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerActivity/v1/PlayerActivity.tsx"
+              }
+            ]
+          },
+          "weeks": {
+            "name": "weeks",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "PlayerActivityProps",
+              "fileName": "src/engine/player/PlayerActivity/v1/PlayerActivity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerActivity/v1/PlayerActivity.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayerView"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayerView"
+            }
+          }
+        },
+        "weeks": {
+          "name": "weeks",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "components": {
+    "архив-ядро-атомы-сегмент-segment-v1": {
+      "id": "архив-ядро-атомы-сегмент-segment-v1",
+      "name": "Живой",
+      "path": "./src/atoms/Segment/v1/Segment.stories.tsx",
+      "import": "import { Segment } from './Segment';",
+      "stories": {
+        "архив-ядро-атомы-сегмент-segment-v1--обычный": {
+          "id": "архив-ядро-атомы-сегмент-segment-v1--обычный",
+          "name": "Обычный",
+          "snippet": "const Обычный = () => (\n  <Segment\n    options={[{ value: 'w', label: 'Неделя' }, { value: 'm', label: 'Месяц' }]}\n    value=\"w\"\n  />\n);",
+          "template": [
+            "const Обычный = () => (\n  <Segment",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[{ value: 'w', label: 'Неделя' }, { value: 'm', label: 'Месяц' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"w\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "value"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-ядро-атомы-сегмент-segment-v1--навсюширину": {
+          "id": "архив-ядро-атомы-сегмент-segment-v1--навсюширину",
+          "name": "На всю ширину",
+          "snippet": "const НаВсюШирину = () => (\n  <Segment\n    options={[{ value: 'w', label: 'Неделя' }, { value: 'm', label: 'Месяц' }]}\n    value=\"w\"\n    fill\n  />\n);",
+          "template": [
+            "const НаВсюШирину = () => (\n  <Segment",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[{ value: 'w', label: 'Неделя' }, { value: 'm', label: 'Месяц' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"w\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "value",
+                "fill"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-ядро-атомы-сегмент-segment-v1--маленький": {
+          "id": "архив-ядро-атомы-сегмент-segment-v1--маленький",
+          "name": "Маленький",
+          "snippet": "const Маленький = () => (\n  <Segment\n    options={[{ value: 'w', label: 'Неделя' }, { value: 'm', label: 'Месяц' }]}\n    value=\"m\"\n    size=\"sm\"\n  />\n);",
+          "template": [
+            "const Маленький = () => (\n  <Segment",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[{ value: 'w', label: 'Неделя' }, { value: 'm', label: 'Месяц' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"m\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "value",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

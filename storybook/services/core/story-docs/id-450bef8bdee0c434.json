@@ -1,0 +1,102 @@
+{
+  "components": {
+    "ядро-атомы-счёт-серии-scorebadge-v1": {
+      "id": "ядро-атомы-счёт-серии-scorebadge-v1",
+      "name": "ScoreBadge",
+      "path": "./src/atoms/ScoreBadge/v1/ScoreBadge.stories.tsx",
+      "import": "import { ScoreBadge } from './ScoreBadge';",
+      "stories": {
+        "ядро-атомы-счёт-серии-scorebadge-v1--счёт": {
+          "id": "ядро-атомы-счёт-серии-scorebadge-v1--счёт",
+          "name": "Счёт",
+          "snippet": "const Счёт = () => <ScoreBadge value={1} title=\"Карты\" />;",
+          "template": [
+            "const Счёт = () => <ScoreBadge",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Карты\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "title"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-счёт-серии-scorebadge-v1--проиграл": {
+          "id": "ядро-атомы-счёт-серии-scorebadge-v1--проиграл",
+          "name": "Проиграл",
+          "snippet": "const Проиграл = () => <ScoreBadge value={0} muted />;",
+          "template": [
+            "const Проиграл = () => <ScoreBadge",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "muted",
+              "text": " muted",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "muted"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-счёт-серии-scorebadge-v1--неначался": {
+          "id": "ядро-атомы-счёт-серии-scorebadge-v1--неначался",
+          "name": "Не начался",
+          "snippet": "const НеНачался = () => <ScoreBadge value={null} />;",
+          "template": [
+            "const НеНачался = () => <ScoreBadge",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

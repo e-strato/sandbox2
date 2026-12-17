@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-команда-плитки-teamtiles-v1": {
+      "id": "движок-команда-плитки-teamtiles-v1",
+      "path": "./src/engine/team/TeamTiles/v1/TeamTiles.stories.tsx",
+      "name": "TeamTiles",
+      "description": "Страница команды движка (концепт) — «Плитки». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamTiles",
+        "exportName": "TeamTiles",
+        "filePath": "src/engine/team/TeamTiles/v1/TeamTiles.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamTilesProps",
+              "fileName": "src/engine/team/TeamTiles/v1/TeamTiles.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamTiles/v1/TeamTiles.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "components": {
+    "ядро-особые-трансляции-streamsbutton-v2": {
+      "id": "ядро-особые-трансляции-streamsbutton-v2",
+      "name": "StreamsButton",
+      "path": "./src/common/StreamsButton/v2/StreamsButton.stories.tsx",
+      "import": "import { StreamsButton } from './StreamsButton';",
+      "stories": {
+        "ядро-особые-трансляции-streamsbutton-v2--обычная": {
+          "id": "ядро-особые-трансляции-streamsbutton-v2--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => <StreamsButton list={[...LIST]} live={false} />;",
+          "template": [
+            "const Обычная = () => <StreamsButton",
+            {
+              "kind": "attr",
+              "arg": "list",
+              "text": " list={[...LIST]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "live",
+              "text": " live={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "list",
+                "live"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `LIST` could not be resolved statically."
+        },
+        "ядро-особые-трансляции-streamsbutton-v2--идёт": {
+          "id": "ядро-особые-трансляции-streamsbutton-v2--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <StreamsButton list={[...LIST]} live />;",
+          "template": [
+            "const Идёт = () => <StreamsButton",
+            {
+              "kind": "attr",
+              "arg": "list",
+              "text": " list={[...LIST]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "live",
+              "text": " live",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "list",
+                "live"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `LIST` could not be resolved statically."
+        },
+        "ядро-особые-трансляции-streamsbutton-v2--один": {
+          "id": "ядро-особые-трансляции-streamsbutton-v2--один",
+          "name": "Один канал",
+          "snippet": "const Один = () => <StreamsButton list={[LIST[0]]} live={false} />;",
+          "template": [
+            "const Один = () => <StreamsButton",
+            {
+              "kind": "attr",
+              "arg": "list",
+              "text": " list={[LIST[0]]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "live",
+              "text": " live={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "list",
+                "live"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `LIST` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

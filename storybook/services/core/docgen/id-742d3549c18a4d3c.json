@@ -1,0 +1,99 @@
+{
+  "components": {
+    "движок-турнир-обложка-tourcover-v1": {
+      "id": "движок-турнир-обложка-tourcover-v1",
+      "path": "./src/engine/tournament/TourCover/v1/TourCover.stories.tsx",
+      "name": "TourCover",
+      "description": "Шапка-обложка турнира (PageCover v1, лаба page-banner v22, 154-33): тир рядом с названием; ярлыки — статус («● Идёт · плей-офф» / «Прошёл»), даты, тип;\nплитки — призовой фонд, команд, стадия; «О турнире» — сведения и этапы. Трансляций нет (134-13: они у матча).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TourCover",
+        "exportName": "TourCover",
+        "filePath": "src/engine/tournament/TourCover/v1/TourCover.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCoverProps",
+              "fileName": "src/engine/tournament/TourCover/v1/TourCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/TourCover/v1/TourCover.tsx"
+              }
+            ]
+          },
+          "nav": {
+            "name": "nav",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCoverProps",
+              "fileName": "src/engine/tournament/TourCover/v1/TourCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/TourCover/v1/TourCover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "nav": {
+          "name": "nav",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

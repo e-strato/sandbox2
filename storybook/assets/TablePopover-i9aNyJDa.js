@@ -1,0 +1,1 @@
+import{j as p}from"./iframe-CxpHMuHj.js";import{P as t}from"./Popover-DY9TmVmj.js";/* empty css                     */function i({kind:o,children:r,...e}){return p.jsx(t,{...e,bare:!0,className:"table-popover table-popover--"+o,children:r})}export{i as T};

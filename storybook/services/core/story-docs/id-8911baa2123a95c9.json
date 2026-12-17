@@ -1,0 +1,88 @@
+{
+  "components": {
+    "движок-страницы-вход-v2": {
+      "id": "движок-страницы-вход-v2",
+      "name": "LoginPage",
+      "path": "./src/engine/pages/Login/v2/LoginPage.stories.tsx",
+      "import": "import { LoginPage } from './LoginPage';",
+      "stories": {
+        "движок-страницы-вход-v2--вход": {
+          "id": "движок-страницы-вход-v2--вход",
+          "name": "Вход",
+          "snippet": "const Вход = () => <LoginPage step=\"login\" />;",
+          "template": [
+            "const Вход = () => <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step=\"login\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-вход-v2--кодприглашения": {
+          "id": "движок-страницы-вход-v2--кодприглашения",
+          "name": "Регистрация: код",
+          "snippet": "const КодПриглашения = () => <LoginPage step=\"code\" />;",
+          "template": [
+            "const КодПриглашения = () => <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step=\"code\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-вход-v2--telegram": {
+          "id": "движок-страницы-вход-v2--telegram",
+          "name": "Регистрация: Telegram",
+          "snippet": "const Telegram = () => <LoginPage step=\"tg\" />;",
+          "template": [
+            "const Telegram = () => <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step=\"tg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

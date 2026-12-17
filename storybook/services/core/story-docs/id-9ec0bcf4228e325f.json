@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-расписание-значок-игры-gameicon-v1": {
+      "id": "движок-расписание-значок-игры-gameicon-v1",
+      "name": "GameIcon",
+      "path": "./src/engine/schedule/GameIcon/v1/GameIcon.stories.tsx",
+      "import": "import { GameIcon } from './GameIcon';",
+      "stories": {
+        "движок-расписание-значок-игры-gameicon-v1--dota-2": {
+          "id": "движок-расписание-значок-игры-gameicon-v1--dota-2",
+          "name": "Dota 2",
+          "snippet": "const Dota2 = () => <GameIcon game=\"dota2\" size={16} />;",
+          "template": [
+            "const Dota2 = () => <GameIcon",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"dota2\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={16}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-значок-игры-gameicon-v1--все": {
+          "id": "движок-расписание-значок-игры-gameicon-v1--все",
+          "name": "Все игры · 16 и 24",
+          "snippet": "const Все = () => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, max-content) 1fr', gap: '12px 16px', alignItems: 'center', font: 'var(--type-caption-1)', color: 'var(--c-text-2)' }}>\n  {GAMES.map((g) => [<GameIcon key={g.id + 16} game={g.id} size={16} />, <GameIcon key={g.id + 24} game={g.id} size={24} />, <span key={g.id}>{g.name}</span>])}\n</div>;",
+          "template": [
+            "const Все = () => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, max-content) 1fr', gap: '12px 16px', alignItems: 'center', font: 'var(--type-caption-1)', color: 'var(--c-text-2)' }}>\n  {GAMES.map((g) => [<GameIcon key={g.id + 16} game={g.id} size={16} />, <GameIcon key={g.id + 24} game={g.id} size={24} />, <span key={g.id}>{g.name}</span>])}\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,158 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-matchcard-v2": {
+      "id": "архив-движок-расписание-карточка-матча-matchcard-v2",
+      "name": "MatchCard",
+      "path": "./src/engine/schedule/MatchCard/v2/MatchCard.stories.tsx",
+      "import": "import { MatchCard, MatchCardSkeleton } from './MatchCard';",
+      "stories": {
+        "архив-движок-расписание-карточка-матча-matchcard-v2--live": {
+          "id": "архив-движок-расписание-карточка-матча-matchcard-v2--live",
+          "name": "Live",
+          "snippet": "const Live = () => <MatchCard m={first((m) => m.state === 'live')} />;",
+          "template": [
+            "const Live = () => <MatchCard",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={first((m) => m.state === 'live')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `first` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-matchcard-v2--скоро": {
+          "id": "архив-движок-расписание-карточка-матча-matchcard-v2--скоро",
+          "name": "Скоро",
+          "snippet": "const Скоро = () => <MatchCard m={first((m) => m.state === 'soon')} />;",
+          "template": [
+            "const Скоро = () => <MatchCard",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={first((m) => m.state === 'soon')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `first` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-matchcard-v2--напоминание": {
+          "id": "архив-движок-расписание-карточка-матча-matchcard-v2--напоминание",
+          "name": "Скоро · напомнить включено",
+          "snippet": "const Напоминание = () => (\n  <MatchCard m={first((m) => m.state === 'soon')} reminded />\n);",
+          "template": [
+            "const Напоминание = () => (\n  <MatchCard",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={first((m) => m.state === 'soon')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "reminded",
+              "text": " reminded",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m",
+                "reminded"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `first` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-matchcard-v2--ждёт": {
+          "id": "архив-движок-расписание-карточка-матча-matchcard-v2--ждёт",
+          "name": "Ждёт соперника",
+          "snippet": "const Ждёт = () => <MatchCard m={first((m) => m.state === 'tba')} />;",
+          "template": [
+            "const Ждёт = () => <MatchCard",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={first((m) => m.state === 'tba')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `first` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-matchcard-v2--итог": {
+          "id": "архив-движок-расписание-карточка-матча-matchcard-v2--итог",
+          "name": "Итог",
+          "snippet": "const Итог = () => <MatchCard m={first((m) => m.state === 'done')} />;",
+          "template": [
+            "const Итог = () => <MatchCard",
+            {
+              "kind": "attr",
+              "arg": "m",
+              "text": " m={first((m) => m.state === 'done')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "m"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `first` could not be resolved statically."
+        },
+        "архив-движок-расписание-карточка-матча-matchcard-v2--загрузка": {
+          "id": "архив-движок-расписание-карточка-матча-matchcard-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <MatchCardSkeleton />;",
+          "template": [
+            "const Загрузка = () => <MatchCardSkeleton />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

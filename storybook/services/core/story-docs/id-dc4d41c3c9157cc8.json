@@ -1,0 +1,88 @@
+{
+  "components": {
+    "архив-движок-страницы-вход-v1": {
+      "id": "архив-движок-страницы-вход-v1",
+      "name": "LoginPage",
+      "path": "./src/engine/pages/Login/v1/LoginPage.stories.tsx",
+      "import": "import { LoginPage } from './LoginPage';",
+      "stories": {
+        "архив-движок-страницы-вход-v1--вход": {
+          "id": "архив-движок-страницы-вход-v1--вход",
+          "name": "Вход",
+          "snippet": "const Вход = () => <LoginPage step=\"login\" />;",
+          "template": [
+            "const Вход = () => <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step=\"login\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-вход-v1--кодприглашения": {
+          "id": "архив-движок-страницы-вход-v1--кодприглашения",
+          "name": "Регистрация: код",
+          "snippet": "const КодПриглашения = () => <LoginPage step=\"code\" />;",
+          "template": [
+            "const КодПриглашения = () => <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step=\"code\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-вход-v1--логинипароль": {
+          "id": "архив-движок-страницы-вход-v1--логинипароль",
+          "name": "Регистрация: логин и пароль",
+          "snippet": "const ЛогинИПароль = () => <LoginPage step=\"creds\" />;",
+          "template": [
+            "const ЛогинИПароль = () => <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step=\"creds\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,105 @@
+{
+  "components": {
+    "движок-общие-обложка-pagecover-v3": {
+      "id": "движок-общие-обложка-pagecover-v3",
+      "name": "PageCover",
+      "path": "./src/engine/common/PageCover/v3/PageCover.stories.tsx",
+      "import": "import { CoverDot, PageCover } from './PageCover';",
+      "stories": {
+        "движок-общие-обложка-pagecover-v3--компьютер": {
+          "id": "движок-общие-обложка-pagecover-v3--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => (\n  <PageCover\n    crumbs={['Главная', 'Команды', 'Team Spirit']}\n    title=\"Team Spirit\"\n    chips={[<CoverDot cls=\"is-live\" text=\"Live · playoffs\" />, 'Россия', 'Рейтинг #3']}\n    about={{ label: 'О команде', body: 'Основана в 2015 году. Чемпион TI 2021 и TI 2023.' }}\n  />\n);",
+          "template": [
+            "const Компьютер = () => (\n  <PageCover",
+            {
+              "kind": "attr",
+              "arg": "crumbs",
+              "text": "\n    crumbs={['Главная', 'Команды', 'Team Spirit']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Team Spirit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "chips",
+              "text": "\n    chips={[<CoverDot cls=\"is-live\" text=\"Live · playoffs\" />, 'Россия', 'Рейтинг #3']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "about",
+              "text": "\n    about={{ label: 'О команде', body: 'Основана в 2015 году. Чемпион TI 2021 и TI 2023.' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "crumbs",
+                "title",
+                "chips",
+                "about"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-общие-обложка-pagecover-v3--телефон": {
+          "id": "движок-общие-обложка-pagecover-v3--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => (\n  <PageCover\n    crumbs={['Главная', 'Команды', 'Team Spirit']}\n    title=\"Team Spirit\"\n    chips={[<CoverDot cls=\"is-live\" text=\"Live · playoffs\" />, 'Россия', 'Рейтинг #3']}\n    about={{ label: 'О команде', body: 'Основана в 2015 году. Чемпион TI 2021 и TI 2023.' }}\n  />\n);",
+          "template": [
+            "const Телефон = () => (\n  <PageCover",
+            {
+              "kind": "attr",
+              "arg": "crumbs",
+              "text": "\n    crumbs={['Главная', 'Команды', 'Team Spirit']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Team Spirit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "chips",
+              "text": "\n    chips={[<CoverDot cls=\"is-live\" text=\"Live · playoffs\" />, 'Россия', 'Рейтинг #3']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "about",
+              "text": "\n    about={{ label: 'О команде', body: 'Основана в 2015 году. Чемпион TI 2021 и TI 2023.' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "crumbs",
+                "title",
+                "chips",
+                "about"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

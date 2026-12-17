@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-расписание-карточки-турниров-tourcards-v1": {
+      "id": "движок-расписание-карточки-турниров-tourcards-v1",
+      "name": "TourCardsv1",
+      "path": "./src/engine/schedule/TourCards/v1/TourCards.stories.tsx",
+      "import": "import { TourCards } from './TourCards';",
+      "stories": {
+        "движок-расписание-карточки-турниров-tourcards-v1--все": {
+          "id": "движок-расписание-карточки-турниров-tourcards-v1--все",
+          "name": "Все турниры",
+          "snippet": "const Все = () => <Demo />;",
+          "template": [
+            "const Все = () => <Demo />;"
+          ]
+        },
+        "движок-расписание-карточки-турниров-tourcards-v1--ещё": {
+          "id": "движок-расписание-карточки-турниров-tourcards-v1--ещё",
+          "name": "С карточкой «Ещё N»",
+          "snippet": "const Ещё = () => <Demo more={5} />;",
+          "template": [
+            "const Ещё = () => <Demo more={5} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

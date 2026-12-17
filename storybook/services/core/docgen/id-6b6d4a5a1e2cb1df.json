@@ -1,0 +1,148 @@
+{
+  "components": {
+    "архив-сайт-новости-колонки-матча-matchcolumns-v1": {
+      "id": "архив-сайт-новости-колонки-матча-matchcolumns-v1",
+      "path": "./src/news/MatchColumns/v1/MatchColumns.stories.tsx",
+      "name": "MatchColumns",
+      "description": "Выбран матч — вместо «Главного» три колонки: «Обе команды · команда · команда», по 6 свежих (лаба .n2-sp, w-news-match v12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchColumns",
+        "exportName": "MatchColumns",
+        "filePath": "src/news/MatchColumns/v1/MatchColumns.tsx",
+        "props": {
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "MatchColumn[]",
+              "element": {
+                "name": "MatchColumn"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchColumnsProps",
+              "fileName": "src/news/MatchColumns/v1/MatchColumns.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/MatchColumns/v1/MatchColumns.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: loading — три колонки заглушками · error — «Не удалось загрузить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "MatchColumnsProps",
+              "fileName": "src/news/MatchColumns/v1/MatchColumns.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/MatchColumns/v1/MatchColumns.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchColumnsProps",
+              "fileName": "src/news/MatchColumns/v1/MatchColumns.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/MatchColumns/v1/MatchColumns.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "columns": {
+          "name": "columns",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "MatchColumn[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MatchColumn"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MatchColumn[]"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: loading — три колонки заглушками · error — «Не удалось загрузить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

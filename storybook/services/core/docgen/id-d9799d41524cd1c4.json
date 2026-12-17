@@ -1,0 +1,299 @@
+{
+  "components": {
+    "движок-общие-фильтр-турниров-tourfilter-v1": {
+      "id": "движок-общие-фильтр-турниров-tourfilter-v1",
+      "path": "./src/engine/common/TourFilter/v1/TourFilter.stories.tsx",
+      "name": "TourFilter",
+      "description": "Блок фильтров списка турниров движка v1 — «Календарь / Прошедшие» · лента брендов · «Месяц / Год», выбрал бренд — плашка турнира со стрелками (лаба tours-cal-26 v17, дирижёр 26.11).\n Страницы: список турниров; для расписания — тот же блок (125-4). Данные истории — пример.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TourFilter",
+        "exportName": "TourFilter",
+        "filePath": "src/engine/common/TourFilter/v1/TourFilter.tsx",
+        "props": {
+          "brands": {
+            "name": "brands",
+            "required": true,
+            "type": {
+              "name": "TourFilterBrand[]",
+              "element": {
+                "name": "TourFilterBrand"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          },
+          "brand": {
+            "name": "brand",
+            "required": true,
+            "type": {
+              "name": "string | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          },
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "string | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(brand: string | null, tour: string | null) => void"
+            },
+            "description": "выбор: бренд (null — «Все») и его турнир",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          },
+          "lead": {
+            "name": "lead",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "слева от ленты — «Календарь / Прошедшие»",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          },
+          "trail": {
+            "name": "trail",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "справа — «Месяц / Год»",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          },
+          "pin": {
+            "name": "pin",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "показывать плашку выбранного турнира (в «Годе» — нет)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          },
+          "tint": {
+            "name": "tint",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "лого выбранного бренда — цветом турнира (у расписания — нет: выбранный просто тёмным, как сегмент; дирижёр 26.11)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TourFilterProps",
+              "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourFilter/v1/TourFilter.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "brands": {
+          "name": "brands",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TourFilterBrand[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourFilterBrand"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourFilterBrand[]"
+            }
+          }
+        },
+        "brand": {
+          "name": "brand",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "выбор: бренд (null — «Все») и его турнир",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(brand: string | null, tour: string | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(brand: string | null, tour: string | null) => void"
+            }
+          }
+        },
+        "lead": {
+          "name": "lead",
+          "description": "слева от ленты — «Календарь / Прошедшие»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "trail": {
+          "name": "trail",
+          "description": "справа — «Месяц / Год»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "pin": {
+          "name": "pin",
+          "description": "показывать плашку выбранного турнира (в «Годе» — нет)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "tint": {
+          "name": "tint",
+          "description": "лого выбранного бренда — цветом турнира (у расписания — нет: выбранный просто тёмным, как сегмент; дирижёр 26.11)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "components": {
+    "ядро-таблица-зоны": {
+      "id": "ядро-таблица-зоны",
+      "name": "GroupZonesTable",
+      "path": "./src/common/DataTable/v5/Zones.stories.tsx",
+      "import": "import { GroupZonesTable, UniverseCross } from './examples';",
+      "stories": {
+        "ядро-таблица-зоны--выбрано": {
+          "id": "ядро-таблица-зоны--выбрано",
+          "name": "Выбрано",
+          "snippet": "const Выбрано = () => <GroupZonesTable />;",
+          "template": [
+            "const Выбрано = () => <GroupZonesTable",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Выбрано (дирижёр 17.11, v9): слабый фон + кружок места, разделитель — чёрная плашка 32 с внутренним бордером. Это вид по умолчанию."
+        },
+        "ядро-таблица-зоны--выбранотелефон": {
+          "id": "ядро-таблица-зоны--выбранотелефон",
+          "name": "Выбрано · телефон",
+          "snippet": "const ВыбраноТелефон = () => <GroupZonesTable narrow />;",
+          "template": [
+            "const ВыбраноТелефон = () => <GroupZonesTable",
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "narrow"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-таблица-зоны--конструктор": {
+          "id": "ядро-таблица-зоны--конструктор",
+          "name": "Конструктор",
+          "snippet": "const Конструктор = () => (\n  <GroupZonesTable toneLook=\"bg\" zoneLook=\"line\" tone />\n);",
+          "template": [
+            "const Конструктор = () => (\n  <GroupZonesTable",
+            {
+              "kind": "attr",
+              "arg": "toneLook",
+              "text": " toneLook=\"bg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "zoneLook",
+              "text": " zoneLook=\"line\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "toneLook",
+                "zoneLook",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Конструктор для лабы v2: переключатели фона и черты меняют args в адресе"
+        },
+        "ядро-таблица-зоны--шахматка": {
+          "id": "ядро-таблица-зоны--шахматка",
+          "name": "Шахматка",
+          "snippet": "const Шахматка = (a) => <UniverseCross {...a} />;",
+          "template": [
+            "const Шахматка = (a) => <UniverseCross {...a} />;"
+          ],
+          "description": "v3 — шахматка (Universe Ep. 7, группы «каждый с каждым»)"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,252 @@
+{
+  "components": {
+    "архив-движок-турнир-групповой-этап-groupstage-v1": {
+      "id": "архив-движок-турнир-групповой-этап-groupstage-v1",
+      "path": "./src/engine/tournament/GroupStage/v1/GroupStage.stories.tsx",
+      "name": "GroupStage",
+      "description": "Движок — TI на общей таблице; Universe — пока вид сайта v1 (Ядро/Таблица/Правила).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GroupStage",
+        "exportName": "GroupStage",
+        "filePath": "src/engine/tournament/GroupStage/v1/GroupStage.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupStageProps",
+              "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "GroupStageProps",
+              "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupStageProps",
+              "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+              }
+            ]
+          },
+          "narrow": {
+            "name": "narrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Принудительно телефон (для историй); иначе — по ширине",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupStageProps",
+              "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+              }
+            ]
+          },
+          "cases": {
+            "name": "cases",
+            "required": false,
+            "type": {
+              "name": "TourCases"
+            },
+            "description": "Редкие случаи — снялась, замена, переигровка (лаба rare-cases v9); к данным турнира из базы. Для историй — пример",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupStageProps",
+              "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+              }
+            ]
+          },
+          "head": {
+            "name": "head",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Заголовок узлом — переключатель стадии «Групповой этап / Плей-офф» (лаба rare-cases v4); у групп — в первой, рядом «Группа A»",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupStageProps",
+              "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/GroupStage/v1/GroupStage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "narrow": {
+          "name": "narrow",
+          "description": "Принудительно телефон (для историй); иначе — по ширине",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "cases": {
+          "name": "cases",
+          "description": "Редкие случаи — снялась, замена, переигровка (лаба rare-cases v9); к данным турнира из базы. Для историй — пример",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TourCases"
+          },
+          "table": {
+            "type": {
+              "summary": "TourCases"
+            }
+          }
+        },
+        "head": {
+          "name": "head",
+          "description": "Заголовок узлом — переключатель стадии «Групповой этап / Плей-офф» (лаба rare-cases v4); у групп — в первой, рядом «Группа A»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

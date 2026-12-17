@@ -1,0 +1,66 @@
+{
+  "components": {
+    "архив-движок-турнир-участники-roster-v1": {
+      "id": "архив-движок-турнир-участники-roster-v1",
+      "path": "./src/engine/tournament/Roster/v1/Roster.stories.tsx",
+      "name": "Roster",
+      "description": "«Участники» движка — без раскрытия, состав сразу в строке (лаба tour-roster v7, созвон 20.11: 87-26 … 89-28). Стоит на странице турнира v5.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Roster",
+        "exportName": "Roster",
+        "filePath": "src/engine/tournament/Roster/v1/Roster.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterProps",
+              "fileName": "src/engine/tournament/Roster/v1/Roster.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/Roster/v1/Roster.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

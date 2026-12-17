@@ -1,0 +1,37 @@
+{
+  "components": {
+    "движок-матч-карта-разбор-razbor-v1": {
+      "id": "движок-матч-карта-разбор-razbor-v1",
+      "name": "Razborv1",
+      "path": "./src/engine/match/Razbor/v1/Razbor.stories.tsx",
+      "import": "import { Razbor, RazborProvider } from './Razbor';",
+      "stories": {
+        "движок-матч-карта-разбор-razbor-v1--игрок": {
+          "id": "движок-матч-карта-разбор-razbor-v1--игрок",
+          "name": "Игрок",
+          "snippet": "const Игрок = (a) => <div style={{ width: 360, height: 760, display: 'flex' }}><RazborProvider state={a.state} map={a.map} initial={a.pick}><Razbor /></RazborProvider></div>;",
+          "template": [
+            "const Игрок = (a) => <div style={{ width: 360, height: 760, display: 'flex' }}><RazborProvider state={a.state} map={a.map} initial={a.pick}><Razbor /></RazborProvider></div>;"
+          ]
+        },
+        "движок-матч-карта-разбор-razbor-v1--команда": {
+          "id": "движок-матч-карта-разбор-razbor-v1--команда",
+          "name": "Команда",
+          "snippet": "const Команда = (a) => <div style={{ width: 360, height: 760, display: 'flex' }}><RazborProvider state={a.state} map={a.map} initial={a.pick}><Razbor /></RazborProvider></div>;",
+          "template": [
+            "const Команда = (a) => <div style={{ width: 360, height: 760, display: 'flex' }}><RazborProvider state={a.state} map={a.map} initial={a.pick}><Razbor /></RazborProvider></div>;"
+          ]
+        },
+        "движок-матч-карта-разбор-razbor-v1--герой": {
+          "id": "движок-матч-карта-разбор-razbor-v1--герой",
+          "name": "Герой",
+          "snippet": "const Герой = (a) => <div style={{ width: 360, height: 760, display: 'flex' }}><RazborProvider state={a.state} map={a.map} initial={a.pick}><Razbor /></RazborProvider></div>;",
+          "template": [
+            "const Герой = (a) => <div style={{ width: 360, height: 760, display: 'flex' }}><RazborProvider state={a.state} map={a.map} initial={a.pick}><Razbor /></RazborProvider></div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

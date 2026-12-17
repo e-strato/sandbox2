@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-команда-обложка-teamcover-v1": {
+      "id": "движок-команда-обложка-teamcover-v1",
+      "path": "./src/engine/team/TeamCover/v1/TeamCover.stories.tsx",
+      "name": "TeamCover",
+      "description": "Шапка-обложка команды (PageCover v1, лаба page-banner v22, 154-33): тег рядом с названием; ярлыки — место на TI 2026 (кубком, главное), регион (Европа — флагом ЕС), серии;\nплитки — винрейт карт, на TI 2026, пул героев, средняя карта; «О команде» — регион, год, призовые, путь на TI и ссылки (как TeamHeader v1).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamCover",
+        "exportName": "TeamCover",
+        "filePath": "src/engine/team/TeamCover/v1/TeamCover.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamCoverProps",
+              "fileName": "src/engine/team/TeamCover/v1/TeamCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamCover/v1/TeamCover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamView"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "components": {
+    "архив-сайт-матч-карта-драфт-mapdraft-v2": {
+      "id": "архив-сайт-матч-карта-драфт-mapdraft-v2",
+      "name": "MapDraft",
+      "path": "./src/match/MapDraft/v2/MapDraft.stories.tsx",
+      "import": "import { MapDraft } from './MapDraft';",
+      "stories": {
+        "архив-сайт-матч-карта-драфт-mapdraft-v2--идётдрафт": {
+          "id": "архив-сайт-матч-карта-драфт-mapdraft-v2--идётдрафт",
+          "name": "Идёт драфт",
+          "snippet": "const ИдётДрафт = () => <MapDraft state=\"draft\" />;",
+          "template": [
+            "const ИдётДрафт = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-драфт-mapdraft-v2--всёвыбрано": {
+          "id": "архив-сайт-матч-карта-драфт-mapdraft-v2--всёвыбрано",
+          "name": "Всё выбрано",
+          "snippet": "const ВсёВыбрано = () => <MapDraft state=\"draft\" startStep={24} />;",
+          "template": [
+            "const ВсёВыбрано = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "startStep",
+              "text": " startStep={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "startStep"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-матч-карта-драфт-mapdraft-v2--пикиготовы": {
+          "id": "архив-сайт-матч-карта-драфт-mapdraft-v2--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <MapDraft state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

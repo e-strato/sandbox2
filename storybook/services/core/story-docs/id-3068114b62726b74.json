@@ -1,0 +1,88 @@
+{
+  "components": {
+    "ядро-атомы-возможные-позиции-poscandidates-v1": {
+      "id": "ядро-атомы-возможные-позиции-poscandidates-v1",
+      "name": "PosCandidates",
+      "path": "./src/atoms/PosCandidates/v1/PosCandidates.stories.tsx",
+      "import": "import { PosCandidates } from './PosCandidates';",
+      "stories": {
+        "ядро-атомы-возможные-позиции-poscandidates-v1--несколько": {
+          "id": "ядро-атомы-возможные-позиции-poscandidates-v1--несколько",
+          "name": "Несколько",
+          "snippet": "const Несколько = () => (\n  <PosCandidates roles={[{ pos: 2, p: 0.6 }, { pos: 4, p: 0.25 }, { pos: 1, p: 0.15 }]} />\n);",
+          "template": [
+            "const Несколько = () => (\n  <PosCandidates",
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": " roles={[{ pos: 2, p: 0.6 }, { pos: 4, p: 0.25 }, { pos: 1, p: 0.15 }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "roles"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-возможные-позиции-poscandidates-v1--ясна": {
+          "id": "ядро-атомы-возможные-позиции-poscandidates-v1--ясна",
+          "name": "Ясна",
+          "snippet": "const Ясна = () => <PosCandidates roles={[{ pos: 3, p: 0.95 }]} />;",
+          "template": [
+            "const Ясна = () => <PosCandidates",
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": " roles={[{ pos: 3, p: 0.95 }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "roles"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-возможные-позиции-poscandidates-v1--неизвестно": {
+          "id": "ядро-атомы-возможные-позиции-poscandidates-v1--неизвестно",
+          "name": "Неизвестно",
+          "snippet": "const Неизвестно = () => <PosCandidates roles={null} />;",
+          "template": [
+            "const Неизвестно = () => <PosCandidates",
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": " roles={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "roles"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,229 @@
+{
+  "components": {
+    "ядро-атомы-вкладки-tabs-v1": {
+      "id": "ядро-атомы-вкладки-tabs-v1",
+      "path": "./src/atoms/Tabs/v1/Tabs.stories.tsx",
+      "name": "Живой",
+      "description": "Вкладки-сегмент с подвижной подложкой: выбранную подсвечивает плашка, при смене она переезжает к новой\n(лаба w-header-3/_hd3.css + _hd3.js, HD3_SLIDE; ряд w-series/_ws.css, ws-tabs1). Не Segment: у того нет плашки, другой фон и размеры.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tabs",
+        "exportName": "Tabs",
+        "filePath": "src/atoms/Tabs/v1/Tabs.tsx",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "TabsOption<V>[]",
+              "element": {
+                "name": "TabsOption<V>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string | number",
+              "declared": "V"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(v: V) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Ширина каждой вкладки, px (в лабе — 112)",
+            "defaultValue": {
+              "value": "112"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Tabs/v1/Tabs.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "V extends string | number"
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TabsOption<V>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TabsOption<V>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TabsOption<V>[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(v: V) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: V) => void"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Ширина каждой вкладки, px (в лабе — 112)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "112"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

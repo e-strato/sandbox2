@@ -1,0 +1,18 @@
+{
+  "components": {
+    "движок-профиль-настройки-profilesettings-v1": {
+      "id": "движок-профиль-настройки-profilesettings-v1",
+      "path": "./src/engine/profile/ProfileSettings/v1/ProfileSettings.stories.tsx",
+      "name": "ProfileSettings",
+      "description": "Профиль пользователя движка (концепт) — «Настройки». Стоит на странице профиля v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProfileSettings",
+        "exportName": "ProfileSettings",
+        "filePath": "src/engine/profile/ProfileSettings/v1/ProfileSettings.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

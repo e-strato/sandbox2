@@ -1,0 +1,30 @@
+{
+  "components": {
+    "движок-страницы-команды-v2": {
+      "id": "движок-страницы-команды-v2",
+      "name": "TeamsListPage",
+      "path": "./src/engine/pages/TeamsList/v2/TeamsListPage.stories.tsx",
+      "import": "import { TeamsListPage } from './TeamsListPage';",
+      "stories": {
+        "движок-страницы-команды-v2--команды": {
+          "id": "движок-страницы-команды-v2--команды",
+          "name": "Команды",
+          "snippet": "const Команды = () => <TeamsListPage />;",
+          "template": [
+            "const Команды = () => <TeamsListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

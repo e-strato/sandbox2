@@ -1,0 +1,127 @@
+{
+  "components": {
+    "архив-движок-турнир-сетка-плей-офф-bracket-v4": {
+      "id": "архив-движок-турнир-сетка-плей-офф-bracket-v4",
+      "name": "Bracket",
+      "path": "./src/engine/tournament/Bracket/v4/Bracket.stories.tsx",
+      "import": "import { Bracket } from './Bracket';\nimport { DEMO_CASES } from '@/tournament/data/cases-demo';",
+      "stories": {
+        "архив-движок-турнир-сетка-плей-офф-bracket-v4--ti": {
+          "id": "архив-движок-турнир-сетка-плей-офф-bracket-v4--ti",
+          "name": "TI 2026 · идёт",
+          "snippet": "const TI = () => <Bracket tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <Bracket",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-сетка-плей-офф-bracket-v4--ссылки": {
+          "id": "архив-движок-турнир-сетка-плей-офф-bracket-v4--ссылки",
+          "name": "Карточка — ссылка на матч",
+          "snippet": "const Ссылки = () => (\n  <Bracket tour=\"ti\" matchHref={(m) => '#match-' + m.letter} />\n);",
+          "template": [
+            "const Ссылки = () => (\n  <Bracket",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchHref",
+              "text": " matchHref={(m) => '#match-' + m.letter}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "matchHref"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-турнир-сетка-плей-офф-bracket-v4--снялась": {
+          "id": "архив-движок-турнир-сетка-плей-офф-bracket-v4--снялась",
+          "name": "TI 2026 · команда снялась (тех. победа)",
+          "snippet": "const Снялась = () => <Bracket tour=\"ti\" cases={DEMO_CASES.tiPlayoffOut} />;",
+          "template": [
+            "const Снялась = () => <Bracket",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.tiPlayoffOut}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-сетка-плей-офф-bracket-v4--universe": {
+          "id": "архив-движок-турнир-сетка-плей-офф-bracket-v4--universe",
+          "name": "Universe Ep. 7 · сыгран",
+          "snippet": "const Universe = () => <Bracket tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <Bracket",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

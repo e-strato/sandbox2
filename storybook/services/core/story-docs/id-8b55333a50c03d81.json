@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-герой-стороны-herosides-v1": {
+      "id": "движок-герой-стороны-herosides-v1",
+      "name": "HeroSides",
+      "path": "./src/engine/hero/HeroSides/v1/HeroSides.stories.tsx",
+      "import": "import { HeroSides } from './HeroSides';",
+      "stories": {
+        "движок-герой-стороны-herosides-v1--earth-spirit": {
+          "id": "движок-герой-стороны-herosides-v1--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroSides h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroSides h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-стороны-herosides-v1--treant": {
+          "id": "движок-герой-стороны-herosides-v1--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroSides h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroSides h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

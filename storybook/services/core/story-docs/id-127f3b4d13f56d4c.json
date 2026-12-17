@@ -1,0 +1,145 @@
+{
+  "components": {
+    "ядро-атомы-хлебные-крошки-breadcrumbs-v2": {
+      "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2",
+      "name": "Breadcrumbs",
+      "path": "./src/atoms/Breadcrumbs/v2/Breadcrumbs.stories.tsx",
+      "import": "import { Breadcrumbs } from './Breadcrumbs';",
+      "stories": {
+        "ядро-атомы-хлебные-крошки-breadcrumbs-v2--матч": {
+          "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2--матч",
+          "name": "Матч",
+          "snippet": "const Матч = () => (\n  <Breadcrumbs items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026', href: '#' }, { label: 'PARIVISION — Team Spirit' }]} />\n);",
+          "template": [
+            "const Матч = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026', href: '#' }, { label: 'PARIVISION — Team Spirit' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-хлебные-крошки-breadcrumbs-v2--турнир": {
+          "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2--турнир",
+          "name": "Турнир",
+          "snippet": "const Турнир = () => (\n  <Breadcrumbs items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026' }]} />\n);",
+          "template": [
+            "const Турнир = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-хлебные-крошки-breadcrumbs-v2--игрок": {
+          "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2--игрок",
+          "name": "Игрок",
+          "snippet": "const Игрок = () => (\n  <Breadcrumbs items={[{ label: 'Игроки', href: '#' }, { label: 'Team Spirit', href: '#' }, { label: 'Yatoro' }]} />\n);",
+          "template": [
+            "const Игрок = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ label: 'Игроки', href: '#' }, { label: 'Team Spirit', href: '#' }, { label: 'Yatoro' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-хлебные-крошки-breadcrumbs-v2--черезслэш": {
+          "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2--черезслэш",
+          "name": "Через «/»",
+          "snippet": "const ЧерезСлэш = () => (\n  <Breadcrumbs\n    items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026', href: '#' }, { label: 'PARIVISION — Team Spirit' }]}\n    separator=\"/\"\n  />\n);",
+          "template": [
+            "const ЧерезСлэш = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026', href: '#' }, { label: 'PARIVISION — Team Spirit' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "separator",
+              "text": "\n    separator=\"/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "separator"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "ядро-атомы-хлебные-крошки-breadcrumbs-v2--длинная": {
+          "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2--длинная",
+          "name": "Длинная — обрезка",
+          "snippet": "const Длинная = () => (\n  <Breadcrumbs items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026', href: '#' }, { label: 'PARIVISION — Team Spirit · Верхняя сетка, полуфинал' }]} />\n);",
+          "template": [
+            "const Длинная = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ label: 'Турниры', href: '#' }, { label: 'The International 2026', href: '#' }, { label: 'PARIVISION — Team Spirit · Верхняя сетка, полуфинал' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

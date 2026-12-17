@@ -1,0 +1,346 @@
+{
+  "components": {
+    "движок-турниры-таблица-tourstable-v2": {
+      "id": "движок-турниры-таблица-tourstable-v2",
+      "path": "./src/engine/tournaments/ToursTable/v2/ToursTable.stories.tsx",
+      "name": "ToursTable",
+      "description": "Таблица турниров — даты, турнир тегом, стадия, участники, место, призовые; фильтр. На странице «Список турниров» — прошедшие (bare, без фильтра). Данные — снимок базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToursTable",
+        "exportName": "ToursTable",
+        "filePath": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx",
+        "props": {
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "TourRow[]",
+              "element": {
+                "name": "TourRow"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Турниры Dota 2'"
+            },
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(t: TourRow) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "narrow": {
+            "name": "narrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "filter": {
+            "name": "filter",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "bare": {
+            "name": "bare",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          },
+          "actionsBelow": {
+            "name": "actionsBelow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToursTableProps",
+              "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/ToursTable/v2/ToursTable.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TourRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourRow[]"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Турниры Dota 2'"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: TourRow) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: TourRow) => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            }
+          }
+        },
+        "narrow": {
+          "name": "narrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "filter": {
+          "name": "filter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "bare": {
+          "name": "bare",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "actionsBelow": {
+          "name": "actionsBelow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "components": {
+    "ядро-атомы-иконка-героя-heroicon-v1": {
+      "id": "ядро-атомы-иконка-героя-heroicon-v1",
+      "name": "HeroIcon",
+      "path": "./src/atoms/HeroIcon/v1/HeroIcon.stories.tsx",
+      "import": "import { HeroIcon } from './HeroIcon';",
+      "stories": {
+        "ядро-атомы-иконка-героя-heroicon-v1--спозицией": {
+          "id": "ядро-атомы-иконка-героя-heroicon-v1--спозицией",
+          "name": "С позицией",
+          "snippet": "const СПозицией = () => <HeroIcon hero=\"sven\" pos={1} />;",
+          "template": [
+            "const СПозицией = () => <HeroIcon",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"sven\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pos",
+              "text": " pos={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "pos"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-иконка-героя-heroicon-v1--портрет": {
+          "id": "ядро-атомы-иконка-героя-heroicon-v1--портрет",
+          "name": "Портрет",
+          "snippet": "const Портрет = () => <HeroIcon hero=\"kez\" look=\"portrait\" pos={null} />;",
+          "template": [
+            "const Портрет = () => <HeroIcon",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"kez\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": " look=\"portrait\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pos",
+              "text": " pos={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "look",
+                "pos"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-иконка-героя-heroicon-v1--пусто": {
+          "id": "ядро-атомы-иконка-героя-heroicon-v1--пусто",
+          "name": "Не выбран",
+          "snippet": "const Пусто = () => <HeroIcon hero={null} pos={null} />;",
+          "template": [
+            "const Пусто = () => <HeroIcon",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero={null}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pos",
+              "text": " pos={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "pos"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-иконка-героя-heroicon-v1--крупно": {
+          "id": "ядро-атомы-иконка-героя-heroicon-v1--крупно",
+          "name": "Крупно",
+          "snippet": "const Крупно = () => <HeroIcon hero=\"invoker\" size={48} />;",
+          "template": [
+            "const Крупно = () => <HeroIcon",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"invoker\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={48}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-иконка-героя-heroicon-v1--полоса": {
+          "id": "ядро-атомы-иконка-героя-heroicon-v1--полоса",
+          "name": "Портрет полосой 44×25",
+          "snippet": "const Полоса = () => (\n  <HeroIcon hero=\"faceless_void\" look=\"portrait\" w={44} h={25} />\n);",
+          "template": [
+            "const Полоса = () => (\n  <HeroIcon",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"faceless_void\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": " look=\"portrait\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "w",
+              "text": " w={44}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "h",
+              "text": " h={25}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "look",
+                "w",
+                "h"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "ядро-атомы-иконка-героя-heroicon-v1--бан": {
+          "id": "ядро-атомы-иконка-героя-heroicon-v1--бан",
+          "name": "Бан",
+          "snippet": "const Бан = () => <HeroIcon hero=\"puck\" look=\"portrait\" w={28} h={16} ban />;",
+          "template": [
+            "const Бан = () => <HeroIcon",
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": " hero=\"puck\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "look",
+              "text": " look=\"portrait\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "w",
+              "text": " w={28}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "h",
+              "text": " h={16}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ban",
+              "text": " ban",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hero",
+                "look",
+                "w",
+                "h",
+                "ban"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

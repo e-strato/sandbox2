@@ -1,0 +1,70 @@
+{
+  "components": {
+    "ядро-атомы-плашка-статуса-statusplate-v1": {
+      "id": "ядро-атомы-плашка-статуса-statusplate-v1",
+      "name": "StatusPlate",
+      "path": "./src/atoms/StatusPlate/v1/StatusPlate.stories.tsx",
+      "import": "import { StatusPlate } from './StatusPlate';",
+      "stories": {
+        "ядро-атомы-плашка-статуса-statusplate-v1--героивыбраны": {
+          "id": "ядро-атомы-плашка-статуса-statusplate-v1--героивыбраны",
+          "name": "Герои выбраны",
+          "snippet": "const ГероиВыбраны = () => <StatusPlate>Герои выбраны</StatusPlate>;",
+          "template": [
+            "const ГероиВыбраны = () => <StatusPlate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Герои выбраны"
+            },
+            "</StatusPlate>;"
+          ]
+        },
+        "ядро-атомы-плашка-статуса-statusplate-v1--скрыта": {
+          "id": "ядро-атомы-плашка-статуса-statusplate-v1--скрыта",
+          "name": "Скрыта",
+          "snippet": "const Скрыта = () => <StatusPlate on={false}>Герои выбраны</StatusPlate>;",
+          "template": [
+            "const Скрыта = () => <StatusPlate",
+            {
+              "kind": "attr",
+              "arg": "on",
+              "text": " on={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "on",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Герои выбраны"
+            },
+            "</StatusPlate>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,283 @@
+{
+  "components": {
+    "ядро-атомы-форма-form-v1": {
+      "id": "ядро-атомы-форма-form-v1",
+      "path": "./src/atoms/Form/v1/Form.stories.tsx",
+      "name": "Form",
+      "description": "Атом «Форма» (сверка ДС 07.12): последние матчи точками.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Form",
+        "exportName": "Form",
+        "filePath": "src/atoms/Form/v1/Form.tsx",
+        "props": {
+          "res": {
+            "name": "res",
+            "required": true,
+            "type": {
+              "name": "FormResult[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"d\" | \"ff\" | \"l\" | \"n\" | \"w\"",
+                "value": [
+                  {
+                    "value": "\"d\""
+                  },
+                  {
+                    "value": "\"ff\""
+                  },
+                  {
+                    "value": "\"l\""
+                  },
+                  {
+                    "value": "\"n\""
+                  },
+                  {
+                    "value": "\"w\""
+                  }
+                ]
+              }
+            },
+            "description": "Итоги по порядку: w — победа, l — поражение, d — ничья, ff — тех (пустой кружок), n — матча нет («–»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/v1/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Form/v1/Form.tsx"
+              }
+            ]
+          },
+          "of": {
+            "name": "of",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Всегда столько ячеек: недостающие — «–» (форма всегда 5 — начальник 16.11)",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/v1/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Form/v1/Form.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                }
+              ]
+            },
+            "description": "md — точка 8 (таблицы), sm — 6 (карточка матча)",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/v1/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Form/v1/Form.tsx"
+              }
+            ]
+          },
+          "empty": {
+            "name": "empty",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"dash\" | \"dot\"",
+              "value": [
+                {
+                  "value": "\"dash\""
+                },
+                {
+                  "value": "\"dot\""
+                }
+              ]
+            },
+            "description": "Нет матча: dash — «–» (таблицы), dot — серая точка (карточка матча, дирижёр 09.12)",
+            "defaultValue": {
+              "value": "'dash'"
+            },
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/v1/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Form/v1/Form.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Своя подпись для скринридера; по умолчанию — список итогов",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/v1/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Form/v1/Form.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/v1/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Form/v1/Form.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "res": {
+          "name": "res",
+          "description": "Итоги по порядку: w — победа, l — поражение, d — ничья, ff — тех (пустой кружок), n — матча нет («–»)",
+          "type": {
+            "required": true,
+            "raw": "FormResult[]",
+            "name": "array",
+            "value": {
+              "raw": "\"d\" | \"ff\" | \"l\" | \"n\" | \"w\"",
+              "name": "enum",
+              "value": [
+                "d",
+                "ff",
+                "l",
+                "n",
+                "w"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "FormResult[]"
+            }
+          }
+        },
+        "of": {
+          "name": "of",
+          "description": "Всегда столько ячеек: недостающие — «–» (форма всегда 5 — начальник 16.11)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "md — точка 8 (таблицы), sm — 6 (карточка матча)",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "empty": {
+          "name": "empty",
+          "description": "Нет матча: dash — «–» (таблицы), dot — серая точка (карточка матча, дирижёр 09.12)",
+          "type": {
+            "required": false,
+            "raw": "\"dash\" | \"dot\"",
+            "name": "enum",
+            "value": [
+              "dash",
+              "dot"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dash\" | \"dot\""
+            },
+            "defaultValue": {
+              "summary": "'dash'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Своя подпись для скринридера; по умолчанию — список итогов",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

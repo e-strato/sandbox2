@@ -1,0 +1,56 @@
+{
+  "components": {
+    "ядро-иконки-icon-v1": {
+      "id": "ядро-иконки-icon-v1",
+      "name": "Icon",
+      "path": "./src/atoms/Icon/v1/Icon.stories.tsx",
+      "import": "import { Icon } from './Icon';",
+      "stories": {
+        "ядро-иконки-icon-v1--одна": {
+          "id": "ядро-иконки-icon-v1--одна",
+          "name": "Одна",
+          "snippet": "const Одна = () => <Icon name=\"chevron-right\" />;",
+          "template": [
+            "const Одна = () => <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"chevron-right\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-иконки-icon-v1--все": {
+          "id": "ядро-иконки-icon-v1--все",
+          "name": "Все",
+          "snippet": "const Все = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 112px)', gap: 8, color: 'var(--c-text)' }}>\n    {ICON_NAMES.map((n) => (\n      <div key={n} style={{ display: 'grid', justifyItems: 'center', gap: 8, padding: 12, borderRadius: 8, background: 'var(--c-surface-2)' }}>\n        <Icon name={n} />\n        <small style={{ font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>{n}</small>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Все = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 112px)', gap: 8, color: 'var(--c-text)' }}>\n    {ICON_NAMES.map((n) => (\n      <div key={n} style={{ display: 'grid', justifyItems: 'center', gap: 8, padding: 12, borderRadius: 8, background: 'var(--c-surface-2)' }}>\n        <Icon name={n} />\n        <small style={{ font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>{n}</small>\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Весь реестр: размер — как в компоненте-источнике"
+        },
+        "ядро-иконки-icon-v1--размер16": {
+          "id": "ядро-иконки-icon-v1--размер16",
+          "name": "Размер 16",
+          "snippet": "const Размер16 = () => <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, width: 520, color: 'var(--c-text-2)' }}>{ICON_NAMES.map((n) => <Icon key={n} name={n} size={16} />)}</div>;",
+          "template": [
+            "const Размер16 = () => <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, width: 520, color: 'var(--c-text-2)' }}>{ICON_NAMES.map((n) => <Icon key={n} name={n} size={16} />)}</div>;"
+          ],
+          "description": "Один размер для всех — 16 px"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,190 @@
+{
+  "components": {
+    "engine-tournament-formatbracket-v1-formatbracket": {
+      "id": "engine-tournament-formatbracket-v1-formatbracket",
+      "path": "./src/engine/tournament/FormatBracket/v1/FormatBracket.stories.tsx",
+      "name": "FormatBracket",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormatBracket",
+        "exportName": "FormatBracket",
+        "filePath": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "FBracket"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+              }
+            ]
+          },
+          "info": {
+            "name": "info",
+            "required": true,
+            "type": {
+              "name": "[string, string][]",
+              "element": {
+                "name": "[string, string]"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+              }
+            ]
+          },
+          "head": {
+            "name": "head",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+              }
+            ]
+          },
+          "onMatch": {
+            "name": "onMatch",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v1/FormatBracket.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "FBracket"
+          },
+          "table": {
+            "type": {
+              "summary": "FBracket"
+            }
+          }
+        },
+        "info": {
+          "name": "info",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "[string, string][]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "[string, string]"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "[string, string][]"
+            }
+          }
+        },
+        "head": {
+          "name": "head",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onMatch": {
+          "name": "onMatch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

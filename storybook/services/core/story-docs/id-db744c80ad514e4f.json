@@ -1,0 +1,21 @@
+{
+  "components": {
+    "архив-движок-турниры-календарь-calendar-v10": {
+      "id": "архив-движок-турниры-календарь-calendar-v10",
+      "name": "Calendar",
+      "path": "./src/engine/tournaments/Calendar/v10/Calendar.stories.tsx",
+      "import": "import { Calendar } from './Calendar';",
+      "stories": {
+        "архив-движок-турниры-календарь-calendar-v10--месяц": {
+          "id": "архив-движок-турниры-календарь-calendar-v10--месяц",
+          "name": "Текущий месяц",
+          "snippet": "const Месяц = () => <Calendar rows={rows()} play={play()} today={{}} now={now()} />;",
+          "template": [
+            "const Месяц = () => <Calendar rows={rows()} play={play()} today={{}} now={now()} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

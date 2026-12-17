@@ -1,0 +1,604 @@
+{
+  "components": {
+    "ядро-атомы-иконка-героя-heroicon-v1": {
+      "id": "ядро-атомы-иконка-героя-heroicon-v1",
+      "path": "./src/atoms/HeroIcon/v1/HeroIcon.stories.tsx",
+      "name": "HeroIcon",
+      "description": "Иконка героя из базы (DB.hero) — с плашкой позиции в углу (лаба gs-match-2/_dr3.js .d3-i).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroIcon",
+        "exportName": "HeroIcon",
+        "filePath": "src/atoms/HeroIcon/v1/HeroIcon.tsx",
+        "props": {
+          "hero": {
+            "name": "hero",
+            "required": false,
+            "type": {
+              "name": "string | number | null | undefined"
+            },
+            "description": "герой — id OpenDota или ключ базы ('sven'); нет — пустой слот (герой ещё не выбран)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "look": {
+            "name": "look",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"icon\" | \"portrait\"",
+              "value": [
+                {
+                  "value": "\"icon\""
+                },
+                {
+                  "value": "\"portrait\""
+                }
+              ]
+            },
+            "description": "icon — квадратная иконка (gs-match/img/heroes/icon/), portrait — портрет героя, обрезан в квадрат",
+            "defaultValue": {
+              "value": "'icon'"
+            },
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "34"
+            },
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "pos": {
+            "name": "pos",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "позиция 1–5 в углу; null — пустая плашка, undefined — без плашки",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "w": {
+            "name": "w",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Прямоугольник вместо квадрата: ширина и высота (перебивают size) — полоса героя 44×25, 28×16 в таблицах",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "h": {
+            "name": "h",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "ban": {
+            "name": "ban",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Бан — серым",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "posTone": {
+            "name": "posTone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"warn\" | \"bad\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"bad\""
+                }
+              ]
+            },
+            "description": "Плашка позиции: цвет, моноширинные цифры, размер — свойства атома Position (сверка ДС 07.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "posNum": {
+            "name": "posNum",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "posSize": {
+            "name": "posSize",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "0 | 6",
+              "value": [
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Скругление 6 вместо 8 (портрет в сетке «Все герои») — сверка ДС 07.12",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "hover": {
+            "name": "hover",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Ярче при наведении на родителя-ссылку",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "dead": {
+            "name": "dead",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Герой мёртв — бледный и серый (сверка ДС 07.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "skull": {
+            "name": "skull",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Мёртв с черепом поверх (карточка матча, созвон 09.12, 240): герой тише, череп 14, таймер возрождения — плашкой pos в углу поверх черепа",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroIconProps",
+              "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/HeroIcon/v1/HeroIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "hero": {
+          "name": "hero",
+          "description": "герой — id OpenDota или ключ базы ('sven'); нет — пустой слот (герой ещё не выбран)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | null | undefined"
+            }
+          }
+        },
+        "look": {
+          "name": "look",
+          "description": "icon — квадратная иконка (gs-match/img/heroes/icon/), portrait — портрет героя, обрезан в квадрат",
+          "type": {
+            "required": false,
+            "raw": "\"icon\" | \"portrait\"",
+            "name": "enum",
+            "value": [
+              "icon",
+              "portrait"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"icon\" | \"portrait\""
+            },
+            "defaultValue": {
+              "summary": "'icon'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "34"
+            }
+          }
+        },
+        "pos": {
+          "name": "pos",
+          "description": "позиция 1–5 в углу; null — пустая плашка, undefined — без плашки",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "w": {
+          "name": "w",
+          "description": "Прямоугольник вместо квадрата: ширина и высота (перебивают size) — полоса героя 44×25, 28×16 в таблицах",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "ban": {
+          "name": "ban",
+          "description": "Бан — серым",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "posTone": {
+          "name": "posTone",
+          "description": "Плашка позиции: цвет, моноширинные цифры, размер — свойства атома Position (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"warn\" | \"bad\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "warn",
+              "bad"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"warn\" | \"bad\""
+            }
+          }
+        },
+        "posNum": {
+          "name": "posNum",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "posSize": {
+          "name": "posSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\""
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "Скругление 6 вместо 8 (портрет в сетке «Все герои») — сверка ДС 07.12",
+          "type": {
+            "required": false,
+            "raw": "0 | 6",
+            "name": "enum",
+            "value": [
+              0,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "0 | 6"
+            }
+          }
+        },
+        "hover": {
+          "name": "hover",
+          "description": "Ярче при наведении на родителя-ссылку",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "dead": {
+          "name": "dead",
+          "description": "Герой мёртв — бледный и серый (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "skull": {
+          "name": "skull",
+          "description": "Мёртв с черепом поверх (карточка матча, созвон 09.12, 240): герой тише, череп 14, таймер возрождения — плашкой pos в углу поверх черепа",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

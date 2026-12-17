@@ -1,0 +1,1933 @@
+{
+  "components": {
+    "ядро-атомы-кнопка-button-v4": {
+      "id": "ядро-атомы-кнопка-button-v4",
+      "path": "./src/atoms/Button/v4/Button.stories.tsx",
+      "name": "Button",
+      "description": "Кнопка (сетка Material, лаба button-grid): `<Button size=\"m\" iconStart=\"plus\">Добавить</Button>` · кнопка-иконка — `<Button icon=\"close\" aria-label=\"Закрыть\" />`.\nС `href` — ссылка того же вида.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/atoms/Button/v4/Button.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"tonal\" | \"outline\" | \"ghost\" | \"link\" | \"chip\" | \"yes\" | \"no\" | \"radiant\" | \"dire\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"tonal\""
+                },
+                {
+                  "value": "\"outline\""
+                },
+                {
+                  "value": "\"ghost\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"chip\""
+                },
+                {
+                  "value": "\"yes\""
+                },
+                {
+                  "value": "\"no\""
+                },
+                {
+                  "value": "\"radiant\""
+                },
+                {
+                  "value": "\"dire\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'secondary'"
+            },
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"xs\" | \"s\" | \"m\" | \"l\"",
+              "value": [
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"s\""
+                },
+                {
+                  "value": "\"m\""
+                },
+                {
+                  "value": "\"l\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'s'"
+            },
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "iconStart": {
+            "name": "iconStart",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+              "value": [
+                {
+                  "value": "\"arrow-right\""
+                },
+                {
+                  "value": "\"arrow-up\""
+                },
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"barracks\""
+                },
+                {
+                  "value": "\"bell\""
+                },
+                {
+                  "value": "\"bell-off\""
+                },
+                {
+                  "value": "\"bolt\""
+                },
+                {
+                  "value": "\"calendar\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"chat\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"chevron-down\""
+                },
+                {
+                  "value": "\"chevron-left\""
+                },
+                {
+                  "value": "\"chevron-right\""
+                },
+                {
+                  "value": "\"chevron-up\""
+                },
+                {
+                  "value": "\"clock\""
+                },
+                {
+                  "value": "\"close\""
+                },
+                {
+                  "value": "\"coach\""
+                },
+                {
+                  "value": "\"coin\""
+                },
+                {
+                  "value": "\"collapse\""
+                },
+                {
+                  "value": "\"collapse-content\""
+                },
+                {
+                  "value": "\"discord\""
+                },
+                {
+                  "value": "\"doc\""
+                },
+                {
+                  "value": "\"ev-ancient\""
+                },
+                {
+                  "value": "\"ev-barracks\""
+                },
+                {
+                  "value": "\"ev-event\""
+                },
+                {
+                  "value": "\"ev-fight\""
+                },
+                {
+                  "value": "\"ev-length\""
+                },
+                {
+                  "value": "\"ev-map\""
+                },
+                {
+                  "value": "\"ev-roshan\""
+                },
+                {
+                  "value": "\"ev-tower\""
+                },
+                {
+                  "value": "\"event\""
+                },
+                {
+                  "value": "\"event-repeat\""
+                },
+                {
+                  "value": "\"expand\""
+                },
+                {
+                  "value": "\"expand-content\""
+                },
+                {
+                  "value": "\"external\""
+                },
+                {
+                  "value": "\"eye\""
+                },
+                {
+                  "value": "\"fight\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"finish\""
+                },
+                {
+                  "value": "\"fit\""
+                },
+                {
+                  "value": "\"flag\""
+                },
+                {
+                  "value": "\"flame\""
+                },
+                {
+                  "value": "\"gamepad\""
+                },
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"grid\""
+                },
+                {
+                  "value": "\"grip\""
+                },
+                {
+                  "value": "\"groups\""
+                },
+                {
+                  "value": "\"hourglass\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"info-outline\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"lock\""
+                },
+                {
+                  "value": "\"lock-nokey\""
+                },
+                {
+                  "value": "\"lock-solid\""
+                },
+                {
+                  "value": "\"map\""
+                },
+                {
+                  "value": "\"minimize\""
+                },
+                {
+                  "value": "\"minus\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"notes\""
+                },
+                {
+                  "value": "\"notv\""
+                },
+                {
+                  "value": "\"operator\""
+                },
+                {
+                  "value": "\"person-add\""
+                },
+                {
+                  "value": "\"ph-player\""
+                },
+                {
+                  "value": "\"ph-team\""
+                },
+                {
+                  "value": "\"play\""
+                },
+                {
+                  "value": "\"plus\""
+                },
+                {
+                  "value": "\"q-live\""
+                },
+                {
+                  "value": "\"q-pre\""
+                },
+                {
+                  "value": "\"ranks\""
+                },
+                {
+                  "value": "\"reset\""
+                },
+                {
+                  "value": "\"roshan\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"sensors\""
+                },
+                {
+                  "value": "\"settings\""
+                },
+                {
+                  "value": "\"share\""
+                },
+                {
+                  "value": "\"shield\""
+                },
+                {
+                  "value": "\"shuffle\""
+                },
+                {
+                  "value": "\"skip\""
+                },
+                {
+                  "value": "\"skull\""
+                },
+                {
+                  "value": "\"stage\""
+                },
+                {
+                  "value": "\"swap\""
+                },
+                {
+                  "value": "\"swords\""
+                },
+                {
+                  "value": "\"telegram\""
+                },
+                {
+                  "value": "\"tower\""
+                },
+                {
+                  "value": "\"trending\""
+                },
+                {
+                  "value": "\"trophy\""
+                },
+                {
+                  "value": "\"tune\""
+                },
+                {
+                  "value": "\"tv\""
+                },
+                {
+                  "value": "\"twitch\""
+                },
+                {
+                  "value": "\"undo\""
+                },
+                {
+                  "value": "\"wand\""
+                },
+                {
+                  "value": "\"wd-calendar\""
+                },
+                {
+                  "value": "\"wd-career\""
+                },
+                {
+                  "value": "\"wd-chart\""
+                },
+                {
+                  "value": "\"wd-fire\""
+                },
+                {
+                  "value": "\"wd-group\""
+                },
+                {
+                  "value": "\"wd-groups\""
+                },
+                {
+                  "value": "\"wd-history\""
+                },
+                {
+                  "value": "\"wd-mvp\""
+                },
+                {
+                  "value": "\"wd-percent\""
+                },
+                {
+                  "value": "\"wd-shield\""
+                },
+                {
+                  "value": "\"wd-sides\""
+                },
+                {
+                  "value": "\"wd-stars\""
+                },
+                {
+                  "value": "\"wd-swords\""
+                },
+                {
+                  "value": "\"wd-transfers\""
+                },
+                {
+                  "value": "\"wd-trend\""
+                },
+                {
+                  "value": "\"wd-trophy\""
+                },
+                {
+                  "value": "\"wd-wallet\""
+                },
+                {
+                  "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"x-logo\""
+                },
+                {
+                  "value": "\"youtube\""
+                }
+              ]
+            },
+            "description": "Иконка слева от текста — отступ с её стороны меньше на 4",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "iconEnd": {
+            "name": "iconEnd",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+              "value": [
+                {
+                  "value": "\"arrow-right\""
+                },
+                {
+                  "value": "\"arrow-up\""
+                },
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"barracks\""
+                },
+                {
+                  "value": "\"bell\""
+                },
+                {
+                  "value": "\"bell-off\""
+                },
+                {
+                  "value": "\"bolt\""
+                },
+                {
+                  "value": "\"calendar\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"chat\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"chevron-down\""
+                },
+                {
+                  "value": "\"chevron-left\""
+                },
+                {
+                  "value": "\"chevron-right\""
+                },
+                {
+                  "value": "\"chevron-up\""
+                },
+                {
+                  "value": "\"clock\""
+                },
+                {
+                  "value": "\"close\""
+                },
+                {
+                  "value": "\"coach\""
+                },
+                {
+                  "value": "\"coin\""
+                },
+                {
+                  "value": "\"collapse\""
+                },
+                {
+                  "value": "\"collapse-content\""
+                },
+                {
+                  "value": "\"discord\""
+                },
+                {
+                  "value": "\"doc\""
+                },
+                {
+                  "value": "\"ev-ancient\""
+                },
+                {
+                  "value": "\"ev-barracks\""
+                },
+                {
+                  "value": "\"ev-event\""
+                },
+                {
+                  "value": "\"ev-fight\""
+                },
+                {
+                  "value": "\"ev-length\""
+                },
+                {
+                  "value": "\"ev-map\""
+                },
+                {
+                  "value": "\"ev-roshan\""
+                },
+                {
+                  "value": "\"ev-tower\""
+                },
+                {
+                  "value": "\"event\""
+                },
+                {
+                  "value": "\"event-repeat\""
+                },
+                {
+                  "value": "\"expand\""
+                },
+                {
+                  "value": "\"expand-content\""
+                },
+                {
+                  "value": "\"external\""
+                },
+                {
+                  "value": "\"eye\""
+                },
+                {
+                  "value": "\"fight\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"finish\""
+                },
+                {
+                  "value": "\"fit\""
+                },
+                {
+                  "value": "\"flag\""
+                },
+                {
+                  "value": "\"flame\""
+                },
+                {
+                  "value": "\"gamepad\""
+                },
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"grid\""
+                },
+                {
+                  "value": "\"grip\""
+                },
+                {
+                  "value": "\"groups\""
+                },
+                {
+                  "value": "\"hourglass\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"info-outline\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"lock\""
+                },
+                {
+                  "value": "\"lock-nokey\""
+                },
+                {
+                  "value": "\"lock-solid\""
+                },
+                {
+                  "value": "\"map\""
+                },
+                {
+                  "value": "\"minimize\""
+                },
+                {
+                  "value": "\"minus\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"notes\""
+                },
+                {
+                  "value": "\"notv\""
+                },
+                {
+                  "value": "\"operator\""
+                },
+                {
+                  "value": "\"person-add\""
+                },
+                {
+                  "value": "\"ph-player\""
+                },
+                {
+                  "value": "\"ph-team\""
+                },
+                {
+                  "value": "\"play\""
+                },
+                {
+                  "value": "\"plus\""
+                },
+                {
+                  "value": "\"q-live\""
+                },
+                {
+                  "value": "\"q-pre\""
+                },
+                {
+                  "value": "\"ranks\""
+                },
+                {
+                  "value": "\"reset\""
+                },
+                {
+                  "value": "\"roshan\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"sensors\""
+                },
+                {
+                  "value": "\"settings\""
+                },
+                {
+                  "value": "\"share\""
+                },
+                {
+                  "value": "\"shield\""
+                },
+                {
+                  "value": "\"shuffle\""
+                },
+                {
+                  "value": "\"skip\""
+                },
+                {
+                  "value": "\"skull\""
+                },
+                {
+                  "value": "\"stage\""
+                },
+                {
+                  "value": "\"swap\""
+                },
+                {
+                  "value": "\"swords\""
+                },
+                {
+                  "value": "\"telegram\""
+                },
+                {
+                  "value": "\"tower\""
+                },
+                {
+                  "value": "\"trending\""
+                },
+                {
+                  "value": "\"trophy\""
+                },
+                {
+                  "value": "\"tune\""
+                },
+                {
+                  "value": "\"tv\""
+                },
+                {
+                  "value": "\"twitch\""
+                },
+                {
+                  "value": "\"undo\""
+                },
+                {
+                  "value": "\"wand\""
+                },
+                {
+                  "value": "\"wd-calendar\""
+                },
+                {
+                  "value": "\"wd-career\""
+                },
+                {
+                  "value": "\"wd-chart\""
+                },
+                {
+                  "value": "\"wd-fire\""
+                },
+                {
+                  "value": "\"wd-group\""
+                },
+                {
+                  "value": "\"wd-groups\""
+                },
+                {
+                  "value": "\"wd-history\""
+                },
+                {
+                  "value": "\"wd-mvp\""
+                },
+                {
+                  "value": "\"wd-percent\""
+                },
+                {
+                  "value": "\"wd-shield\""
+                },
+                {
+                  "value": "\"wd-sides\""
+                },
+                {
+                  "value": "\"wd-stars\""
+                },
+                {
+                  "value": "\"wd-swords\""
+                },
+                {
+                  "value": "\"wd-transfers\""
+                },
+                {
+                  "value": "\"wd-trend\""
+                },
+                {
+                  "value": "\"wd-trophy\""
+                },
+                {
+                  "value": "\"wd-wallet\""
+                },
+                {
+                  "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"x-logo\""
+                },
+                {
+                  "value": "\"youtube\""
+                }
+              ]
+            },
+            "description": "Иконка справа от текста (меню ▾, «дальше ›»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+              "value": [
+                {
+                  "value": "\"arrow-right\""
+                },
+                {
+                  "value": "\"arrow-up\""
+                },
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"barracks\""
+                },
+                {
+                  "value": "\"bell\""
+                },
+                {
+                  "value": "\"bell-off\""
+                },
+                {
+                  "value": "\"bolt\""
+                },
+                {
+                  "value": "\"calendar\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"chat\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"chevron-down\""
+                },
+                {
+                  "value": "\"chevron-left\""
+                },
+                {
+                  "value": "\"chevron-right\""
+                },
+                {
+                  "value": "\"chevron-up\""
+                },
+                {
+                  "value": "\"clock\""
+                },
+                {
+                  "value": "\"close\""
+                },
+                {
+                  "value": "\"coach\""
+                },
+                {
+                  "value": "\"coin\""
+                },
+                {
+                  "value": "\"collapse\""
+                },
+                {
+                  "value": "\"collapse-content\""
+                },
+                {
+                  "value": "\"discord\""
+                },
+                {
+                  "value": "\"doc\""
+                },
+                {
+                  "value": "\"ev-ancient\""
+                },
+                {
+                  "value": "\"ev-barracks\""
+                },
+                {
+                  "value": "\"ev-event\""
+                },
+                {
+                  "value": "\"ev-fight\""
+                },
+                {
+                  "value": "\"ev-length\""
+                },
+                {
+                  "value": "\"ev-map\""
+                },
+                {
+                  "value": "\"ev-roshan\""
+                },
+                {
+                  "value": "\"ev-tower\""
+                },
+                {
+                  "value": "\"event\""
+                },
+                {
+                  "value": "\"event-repeat\""
+                },
+                {
+                  "value": "\"expand\""
+                },
+                {
+                  "value": "\"expand-content\""
+                },
+                {
+                  "value": "\"external\""
+                },
+                {
+                  "value": "\"eye\""
+                },
+                {
+                  "value": "\"fight\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"finish\""
+                },
+                {
+                  "value": "\"fit\""
+                },
+                {
+                  "value": "\"flag\""
+                },
+                {
+                  "value": "\"flame\""
+                },
+                {
+                  "value": "\"gamepad\""
+                },
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"grid\""
+                },
+                {
+                  "value": "\"grip\""
+                },
+                {
+                  "value": "\"groups\""
+                },
+                {
+                  "value": "\"hourglass\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"info-outline\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"lock\""
+                },
+                {
+                  "value": "\"lock-nokey\""
+                },
+                {
+                  "value": "\"lock-solid\""
+                },
+                {
+                  "value": "\"map\""
+                },
+                {
+                  "value": "\"minimize\""
+                },
+                {
+                  "value": "\"minus\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"notes\""
+                },
+                {
+                  "value": "\"notv\""
+                },
+                {
+                  "value": "\"operator\""
+                },
+                {
+                  "value": "\"person-add\""
+                },
+                {
+                  "value": "\"ph-player\""
+                },
+                {
+                  "value": "\"ph-team\""
+                },
+                {
+                  "value": "\"play\""
+                },
+                {
+                  "value": "\"plus\""
+                },
+                {
+                  "value": "\"q-live\""
+                },
+                {
+                  "value": "\"q-pre\""
+                },
+                {
+                  "value": "\"ranks\""
+                },
+                {
+                  "value": "\"reset\""
+                },
+                {
+                  "value": "\"roshan\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"sensors\""
+                },
+                {
+                  "value": "\"settings\""
+                },
+                {
+                  "value": "\"share\""
+                },
+                {
+                  "value": "\"shield\""
+                },
+                {
+                  "value": "\"shuffle\""
+                },
+                {
+                  "value": "\"skip\""
+                },
+                {
+                  "value": "\"skull\""
+                },
+                {
+                  "value": "\"stage\""
+                },
+                {
+                  "value": "\"swap\""
+                },
+                {
+                  "value": "\"swords\""
+                },
+                {
+                  "value": "\"telegram\""
+                },
+                {
+                  "value": "\"tower\""
+                },
+                {
+                  "value": "\"trending\""
+                },
+                {
+                  "value": "\"trophy\""
+                },
+                {
+                  "value": "\"tune\""
+                },
+                {
+                  "value": "\"tv\""
+                },
+                {
+                  "value": "\"twitch\""
+                },
+                {
+                  "value": "\"undo\""
+                },
+                {
+                  "value": "\"wand\""
+                },
+                {
+                  "value": "\"wd-calendar\""
+                },
+                {
+                  "value": "\"wd-career\""
+                },
+                {
+                  "value": "\"wd-chart\""
+                },
+                {
+                  "value": "\"wd-fire\""
+                },
+                {
+                  "value": "\"wd-group\""
+                },
+                {
+                  "value": "\"wd-groups\""
+                },
+                {
+                  "value": "\"wd-history\""
+                },
+                {
+                  "value": "\"wd-mvp\""
+                },
+                {
+                  "value": "\"wd-percent\""
+                },
+                {
+                  "value": "\"wd-shield\""
+                },
+                {
+                  "value": "\"wd-sides\""
+                },
+                {
+                  "value": "\"wd-stars\""
+                },
+                {
+                  "value": "\"wd-swords\""
+                },
+                {
+                  "value": "\"wd-transfers\""
+                },
+                {
+                  "value": "\"wd-trend\""
+                },
+                {
+                  "value": "\"wd-trophy\""
+                },
+                {
+                  "value": "\"wd-wallet\""
+                },
+                {
+                  "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"x-logo\""
+                },
+                {
+                  "value": "\"youtube\""
+                }
+              ]
+            },
+            "description": "Кнопка-иконка: квадрат высоты размера, только иконка. Обязательно aria-label",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "iconOnly": {
+            "name": "iconOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Кнопка-иконка со своим содержимым (иконка детьми, напр. не из реестра): квадрат высоты размера. Обязательно aria-label",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "pressed": {
+            "name": "pressed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Выбрана / нажата (переключатель): aria-pressed. Не задано — обычная кнопка",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "bright": {
+            "name": "bright",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Цвет текста ярче (ghost — цветом текста, не приглушённым) — сверка ДС 07.12",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "spread": {
+            "name": "spread",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Содержимое в две части: слева растягивается, справа по месту, текст слева (кнопка-ответ)",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hover\" | \"focus\"",
+              "value": [
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"focus\""
+                }
+              ]
+            },
+            "description": "Только для историй: показать наведение / фокус без мыши",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "((string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Promise<...>) & (string | ... 7 more ... | Iterable<...>)) | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/react-i18next/index.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Own",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/atoms/Button/v4/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Button/v4/Button.tsx"
+              },
+              {
+                "name": "AnchorHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "ButtonHTMLAttributes",
+              "AnchorHTMLAttributes"
+            ],
+            "count": 292
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"tonal\" | \"outline\" | \"ghost\" | \"link\" | \"chip\" | \"yes\" | \"no\" | \"radiant\" | \"dire\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "tonal",
+              "outline",
+              "ghost",
+              "link",
+              "chip",
+              "yes",
+              "no",
+              "radiant",
+              "dire"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"tonal\" | \"outline\" | \"ghost\" | \"link\" | \"chip\" | \"yes\" | \"no\" | \"radiant\" | \"dire\""
+            },
+            "defaultValue": {
+              "summary": "'secondary'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"xs\" | \"s\" | \"m\" | \"l\"",
+            "name": "enum",
+            "value": [
+              "xs",
+              "s",
+              "m",
+              "l"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"xs\" | \"s\" | \"m\" | \"l\""
+            },
+            "defaultValue": {
+              "summary": "'s'"
+            }
+          }
+        },
+        "iconStart": {
+          "name": "iconStart",
+          "description": "Иконка слева от текста — отступ с её стороны меньше на 4",
+          "type": {
+            "required": false,
+            "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+            "name": "enum",
+            "value": [
+              "arrow-right",
+              "arrow-up",
+              "auto",
+              "barracks",
+              "bell",
+              "bell-off",
+              "bolt",
+              "calendar",
+              "cancel",
+              "chat",
+              "check",
+              "chevron-down",
+              "chevron-left",
+              "chevron-right",
+              "chevron-up",
+              "clock",
+              "close",
+              "coach",
+              "coin",
+              "collapse",
+              "collapse-content",
+              "discord",
+              "doc",
+              "ev-ancient",
+              "ev-barracks",
+              "ev-event",
+              "ev-fight",
+              "ev-length",
+              "ev-map",
+              "ev-roshan",
+              "ev-tower",
+              "event",
+              "event-repeat",
+              "expand",
+              "expand-content",
+              "external",
+              "eye",
+              "fight",
+              "filter",
+              "finish",
+              "fit",
+              "flag",
+              "flame",
+              "gamepad",
+              "gold",
+              "grid",
+              "grip",
+              "groups",
+              "hourglass",
+              "info",
+              "info-outline",
+              "link",
+              "list",
+              "lock",
+              "lock-nokey",
+              "lock-solid",
+              "map",
+              "minimize",
+              "minus",
+              "nodata",
+              "notes",
+              "notv",
+              "operator",
+              "person-add",
+              "ph-player",
+              "ph-team",
+              "play",
+              "plus",
+              "q-live",
+              "q-pre",
+              "ranks",
+              "reset",
+              "roshan",
+              "search",
+              "sensors",
+              "settings",
+              "share",
+              "shield",
+              "shuffle",
+              "skip",
+              "skull",
+              "stage",
+              "swap",
+              "swords",
+              "telegram",
+              "tower",
+              "trending",
+              "trophy",
+              "tune",
+              "tv",
+              "twitch",
+              "undo",
+              "wand",
+              "wd-calendar",
+              "wd-career",
+              "wd-chart",
+              "wd-fire",
+              "wd-group",
+              "wd-groups",
+              "wd-history",
+              "wd-mvp",
+              "wd-percent",
+              "wd-shield",
+              "wd-sides",
+              "wd-stars",
+              "wd-swords",
+              "wd-transfers",
+              "wd-trend",
+              "wd-trophy",
+              "wd-wallet",
+              "wifi-off",
+              "x-logo",
+              "youtube"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\""
+            }
+          }
+        },
+        "iconEnd": {
+          "name": "iconEnd",
+          "description": "Иконка справа от текста (меню ▾, «дальше ›»)",
+          "type": {
+            "required": false,
+            "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+            "name": "enum",
+            "value": [
+              "arrow-right",
+              "arrow-up",
+              "auto",
+              "barracks",
+              "bell",
+              "bell-off",
+              "bolt",
+              "calendar",
+              "cancel",
+              "chat",
+              "check",
+              "chevron-down",
+              "chevron-left",
+              "chevron-right",
+              "chevron-up",
+              "clock",
+              "close",
+              "coach",
+              "coin",
+              "collapse",
+              "collapse-content",
+              "discord",
+              "doc",
+              "ev-ancient",
+              "ev-barracks",
+              "ev-event",
+              "ev-fight",
+              "ev-length",
+              "ev-map",
+              "ev-roshan",
+              "ev-tower",
+              "event",
+              "event-repeat",
+              "expand",
+              "expand-content",
+              "external",
+              "eye",
+              "fight",
+              "filter",
+              "finish",
+              "fit",
+              "flag",
+              "flame",
+              "gamepad",
+              "gold",
+              "grid",
+              "grip",
+              "groups",
+              "hourglass",
+              "info",
+              "info-outline",
+              "link",
+              "list",
+              "lock",
+              "lock-nokey",
+              "lock-solid",
+              "map",
+              "minimize",
+              "minus",
+              "nodata",
+              "notes",
+              "notv",
+              "operator",
+              "person-add",
+              "ph-player",
+              "ph-team",
+              "play",
+              "plus",
+              "q-live",
+              "q-pre",
+              "ranks",
+              "reset",
+              "roshan",
+              "search",
+              "sensors",
+              "settings",
+              "share",
+              "shield",
+              "shuffle",
+              "skip",
+              "skull",
+              "stage",
+              "swap",
+              "swords",
+              "telegram",
+              "tower",
+              "trending",
+              "trophy",
+              "tune",
+              "tv",
+              "twitch",
+              "undo",
+              "wand",
+              "wd-calendar",
+              "wd-career",
+              "wd-chart",
+              "wd-fire",
+              "wd-group",
+              "wd-groups",
+              "wd-history",
+              "wd-mvp",
+              "wd-percent",
+              "wd-shield",
+              "wd-sides",
+              "wd-stars",
+              "wd-swords",
+              "wd-transfers",
+              "wd-trend",
+              "wd-trophy",
+              "wd-wallet",
+              "wifi-off",
+              "x-logo",
+              "youtube"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\""
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Кнопка-иконка: квадрат высоты размера, только иконка. Обязательно aria-label",
+          "type": {
+            "required": false,
+            "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+            "name": "enum",
+            "value": [
+              "arrow-right",
+              "arrow-up",
+              "auto",
+              "barracks",
+              "bell",
+              "bell-off",
+              "bolt",
+              "calendar",
+              "cancel",
+              "chat",
+              "check",
+              "chevron-down",
+              "chevron-left",
+              "chevron-right",
+              "chevron-up",
+              "clock",
+              "close",
+              "coach",
+              "coin",
+              "collapse",
+              "collapse-content",
+              "discord",
+              "doc",
+              "ev-ancient",
+              "ev-barracks",
+              "ev-event",
+              "ev-fight",
+              "ev-length",
+              "ev-map",
+              "ev-roshan",
+              "ev-tower",
+              "event",
+              "event-repeat",
+              "expand",
+              "expand-content",
+              "external",
+              "eye",
+              "fight",
+              "filter",
+              "finish",
+              "fit",
+              "flag",
+              "flame",
+              "gamepad",
+              "gold",
+              "grid",
+              "grip",
+              "groups",
+              "hourglass",
+              "info",
+              "info-outline",
+              "link",
+              "list",
+              "lock",
+              "lock-nokey",
+              "lock-solid",
+              "map",
+              "minimize",
+              "minus",
+              "nodata",
+              "notes",
+              "notv",
+              "operator",
+              "person-add",
+              "ph-player",
+              "ph-team",
+              "play",
+              "plus",
+              "q-live",
+              "q-pre",
+              "ranks",
+              "reset",
+              "roshan",
+              "search",
+              "sensors",
+              "settings",
+              "share",
+              "shield",
+              "shuffle",
+              "skip",
+              "skull",
+              "stage",
+              "swap",
+              "swords",
+              "telegram",
+              "tower",
+              "trending",
+              "trophy",
+              "tune",
+              "tv",
+              "twitch",
+              "undo",
+              "wand",
+              "wd-calendar",
+              "wd-career",
+              "wd-chart",
+              "wd-fire",
+              "wd-group",
+              "wd-groups",
+              "wd-history",
+              "wd-mvp",
+              "wd-percent",
+              "wd-shield",
+              "wd-sides",
+              "wd-stars",
+              "wd-swords",
+              "wd-transfers",
+              "wd-trend",
+              "wd-trophy",
+              "wd-wallet",
+              "wifi-off",
+              "x-logo",
+              "youtube"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\""
+            }
+          }
+        },
+        "iconOnly": {
+          "name": "iconOnly",
+          "description": "Кнопка-иконка со своим содержимым (иконка детьми, напр. не из реестра): квадрат высоты размера. Обязательно aria-label",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "pressed": {
+          "name": "pressed",
+          "description": "Выбрана / нажата (переключатель): aria-pressed. Не задано — обычная кнопка",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "bright": {
+          "name": "bright",
+          "description": "Цвет текста ярче (ghost — цветом текста, не приглушённым) — сверка ДС 07.12",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "spread": {
+          "name": "spread",
+          "description": "Содержимое в две части: слева растягивается, справа по месту, текст слева (кнопка-ответ)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Только для историй: показать наведение / фокус без мыши",
+          "type": {
+            "required": false,
+            "raw": "\"hover\" | \"focus\"",
+            "name": "enum",
+            "value": [
+              "hover",
+              "focus"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hover\" | \"focus\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "((string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Promise<...>) & (string | ... 7 more ... | Iterable<...>)) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Promise<...>) & (string | ... 7 more ... | Iterable<...>)) | null | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

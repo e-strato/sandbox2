@@ -1,0 +1,263 @@
+{
+  "components": {
+    "служебное-figma-галерея": {
+      "id": "служебное-figma-галерея",
+      "name": "Gallery",
+      "path": "./src/_figma/Gallery.stories.tsx",
+      "import": "import { MatchCover } from '@/engine/match/MatchCover/v3/MatchCover';",
+      "stories": {
+        "служебное-figma-галерея--match": {
+          "id": "служебное-figma-галерея--match",
+          "name": "Match",
+          "snippet": "const Match = () => <Gallery group=\"match\" />;",
+          "template": [
+            "const Match = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"match\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--match-phone": {
+          "id": "служебное-figma-галерея--match-phone",
+          "name": "Match Phone",
+          "snippet": "const MatchPhone = () => <Gallery group=\"matchPhone\" />;",
+          "template": [
+            "const MatchPhone = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"matchPhone\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--tour": {
+          "id": "служебное-figma-галерея--tour",
+          "name": "Tour",
+          "snippet": "const Tour = () => <Gallery group=\"tour\" />;",
+          "template": [
+            "const Tour = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"tour\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--tour-phone": {
+          "id": "служебное-figma-галерея--tour-phone",
+          "name": "Tour Phone",
+          "snippet": "const TourPhone = () => <Gallery group=\"tourPhone\" />;",
+          "template": [
+            "const TourPhone = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"tourPhone\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--common": {
+          "id": "служебное-figma-галерея--common",
+          "name": "Common",
+          "snippet": "const Common = () => <Gallery group=\"common\" />;",
+          "template": [
+            "const Common = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"common\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--common-phone": {
+          "id": "служебное-figma-галерея--common-phone",
+          "name": "Common Phone",
+          "snippet": "const CommonPhone = () => <Gallery group=\"commonPhone\" />;",
+          "template": [
+            "const CommonPhone = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"commonPhone\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--entity": {
+          "id": "служебное-figma-галерея--entity",
+          "name": "Entity",
+          "snippet": "const Entity = () => <Gallery group=\"entity\" />;",
+          "template": [
+            "const Entity = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"entity\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--desk-2": {
+          "id": "служебное-figma-галерея--desk-2",
+          "name": "Desk 2",
+          "snippet": "const Desk2 = () => <Gallery group=\"desk2\" />;",
+          "template": [
+            "const Desk2 = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"desk2\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--phones": {
+          "id": "служебное-figma-галерея--phones",
+          "name": "Phones",
+          "snippet": "const Phones = () => <Gallery group=\"phones\" />;",
+          "template": [
+            "const Phones = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"phones\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "служебное-figma-галерея--covers": {
+          "id": "служебное-figma-галерея--covers",
+          "name": "Covers",
+          "snippet": "const Covers = () => <Gallery group=\"covers\" />;",
+          "template": [
+            "const Covers = () => <Gallery",
+            {
+              "kind": "attr",
+              "arg": "group",
+              "text": " group=\"covers\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "group"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

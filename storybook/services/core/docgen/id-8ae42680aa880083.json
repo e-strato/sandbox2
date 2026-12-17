@@ -1,0 +1,125 @@
+{
+  "components": {
+    "архив-ядро-особые-трансляции-streamsbutton-v1": {
+      "id": "архив-ядро-особые-трансляции-streamsbutton-v1",
+      "path": "./src/common/StreamsButton/v1/StreamsButton.stories.tsx",
+      "name": "StreamsButton",
+      "description": "Особый компонент «Трансляции» (DECISIONS 04.12): обложка матча и шапка страницы. Своя оболочка по сетке Button S, внутри атомы Icon и Popover.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StreamsButton",
+        "exportName": "StreamsButton",
+        "filePath": "src/common/StreamsButton/v1/StreamsButton.tsx",
+        "props": {
+          "list": {
+            "name": "list",
+            "required": true,
+            "type": {
+              "name": "Stream[]",
+              "element": {
+                "name": "Stream"
+              }
+            },
+            "description": "Каналы трансляции (обычно 1, до 4 — по языкам)",
+            "defaultValue": null,
+            "parent": {
+              "name": "StreamsButtonProps",
+              "fileName": "src/common/StreamsButton/v1/StreamsButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/StreamsButton/v1/StreamsButton.tsx"
+              }
+            ]
+          },
+          "live": {
+            "name": "live",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Матч идёт: «● Идёт» в кнопке и красноватый фон",
+            "defaultValue": null,
+            "parent": {
+              "name": "StreamsButtonProps",
+              "fileName": "src/common/StreamsButton/v1/StreamsButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/StreamsButton/v1/StreamsButton.tsx"
+              }
+            ]
+          },
+          "trigger": {
+            "name": "trigger",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Своя кнопка вместо значка с числом (15.12: обложка матча v4 — кнопка «Трансляции» текстом, без Live)",
+            "defaultValue": null,
+            "parent": {
+              "name": "StreamsButtonProps",
+              "fileName": "src/common/StreamsButton/v1/StreamsButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/StreamsButton/v1/StreamsButton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "list": {
+          "name": "list",
+          "description": "Каналы трансляции (обычно 1, до 4 — по языкам)",
+          "type": {
+            "required": true,
+            "raw": "Stream[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Stream"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Stream[]"
+            }
+          }
+        },
+        "live": {
+          "name": "live",
+          "description": "Матч идёт: «● Идёт» в кнопке и красноватый фон",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "trigger": {
+          "name": "trigger",
+          "description": "Своя кнопка вместо значка с числом (15.12: обложка матча v4 — кнопка «Трансляции» текстом, без Live)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

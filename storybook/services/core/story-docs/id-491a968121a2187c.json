@@ -1,0 +1,21 @@
+{
+  "components": {
+    "ядро-атомы-значок-позиции-posicon-v1": {
+      "id": "ядро-атомы-значок-позиции-posicon-v1",
+      "name": "PosIcon",
+      "path": "./src/atoms/PosIcon/v1/PosIcon.stories.tsx",
+      "import": "import { PosIcon } from './PosIcon';",
+      "stories": {
+        "ядро-атомы-значок-позиции-posicon-v1--все": {
+          "id": "ядро-атомы-значок-позиции-posicon-v1--все",
+          "name": "Все",
+          "snippet": "const Все = () => <div style={{ display: 'flex', gap: 8 }}>{([1, 2, 3, 4, 5] as const).map((p) => <PosIcon key={p} pos={p} />)}</div>;",
+          "template": [
+            "const Все = () => <div style={{ display: 'flex', gap: 8 }}>{([1, 2, 3, 4, 5] as const).map((p) => <PosIcon key={p} pos={p} />)}</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

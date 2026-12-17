@@ -1,0 +1,183 @@
+{
+  "components": {
+    "ядро-атомы-kda-kda-v1": {
+      "id": "ядро-атомы-kda-kda-v1",
+      "path": "./src/atoms/Kda/v1/Kda.stories.tsx",
+      "name": "Kda",
+      "description": "K/D/A тремя числами цветом: убийства зелёным, смерти красным, помощь серым, между ними «/» (лаба gs-match-2/_dr3.js, DR3_KDA = 'color').",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Kda",
+        "exportName": "Kda",
+        "filePath": "src/atoms/Kda/v1/Kda.tsx",
+        "props": {
+          "k": {
+            "name": "k",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "убийства, смерти, помощь (null — неизвестно, «—»). Без чисел — один прочерк «—» (данных ещё нет)",
+            "defaultValue": null,
+            "parent": {
+              "name": "KdaProps",
+              "fileName": "src/atoms/Kda/v1/Kda.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Kda/v1/Kda.tsx"
+              }
+            ]
+          },
+          "d": {
+            "name": "d",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KdaProps",
+              "fileName": "src/atoms/Kda/v1/Kda.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Kda/v1/Kda.tsx"
+              }
+            ]
+          },
+          "a": {
+            "name": "a",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KdaProps",
+              "fileName": "src/atoms/Kda/v1/Kda.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Kda/v1/Kda.tsx"
+              }
+            ]
+          },
+          "mono": {
+            "name": "mono",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Моноширинные цифры — числа меняются по ходу карты и не прыгают (сверка ДС 07.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "KdaProps",
+              "fileName": "src/atoms/Kda/v1/Kda.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Kda/v1/Kda.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KdaProps",
+              "fileName": "src/atoms/Kda/v1/Kda.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Kda/v1/Kda.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "k": {
+          "name": "k",
+          "description": "убийства, смерти, помощь (null — неизвестно, «—»). Без чисел — один прочерк «—» (данных ещё нет)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "d": {
+          "name": "d",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "a": {
+          "name": "a",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "mono": {
+          "name": "mono",
+          "description": "Моноширинные цифры — числа меняются по ходу карты и не прыгают (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

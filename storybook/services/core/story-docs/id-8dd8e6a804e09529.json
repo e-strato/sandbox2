@@ -1,0 +1,397 @@
+{
+  "components": {
+    "архив-движок-турнир-групповой-этап-groupstage-v2": {
+      "id": "архив-движок-турнир-групповой-этап-groupstage-v2",
+      "name": "GroupStage",
+      "path": "./src/engine/tournament/GroupStage/v2/GroupStage.stories.tsx",
+      "import": "import { GroupStage } from './GroupStage';\nimport { DEMO_CASES } from '@/tournament/data/cases-demo';",
+      "stories": {
+        "архив-движок-турнир-групповой-этап-groupstage-v2--universe": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--universe",
+          "name": "Universe Ep. 7 · как v1 (группы «каждый с каждым»)",
+          "snippet": "const Universe = () => <GroupStage tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--ti": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--ti",
+          "name": "TI 2026",
+          "snippet": "const TI = () => <GroupStage tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--телефон": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--телефон",
+          "name": "TI 2026 · телефон",
+          "snippet": "const Телефон = () => <GroupStage tour=\"ti\" narrow />;",
+          "template": [
+            "const Телефон = () => <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "narrow"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--tiснялась": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--tiснялась",
+          "name": "TI 2026 · команда снялась",
+          "snippet": "const TIСнялась = () => <GroupStage tour=\"ti\" cases={DEMO_CASES.tiOut} />;",
+          "template": [
+            "const TIСнялась = () => <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.tiOut}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--tiзамена": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--tiзамена",
+          "name": "TI 2026 · замена команды",
+          "snippet": "const TIЗамена = () => <GroupStage tour=\"ti\" cases={DEMO_CASES.tiReplaced} />;",
+          "template": [
+            "const TIЗамена = () => <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.tiReplaced}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--tiпереигровка": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--tiпереигровка",
+          "name": "TI 2026 · переигровка",
+          "snippet": "const TIПереигровка = () => (\n  <GroupStage tour=\"ti\" cases={DEMO_CASES.tiRematch} />\n);",
+          "template": [
+            "const TIПереигровка = () => (\n  <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.tiRematch}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--universeснялась": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--universeснялась",
+          "name": "Universe Ep. 7 · команда снялась",
+          "snippet": "const UniverseСнялась = () => (\n  <GroupStage tour=\"ep7\" cases={DEMO_CASES.ep7Out} />\n);",
+          "template": [
+            "const UniverseСнялась = () => (\n  <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.ep7Out}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--universeпереигровка": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--universeпереигровка",
+          "name": "Universe Ep. 7 · переигровка",
+          "snippet": "const UniverseПереигровка = () => (\n  <GroupStage tour=\"ep7\" cases={DEMO_CASES.ep7Rematch} />\n);",
+          "template": [
+            "const UniverseПереигровка = () => (\n  <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.ep7Rematch}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--телефонснялась": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--телефонснялась",
+          "name": "TI 2026 · телефон · команда снялась",
+          "snippet": "const ТелефонСнялась = () => (\n  <GroupStage tour=\"ti\" narrow cases={DEMO_CASES.tiOut} />\n);",
+          "template": [
+            "const ТелефонСнялась = () => (\n  <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.tiOut}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "narrow",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--телефон-universe": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--телефон-universe",
+          "name": "Universe Ep. 7 · телефон · команда снялась",
+          "snippet": "const ТелефонUniverse = () => (\n  <GroupStage tour=\"ep7\" narrow cases={DEMO_CASES.ep7Out} />\n);",
+          "template": [
+            "const ТелефонUniverse = () => (\n  <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": " cases={DEMO_CASES.ep7Out}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "narrow",
+                "cases"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--загрузка": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <GroupStage tour=\"ti\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-турнир-групповой-этап-groupstage-v2--ошибка": {
+          "id": "архив-движок-турнир-групповой-этап-groupstage-v2--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <GroupStage tour=\"ti\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <GroupStage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

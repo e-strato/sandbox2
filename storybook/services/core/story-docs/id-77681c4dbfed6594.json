@@ -1,0 +1,139 @@
+{
+  "components": {
+    "архив-сайт-страницы-матч": {
+      "id": "архив-сайт-страницы-матч",
+      "name": "MatchPage",
+      "path": "./src/pages/Match/v1/MatchPage.stories.tsx",
+      "import": "import { MatchPage } from './MatchPage';",
+      "stories": {
+        "архив-сайт-страницы-матч--доматча": {
+          "id": "архив-сайт-страницы-матч--доматча",
+          "name": "ДоМатча",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (13:23)\n> 13 | export const ДоМатча = st(0)\n     |                        ^"
+          }
+        },
+        "архив-сайт-страницы-матч--драфт": {
+          "id": "архив-сайт-страницы-матч--драфт",
+          "name": "Драфт",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (14:21)\n> 14 | export const Драфт = st(1)\n     |                      ^"
+          }
+        },
+        "архив-сайт-страницы-матч--пикиготовы": {
+          "id": "архив-сайт-страницы-матч--пикиготовы",
+          "name": "ПикиГотовы",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (15:26)\n> 15 | export const ПикиГотовы = st(2)\n     |                           ^"
+          }
+        },
+        "архив-сайт-страницы-матч--первые12": {
+          "id": "архив-сайт-страницы-матч--первые12",
+          "name": "Первые12",
+          "snippet": "const Первые12 = () => <MatchPage />;",
+          "template": [
+            "const Первые12 = () => <MatchPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...st(3)` could not be resolved statically."
+        },
+        "архив-сайт-страницы-матч--live": {
+          "id": "архив-сайт-страницы-матч--live",
+          "name": "Live",
+          "snippet": "const Live = () => <MatchPage />;",
+          "template": [
+            "const Live = () => <MatchPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...st(4)` could not be resolved statically."
+        },
+        "архив-сайт-страницы-матч--после": {
+          "id": "архив-сайт-страницы-матч--после",
+          "name": "После",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (18:21)\n> 18 | export const После = st(5)\n     |                      ^"
+          }
+        },
+        "архив-сайт-страницы-матч--liveгость": {
+          "id": "архив-сайт-страницы-матч--liveгость",
+          "name": "LiveГость",
+          "snippet": "const LiveГость = () => <MatchPage />;",
+          "template": [
+            "const LiveГость = () => <MatchPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...st(4, 'guest')` could not be resolved statically."
+        },
+        "архив-сайт-страницы-матч--анонс": {
+          "id": "архив-сайт-страницы-матч--анонс",
+          "name": "Анонс",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (23:21)\n> 23 | export const Анонс = cs('pre0', 'announce')\n     |                      ^"
+          }
+        },
+        "архив-сайт-страницы-матч--перенос": {
+          "id": "архив-сайт-страницы-матч--перенос",
+          "name": "Перенос",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (24:23)\n> 24 | export const Перенос = cs('pre0', 'delayed')\n     |                        ^"
+          }
+        },
+        "архив-сайт-страницы-матч--отмена": {
+          "id": "архив-сайт-страницы-матч--отмена",
+          "name": "Отмена",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (25:22)\n> 25 | export const Отмена = cs('pre0', 'cancel')\n     |                       ^"
+          }
+        },
+        "архив-сайт-страницы-матч--нетданных": {
+          "id": "архив-сайт-страницы-матч--нетданных",
+          "name": "НетДанных",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (26:25)\n> 26 | export const НетДанных = cs('live', 'nodata')\n     |                          ^"
+          }
+        },
+        "архив-сайт-страницы-матч--нетданныхитрансляции": {
+          "id": "архив-сайт-страницы-матч--нетданныхитрансляции",
+          "name": "НетДанныхИТрансляции",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/pages/Match/v1/MatchPage.stories.tsx: (27:36)\n> 27 | export const НетДанныхИТрансляции = cs('live', 'offline')\n     |                                     ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

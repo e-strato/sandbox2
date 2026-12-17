@@ -1,0 +1,483 @@
+{
+  "components": {
+    "архив-движок-матч-шапка-матча-header-v4": {
+      "id": "архив-движок-матч-шапка-матча-header-v4",
+      "name": "Живая",
+      "path": "./src/engine/match/Header/v4/Header.stories.tsx",
+      "import": "import { Header } from './Header';",
+      "stories": {
+        "архив-движок-матч-шапка-матча-header-v4--доматча": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--доматча",
+          "name": "До матча",
+          "snippet": "const ДоМатча = () => <Header state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--драфт": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => <Header state=\"draft\" />;",
+          "template": [
+            "const Драфт = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--пикиготовы": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <Header state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--первые12": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <Header state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--live": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--live",
+          "name": "Live",
+          "snippet": "const Live = () => <Header state=\"live\" />;",
+          "template": [
+            "const Live = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--после": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--после",
+          "name": "После",
+          "snippet": "const После = () => <Header state=\"post\" />;",
+          "template": [
+            "const После = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--выбранастатистика": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--выбранастатистика",
+          "name": "Выбрана Статистика",
+          "snippet": "const ВыбранаСтатистика = () => <Header state=\"live\" value={0} />;",
+          "template": [
+            "const ВыбранаСтатистика = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--анонс": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--анонс",
+          "name": "Анонс · До матча",
+          "snippet": "const Анонс = () => <Header state=\"pre0\" case=\"announce\" />;",
+          "template": [
+            "const Анонс = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"announce\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--перенос": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--перенос",
+          "name": "Перенос · До матча",
+          "snippet": "const Перенос = () => <Header state=\"pre0\" case=\"delayed\" />;",
+          "template": [
+            "const Перенос = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"delayed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--отмена": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--отмена",
+          "name": "Отмена · До матча",
+          "snippet": "const Отмена = () => <Header state=\"pre0\" case=\"cancel\" />;",
+          "template": [
+            "const Отмена = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"cancel\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--нетданных-live": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--нетданных-live",
+          "name": "Нет данных · Live",
+          "snippet": "const НетДанныхLive = () => <Header state=\"live\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанныхLive = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--нетданных12": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--нетданных12",
+          "name": "Нет данных · Первые 12′",
+          "snippet": "const НетДанных12 = () => <Header state=\"live12\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанных12 = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--безтрансляции-live": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--безтрансляции-live",
+          "name": "Нет данных и трансляции · Live",
+          "snippet": "const БезТрансляцииLive = () => <Header state=\"live\" case=\"offline\" />;",
+          "template": [
+            "const БезТрансляцииLive = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--безтрансляции12": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--безтрансляции12",
+          "name": "Нет данных и трансляции · Первые 12′",
+          "snippet": "const БезТрансляции12 = () => <Header state=\"live12\" case=\"offline\" />;",
+          "template": [
+            "const БезТрансляции12 = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"offline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--загрузка": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Header state=\"live\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-матч-шапка-матча-header-v4--ошибка": {
+          "id": "архив-движок-матч-шапка-матча-header-v4--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Header state=\"live\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Header",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

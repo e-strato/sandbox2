@@ -1,0 +1,46 @@
+/* Лаба tournament-formats v10 — навигация страницы турнира */
+.tf10-anchors { display: flex; }
+.tf10-sec { scroll-margin-top: calc(var(--page-head-bottom, var(--space-64)) + var(--space-12)); }   /* раздел встаёт под прилипшую обложку */
+.tf10-rule { font: var(--type-body-2); color: var(--c-text-2); }
+.tf10-bhead { display: inline-flex; align-items: center; gap: var(--space-12); }
+.tf10-stagehead { display: flex; align-items: center; gap: var(--space-12); padding: var(--space-12) var(--pad-block); }
+.tf10-stagehead b { font: var(--type-title-3); color: var(--c-text); }
+.tf10-stagehead__end { display: inline-flex; align-items: center; gap: var(--space-8); margin-left: auto; }
+.tf10-gsl-wrap { display: flex; flex-direction: column; gap: var(--space-4); }
+.tf10-wait { padding: var(--space-24) var(--pad-block); }
+/* результат в таблице — кнопка: открывает серию */
+.tf10-res { all: unset; cursor: pointer; padding: var(--space-2) var(--space-6); border-radius: var(--radius-6); font: var(--num-caption-1-strong); }
+.tf10-res.is-w { color: var(--c-success); }
+.tf10-res.is-l { color: var(--c-danger); }
+.tf10-res.is-live { color: var(--c-text); background: color-mix(in srgb, var(--c-danger) 25%, transparent); }
+.tf10-res.is-soon { color: var(--c-text-3); }
+.tf10-res:hover, .tf10-res:focus-visible { background: var(--c-surface-2); }
+/* участники по точке входа */
+.tf10-teams { display: flex; flex-direction: column; gap: var(--space-16); padding: var(--space-4) var(--pad-block) var(--pad-block); }
+.tf10-teams__g { display: flex; flex-direction: column; gap: var(--space-8); }
+.tf10-teams__h { font: var(--type-caption-1-strong); color: var(--c-text-2); }
+.tf10-teams__list { display: flex; flex-wrap: wrap; gap: var(--space-6); }
+/* серия — окно поверх */
+.tf10-series { position: fixed; inset: 0; display: grid; place-items: center; background: var(--w-black-60); z-index: 50; }
+.tf10-series__box { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-10); padding: var(--space-24); border-radius: var(--radius-widget); background: var(--c-surface-widget); max-width: 420px; }
+.tf10-series__h { font: var(--type-caption-1-strong); color: var(--c-text-2); }
+.tf10-series__box b { font: var(--type-title-3); color: var(--c-text); }
+.tf10-series__box p { margin: 0; font: var(--type-body-2); color: var(--c-text-2); }
+/* v12: идущий этап — точка Live; участники плитками */
+.tf12-live { display: inline-flex; align-items: center; gap: var(--space-6); }
+.tf12-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--space-8); padding: var(--space-4) var(--pad-block) var(--pad-block); }
+.tf12-tile { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-6); padding: var(--pad-card); border-radius: var(--radius-card); background: var(--c-surface-2); }
+.tf12-tile.is-out { opacity: .55; }
+.tf12-tile__st { font: var(--type-caption-1-strong); color: var(--c-text); }
+.tf12-tile__rec, .tf12-tile__from { font: var(--type-caption-1); color: var(--c-text-2); }
+/* v13: шапка группы — шестерёнка и «развернуть» вместе справа (обе .tt-btn; вправо толкает только первая) */
+.info-tip-header > .tt-btn + .tt-btn { margin-left: 0; }
+/* v14: этап из одного матча (плей-ин Worlds) — строкой над разделом */
+.tf14-sec { display: flex; flex-direction: column; gap: var(--space-8); }
+.tf14-one { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: var(--space-12); padding: var(--space-10) var(--pad-block); border-radius: var(--radius-widget); background: var(--c-surface-widget); cursor: pointer; }
+.tf14-one:hover, .tf14-one:focus-visible { background: var(--c-surface-2); }
+.tf14-one__k { font: var(--type-caption-1-strong); color: var(--c-text-2); min-width: 0; }
+.tf14-one__t { display: inline-flex; }
+.tf14-one__t.is-l { opacity: .55; }
+.tf14-one__s { font: var(--num-body-1-strong); color: var(--c-text); }
+.tf14-one__r { margin-left: auto; font: var(--type-caption-1); color: var(--c-text-2); }

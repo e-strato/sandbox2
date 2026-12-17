@@ -1,0 +1,70 @@
+{
+  "components": {
+    "ядро-атомы-баллы-points-v2": {
+      "id": "ядро-атомы-баллы-points-v2",
+      "name": "Points",
+      "path": "./src/atoms/Points/v2/Points.stories.tsx",
+      "import": "import { Points } from './Points';",
+      "stories": {
+        "ядро-атомы-баллы-points-v2--обычные": {
+          "id": "ядро-атомы-баллы-points-v2--обычные",
+          "name": "Обычные",
+          "snippet": "const Обычные = () => <Points value={1240} />;",
+          "template": [
+            "const Обычные = () => <Points",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={1240}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-баллы-points-v2--крупные": {
+          "id": "ядро-атомы-баллы-points-v2--крупные",
+          "name": "Крупные",
+          "snippet": "const Крупные = () => <Points value={1240} size=\"lg\" />;",
+          "template": [
+            "const Крупные = () => <Points",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={1240}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

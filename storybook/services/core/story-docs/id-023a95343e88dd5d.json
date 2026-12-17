@@ -1,0 +1,159 @@
+{
+  "components": {
+    "движок-турнир-статистика-героев-herostats-v4": {
+      "id": "движок-турнир-статистика-героев-herostats-v4",
+      "name": "HeroStats",
+      "path": "./src/engine/tournament/HeroStats/v4/HeroStats.stories.tsx",
+      "import": "import { HeroStats } from './HeroStats';",
+      "stories": {
+        "движок-турнир-статистика-героев-herostats-v4--universe": {
+          "id": "движок-турнир-статистика-героев-herostats-v4--universe",
+          "name": "Universe Ep. 7",
+          "snippet": "const Universe = () => <HeroStats tour=\"ep7\" />;",
+          "template": [
+            "const Universe = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-статистика-героев-herostats-v4--ti": {
+          "id": "движок-турнир-статистика-героев-herostats-v4--ti",
+          "name": "TI 2026",
+          "snippet": "const TI = () => <HeroStats tour=\"ti\" />;",
+          "template": [
+            "const TI = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-статистика-героев-herostats-v4--телефон": {
+          "id": "движок-турнир-статистика-героев-herostats-v4--телефон",
+          "name": "TI 2026 · телефон",
+          "snippet": "const Телефон = () => <HeroStats tour=\"ti\" narrow />;",
+          "template": [
+            "const Телефон = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "narrow",
+              "text": " narrow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "narrow"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-статистика-героев-herostats-v4--загрузка": {
+          "id": "движок-турнир-статистика-героев-herostats-v4--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <HeroStats tour=\"ti\" status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-статистика-героев-herostats-v4--ошибка": {
+          "id": "движок-турнир-статистика-героев-herostats-v4--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <HeroStats tour=\"ti\" status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <HeroStats",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

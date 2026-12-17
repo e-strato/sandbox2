@@ -1,0 +1,262 @@
+{
+  "components": {
+    "архив-движок-страницы-турнир-v5": {
+      "id": "архив-движок-страницы-турнир-v5",
+      "path": "./src/engine/pages/Tournament/v5/TournamentPage.stories.tsx",
+      "name": "TournamentPage",
+      "description": "Страница турнира целиком. Состояния — как в песочнице: «Турнир» × «Кто смотрит». Окно — 1440.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TournamentPage",
+        "exportName": "TournamentPage",
+        "filePath": "src/engine/pages/Tournament/v5/TournamentPage.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ep7\" | \"ti\"",
+              "value": [
+                {
+                  "value": "\"ep7\""
+                },
+                {
+                  "value": "\"ti\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+              }
+            ]
+          },
+          "who": {
+            "name": "who",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"fan\" | \"ed\"",
+              "value": [
+                {
+                  "value": "\"fan\""
+                },
+                {
+                  "value": "\"ed\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(m: { state: string; }) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+              }
+            ]
+          },
+          "cases": {
+            "name": "cases",
+            "required": false,
+            "type": {
+              "name": "TourCases"
+            },
+            "description": "Редкие случаи — снялась, замена, переигровка (лаба rare-cases v9); к данным из базы. Для историй — пример",
+            "defaultValue": null,
+            "parent": {
+              "name": "TournamentPageProps",
+              "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Tournament/v5/TournamentPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"ep7\" | \"ti\"",
+            "name": "enum",
+            "value": [
+              "ep7",
+              "ti"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ep7\" | \"ti\""
+            }
+          }
+        },
+        "who": {
+          "name": "who",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"fan\" | \"ed\"",
+            "name": "enum",
+            "value": [
+              "fan",
+              "ed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"fan\" | \"ed\""
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(m: { state: string; }) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(m: { state: string; }) => string | undefined"
+            }
+          }
+        },
+        "cases": {
+          "name": "cases",
+          "description": "Редкие случаи — снялась, замена, переигровка (лаба rare-cases v9); к данным из базы. Для историй — пример",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TourCases"
+          },
+          "table": {
+            "type": {
+              "summary": "TourCases"
+            }
+          }
+        }
+      }
+    }
+  }
+}

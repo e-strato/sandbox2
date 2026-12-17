@@ -1,0 +1,122 @@
+{
+  "components": {
+    "движок-матч-медиа-matchmedia-v1": {
+      "id": "движок-матч-медиа-matchmedia-v1",
+      "path": "./src/engine/match/MatchMedia/v1/MatchMedia.stories.tsx",
+      "name": "MatchMedia",
+      "description": "Медиа матча — правая колонка, под прогнозами (лаба match-26 v42)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchMedia",
+        "exportName": "MatchMedia",
+        "filePath": "src/engine/match/MatchMedia/v1/MatchMedia.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchMediaProps",
+              "fileName": "src/engine/match/MatchMedia/v1/MatchMedia.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchMedia/v1/MatchMedia.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": false,
+            "type": {
+              "name": "MediaItem[]",
+              "element": {
+                "name": "MediaItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchMediaProps",
+              "fileName": "src/engine/match/MatchMedia/v1/MatchMedia.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchMedia/v1/MatchMedia.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MediaItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MediaItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MediaItem[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

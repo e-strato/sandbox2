@@ -1,0 +1,116 @@
+{
+  "components": {
+    "ядро-атомы-плитки-времени-timetiles-v1": {
+      "id": "ядро-атомы-плитки-времени-timetiles-v1",
+      "path": "./src/atoms/TimeTiles/v1/TimeTiles.stories.tsx",
+      "name": "TimeTiles",
+      "description": "Плитки времени старта матча (как табло): «1 8 : 0 0». Перенесено из лабы «(A) Главная — живые карточки» v87 (08.12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TimeTiles",
+        "exportName": "TimeTiles",
+        "filePath": "src/atoms/TimeTiles/v1/TimeTiles.tsx",
+        "props": {
+          "text": {
+            "name": "text",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Время «18:00»: цифры — плитками, двоеточие — между ними",
+            "defaultValue": null,
+            "parent": {
+              "name": "TimeTilesProps",
+              "fileName": "src/atoms/TimeTiles/v1/TimeTiles.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TimeTiles/v1/TimeTiles.tsx"
+              }
+            ]
+          },
+          "struck": {
+            "name": "struck",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Зачёркнуто — время отменённого матча",
+            "defaultValue": null,
+            "parent": {
+              "name": "TimeTilesProps",
+              "fileName": "src/atoms/TimeTiles/v1/TimeTiles.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TimeTiles/v1/TimeTiles.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TimeTilesProps",
+              "fileName": "src/atoms/TimeTiles/v1/TimeTiles.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TimeTiles/v1/TimeTiles.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "text": {
+          "name": "text",
+          "description": "Время «18:00»: цифры — плитками, двоеточие — между ними",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "struck": {
+          "name": "struck",
+          "description": "Зачёркнуто — время отменённого матча",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

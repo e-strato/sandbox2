@@ -1,0 +1,597 @@
+{
+  "components": {
+    "архив-сайт-матч-карта-map-v1": {
+      "id": "архив-сайт-матч-карта-map-v1",
+      "path": "./src/match/Map/v1/Map.stories.tsx",
+      "name": "MapTab",
+      "description": "Вкладка карты целиком — как главная колонка страницы матча в окне 1440 × 900: 1040 × 766 (под шапкой)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapTab",
+        "exportName": "MapTab",
+        "filePath": "src/match/Map/v1/Map.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "map": {
+            "name": "map",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Номер карты серии (как value вкладки в шапке: 1…N). Не задан — карта состояния; другая — сыгранная: полный ряд, без live",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "Особый случай: nodata — нет данных о золоте; offline — нет ни данных, ни трансляции (только счёт по картам); announce / delayed / cancel — вкладки карты нет (null)",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Высота вкладки, px. Не задана — до низа окна (−16), как в лабе: график растягивается, ниже 360 не ужимается. В «Нет данных» — по содержимому",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "glide": {
+            "name": "glide",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Live: время идёт (×6, как в лабе). false — стоит (для сверки и снимков)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "defaultMoment": {
+            "name": "defaultMoment",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Для историй: момент наведения при открытии",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — заглушка на месте графика и строки команд · error — «Не удалось загрузить» и «Повторить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Повторить» (status = error)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "layers": {
+            "name": "layers",
+            "required": false,
+            "type": {
+              "name": "Partial<GraphLayers>"
+            },
+            "description": "Слои графика (настройки графика движка, 57-43); не задано — всё",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "Graph": {
+            "name": "Graph",
+            "required": false,
+            "type": {
+              "name": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight }: MapGraphProps) => Element"
+            },
+            "description": "Другая версия графика и нижнего блока (движок v3: MapGraph v2, MapTeams v3); не задано — последняя версия из index (с 17.12: MapGraph v4, MapTeams v6)",
+            "defaultValue": {
+              "value": "MapGraph"
+            },
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "Teams": {
+            "name": "Teams",
+            "required": false,
+            "type": {
+              "name": "({ state: st, moment, now: nowProp, map: mapN, case: mc }: MapTeamsProps) => Element | null"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "MapTeams"
+            },
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "Side": {
+            "name": "Side",
+            "required": false,
+            "type": {
+              "name": "(p: { map: MapData; now: number; moment: number | null; onMoment: (t: number | null) => void; }) => ReactNode"
+            },
+            "description": "Справа от графика — колонка (движок v4: лог событий, 53-39): получает карту, «сейчас» и момент, может поставить момент",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "graphProps": {
+            "name": "graphProps",
+            "required": false,
+            "type": {
+              "name": "Record<string, unknown>"
+            },
+            "description": "Пропсы графика сверху (движок v4: step — линия тиками)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          },
+          "Draft": {
+            "name": "Draft",
+            "required": false,
+            "type": {
+              "name": "(p: { state: MatchState; }) => ReactNode"
+            },
+            "description": "Другой драфт (движок: engine/match/MapDraft v1, 30.11): встаёт на место графика, на драфте график спрятан, поле растёт по содержимому. Не задан — как было (MapDraft поверх графика)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/match/Map/v1/Map.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Map/v1/Map.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "map": {
+          "name": "map",
+          "description": "Номер карты серии (как value вкладки в шапке: 1…N). Не задан — карта состояния; другая — сыгранная: полный ряд, без live",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "Особый случай: nodata — нет данных о золоте; offline — нет ни данных, ни трансляции (только счёт по картам); announce / delayed / cancel — вкладки карты нет (null)",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "Высота вкладки, px. Не задана — до низа окна (−16), как в лабе: график растягивается, ниже 360 не ужимается. В «Нет данных» — по содержимому",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "glide": {
+          "name": "glide",
+          "description": "Live: время идёт (×6, как в лабе). false — стоит (для сверки и снимков)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "defaultMoment": {
+          "name": "defaultMoment",
+          "description": "Для историй: момент наведения при открытии",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Состояние данных: ready — как в лабе (по умолчанию) · loading — заглушка на месте графика и строки команд · error — «Не удалось загрузить» и «Повторить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "Нажали «Повторить» (status = error)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "layers": {
+          "name": "layers",
+          "description": "Слои графика (настройки графика движка, 57-43); не задано — всё",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<GraphLayers>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<GraphLayers>"
+            }
+          }
+        },
+        "Graph": {
+          "name": "Graph",
+          "description": "Другая версия графика и нижнего блока (движок v3: MapGraph v2, MapTeams v3); не задано — последняя версия из index (с 17.12: MapGraph v4, MapTeams v6)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight }: MapGraphProps) => Element"
+          },
+          "table": {
+            "type": {
+              "summary": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight }: MapGraphProps) => Element"
+            },
+            "defaultValue": {
+              "summary": "MapGraph"
+            }
+          }
+        },
+        "Teams": {
+          "name": "Teams",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "({ state: st, moment, now: nowProp, map: mapN, case: mc }: MapTeamsProps) => Element | null"
+          },
+          "table": {
+            "type": {
+              "summary": "({ state: st, moment, now: nowProp, map: mapN, case: mc }: MapTeamsProps) => Element | null"
+            },
+            "defaultValue": {
+              "summary": "MapTeams"
+            }
+          }
+        },
+        "Side": {
+          "name": "Side",
+          "description": "Справа от графика — колонка (движок v4: лог событий, 53-39): получает карту, «сейчас» и момент, может поставить момент",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(p: { map: MapData; now: number; moment: number | null; onMoment: (t: number | null) => void; }) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(p: { map: MapData; now: number; moment: number | null; onMoment: (t: number | null) => void; }) => ReactNode"
+            }
+          }
+        },
+        "graphProps": {
+          "name": "graphProps",
+          "description": "Пропсы графика сверху (движок v4: step — линия тиками)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, unknown>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, unknown>"
+            }
+          }
+        },
+        "Draft": {
+          "name": "Draft",
+          "description": "Другой драфт (движок: engine/match/MapDraft v1, 30.11): встаёт на место графика, на драфте график спрятан, поле растёт по содержимому. Не задан — как было (MapDraft поверх графика)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(p: { state: MatchState; }) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(p: { state: MatchState; }) => ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-игрок-карьера-playercareer-v1": {
+      "id": "движок-игрок-карьера-playercareer-v1",
+      "name": "PlayerCareer",
+      "path": "./src/engine/player/PlayerCareer/v1/PlayerCareer.stories.tsx",
+      "import": "import { PlayerCareer } from './PlayerCareer';",
+      "stories": {
+        "движок-игрок-карьера-playercareer-v1--pro": {
+          "id": "движок-игрок-карьера-playercareer-v1--pro",
+          "name": "Про · Yatoro",
+          "snippet": "const Pro = () => <PlayerCareer p={player('pro')} />;",
+          "template": [
+            "const Pro = () => <PlayerCareer p={player('pro')} />;"
+          ]
+        },
+        "движок-игрок-карьера-playercareer-v1--pub": {
+          "id": "движок-игрок-карьера-playercareer-v1--pub",
+          "name": "Паблик · Rasmus_=",
+          "snippet": "const Pub = () => <PlayerCareer p={player('pub')} />;",
+          "template": [
+            "const Pub = () => <PlayerCareer p={player('pub')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

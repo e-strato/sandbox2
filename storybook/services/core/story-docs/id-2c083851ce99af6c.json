@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-расписание-полоса-фильтров-schedulebar-v4": {
+      "id": "движок-расписание-полоса-фильтров-schedulebar-v4",
+      "name": "ScheduleBarv4",
+      "path": "./src/engine/schedule/ScheduleBar/v4/ScheduleBar.stories.tsx",
+      "import": "import { ScheduleBarV4 } from './ScheduleBar';",
+      "stories": {
+        "движок-расписание-полоса-фильтров-schedulebar-v4--dota-2": {
+          "id": "движок-расписание-полоса-фильтров-schedulebar-v4--dota-2",
+          "name": "Dota 2",
+          "snippet": "const Dota2 = () => <Demo />;",
+          "template": [
+            "const Dota2 = () => <Demo />;"
+          ]
+        },
+        "движок-расписание-полоса-фильтров-schedulebar-v4--всеигры": {
+          "id": "движок-расписание-полоса-фильтров-schedulebar-v4--всеигры",
+          "name": "Все игры",
+          "snippet": "const ВсеИгры = () => <Demo g0={[]} />;",
+          "template": [
+            "const ВсеИгры = () => <Demo g0={[]} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

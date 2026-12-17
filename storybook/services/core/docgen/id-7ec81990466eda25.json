@@ -1,0 +1,104 @@
+{
+  "components": {
+    "архив-движок-игрок-герои-playerheroes-v1": {
+      "id": "архив-движок-игрок-герои-playerheroes-v1",
+      "path": "./src/engine/player/PlayerHeroes/v1/PlayerHeroes.stories.tsx",
+      "name": "PlayerHeroes",
+      "description": "Страница игрока движка (концепт) — «Герои». Стоит на странице игрока v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PlayerHeroes",
+        "exportName": "PlayerHeroes",
+        "filePath": "src/engine/player/PlayerHeroes/v1/PlayerHeroes.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "PlayerView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PlayerHeroesProps",
+              "fileName": "src/engine/player/PlayerHeroes/v1/PlayerHeroes.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerHeroes/v1/PlayerHeroes.tsx"
+              }
+            ]
+          },
+          "view": {
+            "name": "view",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"wheel\" | \"table\"",
+              "value": [
+                {
+                  "value": "\"wheel\""
+                },
+                {
+                  "value": "\"table\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'wheel'"
+            },
+            "parent": {
+              "name": "PlayerHeroesProps",
+              "fileName": "src/engine/player/PlayerHeroes/v1/PlayerHeroes.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/player/PlayerHeroes/v1/PlayerHeroes.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PlayerView"
+          },
+          "table": {
+            "type": {
+              "summary": "PlayerView"
+            }
+          }
+        },
+        "view": {
+          "name": "view",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"wheel\" | \"table\"",
+            "name": "enum",
+            "value": [
+              "wheel",
+              "table"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"wheel\" | \"table\""
+            },
+            "defaultValue": {
+              "summary": "'wheel'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

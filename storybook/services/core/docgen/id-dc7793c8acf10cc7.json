@@ -1,0 +1,52 @@
+{
+  "components": {
+    "ядро-атомы-знак-live-livedot-v1": {
+      "id": "ядро-атомы-знак-live-livedot-v1",
+      "path": "./src/atoms/LiveDot/v1/LiveDot.stories.tsx",
+      "name": "LiveDot",
+      "description": "Знак «идёт» (17.12, задача 327-12; созвон 17.12, блоки 23 и 27): мигающая точка 6 цветом --c-live (фиолетовый; красный в Доте — Dire).\nОдин на весь продукт: строка матчей шапки (SiteHeader v12), метка карты (MapChip v2), матчи команды (TeamMatches v2). Подпись — рядом, у места.\nТочка — <span>: старые правила вида `.x i` её не задевают. На «меньше движения» не мигает. Перепись мест — лаба live-everywhere.\nПодпись, ореол — добавить, когда понадобятся (StreamsButton, вкладка карты матча, MapGraph — при их переделке).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LiveDot",
+        "exportName": "LiveDot",
+        "filePath": "src/atoms/LiveDot/v1/LiveDot.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveDotProps",
+              "fileName": "src/atoms/LiveDot/v1/LiveDot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/LiveDot/v1/LiveDot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

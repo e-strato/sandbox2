@@ -1,0 +1,80 @@
+{
+  "components": {
+    "архив-сайт-новости-трансферы-transfers-v1": {
+      "id": "архив-сайт-новости-трансферы-transfers-v1",
+      "name": "Transfers",
+      "path": "./src/news/Transfers/v1/Transfers.stories.tsx",
+      "import": "import { Transfers } from './Transfers';",
+      "stories": {
+        "архив-сайт-новости-трансферы-transfers-v1--обычный": {
+          "id": "архив-сайт-новости-трансферы-transfers-v1--обычный",
+          "name": "Обычный",
+          "snippet": "const Обычный = () => <Transfers />;",
+          "template": [
+            "const Обычный = () => <Transfers",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-трансферы-transfers-v1--загрузка": {
+          "id": "архив-сайт-новости-трансферы-transfers-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Transfers status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-трансферы-transfers-v1--ошибка": {
+          "id": "архив-сайт-новости-трансферы-transfers-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Transfers status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

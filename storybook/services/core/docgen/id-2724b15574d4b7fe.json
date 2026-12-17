@@ -1,0 +1,422 @@
+{
+  "components": {
+    "движок-турнир-участники-строка-состава-rosterrow-v6": {
+      "id": "движок-турнир-участники-строка-состава-rosterrow-v6",
+      "path": "./src/recipes/RosterRow/v6/RosterRow.stories.tsx",
+      "name": "RosterRowv6",
+      "description": "Рецепт «Строка состава» — короткая строка в карточке «Участников», собрана из ячеек ядра",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RosterRow",
+        "exportName": "RosterRow",
+        "filePath": "src/recipes/RosterRow/v6/RosterRow.tsx",
+        "props": {
+          "pos": {
+            "name": "pos",
+            "required": true,
+            "type": {
+              "name": "number | \"coach\""
+            },
+            "description": "номер позиции; coach — тренер (значок вместо номера, без рейтинга)",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "flag": {
+            "name": "flag",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "nick": {
+            "name": "nick",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "extra": {
+            "name": "extra",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "после ника: связь пары, «Map / Series», «за …», «стендин»",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "rating": {
+            "name": "rating",
+            "required": false,
+            "type": {
+              "name": "{ b: number; d: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "подсказка у номера — роль",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "редактор: строка нажимается (замена)",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "pairs": {
+            "name": "pairs",
+            "required": false,
+            "type": {
+              "name": "[number, \"m\" | \"b\" | \"a\", boolean][]",
+              "element": {
+                "name": "[number, \"m\" | \"b\" | \"a\", boolean]"
+              }
+            },
+            "description": "скобка пары слева: [линия, часть a|m|b, подсвечена]",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "hot": {
+            "name": "hot",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "pg": {
+            "name": "pg",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "линии пар, в которые входит игрок (через пробел) — для наведения",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "swap": {
+            "name": "swap",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "замена: метка поверх аватара («Map», «Series»…)",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          },
+          "player": {
+            "name": "player",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "ник для аватара (если nick — не строка)",
+            "defaultValue": null,
+            "parent": {
+              "name": "RosterRowProps",
+              "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/recipes/RosterRow/v6/RosterRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "pos": {
+          "name": "pos",
+          "description": "номер позиции; coach — тренер (значок вместо номера, без рейтинга)",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "number | \"coach\""
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"coach\""
+            }
+          }
+        },
+        "flag": {
+          "name": "flag",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "nick": {
+          "name": "nick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "extra": {
+          "name": "extra",
+          "description": "после ника: связь пары, «Map / Series», «за …», «стендин»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "rating": {
+          "name": "rating",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ b: number; d: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ b: number; d: number; }"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "подсказка у номера — роль",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "редактор: строка нажимается (замена)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "pairs": {
+          "name": "pairs",
+          "description": "скобка пары слева: [линия, часть a|m|b, подсвечена]",
+          "type": {
+            "required": false,
+            "raw": "[number, \"m\" | \"b\" | \"a\", boolean][]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "[number, \"m\" | \"b\" | \"a\", boolean]"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "[number, \"m\" | \"b\" | \"a\", boolean][]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "hot": {
+          "name": "hot",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "pg": {
+          "name": "pg",
+          "description": "линии пар, в которые входит игрок (через пробел) — для наведения",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "swap": {
+          "name": "swap",
+          "description": "замена: метка поверх аватара («Map», «Series»…)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "player": {
+          "name": "player",
+          "description": "ник для аватара (если nick — не строка)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

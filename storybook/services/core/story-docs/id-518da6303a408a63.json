@@ -1,0 +1,184 @@
+{
+  "components": {
+    "архив-движок-общие-шапка-страницы-pageheader-v1": {
+      "id": "архив-движок-общие-шапка-страницы-pageheader-v1",
+      "name": "PageHeader",
+      "path": "./src/engine/common/PageHeader/v1/PageHeader.stories.tsx",
+      "import": "import { MatchPageHeader } from './MatchPageHeader';\nimport { PageHeader } from './PageHeader';\nimport { TourPageHeader } from './TourPageHeader';\nimport { EXAMPLE_STREAMS } from './data';",
+      "stories": {
+        "архив-движок-общие-шапка-страницы-pageheader-v1--турнирненачался": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--турнирненачался",
+          "name": "Турнир · Не начался (пример)",
+          "snippet": "const ТурнирНеНачался = () => (\n  <PageHeader\n    crumbs={[{ label: 'Турниры' }, { label: 'Dota 2' }, { label: 'DreamLeague Season 30' }]}\n    title=\"DreamLeague Season 30\"\n    chips={[{ icon: 'event', text: 'Начнётся 02.12 · Через 14 дней', tone: 'soon' }]}\n    facts={[{ icon: 'tier', text: 'Tier 1', title: 'Тир' }, { icon: 'calendar', text: '02.12 – 13.12.2026', title: 'Даты' }]}\n    format={[{ name: 'Формат объявят позже', dates: '', text: 'В базе формата ещё нет.' }]}\n    streamsNote=\"Трансляции объявят ближе к старту\"\n  />\n);",
+          "template": [
+            "const ТурнирНеНачался = () => (\n  <PageHeader",
+            {
+              "kind": "attr",
+              "arg": "crumbs",
+              "text": "\n    crumbs={[{ label: 'Турниры' }, { label: 'Dota 2' }, { label: 'DreamLeague Season 30' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"DreamLeague Season 30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "chips",
+              "text": "\n    chips={[{ icon: 'event', text: 'Начнётся 02.12 · Через 14 дней', tone: 'soon' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[{ icon: 'tier', text: 'Tier 1', title: 'Тир' }, { icon: 'calendar', text: '02.12 – 13.12.2026', title: 'Даты' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "format",
+              "text": "\n    format={[{ name: 'Формат объявят позже', dates: '', text: 'В базе формата ещё нет.' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "streamsNote",
+              "text": "\n    streamsNote=\"Трансляции объявят ближе к старту\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "crumbs",
+                "title",
+                "chips",
+                "facts",
+                "format",
+                "streamsNote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Турнир не начался — у базы движка такого турнира нет, поэтому данными: DreamLeague S30"
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--сжатая": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--сжатая",
+          "name": "Сжатая строка (пример)",
+          "snippet": "const Сжатая = () => (\n  <PageHeader\n    crumbs={[]}\n    title=\"The International 2026\"\n    compact\n    streams={EXAMPLE_STREAMS}\n  />\n);",
+          "template": [
+            "const Сжатая = () => (\n  <PageHeader",
+            {
+              "kind": "attr",
+              "arg": "crumbs",
+              "text": "\n    crumbs={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"The International 2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": "\n    compact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "streams",
+              "text": "\n    streams={EXAMPLE_STREAMS}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "crumbs",
+                "title",
+                "compact",
+                "streams"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--турнир": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--турнир",
+          "name": "Турнир",
+          "snippet": "const Турнир = (a) => <TourPageHeader {...a} />;",
+          "template": [
+            "const Турнир = (a) => <TourPageHeader {...a} />;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--турнирпрошёл": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--турнирпрошёл",
+          "name": "Турнир · Прошёл",
+          "snippet": "const ТурнирПрошёл = (a) => <TourPageHeader {...a} />;",
+          "template": [
+            "const ТурнирПрошёл = (a) => <TourPageHeader {...a} />;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--турнирпрокрутка": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--турнирпрокрутка",
+          "name": "Турнир · Прокрути страницу",
+          "snippet": "const ТурнирПрокрутка = (a) => <><TourPageHeader {...a} /><div style={{ height: 1600, margin: '16px 32px', borderRadius: 12, background: 'var(--c-surface)' }} /></>;",
+          "template": [
+            "const ТурнирПрокрутка = (a) => <><TourPageHeader {...a} /><div style={{ height: 1600, margin: '16px 32px', borderRadius: 12, background: 'var(--c-surface)' }} /></>;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--матч": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--матч",
+          "name": "Матч",
+          "snippet": "const Матч = (a) => <MatchPageHeader {...a} />;",
+          "template": [
+            "const Матч = (a) => <MatchPageHeader {...a} />;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--матчвсесостояния": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--матчвсесостояния",
+          "name": "Матч · Все состояния",
+          "snippet": "const МатчВсеСостояния = () => <div className=\"ph-stack\" style={{ display: 'grid', gap: 12 }}>\n  <style>{'.ph-stack .ph{position:relative;top:0}'}</style>\n  {(['pre0', 'draft', 'pre', 'live12', 'live', 'post'] as const).map((s) => <MatchPageHeader key={s} state={s} />)}\n  <MatchPageHeader state=\"pre0\" case=\"announce\" /><MatchPageHeader state=\"live\" case=\"nodata\" /><MatchPageHeader state=\"live\" case=\"offline\" />\n  <MatchPageHeader state=\"pre0\" case=\"delayed\" /><MatchPageHeader state=\"pre0\" case=\"cancel\" />\n</div>;",
+          "template": [
+            "const МатчВсеСостояния = () => <div className=\"ph-stack\" style={{ display: 'grid', gap: 12 }}>\n  <style>{'.ph-stack .ph{position:relative;top:0}'}</style>\n  {(['pre0', 'draft', 'pre', 'live12', 'live', 'post'] as const).map((s) => <MatchPageHeader key={s} state={s} />)}\n  <MatchPageHeader state=\"pre0\" case=\"announce\" /><MatchPageHeader state=\"live\" case=\"nodata\" /><MatchPageHeader state=\"live\" case=\"offline\" />\n  <MatchPageHeader state=\"pre0\" case=\"delayed\" /><MatchPageHeader state=\"pre0\" case=\"cancel\" />\n</div>;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--телефонтурнир": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--телефонтурнир",
+          "name": "Телефон · Турнир",
+          "snippet": "const ТелефонТурнир = (a) => <><TourPageHeader {...a} /><div style={{ height: 1200, margin: 16, borderRadius: 12, background: 'var(--c-surface)' }} /></>;",
+          "template": [
+            "const ТелефонТурнир = (a) => <><TourPageHeader {...a} /><div style={{ height: 1200, margin: 16, borderRadius: 12, background: 'var(--c-surface)' }} /></>;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--телефонматч": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--телефонматч",
+          "name": "Телефон · Матч",
+          "snippet": "const ТелефонМатч = (a) => <MatchPageHeader {...a} />;",
+          "template": [
+            "const ТелефонМатч = (a) => <MatchPageHeader {...a} />;"
+          ]
+        },
+        "архив-движок-общие-шапка-страницы-pageheader-v1--телефонвсесостояния": {
+          "id": "архив-движок-общие-шапка-страницы-pageheader-v1--телефонвсесостояния",
+          "name": "Телефон · Матч, все состояния",
+          "snippet": "const ТелефонВсеСостояния = () => <div className=\"ph-stack\" style={{ display: 'grid', gap: 12 }}>\n  <style>{'.ph-stack .ph{position:relative;top:0}'}</style>\n  {(['pre0', 'draft', 'pre', 'live12', 'live', 'post'] as const).map((s) => <MatchPageHeader key={s} state={s} />)}\n  <MatchPageHeader state=\"pre0\" case=\"announce\" /><MatchPageHeader state=\"live\" case=\"nodata\" /><MatchPageHeader state=\"live\" case=\"offline\" />\n  <MatchPageHeader state=\"pre0\" case=\"delayed\" /><MatchPageHeader state=\"pre0\" case=\"cancel\" />\n</div>;",
+          "template": [
+            "const ТелефонВсеСостояния = () => <div className=\"ph-stack\" style={{ display: 'grid', gap: 12 }}>\n  <style>{'.ph-stack .ph{position:relative;top:0}'}</style>\n  {(['pre0', 'draft', 'pre', 'live12', 'live', 'post'] as const).map((s) => <MatchPageHeader key={s} state={s} />)}\n  <MatchPageHeader state=\"pre0\" case=\"announce\" /><MatchPageHeader state=\"live\" case=\"nodata\" /><MatchPageHeader state=\"live\" case=\"offline\" />\n  <MatchPageHeader state=\"pre0\" case=\"delayed\" /><MatchPageHeader state=\"pre0\" case=\"cancel\" />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

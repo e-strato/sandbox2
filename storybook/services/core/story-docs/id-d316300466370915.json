@@ -1,0 +1,72 @@
+{
+  "components": {
+    "ядро-таблица-общие-правила-tabletools-v1": {
+      "id": "ядро-таблица-общие-правила-tabletools-v1",
+      "name": "Demo",
+      "path": "./src/common/TableTools/v1/TableTools.stories.tsx",
+      "import": "import { TableSettings } from './TableTools';\nimport { TableWidget } from '@/common/DataTable';",
+      "stories": {
+        "ядро-таблица-общие-правила-tabletools-v1--таблица": {
+          "id": "ядро-таблица-общие-правила-tabletools-v1--таблица",
+          "name": "Таблица",
+          "snippet": "const Таблица = () => <Demo rows={80} />;",
+          "template": [
+            "const Таблица = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={80}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-таблица-общие-правила-tabletools-v1--короткая": {
+          "id": "ядро-таблица-общие-правила-tabletools-v1--короткая",
+          "name": "Короткая — без «Показать ещё»",
+          "snippet": "const Короткая = () => <Demo rows={8} />;",
+          "template": [
+            "const Короткая = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={8}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-таблица-общие-правила-tabletools-v1--настройки": {
+          "id": "ядро-таблица-общие-правила-tabletools-v1--настройки",
+          "name": "Настройки",
+          "snippet": "const Настройки = () => <div style={{ padding: 20, display: 'flex', justifyContent: 'flex-end', maxWidth: 520, minHeight: 360 }}>\n  <TableSettings info={INFO} columns={COLS.filter((c) => !c.pin).map((c) => ({ key: c.key, label: c.label, group: c.group }))} hidden={['wins']} dirty onResetAll={() => {}} />\n</div>;",
+          "template": [
+            "const Настройки = () => <div style={{ padding: 20, display: 'flex', justifyContent: 'flex-end', maxWidth: 520, minHeight: 360 }}>\n  <TableSettings info={INFO} columns={COLS.filter((c) => !c.pin).map((c) => ({ key: c.key, label: c.label, group: c.group }))} hidden={['wins']} dirty onResetAll={() => {}} />\n</div>;"
+          ],
+          "description": "Шестерёнка открыта: сведения и колонки"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-герой-в-мете-турнира-herometa-v1": {
+      "id": "движок-герой-в-мете-турнира-herometa-v1",
+      "path": "./src/engine/hero/HeroMeta/v1/HeroMeta.stories.tsx",
+      "name": "HeroMeta",
+      "description": "Страница героя движка (концепт) — «В мете турнира». Стоит на странице героя v1. Герои — TI 2026 из базы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroMeta",
+        "exportName": "HeroMeta",
+        "filePath": "src/engine/hero/HeroMeta/v1/HeroMeta.tsx",
+        "props": {
+          "h": {
+            "name": "h",
+            "required": true,
+            "type": {
+              "name": "HeroView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroMetaProps",
+              "fileName": "src/engine/hero/HeroMeta/v1/HeroMeta.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/hero/HeroMeta/v1/HeroMeta.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "h": {
+          "name": "h",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeroView"
+          },
+          "table": {
+            "type": {
+              "summary": "HeroView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

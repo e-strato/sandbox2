@@ -1,0 +1,197 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-eventfeed-v2": {
+      "id": "движок-расписание-карточка-матча-eventfeed-v2",
+      "path": "./src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.stories.tsx",
+      "name": "Demo",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EventFeed",
+        "exportName": "EventFeed",
+        "filePath": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx",
+        "props": {
+          "events": {
+            "name": "events",
+            "required": true,
+            "type": {
+              "name": "MapEvent[]",
+              "element": {
+                "name": "MapEvent"
+              }
+            },
+            "description": "события текущей карты (нет карты — [])",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventFeedProps",
+              "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+              }
+            ]
+          },
+          "clock": {
+            "name": "clock",
+            "required": true,
+            "type": {
+              "name": "number | null"
+            },
+            "description": "время карты сейчас, с; нет — у плашек нет «N мин назад»",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventFeedProps",
+              "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+              }
+            ]
+          },
+          "facts": {
+            "name": "facts",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "факты серии — строками входа",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventFeedProps",
+              "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+              }
+            ]
+          },
+          "teamName": {
+            "name": "teamName",
+            "required": true,
+            "type": {
+              "name": "(id: string) => string"
+            },
+            "description": "имя команды по ID",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventFeedProps",
+              "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+              }
+            ]
+          },
+          "sideOf": {
+            "name": "sideOf",
+            "required": true,
+            "type": {
+              "name": "(id: string) => \"radiant\" | \"dire\" | undefined"
+            },
+            "description": "сторона команды на карте — цвет значка",
+            "defaultValue": null,
+            "parent": {
+              "name": "EventFeedProps",
+              "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/EventFeed/v2/EventFeed.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "events": {
+          "name": "events",
+          "description": "события текущей карты (нет карты — [])",
+          "type": {
+            "required": true,
+            "raw": "MapEvent[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MapEvent"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MapEvent[]"
+            }
+          }
+        },
+        "clock": {
+          "name": "clock",
+          "description": "время карты сейчас, с; нет — у плашек нет «N мин назад»",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "number | null"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null"
+            }
+          }
+        },
+        "facts": {
+          "name": "facts",
+          "description": "факты серии — строками входа",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "teamName": {
+          "name": "teamName",
+          "description": "имя команды по ID",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => string"
+            }
+          }
+        },
+        "sideOf": {
+          "name": "sideOf",
+          "description": "сторона команды на карте — цвет значка",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string) => \"radiant\" | \"dire\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => \"radiant\" | \"dire\" | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

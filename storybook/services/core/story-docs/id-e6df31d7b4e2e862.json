@@ -1,0 +1,63 @@
+{
+  "components": {
+    "движок-страницы-юридическая-legalpage-v1": {
+      "id": "движок-страницы-юридическая-legalpage-v1",
+      "name": "LegalPage",
+      "path": "./src/engine/pages/Legal/v1/LegalPage.stories.tsx",
+      "import": "import { LegalPage } from './LegalPage';",
+      "stories": {
+        "движок-страницы-юридическая-legalpage-v1--соглашение": {
+          "id": "движок-страницы-юридическая-legalpage-v1--соглашение",
+          "name": "Соглашение",
+          "snippet": "const Соглашение = () => <LegalPage doc=\"terms\" />;",
+          "template": [
+            "const Соглашение = () => <LegalPage",
+            {
+              "kind": "attr",
+              "arg": "doc",
+              "text": " doc=\"terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "doc"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-юридическая-legalpage-v1--конфиденциальность": {
+          "id": "движок-страницы-юридическая-legalpage-v1--конфиденциальность",
+          "name": "Конфиденциальность",
+          "snippet": "const Конфиденциальность = () => <LegalPage doc=\"privacy\" />;",
+          "template": [
+            "const Конфиденциальность = () => <LegalPage",
+            {
+              "kind": "attr",
+              "arg": "doc",
+              "text": " doc=\"privacy\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "doc"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

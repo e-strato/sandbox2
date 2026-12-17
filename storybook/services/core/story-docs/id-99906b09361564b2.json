@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-герой-на-турнире-herototals-v1": {
+      "id": "движок-герой-на-турнире-herototals-v1",
+      "name": "HeroTotals",
+      "path": "./src/engine/hero/HeroTotals/v1/HeroTotals.stories.tsx",
+      "import": "import { HeroTotals } from './HeroTotals';",
+      "stories": {
+        "движок-герой-на-турнире-herototals-v1--earth-spirit": {
+          "id": "движок-герой-на-турнире-herototals-v1--earth-spirit",
+          "name": "Earth Spirit",
+          "snippet": "const EarthSpirit = () => <HeroTotals h={hero('earth_spirit')} />;",
+          "template": [
+            "const EarthSpirit = () => <HeroTotals h={hero('earth_spirit')} />;"
+          ]
+        },
+        "движок-герой-на-турнире-herototals-v1--treant": {
+          "id": "движок-герой-на-турнире-herototals-v1--treant",
+          "name": "Treant Protector · банят чаще всех",
+          "snippet": "const Treant = () => <HeroTotals h={hero('treant')} />;",
+          "template": [
+            "const Treant = () => <HeroTotals h={hero('treant')} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,121 @@
+{
+  "components": {
+    "архив-сайт-новости-лента-feed-v1": {
+      "id": "архив-сайт-новости-лента-feed-v1",
+      "name": "Feed",
+      "path": "./src/news/Feed/v1/Feed.stories.tsx",
+      "import": "import { Feed } from './Feed';",
+      "stories": {
+        "архив-сайт-новости-лента-feed-v1--матчвыбран": {
+          "id": "архив-сайт-новости-лента-feed-v1--матчвыбран",
+          "name": "Матч выбран",
+          "snippet": "const МатчВыбран = () => <Живая match />;",
+          "template": [
+            "const МатчВыбран = () => <Живая match />;"
+          ]
+        },
+        "архив-сайт-новости-лента-feed-v1--матчневыбран": {
+          "id": "архив-сайт-новости-лента-feed-v1--матчневыбран",
+          "name": "Матч не выбран",
+          "snippet": "const МатчНеВыбран = () => <Живая />;",
+          "template": [
+            "const МатчНеВыбран = () => <Живая />;"
+          ]
+        },
+        "архив-сайт-новости-лента-feed-v1--загрузка": {
+          "id": "архив-сайт-новости-лента-feed-v1--загрузка",
+          "name": "Загрузка",
+          "snippet": "const Загрузка = () => <Feed days={[]} more={0} rest={0} status=\"loading\" />;",
+          "template": [
+            "const Загрузка = () => <Feed",
+            {
+              "kind": "attr",
+              "arg": "days",
+              "text": " days={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "more",
+              "text": " more={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rest",
+              "text": " rest={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "days",
+                "more",
+                "rest",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-сайт-новости-лента-feed-v1--ошибка": {
+          "id": "архив-сайт-новости-лента-feed-v1--ошибка",
+          "name": "Ошибка",
+          "snippet": "const Ошибка = () => <Feed days={[]} more={0} rest={0} status=\"error\" />;",
+          "template": [
+            "const Ошибка = () => <Feed",
+            {
+              "kind": "attr",
+              "arg": "days",
+              "text": " days={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "more",
+              "text": " more={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rest",
+              "text": " rest={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "days",
+                "more",
+                "rest",
+                "status"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

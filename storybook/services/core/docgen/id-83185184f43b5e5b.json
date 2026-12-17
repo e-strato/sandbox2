@@ -1,0 +1,58 @@
+{
+  "components": {
+    "архив-сайт-матч-статистика-mvp-серии-mvp-v2": {
+      "id": "архив-сайт-матч-статистика-mvp-серии-mvp-v2",
+      "path": "./src/match/Stats/Mvp/v2/Mvp.stories.tsx",
+      "name": "Mvp",
+      "description": "«MVP серии» — только после матча",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Mvp",
+        "exportName": "Mvp",
+        "filePath": "src/match/Stats/Mvp/v2/Mvp.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "MvpData"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "mvpOf(SERIES_MAPS.post)"
+            },
+            "parent": {
+              "name": "MvpProps",
+              "fileName": "src/match/Stats/Mvp/v2/Mvp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/match/Stats/Mvp/v2/Mvp.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MvpData"
+          },
+          "table": {
+            "type": {
+              "summary": "MvpData"
+            },
+            "defaultValue": {
+              "summary": "mvpOf(SERIES_MAPS.post)"
+            }
+          }
+        }
+      }
+    }
+  }
+}

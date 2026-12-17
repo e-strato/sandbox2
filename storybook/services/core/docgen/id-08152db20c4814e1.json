@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-сайт-страницы-новости": {
+      "id": "архив-сайт-страницы-новости",
+      "path": "./src/pages/News/v1/News.stories.tsx",
+      "name": "NewsPage",
+      "description": "Страница новостей (лаба news-page/v62-match.html, десктоп 1440): шапка · строка матчей · «Новости» + «Dota 2 ▾» · чипы (матчи дня и темы) ·\nвыбран матч — колонки «Обе · команда · команда», нет — «Главное» · лента по дням · справа сторис, турниры, трансферы (колонка липнет).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NewsPage",
+        "exportName": "NewsPage",
+        "filePath": "src/pages/News/v1/News.tsx",
+        "props": {
+          "match": {
+            "name": "match",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "Выбранный матч: id из базы; не задан — идущий матч; null — не выбран",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewsPageProps",
+              "fileName": "src/pages/News/v1/News.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/pages/News/v1/News.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "match": {
+          "name": "match",
+          "description": "Выбранный матч: id из базы; не задан — идущий матч; null — не выбран",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

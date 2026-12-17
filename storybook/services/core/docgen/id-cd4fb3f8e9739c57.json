@@ -1,0 +1,78 @@
+{
+  "components": {
+    "движок-профиль-итоги-profiletotals-v2": {
+      "id": "движок-профиль-итоги-profiletotals-v2",
+      "path": "./src/engine/profile/ProfileTotals/v2/ProfileTotals.stories.tsx",
+      "name": "ProfileTotals",
+      "description": "Профиль пользователя движка (концепт) — «Итоги». Стоит на странице профиля v1.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProfileTotals",
+        "exportName": "ProfileTotals",
+        "filePath": "src/engine/profile/ProfileTotals/v2/ProfileTotals.tsx",
+        "props": {
+          "p": {
+            "name": "p",
+            "required": true,
+            "type": {
+              "name": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfileTotals/v2/ProfileTotals.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/profile/ProfileTotals/v2/ProfileTotals.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "p": {
+          "name": "p",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ series: Series[]; preds: Pred[]; points: number; count: number; roi: number; winrate: number; w: number; l: number; s: number; kef: number; curve: { id: string; a: string; b: string; delta: number; total: number; }[]; }"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

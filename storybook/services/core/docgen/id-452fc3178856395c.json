@@ -1,0 +1,224 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1": {
+      "id": "движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1",
+      "path": "./src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.stories.tsx",
+      "name": "DraftSlot",
+      "description": "Ячейка драфта: пик / бан, номер хода, текущий ход с таймером. Перенесено из лабы «(A) Главная — живые карточки» v87 (08.12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DraftSlot",
+        "exportName": "DraftSlot",
+        "filePath": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx",
+        "props": {
+          "hero": {
+            "name": "hero",
+            "required": true,
+            "type": {
+              "name": "string | null"
+            },
+            "description": "Герой в слоте (id) или null — пусто",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftSlotProps",
+              "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+              }
+            ]
+          },
+          "ban": {
+            "name": "ban",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Бан (мелкий, без номера хода) или пик",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftSlotProps",
+              "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+              }
+            ]
+          },
+          "n": {
+            "name": "n",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Номер хода драфта 1–24 — в углу пика",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftSlotProps",
+              "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Текущий ход: белая рамка и таймер вместо номера",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftSlotProps",
+              "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Секунд до конца хода — у текущего слота; null — неизвестно (прочерк, не 0:00)",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "DraftSlotProps",
+              "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Размер, px: пик 28, бан 18",
+            "defaultValue": {
+              "value": "ban ? 18 : 28"
+            },
+            "parent": {
+              "name": "DraftSlotProps",
+              "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "hero": {
+          "name": "hero",
+          "description": "Герой в слоте (id) или null — пусто",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "ban": {
+          "name": "ban",
+          "description": "Бан (мелкий, без номера хода) или пик",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "n": {
+          "name": "n",
+          "description": "Номер хода драфта 1–24 — в углу пика",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "Текущий ход: белая рамка и таймер вместо номера",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "Секунд до конца хода — у текущего слота; null — неизвестно (прочерк, не 0:00)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Размер, px: пик 28, бан 18",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "ban ? 18 : 28"
+            }
+          }
+        }
+      }
+    }
+  }
+}

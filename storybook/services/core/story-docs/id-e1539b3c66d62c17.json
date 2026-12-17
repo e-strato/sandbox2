@@ -1,0 +1,49 @@
+{
+  "components": {
+    "архив-движок-общие-обложка-pagecover-v2": {
+      "id": "архив-движок-общие-обложка-pagecover-v2",
+      "name": "PageCover",
+      "path": "./src/engine/common/PageCover/v2/PageCover.stories.tsx",
+      "import": "import { PageCover } from './PageCover';",
+      "stories": {
+        "архив-движок-общие-обложка-pagecover-v2--компьютер": {
+          "id": "архив-движок-общие-обложка-pagecover-v2--компьютер",
+          "name": "Компьютер",
+          "snippet": "const Компьютер = () => <PageCover />;",
+          "template": [
+            "const Компьютер = () => <PageCover",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `cover()` could not be resolved statically."
+        },
+        "архив-движок-общие-обложка-pagecover-v2--телефон": {
+          "id": "архив-движок-общие-обложка-pagecover-v2--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <PageCover />;",
+          "template": [
+            "const Телефон = () => <PageCover",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `cover()` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

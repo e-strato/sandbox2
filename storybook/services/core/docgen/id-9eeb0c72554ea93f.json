@@ -1,0 +1,59 @@
+{
+  "components": {
+    "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1": {
+      "id": "архив-движок-расписание-карточка-матча-бегущая-строка-factsticker-v1",
+      "path": "./src/engine/schedule/LiveCard/FactsTicker/v1/FactsTicker.stories.tsx",
+      "name": "FactsTicker",
+      "description": "Бегущая строка фактов без конца: половина ленты — факты, повторённые до 6+ штук (шире любой карточки), две одинаковые половины, сдвиг на −50 % без скачка.\nПеренесено из лабы «(A) Главная — живые карточки» v87 (08.12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FactsTicker",
+        "exportName": "FactsTicker",
+        "filePath": "src/engine/schedule/LiveCard/FactsTicker/v1/FactsTicker.tsx",
+        "props": {
+          "facts": {
+            "name": "facts",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Факты — короткие строки по статистике (созвон 08.12: факты, не новости)",
+            "defaultValue": null,
+            "parent": {
+              "name": "FactsTickerProps",
+              "fileName": "src/engine/schedule/LiveCard/FactsTicker/v1/FactsTicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/FactsTicker/v1/FactsTicker.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "facts": {
+          "name": "facts",
+          "description": "Факты — короткие строки по статистике (созвон 08.12: факты, не новости)",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

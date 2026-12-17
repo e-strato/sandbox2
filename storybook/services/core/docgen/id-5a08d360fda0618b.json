@@ -1,0 +1,186 @@
+{
+  "components": {
+    "ядро-атомы-лого-команды-teamlogo-v2": {
+      "id": "ядро-атомы-лого-команды-teamlogo-v2",
+      "path": "./src/atoms/TeamLogo/v2/TeamLogo.stories.tsx",
+      "name": "TeamLogo",
+      "description": "Лого команды v2 — Avatar kind=\"team\" (один атом картинки, 03.12). Класс team-logo сохранён: по нему места задают размер.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamLogo",
+        "exportName": "TeamLogo",
+        "filePath": "src/atoms/TeamLogo/v2/TeamLogo.tsx",
+        "props": {
+          "team": {
+            "name": "team",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Подпись картинки. Имя команды рядом текстом — передай \"\" (картинка-украшение, скринридер не читает имя дважды). По умолчанию — имя команды",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+              }
+            ]
+          },
+          "muted": {
+            "name": "muted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Серый и бледный (сверка ДС 07.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamLogoProps",
+              "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/TeamLogo/v2/TeamLogo.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "team": {
+          "name": "team",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "Подпись картинки. Имя команды рядом текстом — передай \"\" (картинка-украшение, скринридер не читает имя дважды). По умолчанию — имя команды",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "muted": {
+          "name": "muted",
+          "description": "Серый и бледный (сверка ДС 07.12)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

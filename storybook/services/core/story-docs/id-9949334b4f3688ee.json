@@ -1,0 +1,29 @@
+{
+  "components": {
+    "архив-сайт-новости-строка-новости-newsrow-v1": {
+      "id": "архив-сайт-новости-строка-новости-newsrow-v1",
+      "name": "NewsRow",
+      "path": "./src/news/NewsRow/v1/NewsRow.stories.tsx",
+      "import": "import { NewsRow } from './NewsRow';",
+      "stories": {
+        "архив-сайт-новости-строка-новости-newsrow-v1--обычная": {
+          "id": "архив-сайт-новости-строка-новости-newsrow-v1--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => <NewsRow {...topBlock({}).list[0]} />;",
+          "template": [
+            "const Обычная = () => <NewsRow {...topBlock({}).list[0]} />;"
+          ]
+        },
+        "архив-сайт-новости-строка-новости-newsrow-v1--новая": {
+          "id": "архив-сайт-новости-строка-новости-newsrow-v1--новая",
+          "name": "Новое",
+          "snippet": "const Новая = () => <NewsRow {...rowOf(newsData().FRESH)} />;",
+          "template": [
+            "const Новая = () => <NewsRow {...rowOf(newsData().FRESH)} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

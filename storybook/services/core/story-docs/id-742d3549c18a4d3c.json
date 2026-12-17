@@ -1,0 +1,120 @@
+{
+  "components": {
+    "движок-турнир-обложка-tourcover-v1": {
+      "id": "движок-турнир-обложка-tourcover-v1",
+      "name": "TourCover",
+      "path": "./src/engine/tournament/TourCover/v1/TourCover.stories.tsx",
+      "import": "import { Segment } from '@/atoms/Segment';\nimport { TourCover } from './TourCover';",
+      "stories": {
+        "движок-турнир-обложка-tourcover-v1--идёт": {
+          "id": "движок-турнир-обложка-tourcover-v1--идёт",
+          "name": "Идёт · TI 2026",
+          "snippet": "const Идёт = () => <TourCover tour=\"ti\" />;",
+          "template": [
+            "const Идёт = () => <TourCover",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-обложка-tourcover-v1--прошёл": {
+          "id": "движок-турнир-обложка-tourcover-v1--прошёл",
+          "name": "Прошёл",
+          "snippet": "const Прошёл = () => <TourCover tour=\"ep7\" />;",
+          "template": [
+            "const Прошёл = () => <TourCover",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-обложка-tourcover-v1--телефон": {
+          "id": "движок-турнир-обложка-tourcover-v1--телефон",
+          "name": "Телефон",
+          "snippet": "const Телефон = () => <TourCover tour=\"ti\" />;",
+          "template": [
+            "const Телефон = () => <TourCover",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-обложка-tourcover-v1--сякорями": {
+          "id": "движок-турнир-обложка-tourcover-v1--сякорями",
+          "name": "С якорями разделов",
+          "snippet": "const СЯкорями = () => (\n  <TourCover\n    tour=\"ep7\"\n    nav={<nav aria-label=\"Разделы турнира\"><Segment<string> size=\"sm\" value=\"groups\" onChange={() => {}} options={[{ value: 'groups', label: 'Групповой этап' }, { value: 'playoff', label: 'Плей-офф' }, { value: 'teams', label: 'Участники' }]} /></nav>}\n  />\n);",
+          "template": [
+            "const СЯкорями = () => (\n  <TourCover",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ep7\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nav",
+              "text": "\n    nav={<nav aria-label=\"Разделы турнира\"><Segment<string> size=\"sm\" value=\"groups\" onChange={() => {}} options={[{ value: 'groups', label: 'Групповой этап' }, { value: 'playoff', label: 'Плей-офф' }, { value: 'teams', label: 'Участники' }]} /></nav>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "nav"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

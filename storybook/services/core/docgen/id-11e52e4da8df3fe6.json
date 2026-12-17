@@ -1,0 +1,177 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-minigraph-v3": {
+      "id": "движок-расписание-карточка-матча-minigraph-v3",
+      "path": "./src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.stories.tsx",
+      "name": "Demo",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MiniGraph",
+        "exportName": "MiniGraph",
+        "filePath": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx",
+        "props": {
+          "points": {
+            "name": "points",
+            "required": true,
+            "type": {
+              "name": "{ clock: number; lead: number; }[]",
+              "element": {
+                "name": "{ clock: number; lead: number; }"
+              }
+            },
+            "description": "перевес команды первой строки (+ — она впереди) с временем точки, с, по возрастанию",
+            "defaultValue": null,
+            "parent": {
+              "name": "MiniGraphProps",
+              "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+              }
+            ]
+          },
+          "clock": {
+            "name": "clock",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "время карты сейчас, с",
+            "defaultValue": null,
+            "parent": {
+              "name": "MiniGraphProps",
+              "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+              }
+            ]
+          },
+          "topSide": {
+            "name": "topSide",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"radiant\" | \"dire\"",
+              "value": [
+                {
+                  "value": "\"radiant\""
+                },
+                {
+                  "value": "\"dire\""
+                }
+              ]
+            },
+            "description": "первая строка — Radiant (зелёный верх) или Dire (красный верх)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MiniGraphProps",
+              "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+              }
+            ]
+          },
+          "events": {
+            "name": "events",
+            "required": true,
+            "type": {
+              "name": "GraphEvent[]",
+              "element": {
+                "name": "GraphEvent"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MiniGraphProps",
+              "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/MiniGraph/v3/MiniGraph.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "points": {
+          "name": "points",
+          "description": "перевес команды первой строки (+ — она впереди) с временем точки, с, по возрастанию",
+          "type": {
+            "required": true,
+            "raw": "{ clock: number; lead: number; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ clock: number; lead: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ clock: number; lead: number; }[]"
+            }
+          }
+        },
+        "clock": {
+          "name": "clock",
+          "description": "время карты сейчас, с",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "topSide": {
+          "name": "topSide",
+          "description": "первая строка — Radiant (зелёный верх) или Dire (красный верх)",
+          "type": {
+            "required": true,
+            "raw": "\"radiant\" | \"dire\"",
+            "name": "enum",
+            "value": [
+              "radiant",
+              "dire"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"radiant\" | \"dire\""
+            }
+          }
+        },
+        "events": {
+          "name": "events",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "GraphEvent[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "GraphEvent"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "GraphEvent[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

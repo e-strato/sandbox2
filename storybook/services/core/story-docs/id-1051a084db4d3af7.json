@@ -1,0 +1,30 @@
+{
+  "components": {
+    "архив-движок-страницы-игроки-v2": {
+      "id": "архив-движок-страницы-игроки-v2",
+      "name": "PlayersListPage",
+      "path": "./src/engine/pages/PlayersList/v2/PlayersListPage.stories.tsx",
+      "import": "import { PlayersListPage } from './PlayersListPage';",
+      "stories": {
+        "архив-движок-страницы-игроки-v2--игроки": {
+          "id": "архив-движок-страницы-игроки-v2--игроки",
+          "name": "Игроки",
+          "snippet": "const Игроки = () => <PlayersListPage />;",
+          "template": [
+            "const Игроки = () => <PlayersListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

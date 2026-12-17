@@ -1,0 +1,298 @@
+{
+  "components": {
+    "архив-сайт-новости-фильтр-filters-v1": {
+      "id": "архив-сайт-новости-фильтр-filters-v1",
+      "path": "./src/news/Filters/v1/Filters.stories.tsx",
+      "name": "Filters",
+      "description": "Ряд чипов фильтра (лаба .n2-ch): «Все» · матчи дня · | · темы (турнир, команды, трансферы, мнения…). Выбор один.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Filters",
+        "exportName": "Filters",
+        "filePath": "src/news/Filters/v1/Filters.tsx",
+        "props": {
+          "matches": {
+            "name": "matches",
+            "required": true,
+            "type": {
+              "name": "{ m: Match; count: number; }[]",
+              "element": {
+                "name": "{ m: Match; count: number; }"
+              }
+            },
+            "description": "Матчи дня — первыми чипами; выбранный — с ×",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          },
+          "topics": {
+            "name": "topics",
+            "required": true,
+            "type": {
+              "name": "FilterTopic[]",
+              "element": {
+                "name": "FilterTopic"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          },
+          "match": {
+            "name": "match",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "Выбранный матч (id)",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          },
+          "topic": {
+            "name": "topic",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "Выбранная тема (id)",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          },
+          "onAll": {
+            "name": "onAll",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          },
+          "onMatch": {
+            "name": "onMatch",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "Нажали на матч: выбран — снять, нет — выбрать",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          },
+          "onClearMatch": {
+            "name": "onClearMatch",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          },
+          "onTopic": {
+            "name": "onTopic",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FiltersProps",
+              "fileName": "src/news/Filters/v1/Filters.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/news/Filters/v1/Filters.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "matches": {
+          "name": "matches",
+          "description": "Матчи дня — первыми чипами; выбранный — с ×",
+          "type": {
+            "required": true,
+            "raw": "{ m: Match; count: number; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ m: Match; count: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ m: Match; count: number; }[]"
+            }
+          }
+        },
+        "topics": {
+          "name": "topics",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "FilterTopic[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FilterTopic"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "FilterTopic[]"
+            }
+          }
+        },
+        "match": {
+          "name": "match",
+          "description": "Выбранный матч (id)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "topic": {
+          "name": "topic",
+          "description": "Выбранная тема (id)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "onAll": {
+          "name": "onAll",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onMatch": {
+          "name": "onMatch",
+          "description": "Нажали на матч: выбран — снять, нет — выбрать",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "onClearMatch": {
+          "name": "onClearMatch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onTopic": {
+          "name": "onTopic",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

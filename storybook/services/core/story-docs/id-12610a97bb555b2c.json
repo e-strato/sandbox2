@@ -1,0 +1,21 @@
+{
+  "components": {
+    "ядро-атомы-подложка-виджета-widgetdock-v1": {
+      "id": "ядро-атомы-подложка-виджета-widgetdock-v1",
+      "name": "WidgetDock",
+      "path": "./src/atoms/WidgetDock/v1/WidgetDock.stories.tsx",
+      "import": "import { Widget } from '../../Widget';\nimport { WidgetDock } from './WidgetDock';",
+      "stories": {
+        "ядро-атомы-подложка-виджета-widgetdock-v1--подвиджетом": {
+          "id": "ядро-атомы-подложка-виджета-widgetdock-v1--подвиджетом",
+          "name": "Под виджетом",
+          "snippet": "const ПодВиджетом = (a) => <div style={{ width: 320 }}><Widget title=\"Новости\"><div style={{ height: 120 }} /></Widget><WidgetDock {...a} /></div>;",
+          "template": [
+            "const ПодВиджетом = (a) => <div style={{ width: 320 }}><Widget title=\"Новости\"><div style={{ height: 120 }} /></Widget><WidgetDock {...a} /></div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,72 @@
+{
+  "components": {
+    "движок-общие-сравнение-двух-сторон-statcompare-v1": {
+      "id": "движок-общие-сравнение-двух-сторон-statcompare-v1",
+      "name": "StatCompare",
+      "path": "./src/engine/common/StatCompare/v1/StatCompare.stories.tsx",
+      "import": "import { StatCompare } from './StatCompare';",
+      "stories": {
+        "движок-общие-сравнение-двух-сторон-statcompare-v1--команды": {
+          "id": "движок-общие-сравнение-двух-сторон-statcompare-v1--команды",
+          "name": "Команды",
+          "snippet": "const Команды = () => (\n  <StatCompare\n    rows={[\n      { label: 'Победы', a: 63, b: 58, format: pc }, { label: 'Карты', a: 35, b: 39 }, { label: 'Убийства', a: 27.3, b: 29.5, format: (v) => v.toFixed(1) },\n      { label: 'Смерти', a: 29.1, b: 32, format: (v) => v.toFixed(1), low: true }, { label: 'Первая кровь', a: 48, b: 45, format: pc }, { label: 'Поровну', a: 50, b: 50, format: pc }]}\n  />\n);",
+          "template": [
+            "const Команды = () => (\n  <StatCompare",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: 'Победы', a: 63, b: 58, format: pc }, { label: 'Карты', a: 35, b: 39 }, { label: 'Убийства', a: 27.3, b: 29.5, format: (v) => v.toFixed(1) },\n      { label: 'Смерти', a: 29.1, b: 32, format: (v) => v.toFixed(1), low: true }, { label: 'Первая кровь', a: 48, b: 45, format: pc }, { label: 'Поровну', a: 50, b: 50, format: pc }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `pc` could not be resolved statically."
+        },
+        "движок-общие-сравнение-двух-сторон-statcompare-v1--сшапкой": {
+          "id": "движок-общие-сравнение-двух-сторон-statcompare-v1--сшапкой",
+          "name": "СШапкой",
+          "snippet": "const СШапкой = () => (\n  <StatCompare\n    rows={[\n      { label: 'Победы', a: 63, b: 58, format: pc }, { label: 'Карты', a: 35, b: 39 }, { label: 'Убийства', a: 27.3, b: 29.5, format: (v) => v.toFixed(1) },\n      { label: 'Смерти', a: 29.1, b: 32, format: (v) => v.toFixed(1), low: true }, { label: 'Первая кровь', a: 48, b: 45, format: pc }, { label: 'Поровну', a: 50, b: 50, format: pc }]}\n    head={<><b>Team Yandex</b><small>Керри</small><b style={{ textAlign: 'right' }}>Nigma Galaxy</b></>}\n  />\n);",
+          "template": [
+            "const СШапкой = () => (\n  <StatCompare",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: 'Победы', a: 63, b: 58, format: pc }, { label: 'Карты', a: 35, b: 39 }, { label: 'Убийства', a: 27.3, b: 29.5, format: (v) => v.toFixed(1) },\n      { label: 'Смерти', a: 29.1, b: 32, format: (v) => v.toFixed(1), low: true }, { label: 'Первая кровь', a: 48, b: 45, format: pc }, { label: 'Поровну', a: 50, b: 50, format: pc }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": "\n    head={<><b>Team Yandex</b><small>Керри</small><b style={{ textAlign: 'right' }}>Nigma Galaxy</b></>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows",
+                "head"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `pc` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

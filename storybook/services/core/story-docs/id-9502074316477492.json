@@ -1,0 +1,101 @@
+{
+  "components": {
+    "ядро-атомы-всплывашка-popover-v1": {
+      "id": "ядро-атомы-всплывашка-popover-v1",
+      "name": "Popover",
+      "path": "./src/atoms/Popover/v1/Popover.stories.tsx",
+      "import": "import { Button } from '../../Button';\nimport { Icon } from '../../Icon';\nimport { Popover } from './Popover';",
+      "stories": {
+        "ядро-атомы-всплывашка-popover-v1--обычная": {
+          "id": "ядро-атомы-всплывашка-popover-v1--обычная",
+          "name": "Обычная",
+          "snippet": "const Обычная = () => (\n  <Popover\n    label=\"Мои игры\"\n    trigger={<Button variant=\"outline\" size=\"s\">Dota 2<Icon name=\"chevron-down\" /></Button>}\n  >\n    <>\n      <small style={{ padding: '4px 8px', font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>Мои игры</small>\n      {['Dota 2', 'CS 2', 'Valorant'].map((g, i) => <label key={g} style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '6px 8px' }}><input type=\"checkbox\" defaultChecked={!i} />{g}</label>)}\n    </>\n  </Popover>\n);",
+          "template": [
+            "const Обычная = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Мои игры\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={<Button variant=\"outline\" size=\"s\">Dota 2<Icon name=\"chevron-down\" /></Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "trigger",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <small style={{ padding: '4px 8px', font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>Мои игры</small>\n      {['Dota 2', 'CS 2', 'Valorant'].map((g, i) => <label key={g} style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '6px 8px' }}><input type=\"checkbox\" defaultChecked={!i} />{g}</label>)}\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Popover>\n);"
+          ],
+          "description": "Закрыта: клик или Enter — откроется"
+        },
+        "ядро-атомы-всплывашка-popover-v1--открыта": {
+          "id": "ядро-атомы-всплывашка-popover-v1--открыта",
+          "name": "Открыта",
+          "snippet": "const Открыта = () => (\n  <Popover\n    label=\"Мои игры\"\n    trigger={<Button variant=\"outline\" size=\"s\">Dota 2<Icon name=\"chevron-down\" /></Button>}\n    open\n  >\n    <>\n      <small style={{ padding: '4px 8px', font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>Мои игры</small>\n      {['Dota 2', 'CS 2', 'Valorant'].map((g, i) => <label key={g} style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '6px 8px' }}><input type=\"checkbox\" defaultChecked={!i} />{g}</label>)}\n    </>\n  </Popover>\n);",
+          "template": [
+            "const Открыта = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Мои игры\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={<Button variant=\"outline\" size=\"s\">Dota 2<Icon name=\"chevron-down\" /></Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "trigger",
+                "open",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <small style={{ padding: '4px 8px', font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>Мои игры</small>\n      {['Dota 2', 'CS 2', 'Valorant'].map((g, i) => <label key={g} style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '6px 8px' }}><input type=\"checkbox\" defaultChecked={!i} />{g}</label>)}\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Popover>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

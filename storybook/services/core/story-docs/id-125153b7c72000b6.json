@@ -1,0 +1,141 @@
+{
+  "components": {
+    "ядро-таблица-примеры": {
+      "id": "ядро-таблица-примеры",
+      "name": "Примеры",
+      "path": "./src/common/DataTable/v5/Examples.stories.tsx",
+      "import": "import { GroupStageTable, HeroesTable, PlayersState, TeamsTable } from './examples';",
+      "stories": {
+        "ядро-таблица-примеры--группы": {
+          "id": "ядро-таблица-примеры--группы",
+          "name": "Групповой этап",
+          "snippet": "const Группы = (a) => <GroupStageTable {...a} />;",
+          "template": [
+            "const Группы = (a) => <GroupStageTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--герои": {
+          "id": "ядро-таблица-примеры--герои",
+          "name": "Статистика героев",
+          "snippet": "const Герои = (a) => <HeroesTable {...a} />;",
+          "template": [
+            "const Герои = (a) => <HeroesTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--команды": {
+          "id": "ядро-таблица-примеры--команды",
+          "name": "Команды",
+          "snippet": "const Команды = (a) => <TeamsTable {...a} />;",
+          "template": [
+            "const Команды = (a) => <TeamsTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--группытелефон": {
+          "id": "ядро-таблица-примеры--группытелефон",
+          "name": "Групповой этап · телефон",
+          "snippet": "const ГруппыТелефон = (a) => <GroupStageTable {...a} />;",
+          "template": [
+            "const ГруппыТелефон = (a) => <GroupStageTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--героителефон": {
+          "id": "ядро-таблица-примеры--героителефон",
+          "name": "Статистика героев · телефон",
+          "snippet": "const ГероиТелефон = (a) => <HeroesTable {...a} />;",
+          "template": [
+            "const ГероиТелефон = (a) => <HeroesTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--командытелефон": {
+          "id": "ядро-таблица-примеры--командытелефон",
+          "name": "Команды · телефон",
+          "snippet": "const КомандыТелефон = (a) => <TeamsTable {...a} />;",
+          "template": [
+            "const КомандыТелефон = (a) => <TeamsTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--вкладкиотступ": {
+          "id": "ядро-таблица-примеры--вкладкиотступ",
+          "name": "Вкладки · отступ от черты",
+          "snippet": "const ВкладкиОтступ = (a) => <HeroesTable {...a} />;",
+          "template": [
+            "const ВкладкиОтступ = (a) => <HeroesTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--вкладкиравные": {
+          "id": "ядро-таблица-примеры--вкладкиравные",
+          "name": "Вкладки · одной ширины",
+          "snippet": "const ВкладкиРавные = (a) => <HeroesTable {...a} />;",
+          "template": [
+            "const ВкладкиРавные = (a) => <HeroesTable {...a} />;"
+          ]
+        },
+        "ядро-таблица-примеры--загрузка": {
+          "id": "ядро-таблица-примеры--загрузка",
+          "name": "Состояние · загрузка",
+          "snippet": "const Загрузка = (a) => <PlayersState narrow={a.narrow} status=\"loading\" />;",
+          "template": [
+            "const Загрузка = (a) => <PlayersState narrow={a.narrow} status=\"loading\" />;"
+          ]
+        },
+        "ядро-таблица-примеры--ошибка": {
+          "id": "ядро-таблица-примеры--ошибка",
+          "name": "Состояние · ошибка",
+          "snippet": "const Ошибка = (a) => <PlayersState narrow={a.narrow} status=\"error\" />;",
+          "template": [
+            "const Ошибка = (a) => <PlayersState narrow={a.narrow} status=\"error\" />;"
+          ]
+        },
+        "ядро-таблица-примеры--нетданных": {
+          "id": "ядро-таблица-примеры--нетданных",
+          "name": "Состояние · нет данных",
+          "snippet": "const НетДанных = (a) => <PlayersState narrow={a.narrow} empty />;",
+          "template": [
+            "const НетДанных = (a) => <PlayersState narrow={a.narrow} empty />;"
+          ]
+        },
+        "ядро-таблица-примеры--ничегоненашли": {
+          "id": "ядро-таблица-примеры--ничегоненашли",
+          "name": "Состояние · ничего не нашли (фильтр)",
+          "snippet": "const НичегоНеНашли = (a) => <PlayersState narrow={a.narrow} found0 />;",
+          "template": [
+            "const НичегоНеНашли = (a) => <PlayersState narrow={a.narrow} found0 />;"
+          ]
+        },
+        "ядро-таблица-примеры--загрузкателефон": {
+          "id": "ядро-таблица-примеры--загрузкателефон",
+          "name": "Состояние · загрузка · телефон",
+          "snippet": "const ЗагрузкаТелефон = (a) => <PlayersState narrow={a.narrow} status=\"loading\" />;",
+          "template": [
+            "const ЗагрузкаТелефон = (a) => <PlayersState narrow={a.narrow} status=\"loading\" />;"
+          ]
+        },
+        "ядро-таблица-примеры--ошибкателефон": {
+          "id": "ядро-таблица-примеры--ошибкателефон",
+          "name": "Состояние · ошибка · телефон",
+          "snippet": "const ОшибкаТелефон = (a) => <PlayersState narrow={a.narrow} status=\"error\" />;",
+          "template": [
+            "const ОшибкаТелефон = (a) => <PlayersState narrow={a.narrow} status=\"error\" />;"
+          ]
+        },
+        "ядро-таблица-примеры--колонка320": {
+          "id": "ядро-таблица-примеры--колонка320",
+          "name": "Правая колонка 320",
+          "snippet": "const Колонка320 = () => <HeroesTable />;",
+          "template": [
+            "const Колонка320 = () => <HeroesTable />;"
+          ]
+        },
+        "ядро-таблица-примеры--колонка320группы": {
+          "id": "ядро-таблица-примеры--колонка320группы",
+          "name": "Правая колонка 320 · групповой этап",
+          "snippet": "const Колонка320Группы = () => <GroupStageTable />;",
+          "template": [
+            "const Колонка320Группы = () => <GroupStageTable />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

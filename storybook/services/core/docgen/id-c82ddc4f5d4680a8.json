@@ -1,0 +1,119 @@
+{
+  "components": {
+    "движок-турниры-карточка-турнира-tourcard-v1": {
+      "id": "движок-турниры-карточка-турнира-tourcard-v1",
+      "path": "./src/engine/tournaments/TourCard/v1/TourCard.stories.tsx",
+      "name": "TourCard",
+      "description": "Карточка турнира по клику в календаре (голосовое 16.11, 41-27: «при клике — тир и состав участников, дальше провалиться в турнир»).\nШапка: лого, название, тир, статус · даты. Ниже: стадии (если есть в базе), участники лого с наведением, составы %, место и призовые. Внизу — «Открыть турнир».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TourCard",
+        "exportName": "TourCard",
+        "filePath": "src/engine/tournaments/TourCard/v1/TourCard.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "TourRow"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardProps",
+              "fileName": "src/engine/tournaments/TourCard/v1/TourCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/TourCard/v1/TourCard.tsx"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(t: TourRow) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardProps",
+              "fileName": "src/engine/tournaments/TourCard/v1/TourCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/TourCard/v1/TourCard.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourCardProps",
+              "fileName": "src/engine/tournaments/TourCard/v1/TourCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/TourCard/v1/TourCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TourRow"
+          },
+          "table": {
+            "type": {
+              "summary": "TourRow"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: TourRow) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: TourRow) => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

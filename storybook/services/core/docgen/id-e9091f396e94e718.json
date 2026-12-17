@@ -1,0 +1,363 @@
+{
+  "components": {
+    "ядро-таблица-строка-row-v2": {
+      "id": "ядро-таблица-строка-row-v2",
+      "path": "./src/common/Table/Row/v2/Row.stories.tsx",
+      "name": "Rowv2",
+      "description": "Строка таблицы (<tr>): состояние — фоном всей строки (через --tbl-bg), полос слева и линий между строками нет.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Row",
+        "exportName": "Row",
+        "filePath": "src/common/Table/Row/v2/Row.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"selected\" | \"muted\" | \"open\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"selected\""
+                },
+                {
+                  "value": "\"muted\""
+                },
+                {
+                  "value": "\"open\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"up\" | \"down\"",
+              "value": [
+                {
+                  "value": "\"up\""
+                },
+                {
+                  "value": "\"down\""
+                }
+              ]
+            },
+            "description": "Зона: up — выходит, down — вылетает — слабый фон всей строки (5 %), полос через одну нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "expandable": {
+            "name": "expandable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "onToggle": {
+            "name": "onToggle",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажатие на всю строку (у редактора — замена игрока в «Участниках»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hover\"",
+              "value": [
+                {
+                  "value": "\"hover\""
+                }
+              ]
+            },
+            "description": "Только для историй: наведение без мыши",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "Record<string, string>"
+            },
+            "description": "data-атрибуты строки (напр. pg — линии пар игроков в «Участниках»)",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowProps",
+              "fileName": "src/common/Table/Row/v2/Row.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/Table/Row/v2/Row.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"selected\" | \"muted\" | \"open\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "selected",
+              "muted",
+              "open"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"selected\" | \"muted\" | \"open\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Зона: up — выходит, down — вылетает — слабый фон всей строки (5 %), полос через одну нет",
+          "type": {
+            "required": false,
+            "raw": "\"up\" | \"down\"",
+            "name": "enum",
+            "value": [
+              "up",
+              "down"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"up\" | \"down\""
+            }
+          }
+        },
+        "expandable": {
+          "name": "expandable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Нажатие на всю строку (у редактора — замена игрока в «Участниках»)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Только для историй: наведение без мыши",
+          "type": {
+            "required": false,
+            "raw": "\"hover\"",
+            "name": "enum",
+            "value": [
+              "hover"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hover\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "data-атрибуты строки (напр. pg — линии пар игроков в «Участниках»)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, string>"
+            }
+          }
+        }
+      }
+    }
+  }
+}
