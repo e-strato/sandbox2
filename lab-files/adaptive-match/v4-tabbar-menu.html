@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>v4 · Таббар: меню, поиск, профиль</title>
+<!-- Лаба адаптива, 16.12: таббар v2 — Меню (команды, игроки, герои) · Турниры · Матчи по центру со знаком GoatScout · Поиск · Профиль; в шапке телефона только знак. Основа — пачка: таблицы без прокрутки вбок (не влезает — узкий вид с вкладками групп; «Участники» — без лишних колонок), поля планшета 12 как на телефоне, без пустот (прогнозы, сетка плей-офф, пустой виджет справа), обложка турнира не прилипает на телефоне; таббар на телефоне.
+     Сборка — общая для лаб адаптива: adaptive-matches/build.mjs (приложение продукта без пола 1200 + _src/pages.css, _src/TabBar.tsx, _src/Week.tsx), заморожена в adaptive-matches/_app-p3. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #000; } /* вне-токенов: обвязка лабы — фон под страницей */
+  .stage { height: 100%; }
+  .stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<div class="stage"><iframe title="Страница" src="../adaptive-matches/_app-p3/app.html#/match"></iframe></div>
+<script>
+  window.LAB = { axes: () => [], set: () => {}, toggles: () => [], toggle: () => {}, flows: () => [], cur: () => null, go: () => {}, caption: () => 'Таббар: Меню · Турниры · Матчи (знак) · Поиск · Профиль' }
+</script>
+</body>
+</html>

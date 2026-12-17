@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>v13 · Меню на весь экран</title>
+<!-- Лаба адаптива, 16.12: таббар v3 — Меню · Матчи (знак по центру) · Профиль; меню на весь экран: поиск сверху, все разделы списком. Основа — пачка: таблицы без прокрутки вбок (не влезает — узкий вид с вкладками групп; «Участники» — без лишних колонок), поля планшета 12 как на телефоне, без пустот (прогнозы, сетка плей-офф, пустой виджет справа), обложка турнира не прилипает на телефоне; таббар на телефоне.
+     Сборка — общая для лаб адаптива: adaptive-matches/build.mjs (приложение продукта без пола 1200 + _src/pages.css, _src/TabBar.tsx, _src/Week.tsx), заморожена в adaptive-matches/_app-p4. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #000; } /* вне-токенов: обвязка лабы — фон под страницей */
+  .stage { height: 100%; }
+  .stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<div class="stage"><iframe title="Страница" src="_app-p4/app.html#/matches"></iframe></div>
+<script>
+  window.LAB = { axes: () => [], set: () => {}, toggles: () => [], toggle: () => {}, flows: () => [], cur: () => null, go: () => {}, caption: () => 'Таббар: Меню · Матчи (знак) · Профиль; меню на весь экран с поиском' }
+</script>
+</body>
+</html>

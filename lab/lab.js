@@ -12,7 +12,7 @@
   const esc = (x) => String(x ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
   const pl = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? b : c)
   const many = (n, w) => `${n} ${w === 'к' ? pl(n, 'комментарий', 'комментария', 'комментариев') : pl(n, 'вариант', 'варианта', 'вариантов')}`
-  const DEV = { desk: { w: 1440, h: 900, name: 'Компьютер', re: /desk|comp|1440/i }, phone: { w: 390, h: 844, name: 'Телефон', re: /phone|тел|390/i } }
+  const DEV = { desk: { w: 1440, h: 900, name: 'Компьютер', re: /desk|comp|1440/i }, tablet: { w: 834, h: 1112, name: 'Планшет', re: /tablet|планш|834/i }, phone: { w: 390, h: 844, name: 'Телефон', re: /phone|тел|390/i } }   // планшет 834 — дирижёр 16.12 (адаптив 314-6)
   const KEY = 'laba2:'
   // где лежат файлы лаб: config.js от плагина labView (window.LAB_VIEW.files)
   const FILES = (window.LAB_VIEW && window.LAB_VIEW.files) || '/sandbox2/lab-files/'
@@ -34,7 +34,7 @@
   const ts = PUB ? '' : await fetch('api/registry', { cache: 'no-store' }).then((r) => r.text()).catch(() => null)
   if (!PUB && !ts) return (document.body.innerHTML = '<p style="padding:32px">Не открылся реестр лаб — песочница не отвечает?</p>')
   const LABS = PUB ? PUB.labs : new Function('return ' + ts.slice(ts.indexOf('[', ts.indexOf('=', ts.indexOf('export const РАЗБОРЫ')))))()
-  const ORDER = PUB ? Object.fromEntries(PUB.groups.map(([g], i) => [g, i])) : { 'на выбор': 0, 'открыт': 1, 'решён': 2 }
+  const ORDER = PUB ? Object.fromEntries(PUB.groups.map(([g], i) => [g, i])) : { 'на выбор': 0, 'открыт': 1, 'бэклог': 2, 'решён': 3 }
   const SORTED = [...LABS].sort((a, b) => ORDER[a.статус] - ORDER[b.статус])
   const fromHash = () => LABS.find((x) => x.id === decodeURIComponent(location.hash.slice(5))) || null
 
@@ -85,7 +85,7 @@
     const fr = { holder, f, s: 1, dev, src }
     fr.size = (d) => { fr.dev = d; f.style.width = box.style.width = DEV[d].w + 'px'; f.style.height = box.style.height = DEV[d].h + 'px' }
     // компьютер — во всю ширину или высоту; телефон — в настоящем размере, меньше — только если не влезает
-    fr.fit = (cw, ch) => { const d = DEV[fr.dev]; fr.s = fr.dev === 'phone' && !thumb ? Math.min(1, ch / d.h, cw / d.w) : Math.min(cw / d.w, ch / d.h); box.style.transform = `scale(${fr.s})`; holder.style.width = d.w * fr.s + 'px'; holder.style.height = d.h * fr.s + 'px' }
+    fr.fit = (cw, ch) => { const d = DEV[fr.dev]; fr.s = fr.dev !== 'desk' && !thumb ? Math.min(1, ch / d.h, cw / d.w) : Math.min(cw / d.w, ch / d.h); box.style.transform = `scale(${fr.s})`; holder.style.width = d.w * fr.s + 'px'; holder.style.height = d.h * fr.s + 'px' }
     fr.size(dev); return fr
   }
   const cv = $('#cv')
@@ -148,7 +148,10 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
       d.body.classList.remove('l2-drag')
       if (el && el._r.w > 6 && el._r.h > 6) { const b = screen(el._r); pending = { r: el._r, el, shot: fresh(b) }; eat = true; composer(b)
         // поле комментария — после снимка, чтобы не попало в кадр
-        const cp = $('.comp'); cp.classList.add('wait'); pending.shot.then(() => { cp.classList.remove('wait'); $('textarea', cp)?.focus() }) } else if (el) el.remove()
+        const cp = $('.comp'); cp.classList.add('wait'); pending.shot.then((u) => { const pv = $('.pv', cp)   // превью снимка — как в «Сандбокс два» (дирижёр 16.12); окно невидимо, пока снимок делается, — в кадр не попадает
+          const fit = () => { const r = cp.getBoundingClientRect(); if (r.bottom > innerHeight - 12) cp.style.top = Math.max(12, innerHeight - 12 - r.height) + 'px' }
+          if (u && pv) { pv.onload = fit; pv.src = u; pv.hidden = false }
+          cp.classList.remove('wait'); fit(); $('textarea', cp)?.focus() }) } else if (el) el.remove()
       st0 = null; el = null
     })
     // картинки и ссылки браузер тянет сам и обрывает протяжку — в режиме комментариев не даём
@@ -253,7 +256,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   function composer(box) {
     $('.comp')?.remove(); if (!box) return
     const imgs = [], el = document.createElement('div'); el.className = 'comp'
-    el.innerHTML = `<textarea placeholder="Что поправить здесь? Картинку — перетащите или ⌘V" rows="3"></textarea><div class="ims"></div>
+    el.innerHTML = `<img class="pv" hidden alt=""><textarea placeholder="Что поправить здесь? Картинку — перетащите или ⌘V" rows="3"></textarea><div class="ims"></div>
 <div class="row"><label class="btn" title="Картинка">${I('attach_file')}<input type="file" accept="image/*" multiple hidden></label><span style="flex:1"></span><button type="button" class="btn" data-x>Отмена</button><button type="button" class="btn blue" data-ok>Добавить</button></div>
 <div class="drop">${I('image')}Отпустите — картинка прикрепится</div>`
     document.body.append(el)
@@ -330,7 +333,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
     open().forEach((c, i) => { if (!here(c)) return
       const b = onScreen(view(c)); if (b.y + b.h < b.frame.top || b.y > b.frame.bottom) return
       const el = document.createElement('div'); el.className = 'note'
-      el.innerHTML = `<b>${i + 1}</b>${esc(c.text)}${c.images?.length ? `<div class="im">${c.images.map((d) => `<img src="${d}">`).join('')}</div>` : ''}<button type="button" class="x" title="Удалить">${I('close')}</button>`
+      el.innerHTML = `<b>${i + 1}</b>${esc(c.text)}${c.shot ? `<img class="shot" src="${c.shot}" alt="">` : ''}${c.images?.length ? `<div class="im">${c.images.map((d) => `<img src="${d}">`).join('')}</div>` : ''}<button type="button" class="x" title="Удалить">${I('close')}</button>`
       let x = b.x + b.w + 10; if (x + 220 > innerWidth - 8) x = Math.max(8, b.x - 230)
       el.style.left = x + 'px'; el.style.top = Math.max(b.frame.top, b.y) + 'px'
       el.onclick = (e) => { if (e.target.closest('.x')) { S.comments = S.comments.filter((y) => y !== c); persist(); draw(); ui() } else focusC(c) }
@@ -344,14 +347,15 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
     S.lab = null; B.classList.add('index'); mode(false); cv.innerHTML = ''; main = null; dropThumbs(); composer(null)
     if (location.hash) history.replaceState(null, '', location.pathname)
     const q = ixQ.trim().toLowerCase(), L = SORTED.filter((x) => x.статус === ixSeg && (!q || (x.название + ' ' + x.задача).toLowerCase().includes(q)))
-    const G = PUB ? PUB.groups : [['на выбор', 'Для начальника'], ['открыт', 'Открыты'], ['решён', 'Решены']]
-    $('#index').innerHTML = `<header class="ix-h"><h1>${PUB ? esc(PUB.title) : 'Лаборатория'}</h1><div class="seg">${G.map(([g, t]) => `<button type="button" data-g="${g}" aria-pressed="${g === ixSeg}">${t}<span>${LABS.filter((x) => x.статус === g).length}</span></button>`).join('')}<i></i></div>
+    const G = PUB ? PUB.groups : [['на выбор', 'Стенд'], ['открыт', 'Открыты'], ['бэклог', 'Бэклог'], ['решён', 'Завершены']]
+    $('#index').innerHTML = `<header class="ix-h"><h1>${PUB ? esc(PUB.title) : 'Лаборатория'}</h1>${G.length > 1 ? `<div class="seg">${G.map(([g, t]) => `<button type="button" data-g="${g}" aria-pressed="${g === ixSeg}">${t}<span>${LABS.filter((x) => x.статус === g).length}</span></button>`).join('')}<i></i></div>` : ''}
 <label class="ix-q">${I('search')}<input type="search" placeholder="Поиск по лабам" value="${esc(ixQ)}"></label></header>
 <div class="ix-grid">${L.map((x) => { const ok = x.статус === 'решён', n = x.варианты.length
       return `<button type="button" class="ix-c" data-id="${esc(x.id)}"><div class="ix-cv"><div class="ix-pg" style="background:radial-gradient(70% 90% at 15% 10%,hsl(${tone(x.id)} 70% 45% / .35),transparent 70%),#17171b">
 <div class="ix-t">${esc(x.название)}</div><div><div class="ix-cn">${many(n)}</div><div class="ix-ch">${x.варианты.slice(0, 4).map((v) => `<span>${esc(v.имя)}</span>`).join('')}</div></div></div>${x.лента ? `<span class="ix-rib">${esc(x.лента)}</span>` : ''}</div>
 <div class="ix-f"><span class="ix-ic${ok ? ' ok' : ''}">${I(ok ? 'check' : 'animated_images')}</span><div><b>${esc(x.название)}</b><span>${ok && x.выбор ? 'Решено: ' + esc(x.выбор.что || x.выбор.файл) : many(n)}</span></div></div></button>` }).join('') || '<p class="mu">Ничего не нашлось</p>'}</div>`
-    segSlider($('#index .seg'))
+    // одна вкладка (Стенд: только «На выбор») — переключатель не нужен (дирижёр 17.12)
+    if ($('#index .seg')) segSlider($('#index .seg'))
     $$('.ix-c').forEach((b) => (b.onclick = () => EMBED ? parent.postMessage({ laba2: 'open', id: b.dataset.id }, '*') : loadLab(LABS.find((x) => x.id === b.dataset.id))))
     $$('#index .seg button').forEach((b) => (b.onclick = () => { ixSeg = b.dataset.g; sv('ix', ixSeg); index() }))
     const inp = $('.ix-q input'); inp.oninput = () => { ixQ = inp.value; const p = inp.selectionStart; index(); const n = $('.ix-q input'); n.focus(); n.setSelectionRange(p, p) }
@@ -551,7 +555,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
     requestAnimationFrame(mv); document.fonts && document.fonts.ready.then(mv); new ResizeObserver(mv).observe(el); return mv
   }
   const dev = $('#dev')
-  dev.innerHTML = `<button type="button" data-v="desk" aria-pressed="true">${I('desktop_windows')}Компьютер</button><button type="button" data-v="phone" aria-pressed="false">${I('smartphone')}Телефон</button><i></i>`
+  dev.innerHTML = `<button type="button" data-v="desk" aria-pressed="true">${I('desktop_windows')}Компьютер</button><button type="button" data-v="tablet" aria-pressed="false">${I('tablet_mac')}Планшет</button><button type="button" data-v="phone" aria-pressed="false">${I('smartphone')}Телефон</button><i></i>`
   const devMv = segSlider(dev)
   $$('button', dev).forEach((b) => (b.onclick = () => { $$('button', dev).forEach((x) => x.setAttribute('aria-pressed', x === b)); devMv(); setDev(b.dataset.v) }))
   // в песочнице «Комментировать» открывает эту же лабу отдельной вкладкой: песочница перезагружается от правок кода,

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Адаптив · Четыре страницы</title>
+<style>
+  body { margin: 0 }
+  iframe { display: block; width: 100%; height: 100dvh; border: 0 }
+</style>
+<iframe id="page" title="GoatScout"></iframe>
+<script>
+  const names = { matches: 'Матчи', match: 'Матч', tournaments: 'Турниры', tournament: 'Турнир' }
+  const scenes = {
+    matches: { live: 'Live', soon: 'Upcoming', done: 'Results', empty: 'Пусто', error: 'Ошибка источника' },
+    match: { live: 'Идёт', 'f-draft': 'Драфт', 'f-s1': 'До начала', 'f-s2': 'Перенос', 'tbd-gf': 'Соперник определится' },
+    tournaments: { calendar: 'Календарь', day: 'Открытый день', past: 'Прошедшие' },
+    tournament: { ti: 'TI 2026', ep7: 'Universe Ep. 7' },
+  }
+  const opts = [
+    ['page', 'Страница', names],
+    ['lang', 'Язык', { en: 'EN', ru: 'RU', es: 'ES' }],
+    ['header', 'Шапка', { compact: 'Одна строка', full: 'С лентой' }],
+    ['card', 'Карточка', { rows: 'Статистика', duel: 'Счёт по центру' }, 'matches'],
+    ['tablet', 'Планшет', { grid: 'Две колонки', list: 'Одна колонка' }, 'matches'],
+    ['tabs', 'Статус', { menu: 'Список', strip: 'Вкладки' }, 'matches'],
+    ['banner', 'Главные матчи', { covers: 'Афиши', mini: 'Компактно' }, 'matches'],
+    ['calendar', 'Календарь', { week: 'Неделя', month: 'Месяц' }, 'tournaments'],
+    ['bracket', 'Плей-офф', { rounds: 'По раундам', full: 'Вся сетка' }, 'tournament'],
+  ]
+  const s = Object.fromEntries(opts.map(([k,, labels]) => [k, Object.keys(labels)[0]]))
+  const last = { matches: 'live', match: 'live', tournaments: 'calendar', tournament: 'ti' }
+  s.page = 'match'
+  const frame = document.querySelector('#page')
+  const desktop = matchMedia('(min-width: 1200px)')
+  let pending = false, ready = false, map = '', day = ''
+  function source() {
+    const page = s.page, state = last[page]
+    if (desktop.matches && !(page === 'matches' && ['empty','error'].includes(state))) {
+      const paths = {
+        matches: 'matches?tab=' + state,
+        match: 'match' + (state === 'live' ? '' : '/' + encodeURIComponent(state)) + (map ? '/' + encodeURIComponent(map) : ''),
+        tournaments: 'tournaments', tournament: 'tournament?tour=' + state,
+      }
+      return '../ui-pages/app.html?' + new URLSearchParams({ lang: s.lang, example: page + '-' + state }) + '#/' + paths[page]
+    }
+    return (page === 'matches' ? 'schedule.html?' : 'pages.html?') + new URLSearchParams({ ...s, state, map, day })
+  }
+  function update() {
+    if (pending) return
+    pending = true
+    queueMicrotask(() => {
+      pending = false
+      ready = false
+      frame.contentWindow.location.replace(new URL(source(), document.baseURI).href)
+    })
+  }
+  function read() {
+    if (pending || !ready) return
+    const u = new URL(frame.contentWindow.location.href)
+    const q = u.searchParams
+    if (q.has('lang')) s.lang = q.get('lang')
+    if (u.hash.startsWith('#/')) {
+      const [path, query] = u.hash.slice(2).split('?')
+      const [page, id, mid] = path.split('/').map(decodeURIComponent)
+      const p = new URLSearchParams(query)
+      if (!(page in names)) return
+      s.page = page
+      if (page === 'matches') last.matches = p.get('tab') || 'live'
+      if (page === 'match') { last.match = id || 'live'; map = mid || '' }
+      if (page === 'tournament') last.tournament = p.get('tour') || 'ep7'
+    } else if (q.get('page') in names) {
+      s.page = q.get('page')
+      last[s.page] = q.get('state') || last[s.page]
+      if (s.page === 'match') map = q.get('map') || ''
+      if (s.page === 'tournaments') day = q.get('day') || ''
+      if (s.page === 'matches' && !['empty', 'error'].includes(last.matches)) last.matches = q.get('tab') || last.matches
+    }
+  }
+  // У расписания v1 адреса приложения. В v2 оставляем внутренние переходы в той же лабе.
+  frame.addEventListener('load', () => {
+    const w = frame.contentWindow, doc = w.document
+    if (w.location.href === 'about:blank') return
+    ready = true
+    read()
+    if (w.location.pathname.endsWith('/schedule.html') && !desktop.matches) {
+      doc.addEventListener('click', e => {
+        const a = e.target.closest('a[href]')
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return
+        const [page, id, mid] = a.hash.slice(2).split('/').map(decodeURIComponent)
+        if (!['match', 'tournaments'].includes(page)) return
+        e.preventDefault()
+        read()
+        s.page = page
+        if (page === 'match') { last.match = id || 'live'; map = mid || '' }
+        w.location.assign(new URL(source(), document.baseURI).href)
+      }, true)
+    }
+    if (desktop.matches && s.page === 'tournaments' && last.tournaments !== 'calendar') {
+      const past = last.tournaments === 'past'
+      const pick = () => {
+        const el = doc.querySelector(past ? '.tournaments-page-past-btn' : '.calendar__day.is-today')
+        if (!el) return
+        observer.disconnect()
+        el.click()
+        if (past) el.scrollIntoView({ block: 'center' })
+      }
+      const observer = new MutationObserver(pick)
+      observer.observe(doc.body, { childList: true, subtree: true })
+      pick()
+    }
+  })
+  desktop.addEventListener('change', () => { read(); update() })
+  window.scheduleTab = tab => { last.matches = tab }
+  function axes() {
+    read()
+    // При открытии комментария Лаборатория обходит один снимок осей.
+    // К моменту чтения состояния страница уже могла смениться.
+    const list = [...opts].sort((a, b) => Number(!!a[3] && a[3] !== s.page) - Number(!!b[3] && b[3] !== s.page))
+    list.splice(2, 0, ['state', 'Состояние'])
+    return list.map(([key, name, options, page]) => ({
+      key, name,
+      get value() { return key === 'state' ? last[s.page] : s[key] },
+      get options() {
+        const labels = options || { ...scenes[s.page] }
+        if (!options && !labels[last[s.page]]) labels[last[s.page]] = 'Выбранная серия'
+        return Object.entries(labels).map(([v, label]) => ({
+          v, label, off: !!page && page !== s.page, offNote: page && 'На странице «' + names[page] + '»',
+        }))
+      },
+    }))
+  }
+  window.LAB = {
+    axes,
+    set(key, value) {
+      read()
+      if (key === 'state') {
+        last[s.page] = value
+        if (s.page === 'match') map = ''
+        if (s.page === 'tournaments') day = ''
+      } else s[key] = value
+      update()
+    },
+    caption: () => axes().slice(0, 3).map(a => a.options.find(o => o.v === a.value)?.label).join(' · '),
+    toggles: () => [], toggle() {}, flows: () => [], cur: () => null, go() {},
+  }
+  update()
+</script>
+</html>

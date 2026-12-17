@@ -1,0 +1,124 @@
+/* Раскладка v1. Для 1200+ обычные вкладки показывает само приложение. */
+@media (max-width: 1199px) {
+  .schedule-page .schedule-page-cols { margin: var(--space-4) var(--space-12) 0; }
+  .schedule-page .site-header-wrap > .site-header { margin: 0; padding-inline: var(--space-12); height: 52px; }
+  .schedule-page .site-header__nav a, .schedule-page .site-header-avatar, .site-header .site-header__search { min-height: 40px; min-width: 40px; }
+  .schedule-page .site-header-avatar { justify-content: center; }
+  .schedule-page .site-header-brand { min-width: 40px; justify-content: center; }
+  .schedule-page .site-header__me { margin-left: 0; }
+  .schedule-page .site-header-ticker { height: 41px; }
+  .site-header-ticker .site-header-ticker__tag { min-height: 40px; min-width: 40px; }
+  .site-footer .site-footer-row { flex: 1 1 100%; row-gap: 0; }
+  .site-footer-row > * { min-height: 40px; min-width: 40px; display: flex; align-items: center; }
+  .site-header-nav { height: 42px; }
+  .site-header-pill { height: 40px; margin-top: calc(-1 * var(--space-20)); }
+  body[data-header="compact"] .site-header-ticker { display: none; }
+  :root:has(.site-header-wrap) { --site-head-h: 93px; }
+  :root:has(body[data-header="compact"]), :root:has(.site-header--no-tk) { --site-head-h: 52px; }
+  .schedule-page .schedule-page-row { gap: var(--space-8); flex-wrap: wrap; }
+  .schedule-page .schedule-page-filter { padding-block: var(--space-12); }
+  .schedule-page-row .games-filter, .schedule-page-row .segment { height: 46px; box-sizing: border-box; }
+  .schedule-page-row .games-filter__b, .schedule-page-row .segment .segment__btn, .schedule-v10-error button {
+    min-height: 40px; min-width: 40px;
+  }
+  .schedule-page-row .segment__thumb { height: 40px; }
+  .schedule-page-row .schedule-page-ribbon__num { max-width: none; }
+  .schedule-page-row .ac-status { margin-left: auto; height: 46px; width: 150px; justify-content: space-between; }
+  .ac-options { display: grid; min-width: 176px; }
+  .ac-options button { justify-content: start; }
+  .ac-options .schedule-bar__t, .ac-status .schedule-bar__t { display: flex; align-items: center; gap: var(--space-6); }
+  .schedule-bar__t small { font: var(--num-caption-1); color: var(--c-text-2); }
+  .schedule-page .spage__main { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .spage__empty { grid-column: 1 / -1; }
+  .schedule-page-card { container-type: inline-size; min-width: 0; }
+}
+@media (min-width: 800px) and (max-width: 1199px) {
+  .schedule-page .schedule-page-cols { margin-inline: var(--space-20); }
+  .schedule-page .site-header-wrap > .site-header { padding-inline: var(--space-20); }
+  body[data-tablet="grid"] .schedule-page .spage__main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 799px) {
+  .schedule-page .site-header-nav { mask-image: linear-gradient(90deg, var(--w-black) calc(100% - var(--space-24)), transparent); padding-right: var(--space-24); }
+  .schedule-page .schedule-page-row .schedule-page-ribbon { order: 3; }
+  [data-tabs="strip"] .schedule-page .schedule-page-row .schedule-page-ribbon { order: 0; flex: 1 1 0; }
+  .schedule-page .schedule-page-tabs { flex: 1 1 100%; grid-template-columns: repeat(3, 1fr); }
+  .schedule-page .schedule-page-tabs .schedule-bar__t small { min-width: 0; }
+  .schedule-page .schedule-page-tabs .segment__btn { flex: 1 0 auto; }
+  .schedule-page .schedule-page-row .ac-status { width: auto; flex: 1; padding-inline: var(--space-10); }
+}
+
+/* Свайп листает афиши. Под полосками остаются полноценные области нажатия. */
+.ac-top { position: relative; isolation: isolate; border-radius: var(--radius-widget); overflow: hidden; }
+.ac-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.ac-cover {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: end;
+  flex: 0 0 100%; min-width: 0; box-sizing: border-box; min-height: clamp(200px, 36vw, 268px);
+  padding: var(--space-16) var(--space-12) var(--space-40); gap: var(--space-6);
+  color: var(--c-on-brand); text-decoration: none; text-align: center; scroll-snap-align: start;
+}
+.ac-cover > img, .ac-cover::before { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.ac-cover { overflow: hidden; }
+.ac-cover::before { content: ""; z-index: -1; background: linear-gradient(transparent 14%, var(--w-black-66) 58%, var(--w-black-93)); }
+@media (max-width: 599px) {
+  [data-banner="covers"] .ac-cover > img { transform: scale(1.4); transform-origin: 50% 92%; }
+}
+.ac-context { font: var(--type-caption-1-medium); }
+.ac-teams { display: flex; align-items: center; gap: var(--space-6); max-width: 100%; }
+.ac-teams small { font: var(--type-caption-1-medium); color: var(--w-white-70); }
+.ac-teams .entity-tag { padding: 0; }
+.ac-teams .entity-tag__name { font: var(--type-title-3); }
+@media (max-width: 599px) {
+  .ac-teams.ac-long { flex-direction: column; gap: var(--space-4); }
+  .ac-teams.ac-long small { display: none; }
+  .ac-long .entity-tag__name { font: var(--type-body-1-strong); text-wrap: balance; }
+}
+.ac-time { font: var(--num-caption-1); }
+.ac-pager { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); display: flex; }
+.ac-pager button { padding: 0; }
+.ac-pager i { width: 36px; height: 3px; background: var(--w-white-30); border-radius: var(--radius-full); }
+.ac-pager [aria-current="true"] i { background: var(--c-on-brand); }
+[data-banner="mini"] .ac-cover { min-height: 124px; padding-top: var(--space-12); gap: var(--space-4); }
+[data-banner="mini"] .ac-cover::before { background: var(--w-black-66); }
+[data-banner="mini"] .ac-context { display: none; }
+
+/* Карточка целиком — ссылка. Числа карты и счёт серии в разных колонках. */
+.ac-card {
+  display: flex; height: 100%; box-sizing: border-box; flex-direction: column; gap: var(--space-10);
+  padding: var(--pad-card); color: var(--c-text); background: var(--c-surface-widget);
+  border-radius: var(--radius-widget); text-decoration: none;
+}
+.ac-card:active { background: var(--c-surface-widget-stuck); }
+.ac-meta, .ac-phase, .ac-side, .ac-gold, .ac-kills { display: flex; align-items: center; gap: var(--space-8); }
+.ac-meta, .ac-phase { color: var(--c-text-2); font: var(--type-caption-1-medium); }
+.ac-meta span:not(.game-ic) { flex: 1; }
+.ac-meta small { font: var(--num-caption-2); }
+.ac-pair { display: grid; gap: var(--space-6); margin-block: auto; }
+.ac-side .entity-tag { flex: 1; padding: 0; }
+@container (max-width: 400px) {
+  .ac-side .entity-tag .entity-tag__name { font: var(--type-body-2-strong); text-wrap: pretty; }
+}
+.ac-card .entity-tag__name, .ac-teams .entity-tag__name { white-space: normal; overflow-wrap: anywhere; }
+.ac-gold, .ac-kills { flex: none; justify-content: end; font: var(--num-caption-1); gap: var(--space-4); }
+.ac-gold { color: var(--c-gold); }
+.ac-kills { color: var(--c-text-2); min-width: 40px; }
+.ac-side b { flex: none; display: grid; place-items: center; width: 32px; height: 30px; background: var(--w-white-6); border-radius: var(--radius-6); font: var(--num-body-2-strong); }
+.ac-side .ac-win { color: var(--c-success); }
+.ac-phase { border-top: 1px solid var(--w-white-8); padding-top: var(--space-8); justify-content: space-between; flex-wrap: wrap; font: var(--num-caption-1); }
+.ac-phase strong { display: flex; align-items: center; gap: var(--space-6); font: var(--type-caption-1-strong); }
+:is([data-phase="draft"], [data-phase="live"]) .ac-phase strong { color: var(--c-text); }
+:is([data-phase="draft"], [data-phase="live"]) .ac-phase strong::before {
+  content: ""; width: 7px; height: 7px; background: var(--c-brand); border-radius: var(--radius-full);
+}
+[data-phase="postponed"] .ac-phase strong { color: var(--c-gold); }
+[data-card="duel"] .ac-pair { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; }
+[data-card="duel"] .ac-pair > span { color: var(--c-text-2); font: var(--type-body-1-medium); }
+[data-card="duel"] .ac-side:last-child { flex-direction: row-reverse; }
+[data-card="duel"] .ac-side .entity-tag { flex: 1; flex-direction: column; text-align: center; }
+[data-card="duel"] .ac-side b { width: auto; background: none; font: var(--num-display); }
+@container (min-width: 600px) {
+  .ac-card { padding-inline: var(--space-20); }
+  .ac-side { gap: var(--space-20); }
+  .ac-pair { gap: var(--space-10); }
+  [data-card="duel"] .ac-side .entity-tag { flex-direction: row; justify-content: end; }
+  [data-card="duel"] .ac-side:last-child .entity-tag { flex-direction: row-reverse; }
+}

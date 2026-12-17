@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>v2 · Игроки — без команд под никами и без «Патч 7.42»</title>
+<!-- Лаба match-stats-trim v2 (17.12; созвон 17.12, блоки 10–11): 321-6 — в середине сравнения под никами нет названий команд (слева игрок левой команды, справа — правой); 322-7 — в периоде нет «Патч 7.42» (патч старше месяца — «Месяц» его и так покрывает).
+     Живая страница матча приложения (ui-pages/app.html), вкладка «О серии», блок «Игроки» (SeriesStats v2). Правки версии — слой CSS (<template id="patch">), принятое переносим в ui/ новой версией SeriesStats. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #000; } /* вне-токенов: обвязка лабы — фон под страницей */
+  .stage { height: 100%; }
+  .stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<div class="stage"><iframe id="page" title="Страница"></iframe></div>
+
+<!-- слой правок этой версии: вставляется в страницу после её стилей; v1 — пусто -->
+<template id="patch"><style>
+  .series-stats__vs small { display: none; }
+  .series-stats__per .segment__btn:nth-of-type(2) { display: none; }
+</style></template>
+
+<script>
+  const ROUTE = '#/match'
+  const AXES = [{ key: 'lang', name: 'Язык', options: [{ v: 'en', label: 'EN (по умолчанию)' }, { v: 'ru', label: 'RU' }] }, { key: 'series', name: 'Серия', options: [{ v: 'f-s1', label: 'До начала' }, { v: '', label: 'Идёт' }] }]
+  const S = Object.fromEntries(AXES.map((a) => [a.key, a.options[0].v]))
+  const fr = document.getElementById('page')
+  // страница без запрета узкого окна (в продукте пока html { min-width: 1200px }) + слой правок версии
+  const inject = () => { try { const d = fr.contentDocument; if (!d || d.getElementById('lab-patch')) return
+    const st = d.createElement('style'); st.id = 'lab-patch'; st.textContent = 'html { min-width: 0 !important; }\n' + document.getElementById('patch').content.textContent; d.head.appendChild(st) } catch (e) {} }
+  const src = () => { let r = ROUTE
+    if (S.series) r += '/' + S.series
+    if (S.tour) r += '?tour=' + S.tour
+    return '../ui-pages/app.html?lang=' + S.lang + r }
+  function load() { fr.src = src() }
+  fr.addEventListener('load', () => { inject(); setTimeout(inject, 300) })
+  window.LAB = {
+    axes: () => AXES.map((a) => ({ key: a.key, name: a.name, value: S[a.key], options: a.options })),
+    set: (k, v) => { S[k] = v; load() },
+    toggles: () => [], toggle: () => {}, flows: () => [], cur: () => null, go: () => {},
+    caption: () => AXES.map((a) => (a.options.find((o) => o.v === S[a.key]) || {}).label).join(' · '),
+  }
+  load()
+</script>
+</body>
+</html>

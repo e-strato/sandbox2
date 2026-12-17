@@ -1,0 +1,1 @@
+import{c as f}from"./D3ShapeFactories-Bm8ATine.js";import{j as i}from"./app-CSmpQd50.js";function l(r){let{top:s=0,left:t=0,transform:e,className:o,children:a,innerRef:n,...m}=r;return i.jsx("g",{ref:n,className:f("visx-group",o),transform:e||`translate(${t}, ${s})`,...m,children:a})}export{l as G};

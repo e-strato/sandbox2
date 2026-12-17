@@ -1,0 +1,100 @@
+/* Лаба adaptive-matches v7–v9 (v9: на телефоне без героев; v8: у позиций — только значки, статус — серой кнопкой, на телефоне поле тёмного блока 8) — «Матчи» на планшете и телефоне (до 1199). От 1200 эти правила не действуют.
+   Карточка — LiveCard v3 продукта, одна на все ширины (дирижёр 16.12: «один компонент, который уменьшается, из него пропадают вещи»):
+   порядок частей как на компьютере — счёт серии слева, команда, башни, золото, убийства, игроки; правая часть (график, драфт, часы) — строкой состояния внизу.
+   Ступени — по ширине самой карточки (container query), не окна:
+   · до 1000 — у игроков только герои (без ников и K/D/A);
+   · до 600 — без колонки башен, герои мельче;
+   · до 440 (телефон) — без игроков: счёт карт, команда, перевес золота, убийства (v9; в v7–v8 уходил перевес золота).
+   Имена — одной строкой с многоточием, как на компьютере. Бегущая строка и герои — везде. */
+
+@media (max-width: 1199px) {
+  /* ── фильтры: телефон — первая строка игры и статус списком (справа), вторая — лента турниров во всю ширину ── */
+  .schedule-page .schedule-page-row { flex-wrap: wrap; row-gap: var(--space-8); }
+  .schedule-page .schedule-page-row .schedule-page-ribbon { order: 3; flex: 1 1 100%; }
+  .schedule-page .schedule-page-row .nt-btn { margin-left: auto; }
+  .nt-menu { min-width: 200px; }
+  .nt-btn .schedule-bar__t, .nt-menu .schedule-bar__t { display: inline-flex; align-items: center; gap: var(--space-6); }
+  .schedule-page .spage__main { gap: var(--layout-widget-gap); }
+  .schedule-page .spage__empty { grid-column: 1 / -1; }
+
+  /* ── карточка: одна колонка, правая часть — строкой состояния под матчем ── */
+  .schedule-page-card { container: lcard / inline-size; }
+  .live-card.live-card--v3 { grid-template-columns: minmax(0, 1fr); height: auto; }
+  .live-card--v3 > .live-card-main { margin: var(--space-4) var(--space-4) 0; }
+  .live-card--v3 > .live-card-side { flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-10); min-height: 0; padding: var(--space-8) var(--space-16) var(--space-10); }
+  .live-card--v3 > .live-card-side .live-card-side__hd { flex: none; }
+  .live-card--v3 > .live-card-side .live-card-side__hd .segment { display: none; }   /* «график / герои» — только у графика, его на узком нет */
+  .live-card--v3 > .live-card-side:not(.live-card-st):not(.live-card-draft) .live-card-side__body { display: none; }
+  .live-card--v3 > .live-card-side .live-card-side__ft { display: inline-flex; align-items: center; gap: var(--space-6); margin: 0 0 0 auto; padding: 0; border: 0; }
+  /* до начала, задержка, перенос: значок и время-плитки — мельче, строки — в ряд */
+  .live-card--v3 > .live-card-st .live-card-st__body { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: var(--space-4) var(--space-10); width: 100%; text-align: left; }
+  .live-card--v3 > .live-card-st .live-card-st__ic, .live-card--v3 > .live-card-st .live-card-st__lg { display: none; }
+  .live-card--v3 > .live-card-st .live-card-st__main { zoom: .5; }
+  .live-card--v3 > .live-card-st .live-card-st__show { margin-left: auto; }
+  /* драфт: из правой части остаётся «кто выбирает · ход · время» */
+  .live-card--v3 > .live-card-draft .live-card-draft__area { height: auto; }
+  .live-card--v3 > .live-card-draft .live-card-draft__at { position: static; }
+  .live-card--v3 > .live-card-draft .live-card-draft__at:has(> .live-card-draft__bn, > .live-card-draft__pk) { display: none; }
+
+  /* имена — одной строкой с многоточием */
+  .live-card--v3 .live-card-team__nm .entity-tag__name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+  /* ── «Главные матчи»: одна афиша во всю ширину, листается пальцем ── */
+  .nb__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--radius-widget); }
+  .nb__track::-webkit-scrollbar { display: none; }
+  .nb__slide { position: relative; display: flex; align-items: flex-end; justify-content: center; flex: 0 0 100%; height: 188px; overflow: hidden; scroll-snap-align: start; color: var(--c-text); text-decoration: none; }
+  .nb__img { position: absolute; inset: 0; background-size: cover; background-position: 50% 35%; }
+  .nb__slide::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 30%, var(--w-black-80)); }
+  .nb__cap { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: var(--space-2); max-width: 100%; box-sizing: border-box; padding: var(--space-12) var(--space-16) var(--space-14); text-align: center; }
+  .nb__why { max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: var(--type-body-1-strong); }
+  .nb__teams { display: flex; align-items: center; gap: var(--space-6); max-width: 100%; min-width: 0; }
+  .nb__teams .entity-tag { min-width: 0; padding: 0; }
+  .nb__teams .entity-tag__name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .nb__teams small { flex: none; color: var(--c-text-2); font: var(--type-caption-1); }
+  .nb__when { color: var(--c-text-2); font: var(--num-caption-1); }
+  .nb__when.is-live { color: var(--c-text); }
+  .nb__bars { display: flex; justify-content: center; gap: var(--space-4); }
+  .nb__bars button { padding: var(--space-6) 0; border: 0; background: none; cursor: pointer; }
+  .nb__bars i { display: block; width: 24px; height: 3px; border-radius: var(--radius-full); background: var(--w-white-30); }
+  .nb__bars .is-on i { background: var(--c-text); }
+}
+
+/* ── ступени сжатия карточки — по её ширине ── */
+@media (max-width: 1199px) {
+  @container lcard (max-width: 1000px) {
+    /* у игроков — только герой */
+    .live-card--v3 .live-card-head, .live-card--v3 .live-card-team { grid-template-columns: minmax(0, 1fr) 56px 56px 40px 164px; }
+    .live-card--v3 .live-card-team { height: 56px; }
+    .live-card--v3 .live-card-pl { width: 28px; }
+    .live-card--v3 .live-card-pl > :not(.live-card-pl__hero) { display: none; }
+    /* v8: у позиций в шапке — только значки, без цифр (цифра уезжает за край ячейки) */
+    .live-card--v3 .live-card-head__pos > span { justify-content: flex-start; width: 28px; gap: var(--space-16); padding-left: 7px; overflow: hidden; box-sizing: border-box; }
+  }
+  @container lcard (max-width: 600px) {
+    /* без башен; герои 22 */
+    .live-card--v3 .live-card-head, .live-card--v3 .live-card-team { grid-template-columns: minmax(0, 1fr) 52px 36px 126px; column-gap: var(--space-8); }
+    .live-card--v3 .live-card-head__tb, .live-card--v3 .live-card-tb { display: none; }
+    .live-card--v3 .live-card-team { height: 48px; }
+    .live-card--v3 .live-card-pl { width: 22px; }
+    .live-card--v3 .live-card-pl__hero .hero-icon { width: 22px !important; height: 22px !important; }   /* размер значка задан инлайном */
+    .live-card--v3 .live-card-head__pos > span { width: 22px; padding-left: var(--space-4); }
+    .live-card--v3 .live-card-team__lead { gap: var(--space-8); }
+    .live-card--v3 .live-card-team__nm .entity-tag__name { font: var(--type-body-1-strong); }   /* имя — мельче, чем на компьютере: больше букв до многоточия */
+    .live-card--v3 .live-card-head__tour { overflow: hidden; }   /* «Bo3» и стадия не наезжают на подписи колонок */
+  }
+  @container lcard (max-width: 440px) {
+    /* v8: телефон — поле внутри тёмного блока меньше: 12 → 8 */
+    .live-card--v3 > .live-card-main { padding: var(--space-8); }
+    /* v9 (дирижёр: «на телефоне героев не показываем»): счёт карт, команда, перевес золота, убийства — без игроков */
+    .live-card--v3 .live-card-head, .live-card--v3 .live-card-team { grid-template-columns: minmax(0, 1fr) 52px 36px; }
+    .live-card--v3 .live-card-team__pl, .live-card--v3 .live-card-head__pos { display: none; }
+  }
+}
+@media (min-width: 800px) and (max-width: 1199px) {
+  /* планшет: фильтры одной строкой — игры, лента турниров, статус списком в конце; карточки — в одну колонку или две (настройка «Планшет») */
+  .schedule-page .schedule-page-row { flex-wrap: nowrap; }
+  .schedule-page .schedule-page-row .schedule-page-ribbon { order: 0; flex: 1 1 0; }
+  .schedule-page .schedule-page-row .nt-btn { order: 1; margin-left: 0; }
+  body[data-cols="2"] .schedule-page .spage__main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .nb__slide { height: 220px; }
+}

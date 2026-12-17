@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>v7 · Адаптив «Матчи» — одна карточка, сжимается</title>
+<!-- Лаба adaptive-matches v7 (16.12, пачка дирижёра по v4–v6: «один компонент, который уменьшается; счёт серии слева везде; счёт по центру не нужен; настройки — вернуть, но не все: планшет 1 / 2 колонки»).
+     Своя сборка приложения (build.mjs → _app/): карточка — LiveCard v3 продукта, на узком её сжимают стили (_src/narrow.css, ступени по ширине карточки);
+     «Главные матчи» — по одной афише, статус списком. От 1200 — продукт как есть. Ширина — устройством Лаборатории. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #000; } /* вне-токенов: обвязка лабы — фон под страницей */
+  .stage { height: 100%; }
+  .stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<div class="stage"><iframe id="page" title="Страница"></iframe></div>
+<script>
+  const AXES = [
+    { key: 'cols', name: 'Планшет', options: [{ v: '1', label: 'Одна колонка' }, { v: '2', label: 'Две колонки' }] },
+    { key: 'phone', name: 'Телефон', options: [{ v: 'gold', label: 'Без перевеса золота' }, { v: 'below', label: 'Герои под командой' }] },
+  ]
+  const S = Object.fromEntries(AXES.map((a) => [a.key, a.options[0].v]))
+  const fr = document.getElementById('page')
+  const load = () => { fr.src = '_app-v7/app.html?' + new URLSearchParams(S) + '#/matches' }
+  window.LAB = {
+    axes: () => AXES.map((a) => ({ key: a.key, name: a.name, value: S[a.key], options: a.options })),
+    set: (k, v) => { S[k] = v; load() },
+    toggles: () => [], toggle: () => {}, flows: () => [], cur: () => null, go: () => {},
+    caption: () => AXES.map((a) => (a.options.find((o) => o.v === S[a.key]) || {}).label).join(' · '),
+  }
+  load()
+</script>
+</body>
+</html>

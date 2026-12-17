@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>v1 · Адаптив — компоненты: образец</title>
+<!-- Лаба adaptive-components v1 (17.12, дирижёр): список компонентов адаптива 314-6 — имя, где стоит, версии, снимки «было / наша правка / Codex / финал», статус. «Было» — компьютер, во всю ширину над тремя снимками телефона.
+     Образец: снимки у трёх компонентов, остальные — строкой. После согласования вида — снимки всем и раздел в созвонах.
+     Снимки — headless, телефон 390 (столбец «Было» — компьютер 1440: до 16.12 узкого вида не было). Фильтр по статусу — в «Настройках примера». -->
+<link rel="stylesheet" href="../adaptive-314/_tokens.css" />
+<style>
+  body { margin: 0; padding: var(--space-32); background: var(--w-page); color: var(--c-text); font: var(--type-body-1); }
+  h1 { margin: 0 0 var(--space-8); font: var(--type-title-1); }
+  h2 { margin: var(--space-40) 0 var(--space-12); font: var(--type-title-2); }
+  p { margin: 0; color: var(--c-text-2); }
+  .comp { display: grid; grid-template-columns: 260px 1fr; gap: var(--space-20); padding: var(--pad-block); border-radius: var(--radius-widget); background: var(--c-surface-widget); }
+  .comp + .comp { margin-top: var(--layout-widget-gap); }
+  .meta { display: flex; flex-direction: column; gap: var(--space-8); }
+  .meta b { font: var(--type-title-3); color: var(--c-text); }
+  .meta code { font: var(--num-caption-1); color: var(--c-text-2); }
+  .meta .note { font: var(--type-body-2); color: var(--c-text-2); }
+  .where { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .chip { padding: var(--space-2) var(--space-8); border-radius: var(--radius-card); background: var(--w-white-8); font: var(--type-caption-1-medium); color: var(--c-text); }
+  .st { align-self: start; padding: var(--space-2) var(--space-8); border-radius: var(--radius-card); font: var(--type-caption-1-strong); }
+  .st--ui { background: var(--w-up-bg); color: var(--w-up-fg); }
+  .st--lab { background: var(--w-gold-20); color: var(--w-gold); }
+  .st--todo { background: var(--w-down-bg); color: var(--w-down-fg); }
+  .st--none { background: var(--w-white-8); color: var(--c-text-2); }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-12); align-items: start; }
+  .shot--was { grid-column: 1 / -1; }
+  .shot { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; }
+  .shot > span { font: var(--type-caption-1-medium); color: var(--c-text-2); }
+  .shot > span i { font-style: normal; color: var(--c-text); }
+  .shot a { display: block; }
+  .shot img { display: block; width: 100%; border-radius: var(--radius-card); box-shadow: 0 0 0 1px var(--c-border); }
+  .shot .no { padding: var(--space-24) var(--space-8); border-radius: var(--radius-card); box-shadow: inset 0 0 0 1px var(--c-border); text-align: center; font: var(--type-caption-1); color: var(--c-text-2); }
+  table { width: 100%; border-collapse: collapse; border-radius: var(--radius-widget); background: var(--c-surface-widget); }
+  td, th { padding: var(--space-8) var(--space-12); border-top: 1px solid var(--c-border); text-align: left; vertical-align: top; font: var(--type-body-2); }
+  th { border-top: 0; color: var(--c-text-2); font: var(--type-caption-1-medium); }
+  td b { font: var(--type-body-2-strong); color: var(--c-text); }
+  td code { font: var(--num-caption-1); color: var(--c-text-2); }
+  tr.grp td { padding-top: var(--space-16); font: var(--type-caption-1-strong); color: var(--c-text-2); }
+  .hide { display: none; }
+</style>
+</head>
+<body>
+<h1>Адаптив — компоненты</h1>
+<p>Все компоненты четырёх страниц («Матчи», «Матч», «Турниры», «Турнир»): где стоит, версия, снимки на каждом шаге и что осталось. Образец — снимки у трёх компонентов; остальные пока строкой.</p>
+
+<h2>Образец: снимки по шагам</h2>
+<div id="cards"></div>
+
+<h2>Весь список</h2>
+<table>
+  <thead><tr><th>Компонент</th><th>Где стоит</th><th>Версия</th><th>Статус</th><th>Что осталось</th></tr></thead>
+  <tbody id="list"></tbody>
+</table>
+
+<script>
+  const ST = { ui: ['ui', 'В продукте'], lab: ['lab', 'Принято в лабе'], todo: ['todo', 'Не сделано'], none: ['none', 'Без правок'] }
+  // [группа, имя, код, где, версия, статус, что осталось, снимки?]
+  const C = [
+    ['Общие', 'Шапка сайта', 'SiteHeader', ['Все четыре'], 'v10', 'lab', 'Телефон: только знак; в ui — новой версией'],
+    ['Общие', 'Таббар', 'TabBar (новый)', ['Все четыре'], 'лаба v3', 'lab', 'Перенести в ui'],
+    ['Общие', 'Меню на весь экран', 'TabBar · меню', ['Все четыре'], 'лаба v3', 'todo', 'Поиск ни к чему не подключён'],
+    ['Общие', 'Бегущая строка', 'SiteHeader · тикер', ['Все четыре'], 'v10', 'none', ''],
+    ['Общие', 'Выбор игр', 'GamesFilter', ['Матчи', 'Турниры'], 'v1', 'none', ''],
+    ['Общие', 'Таблица', 'DataTable', ['Турниры', 'Турнир ×2'], 'v5', 'lab', 'Узкий вид, когда колонки не влезают; в ui — новой версией'],
+    ['Общие', 'Крошки', 'PageHeader', ['Матч', 'Турниры', 'Турнир'], '—', 'lab', 'Телефон — нет, планшет — есть'],
+    ['Общие', 'Футер', 'SiteFooter', ['Матчи', 'Турнир'], 'v3', 'none', ''],
+    ['Матчи', 'Баннер «Главные матчи»', 'TopBanner', ['Матчи'], 'v2 → v3', 'ui', ''],
+    ['Матчи', 'Фильтры статуса', 'SchedulePage · фильтр', ['Матчи'], 'v11 → v13', 'ui', ''],
+    ['Матчи', 'Карточка матча', 'LiveCard', ['Матчи'], 'v3 → v4', 'ui', '', 'card'],
+    ['Матч', 'Шапка матча', 'MatchCover', ['Матч'], 'v4 → лаба', 'lab', 'Перенести в ui', 'cover'],
+    ['Матч', 'Команды на карте', 'MapTeams', ['Матч'], 'v4 → лаба', 'todo', 'Телефон: герои мелкие'],
+    ['Матч', 'График карты', 'MapGraph', ['Матч'], 'v2', 'todo', 'Планшет: слишком высокий'],
+    ['Матч', 'Драфт', 'MapDraft', ['Матч'], 'v3', 'none', ''],
+    ['Матч', 'Прогнозы', 'Predictions', ['Матч'], '—', 'lab', 'Высота по содержимому'],
+    ['Матч', 'Медиа', 'MatchMedia', ['Матч'], '—', 'none', ''],
+    ['Матч', 'Журнал, статистика, MVP, разбор', 'EventLog · SeriesStats · Mvp · Razbor', ['Матч'], '—', 'none', 'Механический проход 16.12'],
+    ['Турниры', 'Календарь', 'Calendar + месяц на телефоне', ['Турниры'], 'v13 → лаба', 'lab', 'Планшет: страница сдвигается на 164 px', 'cal'],
+    ['Турниры', 'Прошедшие турниры', 'ToursPage · past', ['Турниры'], 'v14', 'lab', ''],
+    ['Турниры', 'Трансферы', 'Transfers', ['Турниры'], '—', 'todo', 'Шапка таблицы уже виджета'],
+    ['Турниры', 'Панель дня', 'SidePanel', ['Турниры'], '—', 'none', ''],
+    ['Турнир', 'Обложка турнира', 'TourCover', ['Турнир'], '—', 'todo', 'Телефон: статус и даты столбиком'],
+    ['Турнир', 'Сетка плей-офф', 'Bracket', ['Турнир'], '—', 'lab', 'Стопкой ниже 1200; 3 + 1 в ряд'],
+    ['Турнир', 'Групповой этап', 'GroupStage', ['Турнир'], '—', 'none', ''],
+    ['Турнир', 'Участники', 'Roster', ['Турнир'], '—', 'lab', 'Строка позиций'],
+    ['Турнир', 'Статистика героев', 'HeroStats', ['Турнир'], '—', 'none', ''],
+  ]
+  const COLS = [['was', 'Было', 'до 16.12 · компьютер'], ['ours', 'Наша правка', ''], ['codex', 'Codex', ''], ['final', 'Финал', '']]
+  const SHOT = {
+    card: { ours: 'лаба v9', codex: 'лаба v3', final: 'лаба v13' },
+    cover: { ours: 'лаба v7', codex: 'лаба v3', final: 'лаба v10' },
+    cal: { ours: 'лаба v2 · неделя', codex: 'лаба v3 · неделя', final: 'лаба v7 · месяц' },
+  }
+  const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]))
+  const chips = (w) => `<div class="where">${w.map((x) => `<span class="chip">${esc(x)}</span>`).join('')}</div>`
+  const badge = (s) => `<span class="st st--${ST[s][0]}">${ST[s][1]}</span>`
+  let F = 'all'
+  const keep = (c) => F === 'all' || (F === 'done' ? c[5] === 'ui' || c[5] === 'lab' : c[5] === 'todo')
+  function render() {
+    document.getElementById('cards').innerHTML = C.filter((c) => c[7] && keep(c)).map((c) => `<div class="comp">
+      <div class="meta"><b>${esc(c[1])}</b><code>${esc(c[2])} · ${esc(c[4])}</code>${chips(c[3])}${badge(c[5])}${c[6] ? `<span class="note">${esc(c[6])}</span>` : ''}</div>
+      <div class="shots">${COLS.map(([k, n, sub]) => `<div class="shot shot--${k}"><span><i>${n}</i>${sub || SHOT[c[7]][k] ? ' · ' + esc(sub || SHOT[c[7]][k]) : ''}</span>
+        <a href="_shots/${c[7]}-${k}.png" target="_blank"><img src="_shots/${c[7]}-${k}.png" alt="${esc(c[1])} — ${n}"></a></div>`).join('')}</div></div>`).join('')
+    let g = ''
+    document.getElementById('list').innerHTML = C.filter(keep).map((c) => (c[0] !== g ? `<tr class="grp"><td colspan="5">${esc((g = c[0]))}</td></tr>` : '') +
+      `<tr><td><b>${esc(c[1])}</b><br><code>${esc(c[2])}</code></td><td>${chips(c[3])}</td><td><code>${esc(c[4])}</code></td><td>${badge(c[5])}</td><td>${esc(c[6])}</td></tr>`).join('')
+  }
+  const AX = [{ key: 'f', name: 'Показать', options: [{ v: 'all', label: 'Все' }, { v: 'done', label: 'Сделано' }, { v: 'todo', label: 'Не сделано' }] }]
+  window.LAB = {
+    axes: () => AX.map((a) => ({ ...a, value: F })), set: (k, v) => { F = v; render() },
+    toggles: () => [], toggle: () => {}, flows: () => [], cur: () => null, go: () => {},
+    caption: () => AX[0].options.find((o) => o.v === F).label,
+  }
+  render()
+</script>
+</body>
+</html>

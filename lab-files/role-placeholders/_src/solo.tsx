@@ -5,9 +5,13 @@ import { createRoot } from 'react-dom/client'
 import '@/tokens/tokens.css'
 import './solo.css'
 import { gsSeries } from '@/data/fixtures/goatscout'
+import { Avatar } from '@/atoms/Avatar'
 import { img } from '@/data/db'
 import type { RosterSlot, SeriesView } from '@/engine/schedule/model'
-import { LiveCard } from '@/engine/schedule/LiveCard/v3/LiveCard'
+import { LiveCard as CardV3 } from '@/engine/schedule/LiveCard/v3/LiveCard'
+import { LiveCard as CardV4 } from '@/engine/schedule/LiveCard/v4/LiveCard'
+/** Карточка версии: v29–v31 — копия v3; с v32 — копия v4 (текущая в продукте) — window.RP_CARD из build.mjs */
+const LiveCard = (window as unknown as { RP_CARD?: string }).RP_CARD === 'v4' ? CardV4 : CardV3
 
 type DbP = { id: string; nick: string; team?: string; role?: unknown; photo?: string; face?: boolean }
 type DbT = { name: string; logo?: string }
@@ -33,6 +37,9 @@ function realSeries(s: SeriesView): SeriesView {
 
 const RULE_TEXT: Record<string, string> = {
   photo: 'Правило А: голова персонажа — у игрока без фото. Игрок не назначен (PARIVISION 4, 5) — серый значок.',
+  base: 'Карточка — как v32. Ниже — остальные места сайта, где позиция игрока неизвестна: базовая заглушка — голова 1 (Carry), дирижёр 17.12.',
+  bare: 'Голова персонажа — и у игрока без фото, и на позиции без игрока (PARIVISION 4, 5); серой подложки под аватарами нет — фото придёт со своим фоном (созвон 17.12).',
+  both: 'Правила А + Б: голова персонажа — и у игрока без фото, и на позиции, где игрок ещё не назначен (PARIVISION 4, 5).',
   slot: 'Правило Б: голова персонажа — на позиции, где игрок ещё не назначен (PARIVISION 4, 5). Игрок без фото — серый значок.',
 }
 const POS = ['Carry', 'Mid', 'Offlane', 'Soft support', 'Hard support']
@@ -45,9 +52,29 @@ function Solo({ mode }: { mode: string }) {
   </div>)}</div>
   const { s, now, timezone, status } = gsSeries('scheduled')
   if (!s) return null
+  const rule = (window as unknown as { RP_RULE?: string }).RP_RULE ?? 'photo'
   return <div className="rp-card">
-    <div className="rp-card__rule">{RULE_TEXT[(window as unknown as { RP_RULE?: string }).RP_RULE ?? 'photo']}</div>
+    <div className="rp-card__rule">{mode === 'base' ? RULE_TEXT.base.replace('голова 1 (Carry)', BASE_NAME[BASE]) : RULE_TEXT[rule]}</div>
     <LiveCard s={realSeries(s)} now={now} timezone={timezone} status={status} onRetry={() => {}} />
+    {mode === 'base' && <Base />}
+  </div>
+}
+
+/** Позиция неизвестна (составы, таблицы, теги, трансферы): было — серый значок на подложке, стало — голова 1 (Carry) без подложки. Размеры — как в ui/ (20, 24, 28, 32) */
+const SIZES = [20, 24, 28, 32]
+/** Номер базовой головы: v33 — 1 (Carry), с v34 — 5 (Hard support, в очках — нейтральнее, дирижёр 17.12) — window.RP_BASE из build.mjs */
+const BASE = (window as unknown as { RP_BASE?: string }).RP_BASE ?? '1'
+const BASE_NAME: Record<string, string> = { '1': 'голова 1 (Carry)', '5': 'голова 5 (Hard support, в очках)' }
+function Base() {
+  const row = (head: boolean) => <div className="rp-base__row">
+    <span className="rp-base__lbl">{head ? 'Стало — ' + BASE_NAME[BASE] : 'Было — серый значок'}</span>
+    {SIZES.map((z) => <span key={z} className="rp-base__it">
+      <Avatar kind="player" id="" src={head ? pic(`codex/${BASE}.webp`) : undefined} size={z} radius={8} fallback="icon" alt="" className={head ? 'rp-bare rp-base__av' : undefined} />
+      <span className="rp-base__z">{z}</span></span>)}
+  </div>
+  return <div className="rp-base">
+    <div className="rp-card__rule">Позиция неизвестна — остальные места сайта</div>
+    {row(false)}{row(true)}
   </div>
 }
 

@@ -231,10 +231,10 @@ function TeamRow({ s, i }: { s: SeriesView; i: 0 | 1 }) {
   const cell = (k: number) => {
     const r = slots[k]
     if (!inGame) {
-      if (!r) return <span key={k} className="live-card-pl"><Avatar kind="player" id="" src={RULE === 'slot' ? rolePic(k + 1) : undefined} size={28} radius={8} fallback="icon" alt="" className={RULE === 'slot' ? 'rp-bare' : undefined} />{dash}<span className="live-card-pl__gap" /></span>
+      if (!r) return <span key={k} className="live-card-pl"><Avatar kind="player" id="" src={RULE !== 'photo' ? rolePic(k + 1) : undefined} size={28} radius={8} fallback="icon" alt="" className={RULE !== 'photo' ? 'rp-bare' : undefined} />{dash}<span className="live-card-pl__gap" /></span>
       const ok = r.confirmed.known && r.confirmed.value, sub = r.sub
       return <span key={k} className="live-card-pl" title={sub ? L('sub', { in: sub.to.nick, out: sub.from.nick }) : undefined}>
-        <Avatar kind="player" id={r.player.id} src={r.player.photo ?? (RULE === 'photo' ? rolePic(k + 1) : undefined)} size={28} radius={ph === 'draft' ? 14 : 8} fallback="icon" alt="" className={!r.player.photo && RULE === 'photo' ? 'rp-bare' : undefined} />
+        <Avatar kind="player" id={r.player.id} src={r.player.photo ?? (RULE !== 'slot' ? rolePic(k + 1) : undefined)} size={28} radius={ph === 'draft' ? 14 : 8} fallback="icon" alt="" className={!r.player.photo && RULE !== 'slot' ? 'rp-bare' : undefined} />
         <EntityTag kind="player" id={r.player.id} size="s" noPic label={r.player.nick} />
         <span className={'live-card-pl__ok' + (ok ? ' is-ok' : '')} title={L(ok ? 'confirmedTip' : 'waitingTip')}>{ok ? <><Icon name="check" size={10} />{L('inRoster')}</> : L('waiting')}</span>
       </span>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Адаптив · Матчи</title>
+<style>
+  body { margin: 0 }
+  iframe { display: block; width: 100%; height: 100dvh; border: 0 }
+</style>
+<iframe id="page" title="Матчи"></iframe>
+<script>
+  const axes = [
+    ['page', 'Страница', { matches: 'Матчи' }],
+    ['lang', 'Язык', { en: 'EN', ru: 'RU', es: 'ES' }],
+    ['state', 'Состояние', { live: 'Live', soon: 'Upcoming', done: 'Results', empty: 'Пусто', error: 'Ошибка источника' }],
+    ['card', 'Карточка', { rows: 'Статистика', duel: 'Счёт по центру' }],
+    ['tablet', 'Планшет', { grid: 'Две колонки', list: 'Одна колонка' }],
+    ['tabs', 'Статус', { menu: 'Список', strip: 'Вкладки' }],
+    ['banner', 'Главные матчи', { covers: 'Афиши', mini: 'Компактно' }],
+    ['header', 'Шапка', { compact: 'Одна строка', full: 'С лентой' }],
+  ]
+  const state = Object.fromEntries(axes.map(([k,, labels]) => [k, Object.keys(labels)[0]]))
+  const desktop = matchMedia('(min-width: 1200px)')
+  const frame = document.querySelector('#page')
+  // Десктопное приложение меняет хеш через replaceState без события hashchange.
+  let loaded = false
+  frame.addEventListener('load', () => { loaded = true })
+  function syncDesktop() {
+    if (!loaded || scheduled) return
+    const hash = frame.contentWindow.location.hash
+    if (!hash.startsWith('#/matches?')) return
+    const tab = new URLSearchParams(hash.split('?')[1]).get('tab')
+    if (['live', 'soon', 'done'].includes(tab)) state.state = tab
+  }
+  function show() {
+    loaded = false
+    const tab = ['live', 'soon', 'done'].includes(state.state) ? state.state : ''
+    const src = desktop.matches && tab
+      ? '../ui-pages/app.html?lang=' + state.lang + '&tab=' + tab + '#/matches?tab=' + tab
+      : 'schedule.html?' + new URLSearchParams(state)
+    frame.contentWindow.location.replace(new URL(src, document.baseURI).href)
+  }
+  let scheduled = false
+  function update() {
+    if (scheduled) return
+    scheduled = true
+    queueMicrotask(() => { scheduled = false; show() })
+  }
+  desktop.addEventListener('change', () => { syncDesktop(); update() })
+  // Тап по статусу внутри расписания должен попасть в снимок настроек комментария.
+  window.scheduleTab = tab => { state.state = tab }
+  window.LAB = {
+    axes() {
+      syncDesktop()
+      return axes.map(([key, name, labels]) => ({
+        key, name, value: state[key], options: Object.entries(labels).map(([v, label]) => ({ v, label }))
+      }))
+    },
+    set(key, value) { syncDesktop(); state[key] = value; update() },
+    caption: () => axes.filter((_, i) => !desktop.matches || i < 3).map(([k,, labels]) => labels[state[k]]).join(' · '),
+    toggles: () => [], toggle() {}, flows: () => [], cur: () => null, go() {},
+  }
+  show()
+</script>
+</html>

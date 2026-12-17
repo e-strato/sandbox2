@@ -1,0 +1,206 @@
+/* v3. Только mobile.html, до 1200. Нижнее меню находится под диалогами и панелью дня. */
+.v3-nav { display: none; }
+:root:has(.site-header-wrap) { --ac-edge: var(--space-12); }
+.site-footer.site-footer { padding-inline: var(--ac-edge); }
+.v3-menu { min-width: 200px; }
+.v3-menu :is(button,a) { min-height: 44px; }
+#root .site-header-ticker__lnk { min-height: 40px; }
+#root .site-header-wrap .site-header__brand { padding: 0; margin: 0; min-height: 40px; }
+#root .mpage.mpage--engine { padding-inline: 0; }
+#root .site-header__prof { margin: 0; }
+#root .site-header__search { margin-left: auto; }
+#root .site-header__me { margin-left: var(--space-8); }
+#root .site-header__search .search-field__kbd { display: none; }
+#root .site-header__search .search-field__tx { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#root .site-header--engine .site-header__search { display: flex; justify-content: center; width: 40px; flex: none; padding: 0; }
+#root .site-header-nav { max-width: none; mask-image: none; }
+.dialog__box:has(.v3-search) { width: min(94vw, 480px); max-height: 80dvh; box-sizing: border-box; }
+.dialog__box:has(.v3-search) .dialog__hd button { min-width: 40px; min-height: 40px; }
+.v3-search { display: grid; min-height: 0; gap: var(--space-12); }
+.v3-search .tf-panel { padding: 0; border: 0; background: none; }
+.v3-search .tf-panel__ft, .v3-search .table-filter-group__l { display: none; }
+.v3-search .table-filter-group, .v3-search .tf-search { width: 100%; box-sizing: border-box; }
+.v3-search .tf-search { height: 44px; }
+.v3-search .tf-search input { font: var(--type-body-1); }
+.v3-search > div:last-child { max-height: 48dvh; overflow-y: auto; color: var(--c-text-2); font: var(--type-body-2); }
+.v3-results a { display: grid; gap: var(--space-4); color: var(--c-text); font: var(--type-body-1-strong); text-decoration: none; padding: var(--space-12) var(--space-8); border-bottom: 1px solid var(--c-border); }
+.v3-menu .menu-row { padding-block: var(--space-16); }
+.v3-search a small { color: var(--c-text-2); font: var(--type-caption-1); }
+@media (max-width: 799px) {
+  :root:has(.site-header-wrap) { --tabs-height: calc(var(--space-64) + env(safe-area-inset-bottom)); scroll-padding-bottom: var(--tabs-height); }
+  body { padding-bottom: var(--tabs-height); }
+  #root .site-header--engine :is(.site-header__nav, .site-header__me, .site-header__search) { display: none; }
+  #root .site-header-brand__mark { width: 28px; }
+  .v3-nav {
+    display: flex; position: fixed; z-index: 900; inset: auto 0 0;
+    padding: var(--space-4) var(--space-4) calc(var(--space-4) + env(safe-area-inset-bottom));
+    background: var(--c-page); border-top: 1px solid var(--c-border);
+  }
+  .v3-nav > :is(a,button) {
+    display: flex; flex-direction: column; align-items: center; justify-content: end; gap: var(--space-4);
+    padding: 0 0 var(--space-4); height: 54px; box-sizing: border-box;
+    min-width: 0; min-height: 54px; flex: 1 1 0; color: var(--c-text-2); text-decoration: none;
+    font: var(--type-caption-2-medium); border-radius: var(--radius-card);
+  }
+  .dialog__box:has(.v3-search) { width: 100vw; max-width: none; height: 100dvh; max-height: none; border: none; border-radius: 0; background: var(--c-page); }
+  .v3-search > div:last-child { max-height: none; }
+  .v3-search { grid-template-rows: auto minmax(0,1fr); }
+  .v3-nav > :is(a,button):is([aria-current],[aria-expanded=true]) { color: var(--c-text); }
+  .v3-nav :is([aria-current],[aria-expanded=true]) svg { color: var(--c-accent); }
+  .v3-nav > :is(a,button):active { background: var(--c-surface-widget); }
+  .v3-nav a:not([aria-current]) img:not(.v3-avatar) { opacity: .6; }
+  .v3-avatar { object-fit: cover; border-radius: var(--radius-full); }
+  [aria-current] .v3-avatar { box-shadow: 0 0 0 2px var(--c-accent); }
+  .match-page.mpage .mpage__body, .tournaments-page.etours .etours__main { margin-inline: var(--ac-edge); }
+}
+
+/* «Матчи». Настоящая LiveCard v4. У афиш и списка одни и те же пары. */
+.schedule-page .schedule-page-cols { margin: var(--space-8) var(--ac-edge) 0; }
+.top-banner3__n { position: relative; }
+.top-banner3__img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; }
+.top-banner3__slide::after { background: linear-gradient(transparent 18%, var(--w-black-93)); }
+.top-banner3__slide .top-banner3__cap { gap: var(--space-4); padding-bottom: var(--space-32); }
+.top-banner3__cap .top-banner3__why, .top-banner3__teams .entity-tag .entity-tag__name { white-space: normal; text-wrap: balance; }
+.top-banner3__teams .entity-tag { flex: 1 1 auto; }
+.top-banner3__teams .entity-tag__name { font: var(--type-body-1-strong); }
+.v3-bars { display: flex; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+.v3-bars button { padding: 0; }
+.v3-bars i { display: block; width: 34px; height: 3px; border-radius: var(--radius-full); background: var(--w-white-30); }
+.v3-bars [aria-current=true] i { background: var(--c-text); }
+.schedule-page .schedule-page-filter { padding-block: var(--space-12); }
+.schedule-page .schedule-page-row { gap: var(--space-8); }
+.schedule-page-row .schedule-page-status { height: 46px; justify-content: space-between; }
+.schedule-page .schedule-page-ribbon__num { max-width: none; }
+.schedule-page-menu :is(button,[role=menuitem]), .schedule-v10-error button { min-height: 40px; }
+.live-card--v4 .live-card-team__nm .entity-tag__name { white-space: normal; text-wrap: pretty; overflow-wrap: anywhere; }
+.live-card--v4 .live-card-team { height: auto; min-height: 52px; padding-block: var(--space-6); box-sizing: border-box; }
+.live-card--v4 .live-card-head__tour { height: auto; min-height: 26px; flex-wrap: wrap; gap: var(--space-4); }
+.live-card--v4 .live-card-head { height: auto; min-height: 30px; }
+.live-card--v4 .live-card-head__tour .entity-tag__name, .live-card--v4 .live-card-head__stg { white-space: normal; }
+.v3-fact { display: flex; align-items: center; gap: var(--space-6); color: var(--c-text-2); font: var(--type-caption-1-medium); padding-block: var(--space-6) var(--space-2); }
+.v3-fact svg { flex: none; }
+.v3-fact small { margin-left: auto; white-space: nowrap; font: var(--num-caption-2); }
+.schedule-page .live-card--v4 .live-card-head__tour { flex-wrap: nowrap; }
+.live-card--v4 .live-card-head__tour > .entity-tag { min-width: 0; flex-shrink: 1; }
+@media (max-width: 799px) {
+  .schedule-page-row .schedule-page-status { flex: 1; max-width: 172px; padding-inline: var(--space-12); }
+  .live-card--v4 .live-card-head__stg { display: none; }
+  .live-card--v4 .live-card-team__pl, .live-card--v4 .live-card-head__pos { display: none; }
+  .live-card--v4 .live-card-head, .live-card--v4 .live-card-team { grid-template-columns: minmax(0, 1fr) 52px 36px; }
+  .live-card--v4 .live-card-head__tb, .live-card--v4 .live-card-tb { display: none; }
+  .live-card--v4 > .live-card__in > .live-card-main { padding: var(--space-8); }
+}
+
+/* «Матч». Статус и команды всегда из выбранной серии. */
+.v3-fixture { display: grid; gap: var(--space-8); min-width: 0; grid-template-columns: minmax(0,1fr); }
+.v3-path, .v3-score, .v3-phase { display: flex; align-items: center; gap: var(--space-8); }
+.v3-path > a:nth-child(2) { min-height: 40px; flex: 1; display: flex; flex-direction: column; justify-content: center; color: var(--c-text); text-decoration: none; font: var(--type-body-2-strong); }
+.v3-path small, .v3-phase { color: var(--c-text-2); font: var(--type-caption-1-medium); }
+.v3-score { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); padding: var(--space-12); gap: var(--space-12); border-radius: var(--radius-widget); background: var(--c-surface-widget); text-align: center; }
+.v3-score { color: var(--c-text); text-decoration: none; }
+.v3-score .entity-tag { max-width: 100%; padding: 0; justify-self: end; }
+.v3-score .entity-tag:last-child { justify-self: start; flex-direction: row-reverse; }
+.v3-score .entity-tag .entity-tag__name { white-space: normal; font: var(--type-body-1-strong); overflow-wrap: anywhere; }
+.v3-score strong { font: var(--num-body-1-strong); }
+.v3-phase { justify-content: center; font: var(--num-caption-1); }
+[data-phase="live"] .v3-phase::before, [data-phase="draft"] .v3-phase::before { content: ""; display: block; width: 7px; height: 7px; background: var(--c-live); border-radius: var(--radius-full); }
+[data-phase="postponed"] .v3-phase { color: var(--c-gold); }
+.match-page .mpage__side .engine-predictions { --epq-h: auto; height: auto; margin-top: 0; }
+.engine-predictions .engine-predictions__btns { margin-top: var(--space-8); }
+.engine-predictions .engine-predictions__stage { flex: auto; }
+.v3-fixture .ac-board-tabs .segment { width: 100%; }
+.v3-fixture .ac-board-tabs .segment__btn { flex: 1 1 auto; padding-inline: var(--space-6); }
+.match-page .match-page-set__row { min-height: 40px; }
+.match-page .map-graph__zc { opacity: 1; }
+.match-page .mpage__main .entity-tag[href], .tournaments-page .trf a, .ac-event .table a.entity-tag { min-height: 40px; }
+.match-page .mpage__side .engine-predictions__mine { max-height: 56dvh; flex: auto; }
+@media (max-width: 799px) {
+  .v3-fixture { display: contents; }
+  .v3-fixture .v3-path { display: none; }
+  .v3-score { position: sticky; top: var(--site-head-h); z-index: 10; }
+  .v3-phase { margin-block: var(--space-8); }
+  .v3-fixture .ac-board-tabs .segment__btn { flex: 1 1 0; min-width: 0; padding-inline: var(--space-2); white-space: normal; }
+  .mpage .map-teams.map-teams {
+    display: grid; grid-template-columns: repeat(5,minmax(0,1fr)) 54px 40px;
+    gap: var(--space-4); padding: var(--space-12) var(--space-8);
+  }
+  .mpage .map-teams :is(.map-teams__header,.map-teams__cols,.map-teams__row) { display: contents; }
+  .mpage .map-teams .map-teams__team { grid-column: 1 / 6; justify-content: start; text-align: start; }
+  .mpage .map-teams__team--dire { grid-row: 3; margin-top: var(--space-12); }
+  .mpage .map-teams__cols > :not(:nth-child(2),:nth-child(3)) { display: none; }
+  .mpage .map-teams__cols > :nth-child(2) { grid-area: 1 / 6; }
+  .mpage .map-teams__cols > :nth-child(3) { grid-area: 1 / 7; }
+  .mpage .map-teams__row > * { grid-row: 2; place-self: center; }
+  .mpage .map-teams__row > :nth-child(n+8) { grid-row: 4; }
+  .mpage .map-teams__row > :nth-child(8) { grid-column: 7; }
+  .mpage .map-teams__row > :nth-child(9) { grid-column: 6; }
+  .mpage .map-teams .hero-icon { width: min(9vw,36px) !important; height: auto !important; aspect-ratio: 1; }
+}
+
+/* «Турниры». Выбор недели не меняет ширину стрелок на границе месяца. */
+.tournaments-page .tour-filter { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+.tournaments-page .tour-filter .games-filter { flex-shrink: 0; }
+.tournaments-page .tour-filter > .segment:last-child { margin-left: auto; }
+.tournaments-page .tournaments-page-aside { margin-block: 0; }
+.tournaments-page .ac-dates { background: transparent; padding: 0; }
+.tournaments-page .ac-dates .calendar__mt, .ac-dates .calendar-today, .ac-dates .tc-today { display: none; }
+.tournaments-page .ac-dates .calendar__sc { height: auto; overflow: visible; }
+.tournaments-page .ac-dates .calendar__wd { position: static; }
+.tournaments-page .ac-dates .calendar__m { padding: 0; margin: 0; }
+.tournaments-page .ac-dates .calendar-bar { pointer-events: none; }
+.tournaments-page .ac-dates .calendar-day::before { display: none; }
+.ac-agenda:has(.calendar__grid) .ac-month { position: sticky; top: var(--site-head-h); background: var(--w-page); z-index: 6; padding-block: var(--space-4); }
+.tournaments-page .etours__aside > .trf { margin-top: 0; }
+#root :is(.trf,.etpage__stage) :is(.data-table__more,.button) { min-height: 40px; min-width: 40px; }
+.ac-week[data-month=false] .ac-date { height: 62px; background: var(--c-surface-widget); border-radius: var(--radius-card); }
+.ac-week[data-month=false] .ac-date[aria-pressed=true] { background: var(--c-text); color: var(--c-page); box-shadow: none; }
+.ac-week[data-month=false] .ac-date[aria-pressed=true] small { color: var(--c-page); }
+.ac-week .ac-date[aria-pressed=true] i { background: var(--c-game-dota2); }
+.ac-week .ac-date i[data-game=cs2] { background: var(--c-game-cs2); }
+.ac-week .ac-date i[data-game=lol] { background: var(--c-game-lol); }
+.ac-day-list .ac-tour { min-height: 64px; padding-block: var(--space-10); }
+@media (max-width: 799px) {
+  .tournaments-page .tour-filter > .segment:last-child { display: none; }
+  .tournaments-page .tour-filter .tour-filter__br { order: 0; flex: 1 1 0; }
+  .ac-tour-tier small { display: none; }
+}
+
+/* «Турнир». В одном потоке — обложка, этап, участники и статистика. */
+.ac-event .etpage__stage { gap: var(--layout-widget-gap); }
+.ac-event .etpage__stage > * { min-width: 0; max-width: 100%; }
+.ac-event .bracket__scroll { overflow: visible; }
+.ac-event .bracket { display: flex; flex-direction: column; gap: var(--space-20); width: auto; min-width: 0; }
+.ac-event .bracket__col:empty, .ac-event .bracket__lines, .ac-event .bracket-mw::before, .ac-event .bracket-mw::after { display: none; }
+.ac-event .bracket__gf { display: block; }
+.ac-event .bracket__rn { font: var(--type-body-1-strong); height: auto; white-space: normal; }
+.ac-event .bracket__ms { display: grid; grid-template-columns: minmax(0,1fr); gap: var(--space-8); }
+.ac-event .bracket-m { padding-block: var(--space-8); }
+.ac-event .bracket-m__r { height: auto; min-height: 30px; }
+.ac-event .bracket-m__r .entity-tag { min-height: 40px; }
+.ac-event .bracket-mw { margin-inline-start: var(--space-8); }
+.roster .table__grid { width: 100%; table-layout: fixed; }
+/* Последней колонкой теперь может быть игрок, ширина колонки ранга ему не подходит. */
+@media (min-width: 800px) {
+  :is(#root, body) .roster .table__grid col:nth-child(n+4) { width: auto !important; }
+}
+.roster .roster__t, .roster .entity-tag, .roster .roster__pc .entity-tag__name { max-width: 100%; min-width: 0; }
+.roster .roster__pc .entity-tag { width: 100%; padding-inline: 0; }
+.roster .roster__pc .entity-tag__name { overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 799px) {
+  .roster .table__grid thead tr:first-child { display: none; }
+  #root .roster .table__grid col:nth-child(2) { width: auto !important; }
+}
+.ac-event .roster-row__tag .entity-tag { min-height: 40px; }
+.ac-event .etpage__main { padding-top: var(--space-8); }
+.ac-event .bracket-m__header { font: var(--num-caption-1); }
+.ac-event .bracket-m__t, .ac-event .bracket-m__tbd { white-space: normal; }
+.ac-event .bracket-m--card:active { background: var(--c-surface-widget-stuck); }
+.ac-event .etpage__stage .widget__header { flex-wrap: wrap; gap: var(--space-4); }
+.ac-event .etpage__stage .widget__header button { min-width: 40px; }
+.ac-event .etpage__stage .table-header-cell__sort { white-space: normal; }
+@media (min-width: 800px) {
+  .ac-event .bracket__ms:has(> :nth-child(2)) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .v3-score { padding: var(--space-16); gap: var(--space-20); }
+  .v3-score strong { font: var(--num-display); }
+  .v3-score .entity-tag .entity-tag__name { font: var(--type-title-2); }
+}
