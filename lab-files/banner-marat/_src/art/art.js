@@ -104,7 +104,7 @@ export function createStage() {
             ? "focus"
             : "marks";
     // look: colors — рисунок Марата в цвете игры; game — свой рисунок игры (лаба banner-marat v3, v4)
-    const [m, v, p] = s.look === "game" ? [{ dota2: 10, cs2: 11, lol: 12 }[game], 0, 0] : modes[preset];
+    const [m, v, p] = s.look === "spectrum" ? s.pattern : s.look === "game" ? [{ dota2: 10, cs2: 11, lol: 12 }[game], 0, 0] : modes[preset];
     layer.className =
       "gs-art mode" + m + (m === 2 ? " halo" : s.ti26 ? " ti" : "") + (s.look ? " is-game" : "");
     layer.dataset.game = game;
@@ -115,7 +115,7 @@ export function createStage() {
     poster.src = url("posters/" + preset + ".webp");
     layer.append(poster);
     const colors = s.ti26 || s.look ? null : s.colors;
-    const args = [m, v, p, s.grain ?? 2, colors, s.look ? game : null];
+    const args = [m, v, p, s.grain ?? 2, colors, s.look ? s.tones || game : null];
     if (colors || s.look || args[3] !== 2) {
       ensureEngine();
       if (engine && !failed) {
@@ -142,7 +142,7 @@ export function createStage() {
       const list = usePlayers ? photos : marks;
       if (![2, 4].includes(list.length) || list.some((x) => !x)) {
         if (usePlayers) subjects(false);
-        else hide();
+        else if (!s.look) hide(); // v3, v4: логотипов нет — остаётся фон игры
         return;
       }
       const token = ++revision;
@@ -185,7 +185,23 @@ export function createStage() {
     }
     label.append({ lol: "LoL", cs2: "CS2", dota2: "Dota 2" }[game]);
     layer.append(label);
-    if (s.ti26) {
+    if (s.tour) {
+      // v6: метка есть у каждого турнира — коротко на узкой афише, целиком на раскрытой; номер съезжает вслед за названием
+      const tag = document.createElement("span");
+      tag.className = "ti-mark tour-mark";
+      for (const [el, text] of [["b", s.tour.short], ["span", s.tour.full]]) {
+        const box = document.createElement(el), inner = document.createElement("i");
+        inner.textContent = text;
+        box.append(inner);
+        tag.append(box);
+      }
+      if (s.tour.num) {
+        const num = document.createElement("em");
+        num.textContent = s.tour.num;
+        tag.append(num);
+      }
+      layer.append(tag);
+    } else if (s.ti26) {
       const tag = document.createElement("span");
       tag.className = "ti-mark";
       tag.innerHTML = "<b>TI</b><span>THE INTERNATIONAL</span>26";

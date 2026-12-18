@@ -3,3 +3,135 @@
 .live-card-st.is-goat .live-card-st__body { justify-content: flex-end; z-index: 1; }
 .live-card-st.is-goat .live-card-st__graph { z-index: -1; }
 .live-card-st.is-goat .live-card-st__lg { position: absolute; top: 0; left: 0; margin: 0; }
+/* CS2 и LoL: то же место и размер, что в Доте; график под козлом — бледный */
+.goat-over { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: var(--space-6); padding: var(--space-16); text-align: center; pointer-events: none; }
+.goat-over > b { position: relative; font: var(--type-title-3); color: var(--c-text); }
+.goat-over.is-warn > b { color: var(--c-gold); }
+.goat-over > span:not(.gs-timer, .goat-back, .goat-corner, .goat-chip) { position: relative; font: var(--type-body-2); color: var(--c-text-2); }
+.live-card-side.is-goated { position: relative; }
+.live-card-side.is-goated :is(.cs8-g, .live-card-side__body > .card-graph) { opacity: .15; }
+.live-card-side.is-goated .live-card-side__hd .segment { visibility: hidden; }
+.cs8-poster .gs-timer { z-index: 1; }
+.cs8-poster:has(.gs-timer) .cs8-poster__tx { justify-content: flex-end; }
+/* ── v10: место козла и заголовка не зависит от числа строк. Козёл — один кадр 136 от верха, заголовок — всегда на 146, строки добавляются вниз.
+   Два ряда строк кончаются ровно у поля 16; больше не бывает: длинная строка — с многоточием. Плитки времени — своя раскладка, строк там всегда две ── */
+.goat-v10 .live-card-st.is-goat:not(:has(.time-tiles)) .gs-timer { top: 6px; height: 136px; mask-image: linear-gradient(black 84%, transparent); }
+.goat-v10 .live-card-st.is-goat:not(:has(.time-tiles)) { padding-top: 0; }
+.goat-v10 .live-card-st.is-goat:not(:has(.time-tiles)) .live-card-st__body { justify-content: flex-start; padding-top: 146px; }
+.goat-v10 .live-card-st.is-goat:not(:has(.time-tiles)) .live-card-st__lg { top: var(--space-16); }
+.goat-v10 .live-card-st.is-goat .live-card-st__l { display: block; white-space: nowrap; text-overflow: ellipsis; }
+/* ── плитки как у Марата: верх плиток — ровно там, где кончается козёл (124), он стоит на них ── */
+.goat-day { position: absolute; top: var(--space-12); left: var(--space-14); z-index: 1; }
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) { padding-top: 0; }
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) .gs-timer { top: 2px; height: 126px; mask-image: none; }
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) .live-card-st__body { justify-content: flex-start; gap: 0; padding-top: 124px; }
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) .live-card-st__main { margin: 0; }
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) .live-card-st__l { margin: var(--space-2) 0 0; color: var(--c-text-3); }
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) .live-card-st__l + .live-card-st__l { margin-top: var(--space-6); }
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) .live-card-st__l .num { color: var(--c-text); }
+/* на часах козёл — правее центра на 21, чтобы не задевать дату (так у Марата) */
+.goat-tiles .live-card-st.is-goat:has(.time-tiles) .gs-timer { transform: translateX(21px); }
+/* ── v0 — один в один review/timers.png: у каждой позы свой размер, текст прижат к низу, заголовок 20 ── */
+.goat-v0 .lab8 { max-width: none; padding: var(--space-24); gap: var(--space-16); }
+.goat-v0 .live-card-st.is-goat:not(:has(.time-tiles)) .gs-timer { top: 2px; height: 146px; }
+.goat-v0 .live-card-st.is-goat .gs-timer[data-pose="delay"] { top: 5px; height: 162px; }
+.goat-v0 .live-card-st.is-goat .gs-timer[data-pose="pause"] { top: 7px; height: 130px; }
+.goat-v0 .live-card-st.is-goat .gs-timer[data-pose="break"] { top: 0; height: 126px; }
+.goat-v0 .live-card-st.is-goat:not(:has(.time-tiles)) .live-card-st__body { gap: var(--space-4); padding-bottom: var(--space-4); }
+.goat-v0 .live-card-st.is-goat .live-card-st__t { margin-bottom: 1px; font: var(--type-title-2); }
+.goat-v0 .live-card-st.is-goat:has(.time-tiles) .live-card-st__l + .live-card-st__l { margin-top: var(--space-8); }
+.goat-v0 .live-card-st.is-goat:not(:has(.time-tiles)) .live-card-st__l .num { font: var(--type-body-2); }
+/* v0: мелочи макета — подписи под часами и дата 12, цифры часов жирные, лого 40 */
+.goat-v0 .live-card-st.is-goat:has(.time-tiles) .live-card-st__l { font: var(--type-caption-1); line-height: var(--lh-body-2); }
+.goat-v0 .live-card-st.is-goat:has(.time-tiles) .live-card-st__l .num { font: var(--num-caption-1); }
+.goat-v0 .live-card-st.is-goat:has(.time-tiles) .live-card-st__l .num:first-of-type { margin-left: var(--space-4); }
+.goat-v0 .goat-day .map-chip { font: var(--type-caption-1); }
+.goat-v0 .time-tiles :is(span, i) { font-weight: 700; }
+.goat-v0 .live-card-st.is-goat .live-card-st__lg .avatar { width: 40px; height: 40px; }
+/* ── v12 — все состояния на одной сетке: сверху зона 0–142 (козёл, логотип или «кто → кого»), заголовок на 146, строки вниз ── */
+/* победитель серии или карты: логотип 88 слева, козёл справа — смотрит на него; значка в углу нет */
+.goat-v12 .live-card-st.is-goat:has(.live-card-st__lg) .gs-timer { transform: translateX(50px); }
+.goat-v12 .live-card-st.is-goat:has(.live-card-st__lg) .live-card-st__lg { top: 34px; left: 50%; margin-left: -113px; }
+.goat-v12 .live-card-st.is-goat .live-card-st__bd { display: none; }
+.goat-v12 .live-card-st .live-card-st__lg .avatar { width: 88px; height: 88px; }
+/* без козла (позы ещё нет): замена, отмена, техническое решение — та же сетка */
+.goat-v12 .live-card-st:not(.is-goat):not(:has(.live-card-st__show)) { padding-top: 0; }
+.goat-v12 .live-card-st:not(.is-goat):not(:has(.live-card-st__show)) .live-card-st__body { justify-content: flex-start; padding-top: 146px; }
+.goat-v12 .live-card-st:not(.is-goat):not(:has(.live-card-st__show)) .live-card-st__main { position: absolute; top: 34px; left: 50%; margin: 0; transform: translateX(-50%); }
+.goat-v12 .live-card-st:not(.is-goat):not(:has(.live-card-st__show)) .live-card-st__ic { top: 42px; width: 72px; height: 72px; }
+.goat-v12 .live-card-st .live-card-st__sw { top: 24px; height: auto; gap: var(--space-20); padding: 0; background: none; }
+.goat-v12 .live-card-st .live-card-st__p { width: 96px; gap: var(--space-8); font: var(--type-body-2); }
+.goat-v12 .live-card-st .live-card-st__p .avatar { width: 72px; height: 72px; }
+.goat-v12 .live-card-st .live-card-st__p.is-out .avatar { opacity: .45; }
+.goat-v12 .live-card-st .live-card-st__p :is(s, b) { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.goat-v12 .live-card-st .live-card-st__time { font: var(--type-body-2); color: var(--c-text-2); }
+/* v12: в файлах логотипов есть свои поля — коробка 104, сам знак выходит около 70–80; значок-бейдж не нужен, исход сказан заголовком */
+.goat-v12 .live-card-st .live-card-st__lg .avatar { width: 104px; height: 104px; }
+.goat-v12 .live-card-st.is-goat:has(.live-card-st__lg) .live-card-st__lg { top: 26px; margin-left: -127px; }
+.goat-v12 .live-card-st:not(.is-goat):not(:has(.live-card-st__show)) .live-card-st__lg { top: 26px; }
+.goat-v12 .live-card-st .live-card-st__bd { display: none; }
+.goat-v12 .live-card-st .live-card-st__lg .avatar .icon, .goat-v12 .live-card-st .live-card-st__lg .avatar svg { width: 40px; height: 40px; }
+/* ── v13 — козёл у самого верха, низ мягко растворяется (как в макете Марата); на часах растворение лёгкое — он стоит на плитках ── */
+.goat-v13 .live-card-st.is-goat:not(:has(.time-tiles)) .gs-timer { top: 0; mask-image: linear-gradient(black 70%, transparent 97%); }
+.goat-v13 .live-card-st.is-goat:has(.time-tiles) .gs-timer { top: 0; height: 128px; mask-image: linear-gradient(black 80%, transparent); }
+.goat-v13 .live-card-st.is-goat:has(.live-card-st__lg) .live-card-st__lg { top: 20px; }
+/* v13 в CS2 и LoL: график — под козлом; пауза, перерыв и фото карты — на той же сетке */
+.goat-v13 .live-card-st.is-goat { isolation: isolate; }
+.goat-v13 .live-card-st.is-goat .live-card-st__body { z-index: auto; }
+.goat-v13 .goat-over { justify-content: flex-start; padding-top: 146px; }
+.goat-v13 :is(.goat-over, .cs8-poster) .gs-timer { top: 0; height: 136px; mask-image: linear-gradient(black 70%, transparent 97%); }
+.goat-v13 .cs8-poster:has(.gs-timer) .cs8-poster__tx { justify-content: flex-start; padding-top: 136px; }
+/* ── цвет игры ── */
+[data-game] { --goat-game: var(--c-text-3); }
+[data-game="dota2"] { --goat-game: var(--c-game-dota2); }
+[data-game="cs2"] { --goat-game: var(--c-game-cs2); }
+[data-game="lol"] { --goat-game: var(--c-game-lol); }
+.goat-dye img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.goat-dye i { position: absolute; inset: 0; background: var(--goat-game); mask-repeat: no-repeat; mask-position: center; mask-size: contain; }
+.goat-tint-jacket .goat-dye i { background: color-mix(in srgb, var(--goat-game) 78%, black); }
+.goat-back { position: absolute; inset: 0; pointer-events: none; }
+.goat-tint-glow .goat-back { background: radial-gradient(75% 85% at 50% 22%, color-mix(in srgb, var(--goat-game) 46%, transparent), color-mix(in srgb, var(--goat-game) 12%, transparent) 60%, transparent); }
+.goat-tint-logo .goat-back { display: grid; justify-content: center; mask-image: linear-gradient(black 35%, transparent 60%); }
+.goat-tint-logo .live-card-st.is-goat:has(.live-card-st__lg) .goat-back { transform: translateX(62px); }
+.goat-tint-logo .live-card-st.is-goat:has(.time-tiles) .goat-back { transform: translateX(21px); }
+.goat-tint-logo .goat-back .game-ic { margin-top: -4px; background: var(--goat-game); opacity: .55; }
+/* страница сравнения: одно состояние — три игры подряд */
+.lab8__trio { display: flex; flex-direction: column; gap: var(--space-12); }
+/* место из игры и перелив обложек: картинка во всю панель, книзу уходит в фон — текст на чистом */
+.goat-back img { position: absolute; inset: 0 0 auto; width: 100%; height: 78%; object-fit: cover; mask-image: linear-gradient(black 35%, transparent); }
+.goat-tint-place .goat-back img { opacity: .8; }
+.goat-tint-silk .goat-back img { opacity: .9; }
+.cs8-poster .goat-back { display: none; }   /* у CS2 «Следующая карта» — своё фото карты */
+:is(.goat-tint-place, .goat-tint-silk) .time-tiles span { background: color-mix(in srgb, var(--c-surface-2) 82%, var(--w-white-100, white)); }
+/* цветной свет слева: белая шерсть — умножением, чёрная толстовка — осветлением */
+.goat-tint-rim .goat-dye { isolation: isolate; }
+.goat-tint-rim .goat-dye i { background: linear-gradient(100deg, var(--goat-game) 12%, color-mix(in srgb, var(--goat-game) 55%, white) 38%, white 62%); mix-blend-mode: multiply; }
+.goat-tint-rim .goat-dye i.is-dark { background: linear-gradient(100deg, color-mix(in srgb, var(--goat-game) 75%, black), black 58%); mix-blend-mode: screen; }
+/* стикер: обводка 2 цветом игры по силуэту */
+.goat-tint-sticker .goat-dye img { filter: drop-shadow(2px 0 0 var(--goat-game)) drop-shadow(-2px 0 0 var(--goat-game)) drop-shadow(0 2px 0 var(--goat-game)) drop-shadow(0 -2px 0 var(--goat-game)); }
+/* ── мелкие подсказки игры: козёл — главный ── */
+.goat-corner { position: absolute; top: var(--space-14); right: var(--space-14); z-index: 1; display: flex; color: var(--goat-game); }
+.goat-tint-corner .cs8-rd.is-goated .live-card-side__hd { padding-right: var(--space-28); }
+.goat-ci { display: inline-flex; color: var(--goat-game); }
+.goat-chip { position: absolute; top: var(--space-12); left: var(--space-14); z-index: 1; display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--radius-6); background: var(--c-surface-2); box-shadow: inset 0 0 0 20px var(--w-white-6); }
+:is(.live-card-st:has(.goat-day), .is-goated) .goat-chip { display: none; }
+/* квадрат кадра картинки внутри широкой полосы */
+.goat-sq { position: absolute; top: 0; left: 50%; height: 100%; aspect-ratio: 1; transform: translateX(-50%); }
+.goat-tag { position: absolute; width: 9px; height: 12px; margin-left: -4px; border: 1px solid black; border-radius: var(--radius-2) var(--radius-2) var(--radius-4) var(--radius-4); background: var(--goat-game); transform-origin: 50% 0; }
+.goat-tag::after { content: ''; position: absolute; top: 1px; left: 50%; width: 3px; height: 3px; margin-left: -1.5px; border-radius: 50%; background: black; }
+.goat-pin { position: absolute; right: 2%; top: 58%; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--c-surface-2); box-shadow: 0 0 0 2px var(--c-surface-2), inset 0 0 0 20px var(--w-white-10); color: var(--goat-game); }
+.gs-timer[data-pose="postponed"] .goat-pin { right: auto; left: 0; }   /* справа у козла календарь со стрелкой */
+/* ── v27: значок игры в углу правой части — у всех состояний. Абсолютный ребёнок сетки: отступы считаются от второй колонки ── */
+.live-card--v4 > .live-card__in:has(> .goat-game) { position: relative; }
+.goat-game { position: absolute; grid-column: 2; z-index: 2; display: flex; color: var(--goat-game); pointer-events: none; }
+.goat-game.is-br { right: var(--space-12); bottom: var(--space-12); }
+.goat-game.is-bl { left: var(--space-12); bottom: var(--space-12); }
+.goat-game.is-tr { right: var(--space-12); top: var(--space-12); }
+.live-card__in:has(> :is(.goat-game.is-br, .goat-game.is-bl)) .live-card-st__l { max-width: 264px; }   /* длинная строка не заходит под значок */
+@container lcard (max-width: 1000px) { .goat-game { grid-column: auto; } }
+/* ── v28: краска только на мелочах Марата (маска small) — правило общее, .goat-dye i ── */
+/* ── v29, v30: значок игры внутри готовой строки ── */
+.goat-tint-head .live-card-head__bo::before, .goat-tint-line .live-card-st.is-goat .live-card-st__t::before, .goat-tint-line .goat-over > b::before, .goat-tint-line .cs8-poster:has(.gs-timer) .cs8-poster__tx b::before,
+.goat-tint-line .live-card-st.is-goat:has(.time-tiles) .live-card-st__main + .live-card-st__l::before { content: ''; display: inline-block; width: 14px; height: 14px; margin-right: var(--space-6); vertical-align: -2px; background: var(--goat-game); mask: var(--goat-ic) center / contain no-repeat; }
+/* v31 на телефоне: со значком от стадии оставалась одна буква — убираем, как в CS2 и LoL */
+@container lcard (max-width: 700px) { .goat-tint-head .live-card--v4 .live-card-head__stg { display: none; } }

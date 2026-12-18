@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">13/335 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">44/335 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/335 without API description</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">158/1678 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">96/1678 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">5 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">13/336 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">44/336 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/336 without API description</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">158/1693 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">110/1693 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">5 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -42384,7 +42384,7 @@ status?: &quot;ready&quot; | &quot;loading&quot; | &quot;error&quot; = &#39;read
   </div>
 </article>
 <article
-  id="движок-расписание-главные-матчи-topbanner-v5"
+  id="движок-расписание-главные-матчи-topbanner-v6"
   class="card 
   no-error
   no-info
@@ -42398,14 +42398,369 @@ status?: &quot;ready&quot; | &quot;loading&quot; | &quot;error&quot; = &#39;read
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TopBanner</h2>
       <div class="badges">
-        <label for="c-286-topbanner-v5-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-286-topbanner-v6-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-286-topbanner-v5-stories" class="badge ok as-toggle">11 stories · 10 incomplete</label>
+        <label for="c-286-topbanner-v6-stories" class="badge ok as-toggle">15 stories · 14 incomplete</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./src/engine/schedule/TopBanner/v5/TopBanner.stories.tsx">движок-расписание-главные-матчи-topbanner-v5 · ./src/engine/schedule/TopBanner/v5/TopBanner.stories.tsx</div>
+    <div class="meta" title="./src/engine/schedule/TopBanner/v6/TopBanner.stories.tsx">движок-расписание-главные-матчи-topbanner-v6 · ./src/engine/schedule/TopBanner/v6/TopBanner.stories.tsx</div>
+    
+    <div class="hint">Баннер «Главные матчи»: показывает матчи списка под ним. Обложки — Марата: фон рисует код, у трёх пар команд — портреты, у остальных — логотипы</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-286-topbanner-v6-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-286-topbanner-v6-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">6 prop types</span>
+            </div>
+            <pre><code>Component: src/engine/schedule/TopBanner/v6/TopBanner.tsx::TopBanner</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>/**
+ * Адрес серии; нет — афиша не нажимается
+ */
+href: (s: SeriesView) =&gt; string | undefined
+
+/**
+ * Чем добрать до пяти афиш: остальные матчи того же фильтра — из вкладок «Live» и «Скоро»
+ */
+more?: SeriesView[] = []
+
+/**
+ * «Сейчас» страницы, мс
+ */
+now: number
+
+/**
+ * Серии списка — уже после фильтров страницы
+ */
+series: SeriesView[]
+
+/**
+ * «Скрывать счёт»: афиша не выдаёт равный счёт и события матча
+ */
+spoil?: boolean
+
+/**
+ * Зона показа из входа (ScheduleView.timezone)
+ */
+timezone: string</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { TopBanner } from './TopBanner';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Три игры — лента</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const AllGames = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(ALL)}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `ALL` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Во вкладке два матча — добрано до пяти</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const FilledToFive = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(CS.slice(0, 2))}
+    more={list(ALL).slice(2)}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `CS`, `ALL` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Всего два матча — обе раскрыты</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const Pair = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(CS.slice(0, 2))}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `CS` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Одна игра, три матча — без повторов</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const OneGame = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(CS)}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `CS` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Один матч — широкая афиша</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const Single = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(CS.slice(0, 1))}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `CS` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">В Live — только Dota 2: CS2 и LoL из «Скоро», люди через одну</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const PeopleFirst = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(ALL).filter((s) =&gt; s.discipline === &#39;dota2&#39;)}
+    more={list(ALL).filter((s) =&gt; s.discipline !== &#39;dota2&#39;)}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `ALL` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Ни людей, ни логотипов — матч в баннер не идёт</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const NothingToDraw = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={[NOBODY]}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `NOBODY` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Другая зона показа</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const Timezone = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Asia/Tokyo&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={[FAR]}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `FAR` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Старт задержали — новое время</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const Delayed = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={[DELAYED]}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `DELAYED` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Счёт скрыт — без «Решающей карты»</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const ScoreHidden = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(CS.slice(0, 1))}
+    spoil
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `CS` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Матчей нет — блока нет</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Empty = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={[]}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Портреты — четверо, метка турнира целиком</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const Portraits = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={[tour(serie([&#39;dota2&#39;, &#39;team-yandex&#39;, &#39;nigma-galaxy&#39;, &#39;Полуфинал&#39;, [1, 1], -1], 0), &#39;The International 2026&#39;)]}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `tour`, `serie` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Портрета у команды нет — логотипы</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const NoPortrait = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={[serie([&#39;dota2&#39;, &#39;team-liquid&#39;, &#39;betboom-team&#39;, &#39;Полуфинал&#39;, [1, 1], -1], 0)]}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `serie` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Метка турнира — на узких коротко</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const TourMarks = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(ALL).map((s, i) =&gt; tour(s, [&#39;The International 2026&#39;, &#39;EPL Masters III&#39;, &#39;DreamLeague Season 27&#39;, &#39;PGL Wallachia S7&#39;, &#39;Mock Invitational — квалификация&#39;, &#39;FISSURE Universe: Episode 7&#39;, &#39;Worlds&#39;][i]))}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `ALL`, `tour` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Телефон — по одной</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const Narrow = () =&gt; (
+  &lt;TopBanner
+    now={Date.parse(&#39;2026-08-21T13:00:00Z&#39;)}
+    timezone=&quot;Europe/Moscow&quot;
+    href={(s) =&gt; &#39;#match-&#39; + s.id}
+    series={list(ALL)}
+  /&gt;
+);</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `list`, `ALL` could not be resolved statically.</div>
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="архив-движок-расписание-главные-матчи-topbanner-v5"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  has-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="TopBanner">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> TopBanner</h2>
+      <div class="badges">
+        <label for="c-287-topbanner-v5-props" class="badge ok as-toggle">6 prop types</label>
+        
+        <label for="c-287-topbanner-v5-stories" class="badge ok as-toggle">11 stories · 10 incomplete</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/engine/schedule/TopBanner/v5/TopBanner.stories.tsx">архив-движок-расписание-главные-матчи-topbanner-v5 · ./src/engine/schedule/TopBanner/v5/TopBanner.stories.tsx</div>
     
     <div class="hint">Баннер «Главные матчи»: показывает матчи списка под ним. ‼️ Картинки — пример, люди выдуманные: баннеры делает Марат</div>
     
@@ -42414,10 +42769,10 @@ status?: &quot;ready&quot; | &quot;loading&quot; | &quot;error&quot; = &#39;read
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-286-topbanner-v5-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-287-topbanner-v5-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-286-topbanner-v5-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-287-topbanner-v5-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -42684,9 +43039,9 @@ timezone: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TourCard</h2>
       <div class="badges">
-        <label for="c-287-tourcard-v1-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-288-tourcard-v1-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-287-tourcard-v1-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-288-tourcard-v1-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -42701,10 +43056,10 @@ timezone: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-287-tourcard-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-288-tourcard-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-287-tourcard-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-288-tourcard-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -42788,9 +43143,9 @@ tour: TourRow</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TourCardsv1</h2>
       <div class="badges">
-        <label for="c-288-tourcards-v1-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-289-tourcards-v1-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-288-tourcards-v1-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-289-tourcards-v1-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -42805,10 +43160,10 @@ tour: TourRow</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-288-tourcards-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-289-tourcards-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-288-tourcards-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-289-tourcards-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -42894,9 +43249,9 @@ value: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TourCover</h2>
       <div class="badges">
-        <label for="c-289-tourcover-v1-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-290-tourcover-v1-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-289-tourcover-v1-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-290-tourcover-v1-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -42911,10 +43266,10 @@ value: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-289-tourcover-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-290-tourcover-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-289-tourcover-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-290-tourcover-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43012,9 +43367,9 @@ import { TourCover } from './TourCover';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TourFilter</h2>
       <div class="badges">
-        <label for="c-290-tourfilter-v1-props" class="badge ok as-toggle">8 prop types</label>
+        <label for="c-291-tourfilter-v1-props" class="badge ok as-toggle">8 prop types</label>
         
-        <label for="c-290-tourfilter-v1-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-291-tourfilter-v1-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -43029,10 +43384,10 @@ import { TourCover } from './TourCover';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-290-tourfilter-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-291-tourfilter-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-290-tourfilter-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-291-tourfilter-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43132,9 +43487,9 @@ import { TourFilter } from './TourFilter';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TourHeader</h2>
       <div class="badges">
-        <label for="c-291-header-v1-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-292-header-v1-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-291-header-v1-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-292-header-v1-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -43148,10 +43503,10 @@ import { TourFilter } from './TourFilter';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-291-header-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-292-header-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-291-header-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-292-header-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43256,9 +43611,9 @@ tour: &quot;ep7&quot; | &quot;ti&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tournament</h2>
       <div class="badges">
-        <label for="c-292-tournament-v2-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-293-tournament-v2-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-292-tournament-v2-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-293-tournament-v2-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -43272,10 +43627,10 @@ tour: &quot;ep7&quot; | &quot;ti&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-292-tournament-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-293-tournament-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-292-tournament-v2-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-293-tournament-v2-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43387,9 +43742,9 @@ state?: &quot;pre0&quot; | &quot;draft&quot; | &quot;pre&quot; | &quot;live12&qu
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tournament</h2>
       <div class="badges">
-        <label for="c-293-tournament-v1-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-294-tournament-v1-props" class="badge ok as-toggle">2 prop types</label>
         
-        <label for="c-293-tournament-v1-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-294-tournament-v1-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -43403,10 +43758,10 @@ state?: &quot;pre0&quot; | &quot;draft&quot; | &quot;pre&quot; | &quot;live12&qu
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-293-tournament-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-294-tournament-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-293-tournament-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-294-tournament-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43518,9 +43873,9 @@ state?: &quot;pre0&quot; | &quot;draft&quot; | &quot;pre&quot; | &quot;live12&qu
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-294-tournament-v11-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-295-tournament-v11-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-294-tournament-v11-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-295-tournament-v11-stories" class="badge ok as-toggle">7 stories</label>
         
         
       </div>
@@ -43534,10 +43889,10 @@ state?: &quot;pre0&quot; | &quot;draft&quot; | &quot;pre&quot; | &quot;live12&qu
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-294-tournament-v11-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-295-tournament-v11-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-294-tournament-v11-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-295-tournament-v11-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43724,9 +44079,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-295-v5-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-296-v5-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-295-v5-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-296-v5-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -43740,10 +44095,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-295-v5-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-296-v5-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-295-v5-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-296-v5-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43846,9 +44201,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-296-v6-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-297-v6-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-296-v6-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-297-v6-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -43862,10 +44217,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-296-v6-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-297-v6-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-296-v6-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-297-v6-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -43968,9 +44323,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-297-v7-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-298-v7-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-297-v7-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-298-v7-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -43984,10 +44339,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-297-v7-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-298-v7-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-297-v7-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-298-v7-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44090,9 +44445,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-298-v8-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-299-v8-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-298-v8-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-299-v8-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -44106,10 +44461,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-298-v8-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-299-v8-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-298-v8-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-299-v8-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44212,9 +44567,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-299-v9-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-300-v9-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-299-v9-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-300-v9-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -44228,10 +44583,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-299-v9-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-300-v9-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-299-v9-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-300-v9-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44334,9 +44689,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-300-tournament-v10-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-301-tournament-v10-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-300-tournament-v10-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-301-tournament-v10-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -44350,10 +44705,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-300-tournament-v10-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-301-tournament-v10-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-300-tournament-v10-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-301-tournament-v10-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44469,9 +44824,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TournamentPage</h2>
       <div class="badges">
-        <label for="c-301--props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-302--props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-301--stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-302--stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -44485,10 +44840,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-301--stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-302--stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-301--props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-302--props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44582,9 +44937,9 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tournaments</h2>
       <div class="badges">
-        <label for="c-302-tournaments-v2-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-303-tournaments-v2-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-302-tournaments-v2-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-303-tournaments-v2-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -44598,10 +44953,10 @@ who: &quot;fan&quot; | &quot;ed&quot;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-302-tournaments-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-303-tournaments-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-302-tournaments-v2-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-303-tournaments-v2-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44733,9 +45088,9 @@ status?: &quot;ready&quot; | &quot;loading&quot; | &quot;error&quot; = &#39;read
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-303-v15-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-304-v15-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-303-v15-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-304-v15-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -44750,10 +45105,10 @@ status?: &quot;ready&quot; | &quot;loading&quot; | &quot;error&quot; = &#39;read
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-303-v15-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-304-v15-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-303-v15-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-304-v15-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44864,9 +45219,9 @@ import { tourPage } from '@/tournament/pages';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-304-v10-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-305-v10-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-304-v10-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-305-v10-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -44880,10 +45235,10 @@ import { tourPage } from '@/tournament/pages';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-304-v10-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-305-v10-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-304-v10-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-305-v10-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -44963,9 +45318,9 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-305-v11-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-306-v11-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-305-v11-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-306-v11-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -44979,10 +45334,10 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-305-v11-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-306-v11-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-305-v11-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-306-v11-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45062,9 +45417,9 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-306-v12-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-307-v12-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-306-v12-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-307-v12-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -45078,10 +45433,10 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-306-v12-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-307-v12-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-306-v12-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-307-v12-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45161,9 +45516,9 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-307-v13-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-308-v13-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-307-v13-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-308-v13-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -45178,10 +45533,10 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-307-v13-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-308-v13-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-307-v13-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-308-v13-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45291,9 +45646,9 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-308-v14-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-309-v14-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-308-v14-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-309-v14-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -45308,10 +45663,10 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-308-v14-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-309-v14-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-308-v14-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-309-v14-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45421,9 +45776,9 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-309-v8-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-310-v8-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-309-v8-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-310-v8-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -45437,10 +45792,10 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-309-v8-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-310-v8-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-309-v8-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-310-v8-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45520,9 +45875,9 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursPage</h2>
       <div class="badges">
-        <label for="c-310-v9-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-311-v9-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-310-v9-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-311-v9-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -45536,10 +45891,10 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-310-v9-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-311-v9-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-310-v9-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-311-v9-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45619,9 +45974,9 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToursTable</h2>
       <div class="badges">
-        <label for="c-311-tourstable-v2-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-312-tourstable-v2-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-311-tourstable-v2-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-312-tourstable-v2-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -45635,10 +45990,10 @@ viewer?: &quot;in&quot; | &quot;guest&quot; = &#39;in&#39;</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-311-tourstable-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-312-tourstable-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-311-tourstable-v2-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-312-tourstable-v2-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45752,9 +46107,9 @@ import { tourRows } from '@/engine/tournaments/data';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TourStages</h2>
       <div class="badges">
-        <label for="c-312-tournament-stages-v1-props" class="badge ok as-toggle">2 prop types</label>
-        <label for="c-312-tournament-stages-v1-info" class="badge info as-toggle">1 info</label>
-        <label for="c-312-tournament-stages-v1-stories" class="badge ok as-toggle">4 stories · 4 incomplete</label>
+        <label for="c-313-tournament-stages-v1-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-313-tournament-stages-v1-info" class="badge info as-toggle">1 info</label>
+        <label for="c-313-tournament-stages-v1-stories" class="badge ok as-toggle">4 stories · 4 incomplete</label>
         
         
       </div>
@@ -45767,11 +46122,11 @@ import { tourRows } from '@/engine/tournaments/data';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-312-tournament-stages-v1-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-312-tournament-stages-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-313-tournament-stages-v1-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-313-tournament-stages-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-312-tournament-stages-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-313-tournament-stages-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45875,9 +46230,9 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TourTeams</h2>
       <div class="badges">
-        <label for="c-313-tournament-teams-v1-props" class="badge ok as-toggle">1 prop type</label>
-        <label for="c-313-tournament-teams-v1-info" class="badge info as-toggle">1 info</label>
-        <label for="c-313-tournament-teams-v1-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-314-tournament-teams-v1-props" class="badge ok as-toggle">1 prop type</label>
+        <label for="c-314-tournament-teams-v1-info" class="badge info as-toggle">1 info</label>
+        <label for="c-314-tournament-teams-v1-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
@@ -45890,11 +46245,11 @@ import { fn } from 'storybook/test';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-313-tournament-teams-v1-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-313-tournament-teams-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-314-tournament-teams-v1-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-314-tournament-teams-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-313-tournament-teams-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-314-tournament-teams-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -45981,9 +46336,9 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Transfers</h2>
       <div class="badges">
-        <label for="c-314-transfers-v4-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-315-transfers-v4-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-314-transfers-v4-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-315-transfers-v4-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -45997,10 +46352,10 @@ import { fn } from 'storybook/test';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-314-transfers-v4-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-315-transfers-v4-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-314-transfers-v4-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-315-transfers-v4-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -46108,9 +46463,9 @@ team?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Transfers</h2>
       <div class="badges">
-        <label for="c-315-transfers-v1-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-316-transfers-v1-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-315-transfers-v1-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-316-transfers-v1-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -46124,10 +46479,10 @@ team?: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-315-transfers-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-316-transfers-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-315-transfers-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-316-transfers-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -46210,9 +46565,9 @@ team?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Transfers</h2>
       <div class="badges">
-        <label for="c-316-transfers-v2-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-317-transfers-v2-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-316-transfers-v2-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-317-transfers-v2-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -46226,10 +46581,10 @@ team?: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-316-transfers-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-317-transfers-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-316-transfers-v2-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-317-transfers-v2-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -46312,9 +46667,9 @@ team?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Transfers</h2>
       <div class="badges">
-        <label for="c-317-transfers-v3-props" class="badge ok as-toggle">3 prop types</label>
+        <label for="c-318-transfers-v3-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-317-transfers-v3-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-318-transfers-v3-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -46328,10 +46683,10 @@ team?: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-317-transfers-v3-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-318-transfers-v3-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-317-transfers-v3-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-318-transfers-v3-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -46424,9 +46779,9 @@ team?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Transfers</h2>
       <div class="badges">
-        <label for="c-318-transfers-v1-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-319-transfers-v1-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-318-transfers-v1-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-319-transfers-v1-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -46442,10 +46797,10 @@ team?: string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-318-transfers-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-319-transfers-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-318-transfers-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-319-transfers-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -46537,9 +46892,9 @@ status?: &quot;ready&quot; | &quot;loading&quot; | &quot;error&quot; = &#39;read
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> UniverseCross</h2>
       <div class="badges">
-        <label for="c-319-crosstable-v1-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-320-crosstable-v1-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-319-crosstable-v1-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-320-crosstable-v1-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -46553,10 +46908,10 @@ status?: &quot;ready&quot; | &quot;loading&quot; | &quot;error&quot; = &#39;read
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-319-crosstable-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-320-crosstable-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-319-crosstable-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-320-crosstable-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -46659,9 +47014,9 @@ import { UniverseCross } from './examples';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Wallet</h2>
       <div class="badges">
-        <label for="c-320-wallet-v2-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-321-wallet-v2-props" class="badge ok as-toggle">5 prop types</label>
         
-        <label for="c-320-wallet-v2-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-321-wallet-v2-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -46675,10 +47030,10 @@ import { UniverseCross } from './examples';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-320-wallet-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-321-wallet-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-320-wallet-v2-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-321-wallet-v2-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -46788,9 +47143,9 @@ reserved: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Widget</h2>
       <div class="badges">
-        <label for="c-321-widget-v1-props" class="badge ok as-toggle">11 prop types</label>
+        <label for="c-322-widget-v1-props" class="badge ok as-toggle">11 prop types</label>
         
-        <label for="c-321-widget-v1-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-322-widget-v1-stories" class="badge ok as-toggle">7 stories</label>
         
         
       </div>
@@ -46804,10 +47159,10 @@ reserved: number</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-321-widget-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-322-widget-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-321-widget-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-322-widget-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -47012,9 +47367,9 @@ import { Widget } from './Widget';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> WidgetDock</h2>
       <div class="badges">
-        <label for="c-322-widgetdock-v1-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-323-widgetdock-v1-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-322-widgetdock-v1-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-323-widgetdock-v1-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -47028,10 +47383,10 @@ import { Widget } from './Widget';</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-322-widgetdock-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-323-widgetdock-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-322-widgetdock-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-323-widgetdock-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -47108,9 +47463,9 @@ import { WidgetDock } from './WidgetDock';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живая</h2>
       <div class="badges">
-        <label for="c-323-header-v3-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-324-header-v3-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-323-header-v3-stories" class="badge ok as-toggle">16 stories</label>
+        <label for="c-324-header-v3-stories" class="badge ok as-toggle">16 stories</label>
         
         
       </div>
@@ -47129,10 +47484,10 @@ v1: Шапка матча для движка — копия сайтовой (m
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-323-header-v3-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-324-header-v3-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-323-header-v3-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-324-header-v3-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -47376,9 +47731,9 @@ value?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живая</h2>
       <div class="badges">
-        <label for="c-324-header-v4-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-325-header-v4-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-324-header-v4-stories" class="badge ok as-toggle">16 stories</label>
+        <label for="c-325-header-v4-stories" class="badge ok as-toggle">16 stories</label>
         
         
       </div>
@@ -47397,10 +47752,10 @@ v1: Шапка матча для движка — копия сайтовой (m
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-324-header-v4-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-325-header-v4-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-324-header-v4-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-325-header-v4-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -47644,9 +47999,9 @@ value?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Живая</h2>
       <div class="badges">
-        <label for="c-325-card-v2-err" class="badge err as-toggle">API error</label>
-        <label for="c-325-card-v2-info" class="badge info as-toggle">1 info</label>
-        <label for="c-325-card-v2-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-326-card-v2-err" class="badge err as-toggle">API error</label>
+        <label for="c-326-card-v2-info" class="badge info as-toggle">1 info</label>
+        <label for="c-326-card-v2-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -47658,9 +48013,9 @@ value?: number</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-325-card-v2-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-325-card-v2-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-325-card-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-326-card-v2-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-326-card-v2-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-326-card-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -47796,9 +48151,9 @@ export const БезБлика: S = { name: &#39;Без блика (осталь�
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живая</h2>
       <div class="badges">
-        <label for="c-326-summaryrow-v2-props" class="badge ok as-toggle">7 prop types</label>
+        <label for="c-327-summaryrow-v2-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-326-summaryrow-v2-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-327-summaryrow-v2-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -47813,10 +48168,10 @@ export const БезБлика: S = { name: &#39;Без блика (осталь�
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-326-summaryrow-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-327-summaryrow-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-326-summaryrow-v2-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-327-summaryrow-v2-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -47946,9 +48301,9 @@ x: Prediction</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живая</h2>
       <div class="badges">
-        <label for="c-327-header-v1-props" class="badge ok as-toggle">8 prop types</label>
+        <label for="c-328-header-v1-props" class="badge ok as-toggle">8 prop types</label>
         
-        <label for="c-327-header-v1-stories" class="badge ok as-toggle">16 stories</label>
+        <label for="c-328-header-v1-stories" class="badge ok as-toggle">16 stories</label>
         
         
       </div>
@@ -47963,10 +48318,10 @@ x: Prediction</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-327-header-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-328-header-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-327-header-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-328-header-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -48202,9 +48557,9 @@ value?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живой</h2>
       <div class="badges">
-        <label for="c-328-tabs-v1-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-329-tabs-v1-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-328-tabs-v1-stories" class="badge ok as-toggle">2 stories · 1 incomplete</label>
+        <label for="c-329-tabs-v1-stories" class="badge ok as-toggle">2 stories · 1 incomplete</label>
         
         
       </div>
@@ -48219,10 +48574,10 @@ value?: number</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-328-tabs-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-329-tabs-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-328-tabs-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-329-tabs-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -48315,9 +48670,9 @@ width?: number = 112</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живой</h2>
       <div class="badges">
-        <label for="c-329-segment-v3-props" class="badge ok as-toggle">8 prop types</label>
+        <label for="c-330-segment-v3-props" class="badge ok as-toggle">8 prop types</label>
         
-        <label for="c-329-segment-v3-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-330-segment-v3-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -48332,10 +48687,10 @@ v3 (24.11): ряд #202023, блик тише, одна высота 34, пла�
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-329-segment-v3-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-330-segment-v3-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-329-segment-v3-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-330-segment-v3-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -48455,9 +48810,9 @@ width?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Живой</h2>
       <div class="badges">
-        <label for="c-330-counter-v1-err" class="badge err as-toggle">API error</label>
-        <label for="c-330-counter-v1-info" class="badge info as-toggle">1 info</label>
-        <label for="c-330-counter-v1-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-331-counter-v1-err" class="badge err as-toggle">API error</label>
+        <label for="c-331-counter-v1-info" class="badge info as-toggle">1 info</label>
+        <label for="c-331-counter-v1-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -48469,9 +48824,9 @@ width?: number</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-330-counter-v1-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-330-counter-v1-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-330-counter-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-331-counter-v1-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-331-counter-v1-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-331-counter-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -48565,9 +48920,9 @@ export const Третья: S = { name: &#39;3 / 3&#39;, args: { index: 2, total:
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живой</h2>
       <div class="badges">
-        <label for="c-331-segment-v1-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-332-segment-v1-props" class="badge ok as-toggle">6 prop types</label>
         
-        <label for="c-331-segment-v1-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-332-segment-v1-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -48581,10 +48936,10 @@ export const Третья: S = { name: &#39;3 / 3&#39;, args: { index: 2, total:
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-331-segment-v1-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-332-segment-v1-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-331-segment-v1-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-332-segment-v1-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -48697,9 +49052,9 @@ value: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Живой</h2>
       <div class="badges">
-        <label for="c-332-segment-v2-props" class="badge ok as-toggle">8 prop types</label>
+        <label for="c-333-segment-v2-props" class="badge ok as-toggle">8 prop types</label>
         
-        <label for="c-332-segment-v2-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-333-segment-v2-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -48714,10 +49069,10 @@ v2 (23.11, дирижёр: «одним компонентом, Tabs пока н
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-332-segment-v2-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-333-segment-v2-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-332-segment-v2-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-333-segment-v2-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -48837,9 +49192,9 @@ width?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Зоны·новыечасти</h2>
       <div class="badges">
-        <label for="c-333--err" class="badge err as-toggle">API error</label>
+        <label for="c-334--err" class="badge err as-toggle">API error</label>
         
-        <label for="c-333--stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-334--stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -48851,9 +49206,9 @@ width?: number</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-333--err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-334--err" class="tg tg-err" type="checkbox" hidden />
   
-  <input id="c-333--stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-334--stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -49003,9 +49358,9 @@ import { UniverseCross } from './examples';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Примеры</h2>
       <div class="badges">
-        <label for="c-334--err" class="badge err as-toggle">API error</label>
-        <label for="c-334--info" class="badge info as-toggle">1 info</label>
-        <label for="c-334--stories" class="badge ok as-toggle">16 stories</label>
+        <label for="c-335--err" class="badge err as-toggle">API error</label>
+        <label for="c-335--info" class="badge info as-toggle">1 info</label>
+        <label for="c-335--stories" class="badge ok as-toggle">16 stories</label>
         
         
       </div>
@@ -49017,9 +49372,9 @@ import { UniverseCross } from './examples';</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-334--err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-334--info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-334--stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-335--err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-335--info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-335--stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

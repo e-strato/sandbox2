@@ -1,0 +1,20 @@
+/* Лаба card-cs-lol v8 / v9 — карточки столбиком, группами */
+body { margin: 0; background: var(--c-page); color: var(--c-text); }
+.lab8 { display: flex; flex-direction: column; gap: var(--space-40); max-width: 1376px; margin: 0 auto; padding: var(--space-32); }
+.lab8__g { display: flex; flex-direction: column; gap: var(--space-20); }
+.lab8__g h2 { margin: 0; font: var(--type-title-2); }
+.lab8__it { display: flex; flex-direction: column; gap: var(--space-8); }
+.lab8__it h3 { margin: 0; font: var(--type-body-1); color: var(--c-text-2); }
+.lab8__empty { padding: var(--space-40) 0; border-radius: var(--radius-widget); background: var(--c-surface-2); }
+@media (max-width: 700px) { .lab8 { padding: var(--space-12); } }
+/* v23: три колонки по ширине карточки в «Матчах», страница листается вбок; масштаб — в настройках примера */
+.lab3 { display: flex; flex-direction: column; gap: var(--space-40); padding: var(--space-32); width: max-content; }
+.lab3__row { display: grid; grid-template-columns: repeat(3, 1376px); column-gap: var(--space-40); }
+.lab3__hd { position: sticky; top: 0; z-index: 3; padding: var(--space-12) 0; background: var(--c-page); }
+.lab3 h2 { margin: 0; font: var(--type-title-1); }
+.lab3 h3 { margin: 0; font: var(--type-title-2); color: var(--c-text-2); }
+.lab3__g { display: flex; flex-direction: column; gap: var(--space-24); }
+.lab3__cap { font: var(--type-body-2); color: var(--c-text-2); }
+.lab3__na { display: grid; place-items: center; height: 242px; border: 1px dashed var(--c-border); border-radius: var(--radius-widget); font: var(--type-body-2); color: var(--c-text-3); }
+.lab8__rows { display: flex; flex-direction: column; gap: var(--space-4); max-width: 760px; }
+.lab8__note { margin: 0; font: var(--type-body-2); color: var(--c-text-2); }

@@ -24,22 +24,48 @@ export function makeLight(w = 800, h = 450) {
   add(
     gl.FRAGMENT_SHADER,
     `precision highp float;
- uniform bool bannerFrame,useTeams,useGame; uniform vec3 accent; uniform vec3 leftTint,rightTint; uniform vec2 size;uniform float t,alt,rough;uniform int mode;uniform vec3 c[6];out vec4 frag;
+ uniform bool bannerFrame,useTeams,useGame; uniform vec3 accent; uniform vec3 leftTint,rightTint; uniform vec2 size;uniform float t,alt,rough;uniform int mode;uniform vec3 c[6];uniform vec3 e[6];float hue=0.;out vec4 frag;
  float grain(vec2 p){vec3 a=fract(p.xyx*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z)-.5;}
  float hash(vec2 p){return grain(p*7.3)+.5;}
  float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}
  float fbm(vec2 p){float s=0.,k=.5;for(int i=0;i<4;i++){s+=k*vn(p);p=p*2.03+vec2(3.1,1.7);k*=.5;}return s;}
- vec3 ramp(float x){
- vec3 v=mix(c[0],c[1],smoothstep(-.04,.32,x));
- v=mix(v,c[2],smoothstep(.23,.59,x));
- v=mix(v,c[3],smoothstep(.53,.80,x));
- v=mix(v,c[4],smoothstep(.77,.96,x));
- return mix(v,c[5],smoothstep(.94,1.18,x));}
+ vec3 tone(vec3 k[6],float x){
+ vec3 v=mix(k[0],k[1],smoothstep(-.04,.32,x));
+ v=mix(v,k[2],smoothstep(.23,.59,x));
+ v=mix(v,k[3],smoothstep(.53,.80,x));
+ v=mix(v,k[4],smoothstep(.77,.96,x));
+ return mix(v,k[5],smoothstep(.94,1.18,x));}
+ // две гаммы сразу: hue ведёт из одной в другую по кадру
+ vec3 ramp(float x){return mix(tone(c,x),tone(e,x),hue);}
  void main(){
  vec2 uv=gl_FragCoord.xy/size;uv.y=1.-uv.y;
  vec2 p=(uv-.5)*vec2(1.78,1.);if(alt>.5)p.x=-p.x;
  float x=p.x,y=p.y,a=sin(t),b=cos(t),q=0.,u=0.;vec3 col=c[0];
- if(mode==10){
+ hue=smoothstep(-.62,.62,x*.95+y*.55+.14*a);
+ if(mode==13){
+ // шёлк: складки света, верхний край резкий, вниз — мягко
+ float l=0.;
+ for(int i=0;i<4;i++){float k=float(i);
+  float d=y+.40-.21*k+.15*sin(x*2.5+.7*k+.55*a)+.06*sin(x*5.2-1.1*k+.7*b);
+  l=mix(l,(.98-.11*k)*exp(-max(d,0.)/(.13+.03*k)),smoothstep(-.010,.010,d));}
+ hue=clamp(hue+.22*sin(5.*y+2.*x+t),0.,1.);
+ col=ramp(.05+l);
+ }else if(mode==14){
+ // два светящихся диска навстречу друг другу
+ float r1=length(p-vec2(-.80+.04*a,.06)),r2=length(p-vec2(.80,-.22+.04*b));
+ float l1=smoothstep(.66,.655,r1)*pow(clamp(r1/.66,0.,1.),2.6)+.45*exp(-max(r1-.66,0.)/.10)*step(.655,r1);
+ float l2=smoothstep(.60,.595,r2)*pow(clamp(r2/.60,0.,1.),2.6)+.45*exp(-max(r2-.60,0.)/.10)*step(.595,r2);
+ col=c[0]+(tone(c,l1)-c[0])+(tone(e,l2)-e[0])*(1.-.45*l1);
+ col+=accent*.5*l1*l2;
+ }else if(mode==15){
+ // призма: косые грани, у каждой свой блик и свой тон
+ float z=x*.86+y*.62+.03*a,k=floor(z*4.2),f=fract(z*4.2);
+ float g=.5+.5*cos(k*2.3+t);
+ hue=clamp(.5+.5*sin(k*1.9+.8*a)+.25*(f-.5),0.,1.);
+ float l=.08+.86*pow(1.-f,2.2)*(.45+.55*g)+.22*f*f*(1.-g);
+ l*=1.-.55*smoothstep(.0,.62,y);
+ col=ramp(l);
+ }else if(mode==10){
  // Dota 2: река между двумя землями, по берегам — лавовые трещины
  vec2 o=vec2(a,b)*.10;
  vec2 g=p+.16*vec2(fbm(p*2.3+o)-.5,fbm(p*2.3+7.-o)-.5);
@@ -64,7 +90,7 @@ export function makeLight(w = 800, h = 450) {
  }else if(mode==12){
  // League of Legends: грани хекстек-кристалла, золото на рёбрах
  vec2 g=p*vec2(3.6,2.5)+vec2(.35*p.y,.0);vec2 n=floor(g),f=fract(g);float d1=9.,d2=9.,id=0.;
- for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 e=vec2(i,j);float h=hash(n+e),h2=hash(n+e+19.);
+ for(int j=-2;j<=2;j++)for(int i=-2;i<=2;i++){vec2 e=vec2(i,j);float h=hash(n+e),h2=hash(n+e+19.);
   vec2 q2=e+vec2(h,h2)*.8+.1+.05*vec2(sin(t+6.28*h),cos(t+6.28*h2))-f;float d=abs(q2.x)*1.15+abs(q2.y)*.8;
   if(d<d1){d2=d1;d1=d;id=h;}else if(d<d2)d2=d;}
  float edge=exp(-(d2-d1)/.028),core=exp(-2.6*length((p-vec2(0.,-.2))*vec2(1.,1.25)));
@@ -126,11 +152,11 @@ export function makeLight(w = 800, h = 450) {
    float split=smoothstep(-.22,.22,pos.x);
    vec3 tint=useTeams?mix(leftTint,rightTint,split):vec3(.035,.93,.59);
    vec3 night=vec3(.116,.055,.129);
-   if(useGame){tint=mix(c[3],accent,.35*split);night=c[1]*.8;}
+   if(useGame){tint=mix(mix(c[3],c[2],.25),e[3],split);night=mix(c[1],e[1],split)*.8;}
    vec3 haze=mix(night,tint,.54*floorLight);
    float fall=exp(-max(0.,edge)/(.045+.27*floorLight));
    vec3 glow=mix(haze,tint,.60*fall);
-   vec3 core=mix(tint*.46,vec3(1.,.91,.73),.28+.48*smoothstep(.18,.53,h));
+   vec3 core=mix(tint*.46,useGame?mix(accent,c[5],.55):vec3(1.,.91,.73),.28+.48*smoothstep(.18,.53,h));
    core=mix(core,tint,smoothstep(.48,.81,h));
    col=mix(glow,core,inside);
    col=mix(col,tint,rim*.84)+vec3(.13,.11,.085)*rim;
@@ -140,9 +166,10 @@ export function makeLight(w = 800, h = 450) {
  float k=floor(dist*6.5);
  float f=fract(dist*6.5);
  u=.58+.39*cos(3.4*dist+2.3*x-1.7*y+t)+.18*(f-.5);
+ if(useGame)hue=clamp(.5+.5*sin(k*1.35+.9*a),0.,1.);
  col=ramp(u-.09*k+.22);
  }
- if(mode>=10){float lane=exp(-pow(abs((abs(x)-.37)/.20),2.)-pow(abs((y+.15)/.27),2.));col=mix(col,c[0],.50*lane);}   // тише за логотипами
+ if(mode>=10){float lane=exp(-pow(abs((abs(x)-.37)/.20),2.)-pow(abs((y+.15)/.27),2.));col=mix(col,c[0],(mode>12?.36:.50)*lane);}   // тише за логотипами
  // Stationary print grain and scan lines stay on the background.
  if(mode!=2)col*=1.-rough*.05*(1.-cos(gl_FragCoord.y*3.14159));
  if(useTeams && mode!=2){
@@ -203,8 +230,14 @@ export function makeLight(w = 800, h = 450) {
     banner = false,
     game = null,
   ) {
+    // game — имя игры (одна гамма, v3 и v4) или [гамма, вторая гамма, акцент] (v5)
+    const tones2 = !game ? null : Array.isArray(game) ? game : [GAME[game][0], GAME[game][0], GAME[game][1]];
+    const base = tones2
+      ? rgb(tones2[0])
+      : palettes[m >= 7 ? 8 + (palette % 3) : m >= 5 && m <= 6 ? m - 5 : 2 + (palette < 0 ? (m + v * 3) % 6 : palette)];
     gl.uniform1i(loc("useGame"), game ? 1 : 0);
-    if (game) gl.uniform3fv(loc("accent"), rgb(GAME[game][1]));
+    if (game) gl.uniform3fv(loc("accent"), rgb(tones2[2]));
+    gl.uniform3fv(loc("e[0]"), tones2 ? rgb(tones2[1]) : base);
     gl.uniform1i(loc("bannerFrame"), banner ? 1 : 0);
     gl.uniform1i(loc("useTeams"), teams ? 1 : 0);
     if (teams) {
@@ -217,13 +250,7 @@ export function makeLight(w = 800, h = 450) {
     gl.uniform1f(keys[2], (time * Math.PI) / 3000 + v * 1.9);
     gl.uniform3fv(
       keys[3],
-      game ? rgb(GAME[game][0]) : palettes[
-        m >= 7
-          ? 8 + (palette % 3)
-          : m >= 5 && m <= 6
-            ? m - 5
-            : 2 + (palette < 0 ? (m + v * 3) % 6 : palette)
-      ],
+      base,
     );
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     return canvas;
