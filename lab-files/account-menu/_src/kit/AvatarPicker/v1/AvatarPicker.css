@@ -1,7 +1,0 @@
-/* ЧЕРНОВИК для ui/ — AvatarPicker v1: сетка 5 в ряд (лаба account-menu v11) */
-.avatar-picker { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-10); }
-.avatar-picker__i { display: grid; place-items: center; aspect-ratio: 1; padding: 0; overflow: hidden; border: 0; border-radius: var(--radius-8); background: var(--w-muted); cursor: pointer; }
-.avatar-picker__i img { width: 100%; height: 100%; object-fit: cover; }
-.avatar-picker__i:hover { box-shadow: 0 0 0 2px var(--w-ring); }
-.avatar-picker__i.is-on { box-shadow: 0 0 0 2px var(--c-brand); }
-.avatar-picker__i:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }

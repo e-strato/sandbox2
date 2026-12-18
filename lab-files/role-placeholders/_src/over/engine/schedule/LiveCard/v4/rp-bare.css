@@ -1,5 +1,0 @@
-/* Лаба role-placeholders v32: голова персонажа — без круга, как есть, серая приглушённая (дирижёр 15.12) */
-.avatar.rp-bare { border-radius: 0; overflow: visible; }
-.avatar.rp-bare img { object-fit: contain; filter: grayscale(1) brightness(0.55); }
-/* Созвон 17.12: серую подложку под аватарами игроков убрать — фото придёт со своим фоном */
-.live-card--v4 .avatar--player { background: none; }

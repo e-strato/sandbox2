@@ -1,0 +1,1737 @@
+[
+ {
+  "id": "33",
+  "nick": "33",
+  "team": "Iron Wing",
+  "name": "Neta Shapira",
+  "country": "IL",
+  "birth": "1997-04-17",
+  "age": 29,
+  "pos": 3,
+  "earnings": 3746399,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $3774038) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/thecoon",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/86698277",
+   "https://www.dota2protips.com/players/33"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1997-03-11"
+  ]
+ },
+ {
+  "id": "sneyking",
+  "nick": "Sneyking",
+  "team": "Team Falcons",
+  "name": "Jingjun Wu",
+  "country": "US",
+  "birth": "1995-05-03",
+  "age": 31,
+  "pos": 5,
+  "earnings": 3766755,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $3794394) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/sneyking",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/10366616",
+   "https://www.dota2protips.com/players/sneyking"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tofu",
+  "nick": "tOfu",
+  "team": "Team Liquid",
+  "name": "Erik Engel",
+  "country": "DE",
+  "birth": "1996-08-14",
+  "age": 30,
+  "pos": 5,
+  "earnings": 1652938,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1687493) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/tofu",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/16497807",
+   "https://www.dota2protips.com/players/tofu"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "pos conflict: dota2protips (current team) says pos 4"
+  ]
+ },
+ {
+  "id": "cr1t",
+  "nick": "Cr1t-",
+  "team": "Team Falcons",
+  "name": "Andreas Franck Nielsen",
+  "country": "DK",
+  "birth": "1996-07-13",
+  "age": 30,
+  "pos": 4,
+  "earnings": 3552629,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $3580268) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/cr1t",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/25907144",
+   "https://www.dota2protips.com/players/cr1t"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dm",
+  "nick": "DM",
+  "team": "Team Yandex",
+  "name": "Дмитрий Дорохин",
+  "country": "RU",
+  "birth": "2000-01-08",
+  "age": 26,
+  "pos": 3,
+  "earnings": 1227714,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1289908) minus TI 2026 share ($62194 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/dm",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/56351509",
+   "https://www.dota2protips.com/players/dm"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)",
+   "input country SG is Steam self-reported; real RU"
+  ]
+ },
+ {
+  "id": "dukalis",
+  "nick": "Dukalis",
+  "team": "PARIVISION",
+  "name": "Андрей Куропаткин",
+  "country": "RU",
+  "birth": "2002-02-19",
+  "age": 24,
+  "pos": 5,
+  "earnings": 859729,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $949590) minus TI 2026 share ($89861 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/dukalis",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/73401082",
+   "https://www.dota2protips.com/players/dukalis"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)"
+  ]
+ },
+ {
+  "id": "boxi",
+  "nick": "Boxi",
+  "team": "Team Liquid",
+  "name": "Samuel Svahn",
+  "country": "SE",
+  "birth": "1998-04-10",
+  "age": 28,
+  "pos": 4,
+  "earnings": 2344876,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2379431) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/boxi6640",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/77490514",
+   "https://www.dota2protips.com/players/boxi"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1998-08-07",
+   "pos conflict: dota2protips (current team) says pos 5"
+  ]
+ },
+ {
+  "id": "bzm",
+  "nick": "bzm",
+  "team": "Iron Wing",
+  "name": "Bozhidar Bogdanov",
+  "country": "BG",
+  "birth": "2003-01-20",
+  "age": 23,
+  "pos": 2,
+  "earnings": 1222962,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1250601) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/hansha",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/93618577",
+   "https://www.dota2protips.com/players/bzm"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)",
+   "input country JP is Steam self-reported; real BG"
+  ]
+ },
+ {
+  "id": "maladych",
+  "nick": "Maladych",
+  "team": "Team Yandex",
+  "name": "Арман Оразбаев",
+  "country": "KZ",
+  "birth": "2000-10-23",
+  "age": 25,
+  "pos": 5,
+  "earnings": 593892,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $656086) minus TI 2026 share ($62194 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/malady",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/93817671",
+   "https://www.dota2protips.com/players/malady"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country NG is Steam self-reported; real KZ"
+  ]
+ },
+ {
+  "id": "ace",
+  "nick": "Ace ♠",
+  "team": "Team Liquid",
+  "name": "Marcus Folke Hoelgaard Christensen",
+  "country": "DK",
+  "birth": "1994-01-19",
+  "age": 32,
+  "pos": 3,
+  "earnings": 2268916,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2303471) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/ace2",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/97590558",
+   "https://www.dota2protips.com/players/ace"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "skiter",
+  "nick": "skiter",
+  "team": "Team Falcons",
+  "name": "Oliver Lepko",
+  "country": "SK",
+  "birth": "1998-01-12",
+  "age": 28,
+  "pos": 1,
+  "earnings": 3467507,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $3495146) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/skiter-oyasumi2812",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/100058342",
+   "https://www.dota2protips.com/players/skiter"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)"
+  ]
+ },
+ {
+  "id": "gh",
+  "nick": "GH",
+  "team": "Nigma Galaxy",
+  "name": "Maroun Merhej",
+  "country": "LB",
+  "birth": "1995-06-17",
+  "age": 31,
+  "pos": 4,
+  "earnings": 4357148,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $4391703) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/gh-god4871",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/101356886",
+   "https://www.dota2protips.com/players/gh"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "pos conflict: dota2protips (current team) says pos 5"
+  ]
+ },
+ {
+  "id": "saksa",
+  "nick": "Saksa",
+  "team": "Team Yandex",
+  "name": "Martin Sazdov",
+  "country": "MK",
+  "birth": "1995-06-12",
+  "age": 31,
+  "pos": 4,
+  "earnings": 3933911,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $3996105) minus TI 2026 share ($62194 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/saksa",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/103735745",
+   "https://www.dota2protips.com/players/saksa"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1995-05-17"
+  ]
+ },
+ {
+  "id": "larl",
+  "nick": "Larl",
+  "team": "Team Spirit",
+  "name": "Денис Сигитов",
+  "country": "RU",
+  "birth": "2002-01-22",
+  "age": 24,
+  "pos": 2,
+  "earnings": 2233124,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2526859) minus TI 2026 share ($293735 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/larl",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/106305042",
+   "https://www.dota2protips.com/players/larl"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "no-o-ne",
+  "nick": "No[o]ne-",
+  "team": "PARIVISION",
+  "name": "Владимир Миненко",
+  "country": "UA",
+  "birth": "1997-09-04",
+  "age": 28,
+  "pos": 2,
+  "earnings": 2046229,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2136090) minus TI 2026 share ($89861 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/no-o-ne8135",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/106573901",
+   "https://www.dota2protips.com/players/noone"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "sumail",
+  "nick": "SumaiL-",
+  "team": "Nigma Galaxy",
+  "name": "Syed Sumail Hassan",
+  "country": "PK",
+  "birth": "1999-02-13",
+  "age": 27,
+  "pos": 1,
+  "earnings": 4134317,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $4168872) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/d3m0n8079",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/111620041",
+   "https://www.dota2protips.com/players/sumail"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "pos conflict: dota2protips (current team) says pos 2"
+  ]
+ },
+ {
+  "id": "whitemon",
+  "nick": "Whitemon",
+  "team": "Iron Wing",
+  "name": "Matthew Filemon",
+  "country": "ID",
+  "birth": "2000-07-22",
+  "age": 26,
+  "pos": 5,
+  "earnings": 1420055,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1447694) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/whitemon",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/136829091",
+   "https://www.dota2protips.com/players/whitemon"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "davai",
+  "nick": "Davai",
+  "team": "Nigma Galaxy",
+  "name": "Cedric Deckmyn",
+  "country": "BE",
+  "birth": "2000-08-03",
+  "age": 26,
+  "pos": 3,
+  "earnings": 287189,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $321744) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/davai-lama",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/138880576"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "omar",
+  "nick": "OmaR",
+  "team": "Nigma Galaxy",
+  "name": "Omar Moughrabi",
+  "country": "LB",
+  "birth": "2002-11-28",
+  "age": 23,
+  "pos": 5,
+  "earnings": 352174,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $386729) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/omarsins",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/152168157",
+   "https://www.dota2protips.com/players/omar"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "pos conflict: dota2protips (current team) says pos 4"
+  ]
+ },
+ {
+  "id": "m1cke",
+  "nick": "m1CKe",
+  "team": "Team Liquid",
+  "name": "Michael Vu",
+  "country": "SE",
+  "birth": "1999-07-26",
+  "age": 27,
+  "pos": 1,
+  "earnings": 2346176,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2380731) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/m-icke9937",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/152962063",
+   "https://liquipedia.net/dota2/MiCKe (via search snippet)"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country VN is Steam self-reported; real SE"
+  ]
+ },
+ {
+  "id": "9class",
+  "nick": "9Class",
+  "team": "PARIVISION",
+  "name": "Эдгар Налтакян",
+  "country": "RU",
+  "birth": "2003-07-19",
+  "age": 23,
+  "pos": 4,
+  "earnings": 880129,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $969990) minus TI 2026 share ($89861 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/9class",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/164199202",
+   "https://www.dota2protips.com/players/9class"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "miero",
+  "nick": "MieRo",
+  "team": "BetBoom Team",
+  "name": "Матвей Васюнин",
+  "country": "RU",
+  "birth": "2003-07-28",
+  "age": 23,
+  "pos": 3,
+  "earnings": 1096741,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1138213) minus TI 2026 share ($41472 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/miero",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/165564598",
+   "https://www.dota2protips.com/players/miero"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "watson",
+  "nick": "医者watson`",
+  "team": "Team Yandex",
+  "name": "Алимжан Исламбеков",
+  "country": "KZ",
+  "birth": "2002-04-30",
+  "age": 24,
+  "pos": 1,
+  "earnings": 759807,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $822001) minus TI 2026 share ($62194 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/watson",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/171262902",
+   "https://www.dota2protips.com/players/watson"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kiritych",
+  "nick": "Kiritych~",
+  "team": "BetBoom Team",
+  "name": "Илья Ульянов",
+  "country": "RU",
+  "birth": "2003-02-21",
+  "age": 23,
+  "pos": 1,
+  "earnings": 337436,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $378908) minus TI 2026 share ($41472 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/kiritych",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/172099728",
+   "https://www.dota2protips.com/players/kiritych"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)"
+  ]
+ },
+ {
+  "id": "ammar-the-f",
+  "nick": "AMMAR_THE_F",
+  "team": "Team Falcons",
+  "name": "Ammar Al-Assaf",
+  "country": "JO",
+  "birth": "2005-04-03",
+  "age": 21,
+  "pos": 3,
+  "earnings": 1846581,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1874220) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/ammar-the-fucker",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/183719386",
+   "https://www.dota2protips.com/players/atf"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)"
+  ]
+ },
+ {
+  "id": "noticed",
+  "nick": "Noticed",
+  "team": "PARIVISION",
+  "name": "Евгений Игнатенко",
+  "country": "RU",
+  "birth": "2002-08-06",
+  "age": 24,
+  "pos": 3,
+  "earnings": 537861,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $627722) minus TI 2026 share ($89861 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/noticed",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/195108598",
+   "https://www.dota2protips.com/players/noticed"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 2000-01-24"
+  ]
+ },
+ {
+  "id": "kataomi",
+  "nick": "Kataomi`",
+  "team": "BetBoom Team",
+  "name": "Владислав Семёнов",
+  "country": "RU",
+  "birth": "1999-08-01",
+  "age": 27,
+  "pos": 5,
+  "earnings": 880213,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $921685) minus TI 2026 share ($41472 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/suzuya",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/196878136",
+   "https://www.dota2protips.com/players/kataomi"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nisha",
+  "nick": "Nisha",
+  "team": "Team Liquid",
+  "name": "Michał Jankowski",
+  "country": "PL",
+  "birth": "2000-09-28",
+  "age": 25,
+  "pos": 2,
+  "earnings": 4137198,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $4171753) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/nisha",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/201358612",
+   "https://www.dota2protips.com/players/nisha"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1998-05-15",
+   "cybersport page matched by nick, steam id differs/absent",
+   "input country AZ is Steam self-reported; real PL"
+  ]
+ },
+ {
+  "id": "lorenof",
+  "nick": "lorenof",
+  "team": "Nigma Galaxy",
+  "name": "Артём Мельник",
+  "country": "UA",
+  "birth": "2002-11-06",
+  "age": 23,
+  "pos": 2,
+  "earnings": 299709,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $334264) minus TI 2026 share ($34555 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/lorenof",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/210053851",
+   "https://www.dota2protips.com/players/lorenof"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country CH is Steam self-reported; real UA"
+  ]
+ },
+ {
+  "id": "not-me",
+  "nick": "not_me",
+  "team": "Team Spirit",
+  "name": "Алексей Космынин",
+  "country": "RU",
+  "birth": "2004-04-27",
+  "age": 22,
+  "pos": 4,
+  "earnings": 92599,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $386334) minus TI 2026 share ($293735 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/not-me",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/218231587",
+   "https://www.dota2protips.com/players/not-me"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "collapse",
+  "nick": "Collapse",
+  "team": "Team Spirit",
+  "name": "Магомед Халилов",
+  "country": "RU",
+  "birth": "2002-02-25",
+  "age": 24,
+  "pos": 3,
+  "earnings": 6112585,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $6406320) minus TI 2026 share ($293735 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/collapse",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/302214028",
+   "https://www.dota2protips.com/players/collapse"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country IS is Steam self-reported; real RU"
+  ]
+ },
+ {
+  "id": "chira-junior",
+  "nick": "CHIRA_JUNIOR",
+  "team": "Team Yandex",
+  "name": "Илья Хиртсов",
+  "country": "RU",
+  "birth": "2005-01-21",
+  "age": 21,
+  "pos": 2,
+  "earnings": 487311,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $549505) minus TI 2026 share ($62194 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/chira-junior",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/312436974",
+   "https://www.dota2protips.com/players/chira-junior"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 2003-04-23"
+  ]
+ },
+ {
+  "id": "save",
+  "nick": "Save-",
+  "team": "BetBoom Team",
+  "name": "Виталий Мельник",
+  "country": "MD",
+  "birth": null,
+  "age": null,
+  "pos": 4,
+  "earnings": 1550346,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1591818) minus TI 2026 share ($41472 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/save",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/317880638",
+   "https://www.dota2protips.com/players/save"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)",
+   "birth looks implausible, dropped",
+   "pos conflict: dota2protips (current team) says pos 2",
+   "input country SE is Steam self-reported; real MD"
+  ]
+ },
+ {
+  "id": "yatoro",
+  "nick": "Yatoro",
+  "team": "Team Spirit",
+  "name": "Илья Мулярчук",
+  "country": "UA",
+  "birth": "2003-03-12",
+  "age": 23,
+  "pos": 1,
+  "earnings": 6175793,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $6469528) minus TI 2026 share ($293735 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/yatoro",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/321580662",
+   "https://www.dota2protips.com/players/yatoro"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country CH is Steam self-reported; real UA"
+  ]
+ },
+ {
+  "id": "pure",
+  "nick": "Pure",
+  "team": "Iron Wing",
+  "name": "Иван Москаленко",
+  "country": "RU",
+  "birth": "2004-02-06",
+  "age": 22,
+  "pos": 1,
+  "earnings": 1221938,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1249577) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/pure-1",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/331855530",
+   "https://www.dota2protips.com/players/pure"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ari",
+  "nick": "Ari",
+  "team": "Iron Wing",
+  "name": "Matthew Walker",
+  "country": "GB",
+  "birth": "2003-01-24",
+  "age": 23,
+  "pos": 4,
+  "earnings": 486586,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $514225) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/ari",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/346412363",
+   "https://www.dota2protips.com/players/ari"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)"
+  ]
+ },
+ {
+  "id": "gpk",
+  "nick": "gpk~",
+  "team": "BetBoom Team",
+  "name": "Данил Скутин",
+  "country": "RU",
+  "birth": null,
+  "age": null,
+  "pos": 2,
+  "earnings": 1513854,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1555326) minus TI 2026 share ($41472 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/gpk",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/480412663",
+   "https://www.dota2protips.com/players/gpk"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "input country AF is Steam self-reported; real RU"
+  ]
+ },
+ {
+  "id": "rue",
+  "nick": "rue",
+  "team": "Team Spirit",
+  "name": "Александр Филин",
+  "country": "RU",
+  "birth": "2004-01-19",
+  "age": 22,
+  "pos": 5,
+  "earnings": 674059,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $967794) minus TI 2026 share ($293735 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/rue",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/847565596",
+   "https://www.dota2protips.com/players/rue"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "malr1ne",
+  "nick": "Malr1ne",
+  "team": "Team Falcons",
+  "name": "Станислав Поторак",
+  "country": "RU",
+  "birth": null,
+  "age": null,
+  "pos": 2,
+  "earnings": 1279169,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1306808) minus TI 2026 share ($27639 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/malr1ne",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/898455820",
+   "https://www.dota2protips.com/players/malr1ne"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "satanic",
+  "nick": "Satanic",
+  "team": "PARIVISION",
+  "name": "Алан Галлямов",
+  "country": "RU",
+  "birth": "2007-10-13",
+  "age": 18,
+  "pos": 1,
+  "earnings": 719189,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $809050) minus TI 2026 share ($89861 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/satanic",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/1044002267",
+   "https://www.dota2protips.com/players/satanic"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)"
+  ]
+ },
+ {
+  "id": "kingjungles",
+  "nick": "KingJungles",
+  "team": "LGD Gaming",
+  "name": "Matheus Santos Jungles Diniz",
+  "country": "BR",
+  "birth": "1999-10-23",
+  "age": 26,
+  "pos": 5,
+  "earnings": 396134,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $408562) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/kingjungles",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/81306398",
+   "https://www.dota2protips.com/players/kj"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bignum",
+  "nick": "Bignum",
+  "team": "GamerLegion",
+  "name": "Данил Шеховцов",
+  "country": "UA",
+  "birth": "1995-04-20",
+  "age": 31,
+  "pos": 4,
+  "earnings": 136540,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $148968) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/bignum3528",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/90423751",
+   "https://www.dota2protips.com/players/bignum"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "corrupted",
+  "nick": "Corrupted",
+  "team": "HULIGANI",
+  "name": "Иван Герман",
+  "country": "RU",
+  "birth": "1996-09-18",
+  "age": 29,
+  "pos": 3,
+  "earnings": 40167,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $43625) minus TI 2026 share ($3458 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/vazya",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/92487440"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "topson",
+  "nick": "Topson",
+  "team": "LGD Gaming",
+  "name": "Topias Miikka Taavitsainen",
+  "country": "FI",
+  "birth": "1998-04-14",
+  "age": 28,
+  "pos": 2,
+  "earnings": 5886383,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $5898811) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": true,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/topson7309",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/94054712",
+   "https://www.dota2protips.com/players/topson",
+   "https://www.gosugamers.net/dota2/news/78935-topson-will-stand-in-for-lgd-gaming-at-the-international-2026"
+  ],
+  "confidence": "high",
+  "notes": [
+   "stand-in for banned TaiLung"
+  ]
+ },
+ {
+  "id": "xnova",
+  "nick": "xNova",
+  "team": "Xtreme Gaming",
+  "name": "Yap Jian Wei",
+  "country": "MY",
+  "birth": "1997-10-01",
+  "age": 28,
+  "pos": 5,
+  "earnings": 2424395,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2431312) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/xnova8477",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/94296097",
+   "https://www.dota2protips.com/players/xnova"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1996-11-26",
+   "input country IS is Steam self-reported; real MY"
+  ]
+ },
+ {
+  "id": "skem",
+  "nick": "skem",
+  "team": "OG",
+  "name": "Rolen Andrei Gabriel Ong",
+  "country": "PH",
+  "birth": "2000-02-19",
+  "age": 26,
+  "pos": 5,
+  "earnings": 323047,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $329964) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/skemberlu",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/100594231",
+   "https://www.dota2protips.com/players/skem"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fy",
+  "nick": "fy",
+  "team": "Xtreme Gaming",
+  "name": "Xu Linsen",
+  "country": "CN",
+  "birth": "1995-02-12",
+  "age": 31,
+  "pos": 4,
+  "earnings": 3226237,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $3233154) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/fy",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/101695162",
+   "https://www.dota2protips.com/players/fy"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1996-02-08"
+  ]
+ },
+ {
+  "id": "thiolicor",
+  "nick": "Thiolicor",
+  "team": "LGD Gaming",
+  "name": "Thiago de Oliveira Cordeiro",
+  "country": "BR",
+  "birth": "1999-08-10",
+  "age": 27,
+  "pos": 4,
+  "earnings": 280135,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $292563) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/thiolicor2609",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/105045291",
+   "https://www.dota2protips.com/players/thiolicor"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "y",
+  "nick": "y`",
+  "team": "Vici Gaming",
+  "name": "Zhang Yiping",
+  "country": "CN",
+  "birth": "1998-08-08",
+  "age": 28,
+  "pos": 5,
+  "earnings": 4122151,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $4134579) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/innocence",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/111114687",
+   "https://www.dota2protips.com/players/y"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bach",
+  "nick": "Bach",
+  "team": "Vici Gaming",
+  "name": "Zhang Ruida",
+  "country": "CN",
+  "birth": "1998-03-21",
+  "age": 28,
+  "pos": 3,
+  "earnings": 4014468,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $4026896) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/bian8839",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/118134220",
+   "https://www.dota2protips.com/players/bach"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1988-03-21"
+  ]
+ },
+ {
+  "id": "respect",
+  "nick": "RESPECT",
+  "team": "HULIGANI",
+  "name": "Егор Прокурат",
+  "country": "BY",
+  "birth": "2000-10-18",
+  "age": 25,
+  "pos": 5,
+  "earnings": 57539,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $60997) minus TI 2026 share ($3458 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/respect",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/123787715",
+   "https://www.dota2protips.com/players/respect"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nightfall",
+  "nick": "Nightfall",
+  "team": "Aurora Gaming",
+  "name": "Егор Григоренко",
+  "country": "RU",
+  "birth": "2002-05-16",
+  "age": 24,
+  "pos": 1,
+  "earnings": 1307190,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1319618) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/epileptic-kid",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/124801257",
+   "https://www.dota2protips.com/players/nightfall"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ws",
+  "nick": "Ws`",
+  "team": "Aurora Gaming",
+  "name": "Chung Wei Shen",
+  "country": "MY",
+  "birth": "2005-06-25",
+  "age": 21,
+  "pos": 3,
+  "earnings": 256374,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $268802) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/ws",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/126842529",
+   "https://www.dota2protips.com/players/ws"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country DZ is Steam self-reported; real MY"
+  ]
+ },
+ {
+  "id": "xxs",
+  "nick": "Xxs",
+  "team": "Xtreme Gaming",
+  "name": "Lin Jing",
+  "country": "CN",
+  "birth": "1999-08-21",
+  "age": 27,
+  "pos": 3,
+  "earnings": 1610860,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1617777) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/xxs",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/129958758",
+   "https://www.dota2protips.com/players/xxs"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1999-02-18"
+  ]
+ },
+ {
+  "id": "raven",
+  "nick": "Raven",
+  "team": "OG",
+  "name": "Marc Polo Luis Fausto",
+  "country": "PH",
+  "birth": "1998-09-22",
+  "age": 27,
+  "pos": 3,
+  "earnings": 925422,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $932339) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/polo",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/132309493",
+   "https://www.dota2protips.com/players/raven"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xm",
+  "nick": "Xm",
+  "team": "Vici Gaming",
+  "name": "Guo Hongcheng",
+  "country": "CN",
+  "birth": "1999-02-11",
+  "age": 27,
+  "pos": 2,
+  "earnings": 787585,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $800013) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/xm",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/137129583",
+   "https://www.dota2protips.com/players/xm"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "mirage",
+  "nick": "Mirage`雨",
+  "team": "HULIGANI",
+  "name": "Мирас Мутанов",
+  "country": "KZ",
+  "birth": "2001-06-13",
+  "age": 25,
+  "pos": 2,
+  "earnings": 21900,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $25358) minus TI 2026 share ($3458 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/mirage-1",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/140251702",
+   "https://www.dota2protips.com/players/mirage"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "cybersport page matched by nick, steam id differs/absent",
+   "input country IS is Steam self-reported; real KZ"
+  ]
+ },
+ {
+  "id": "sayuw",
+  "nick": "sayuw",
+  "team": "HULIGANI",
+  "name": "Олег Каленбет",
+  "country": "RU",
+  "birth": "1997-08-26",
+  "age": 28,
+  "pos": 4,
+  "earnings": 103202,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $106660) minus TI 2026 share ($3458 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/sayuw6912",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/145065875",
+   "https://www.dota2protips.com/players/sayuw"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country AL is Steam self-reported; real RU"
+  ]
+ },
+ {
+  "id": "niu",
+  "nick": "niu",
+  "team": "Team Resilience",
+  "name": "Li Kongbo",
+  "country": "CN",
+  "birth": null,
+  "age": null,
+  "pos": 3,
+  "earnings": 301227,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $313655) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/po3",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/145957968",
+   "https://www.dota2protips.com/players/niu"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "planet",
+  "nick": "planet",
+  "team": "Team Resilience",
+  "name": "Lin Hao",
+  "country": "CN",
+  "birth": "1998-06-24",
+  "age": 28,
+  "pos": 4,
+  "earnings": 378638,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $391066) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/planet",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/150961567",
+   "https://www.dota2protips.com/players/planet"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "rcy",
+  "nick": "RCY",
+  "team": "GamerLegion",
+  "name": "Francis Fundemera",
+  "country": "US",
+  "birth": "2006-06-04",
+  "age": 20,
+  "pos": 2,
+  "earnings": 74059,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $86487) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/rcy",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/154974246",
+   "https://www.dota2protips.com/players/rcy"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tims",
+  "nick": "TIMS",
+  "team": "OG",
+  "name": "Timothy John Randrup",
+  "country": "PH",
+  "birth": "1997-07-04",
+  "age": 29,
+  "pos": 4,
+  "earnings": 1017083,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $1024000) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/tims",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/155494381",
+   "https://www.dota2protips.com/players/tims"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xinq",
+  "nick": "XinQ",
+  "team": "Vici Gaming",
+  "name": "Zhao Zixing",
+  "country": "CN",
+  "birth": "1998-07-06",
+  "age": 28,
+  "pos": 4,
+  "earnings": 2488342,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2500770) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/xinq",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/157475523",
+   "https://www.dota2protips.com/players/xinq"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 1988-07-06"
+  ]
+ },
+ {
+  "id": "fayde",
+  "nick": "Fayde",
+  "team": "GamerLegion",
+  "name": "Victor Zuev",
+  "country": "US",
+  "birth": "1999-08-01",
+  "age": 27,
+  "pos": 3,
+  "earnings": 91859,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $104287) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/fayde",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/160119017",
+   "https://www.dota2protips.com/players/fayde"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ysr-04e",
+  "nick": "YSR-04E",
+  "team": "Team Resilience",
+  "name": "Yang Shaohan",
+  "country": "CN",
+  "birth": "2000-05-05",
+  "age": 26,
+  "pos": 1,
+  "earnings": 411282,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $423710) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/erica",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/170896543",
+   "https://www.dota2protips.com/players/erika",
+   "https://liquipedia.net/dota2/Erika (via search snippet)"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)",
+   "cybersport page matched by nick, steam id differs/absent",
+   "YSR-04E = Erika/poyoyo"
+  ]
+ },
+ {
+  "id": "nothingtosay",
+  "nick": "NothingToSay",
+  "team": "Xtreme Gaming",
+  "name": "Cheng Jin Xiang",
+  "country": "MY",
+  "birth": "2000-12-21",
+  "age": 25,
+  "pos": 2,
+  "earnings": 2178045,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $2184962) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/nothingtosay",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/173978074",
+   "https://www.dota2protips.com/players/nothingtosay"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 2000-12-07"
+  ]
+ },
+ {
+  "id": "yuma",
+  "nick": "Yuma",
+  "team": "LGD Gaming",
+  "name": "Yuma Benjamin Langlet",
+  "country": "DE",
+  "birth": "2001-04-18",
+  "age": 25,
+  "pos": 1,
+  "earnings": 296758,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $309186) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/yuma",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/177203952",
+   "https://www.dota2protips.com/players/yuma"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country NI is Steam self-reported; real DE"
+  ]
+ },
+ {
+  "id": "speeed",
+  "nick": "Speeed",
+  "team": "GamerLegion",
+  "name": "Paul Bocchicchio",
+  "country": "US",
+  "birth": "1999-06-07",
+  "age": 27,
+  "pos": 5,
+  "earnings": 88289,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $100717) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/speeed",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/191362875",
+   "https://www.dota2protips.com/players/speeed"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ghost",
+  "nick": "Ghost",
+  "team": "GamerLegion",
+  "name": "Daniel Chan Kok Hong",
+  "country": "MY",
+  "birth": "1998-01-14",
+  "age": 28,
+  "pos": 1,
+  "earnings": 297572,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $310000) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/ghost5508",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/206642367",
+   "https://www.dota2protips.com/players/ghost"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "zzq",
+  "nick": "zzq",
+  "team": "Team Resilience",
+  "name": "Zhang Ziqiang",
+  "country": "CN",
+  "birth": "1997-11-01",
+  "age": 28,
+  "pos": 5,
+  "earnings": 78046,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $90474) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/zzq",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/249835593",
+   "https://www.dota2protips.com/players/zzq"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "mira",
+  "nick": "Mira",
+  "team": "Aurora Gaming",
+  "name": "Мирослав Колпаков",
+  "country": "UA",
+  "birth": "1999-11-03",
+  "age": 26,
+  "pos": 4,
+  "earnings": 5820825,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $5833253) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/miroslaw",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/256156323",
+   "https://www.dota2protips.com/players/mira"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "cybersport page matched by nick, steam id differs/absent"
+  ]
+ },
+ {
+  "id": "wisper",
+  "nick": "Wisper",
+  "team": "LGD Gaming",
+  "name": "Adrián Céspedes Dobles",
+  "country": "BO",
+  "birth": "2001-11-03",
+  "age": 24,
+  "pos": 3,
+  "earnings": 894593,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $907021) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/wisper",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/292921272",
+   "https://www.dota2protips.com/players/wisper"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "mikoto",
+  "nick": "Mikoto",
+  "team": "Aurora Gaming",
+  "name": "Rafli Fathur Rahman",
+  "country": "ID",
+  "birth": "2000-02-28",
+  "age": 26,
+  "pos": 2,
+  "earnings": 683018,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $695446) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/mikoto",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/301750126",
+   "https://www.dota2protips.com/players/mikoto"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "echozz",
+  "nick": "Echozz",
+  "team": "Team Resilience",
+  "name": "Xu Ziliang",
+  "country": "CN",
+  "birth": "2001-01-02",
+  "age": 25,
+  "pos": 2,
+  "earnings": 90239,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $102667) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/blood",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/315272623",
+   "https://www.dota2protips.com/players/echo"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ssnovv1",
+  "nick": "ssnovv1",
+  "team": "HULIGANI",
+  "name": "Илья Кондрашов",
+  "country": "RU",
+  "birth": "2004-02-22",
+  "age": 22,
+  "pos": 1,
+  "earnings": 20617,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $24075) minus TI 2026 share ($3458 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/ssnovv1",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/320017600",
+   "https://www.dota2protips.com/players/ssnovv1"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kaori",
+  "nick": "kaori",
+  "team": "Aurora Gaming",
+  "name": "Олег Медведок",
+  "country": "UA",
+  "birth": "2002-07-19",
+  "age": 24,
+  "pos": 5,
+  "earnings": 410499,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $422927) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/kaori",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/320219866",
+   "https://www.dota2protips.com/players/kaori"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "shiro",
+  "nick": "shiro",
+  "team": "Vici Gaming",
+  "name": "Guo Xuanang",
+  "country": "CN",
+  "birth": "2001-05-23",
+  "age": 25,
+  "pos": 1,
+  "earnings": 459723,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $472151) minus TI 2026 share ($12428 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/shiro-1",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/320252024",
+   "https://www.dota2protips.com/players/shiro"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth conflict: dota2protips says 2001-03-23"
+  ]
+ },
+ {
+  "id": "yopaj",
+  "nick": "Yopaj-",
+  "team": "OG",
+  "name": "Erin Jasper Ferrer",
+  "country": "PH",
+  "birth": "2001-08-26",
+  "age": 24,
+  "pos": 2,
+  "earnings": 327083,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $334000) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/yopaj",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/324277900",
+   "https://www.dota2protips.com/players/yopaj"
+  ],
+  "confidence": "high",
+  "notes": [
+   "input country AD is Steam self-reported; real PH"
+  ]
+ },
+ {
+  "id": "natsumi",
+  "nick": "Natsumi",
+  "team": "OG",
+  "name": "John Anthony Vargas",
+  "country": "PH",
+  "birth": "2001-08-08",
+  "age": 25,
+  "pos": 1,
+  "earnings": 210083,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $217000) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/natsumi",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/355168766",
+   "https://www.dota2protips.com/players/natsumi"
+  ],
+  "confidence": "medium",
+  "notes": [
+   "birth from dota2protips only (lower confidence)"
+  ]
+ },
+ {
+  "id": "ame",
+  "nick": "Ame",
+  "team": "Xtreme Gaming",
+  "name": "Wang Chunyu",
+  "country": "CN",
+  "birth": "1997-04-07",
+  "age": 29,
+  "pos": 1,
+  "earnings": 4481110,
+  "earnings_note": "approx: cybersport.ru total (11.2026, $4488027) minus TI 2026 share ($6917 = team prize/5); may include post-TI events Sep–Oct 2026",
+  "standin": false,
+  "src": [
+   "https://www.cybersport.ru/players/dota-2/ame",
+   "https://www.cybersport.ru/tournaments/dota-2/the-international-2026",
+   "https://api.opendota.com/api/players/898754153",
+   "https://www.dota2protips.com/players/ame"
+  ],
+  "confidence": "high"
+ }
+]

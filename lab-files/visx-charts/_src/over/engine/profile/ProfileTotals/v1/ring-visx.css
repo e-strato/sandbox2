@@ -1,3 +1,0 @@
-/* Лаба visx-charts — кольцо винрейта полосами Arc: цвет заливкой, не обводкой (цвета — как в ProfileTotals.css) */
-.pf-ring--visx .pf-ring__bg { fill: color-mix(in srgb, var(--c-text) 8%, transparent); stroke: none; }
-.pf-ring--visx .pf-ring { fill: var(--c-brand); stroke: none; }

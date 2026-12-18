@@ -1,0 +1,218 @@
+{
+  "_meta": {
+    "topic": "The International 2026 (TI15), Dota 2",
+    "demoNow": "2026-08-21T16:08:00+03:00",
+    "collected": "2026-11-03",
+    "openDotaLeagueId": 19719,
+    "conventions": "Время — МСК (UTC+3), если не указано иное. knownBy21_08: true — факт был известен к 21.08.2026 16:08 МСК; false — стал известен позже. confidence: high/medium/low.",
+    "warning": "Источники во многом расходятся (призовой, точное время старта). Liquipedia отдала 429 — не использована."
+  },
+
+  "basics": {
+    "officialName": { "value": "The International 2026 (TI15), Dota 2 World Championship", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true },
+    "dates": {
+      "overall": { "value": "13–23 августа 2026", "source": "https://www.gosugamers.net/dota2/news/78497-the-international-2026-direct-invites-regional-qualifier-slots-and-schedule-announced", "confidence": "high", "knownBy21_08": true },
+      "openQualifiers": { "value": "9–12 июня 2026", "source": "https://www.gosugamers.net/dota2/news/78497-the-international-2026-direct-invites-regional-qualifier-slots-and-schedule-announced", "confidence": "high", "knownBy21_08": true },
+      "regionalQualifiers": {
+        "value": { "China": "15–18 июня", "SouthAmerica": "15–19 июня", "SoutheastAsia": "19–23 июня", "Europe": "21–28 июня", "NorthAmerica": "24–26 июня" },
+        "source": "https://www.gosugamers.net/dota2/news/78497-the-international-2026-direct-invites-regional-qualifier-slots-and-schedule-announced", "confidence": "high", "knownBy21_08": true
+      },
+      "groupStageSwiss": { "value": "13–16 августа 2026 (Road to TI)", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true },
+      "eliminationRound": { "value": "16 августа 2026", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true },
+      "playoffs": { "value": "20–23 августа 2026 (финал — 23.08)", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true }
+    },
+    "city": { "value": "Шанхай, Китай", "source": "https://www.pandascore.co/blog/the-international-2026-dota2-guide", "confidence": "high", "knownBy21_08": true },
+    "venue": { "value": "Oriental Sports Center (Восточный спортивный центр), Шанхай — со зрителями", "source": "https://www.gosugamers.net/dota2/news/78497-the-international-2026-direct-invites-regional-qualifier-slots-and-schedule-announced", "confidence": "medium", "note": "esports.net называет Mercedes-Benz Arena; globalgameguide — что площадка группы не объявлена. Большинство источников — Oriental Sports Center.", "knownBy21_08": true },
+    "organizer": { "value": "Valve (при производстве PGL)", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "medium", "knownBy21_08": true },
+    "patch": { "value": "7.41e (вышел 30.07.2026 вместе с Summer Scrub); первый TI без граней (Facets убраны в 7.41, март 2026)", "source": "https://www.gosugamers.net/dota2/news/78889-dota-2-drops-patch-7-41e-supporter-bundles-fantasy-and-predictions-ahead-of-the-international-2026", "confidence": "high", "knownBy21_08": true },
+    "defendingChampion": { "value": "Team Falcons (TI 2025)", "source": "https://insider-gaming.com/team-spirit-win-historic-third-ti-at-the-international-2026-in-thrilling-grand-final/", "confidence": "high", "note": "hawk.live ошибочно пишет Team Spirit", "knownBy21_08": true },
+    "prizePool": {
+      "base": { "value": 1600000, "currency": "USD", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true },
+      "mechanism": { "value": "Без Battle Pass/Компендиума в классическом виде: 30% от продаж наборов поддержки (supporter/talent bundles, вышли 31.07) идут в фонд", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "medium", "note": "dota2.ru/esports.ru называют это «Компендиумом»", "knownBy21_08": true },
+      "milestones": [
+        { "date": "2026-08-05", "value": "> $2,5 млн", "source": "https://esports.ru/dota-2/news/the-international-2026-sobral-bolee-2-5-mln/", "confidence": "medium", "knownBy21_08": true },
+        { "date": "2026-08-13", "value": 2891577, "note": "за ~9 ч до старта, обогнал TI 2025 ($2 881 791)", "source": "https://dota2.ru/news/66551-prizovoj-fond-ti-2026-vyros-do-2-891-577-obognav-rezultat-ti-2025/", "confidence": "high", "knownBy21_08": true },
+        { "date": "2026-08-15", "value": "> $3 млн", "source": "https://esports.ru/dota-2/news/prizovoj-fond-ti-2026-dostig-3-mln/", "confidence": "high", "knownBy21_08": true }
+      ],
+      "asOf21_08": { "value": 3198623, "currency": "USD", "note": "цифра в статье esports.ru от 21.08 (≈ $3,2 млн — так же metaratings в расписании 21.08)", "source": "https://esports.ru/dota-2/news/rezultat-matcha-spirit-parivision-v-play-off-ti-2026/", "confidence": "medium", "knownBy21_08": true },
+      "final": { "value": 3906277, "currency": "USD", "note": "итог опубликован 02.09.2026; на $1 024 486 больше TI 2025. Другие цифры в сети: $2 837 730 (hawk.live, устаревший снимок), $3 342 000 (esports.ru), $3,25 млн (Insider Gaming) — разные моменты продаж", "source": "https://dota2.ru/news/67415-itogovyj-prizovoj-fond-ti-2026-sostavil-39-mln/", "confidence": "medium", "knownBy21_08": false }
+    },
+    "prizeDistribution": {
+      "percentages": { "value": { "1": 42.5, "2": 13.0, "3": 9.0, "4": 6.0, "5-6": 5.0, "7-8": 4.0, "9-13": 1.8, "14-15": 1.0, "16": 0.5 }, "note": "доли вычислены из таблицы hawk.live (сумма = 100%); 42,5% за 1-е подтверждает dota2.ru", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "medium", "knownBy21_08": true },
+      "byPlace_hawk_on_2837730": {
+        "value": [
+          { "place": "1", "team": "Team Spirit", "usd": 1206006 },
+          { "place": "2", "team": "TEAM VISION (PARIVISION)", "usd": 368448 },
+          { "place": "3", "team": "Team Yandex", "usd": 255354 },
+          { "place": "4", "team": "BoomBoys (BetBoom Team)", "usd": 170275 },
+          { "place": "5-6", "team": "Nigma Galaxy, Team Liquid", "usd": 141876 },
+          { "place": "7-8", "team": "Iron Wing, Team Falcons", "usd": 113478 },
+          { "place": "9-13", "team": "Vici Gaming, Aurora, Team Resilience, GamerLegion, LGD Gaming", "usd": 51025 },
+          { "place": "14-15", "team": "Xtreme Gaming, OG", "usd": 28398 },
+          { "place": "16", "team": "HULIGANI", "usd": 14199 }
+        ],
+        "note": "суммы посчитаны hawk.live от устаревшего фонда $2 837 730; команды по местам 1–4 стали известны только 22–23.08",
+        "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "low", "knownBy21_08": false
+      },
+      "winnerPrizeFinal": { "value": 1660166, "note": "42,5% от $3 906 277. Insider Gaming пишет $1 426 422, esports.ru — $1,42 млн (Spirit) и $434 тыс. (PARIVISION) от фонда $3 342 000", "source": "https://dota2.ru/news/67415-itogovyj-prizovoj-fond-ti-2026-sostavil-39-mln/", "confidence": "medium", "knownBy21_08": false }
+    },
+    "champion": { "value": "Team Spirit — 3:2 TEAM VISION в гранд-финале 23.08; первый трёхкратный чемпион TI (Yatoro, Collapse)", "source": "https://www.gosugamers.net/dota2/news/79030-team-spirit-defeat-team-vision-to-win-the-international-2026-claim-third-aegis-of-champions", "confidence": "high", "knownBy21_08": false }
+  },
+
+  "format": {
+    "teams": { "value": 16, "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true },
+    "qualification": { "value": "7 прямых инвайтов (по сезону 2025–26) + 9 мест через региональные квалификации: Европа (Западная+Восточная объединены) 4, Китай 2, ЮВА 1, Северная Америка 1, Южная Америка 1", "source": "https://www.gosugamers.net/dota2/news/78497-the-international-2026-direct-invites-regional-qualifier-slots-and-schedule-announced", "confidence": "high", "knownBy21_08": true },
+    "groupStage": { "value": "Швейцарская система, 16 команд, все серии Bo3 (до 4 побед / 4 поражений; 5 раундов). 1–3 места — сразу в плей-офф; 4–13 — в раунд на вылет (Elimination Round); 14–16 — вылет", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "medium", "note": "«до 4 побед/поражений» выведено из таблицы (4-0, 4-1, 0-4)", "knownBy21_08": true },
+    "eliminationRound": { "value": "16.08: 10 команд, 5 серий Bo3 на вылет, 5 победителей — в плей-офф", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true },
+    "playoffs": { "value": "8 команд, double elimination (верхняя/нижняя сетка), все серии Bo3, гранд-финал Bo5", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high", "knownBy21_08": true },
+    "playoffRounds": { "value": ["20.08 — четвертьфиналы верхней сетки (UB QF)", "21.08 — 1-й раунд нижней сетки (LB R1, на вылет) + полуфиналы верхней (UB SF)", "22.08 — четвертьфиналы нижней (LB QF), финал верхней (UB F), полуфинал нижней (LB SF)", "23.08 — финал нижней (LB F) + гранд-финал Bo5"], "source": "https://esports.ru/dota-2/news/the-international-2026-raspisanie-matchej-plej-off-i-rezultaty/", "confidence": "high", "knownBy21_08": true },
+    "teamTagsChina": { "value": "Из-за запрета беттинг-спонсоров в Китае: PARIVISION → TEAM VISION, BetBoom Team → BoomBoys, 1w Team (бывший состав Tundra) → Iron Wing", "source": "https://esports.ru/dota-2/news/1win-vistupyat-na-ti2026-kak-iron-wing/", "confidence": "high", "knownBy21_08": true }
+  },
+
+  "teams": [
+    { "name": "TEAM VISION", "realName": "PARIVISION", "qualification": "Квалификация: Европа (2-й слот)", "groupWL": "4-0", "groupMaps": "8-2", "groupPlace": 1, "playoffEntry": "сразу в плей-офф", "roster": ["Satanic", "No[o]ne", "Noticed", "9Class", "Dukalis"], "finalPlace": "2", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "Team Liquid", "qualification": "Прямой инвайт (Западная Европа)", "groupWL": "4-1", "groupMaps": "9-5", "groupPlace": 2, "playoffEntry": "сразу в плей-офф", "finalPlace": "5-6", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "Nigma Galaxy", "qualification": "Квалификация: Европа (4-й, последний слот)", "groupWL": "4-1", "groupMaps": "8-2", "groupPlace": 3, "playoffEntry": "сразу в плей-офф", "finalPlace": "5-6", "source": "https://www.gosugamers.net/dota2/news/78696-nigma-galaxy-are-the-final-team-to-qualify-for-the-international-2026", "confidence": "high" },
+    { "name": "Team Spirit", "qualification": "Квалификация: Европа (1-й слот, 25.06)", "groupWL": "3-2", "groupMaps": "6-5", "groupPlace": 4, "playoffEntry": "Elimination Round: 2-1 Team Resilience", "roster": ["Yatoro", "Larl", "Collapse", "not me", "rue"], "finalPlace": "1", "source": "https://esports.ru/dota-2/news/team-spirit-proshli-na-the-international-2026/", "confidence": "high" },
+    { "name": "Iron Wing", "realName": "1w Team (бывший состав Tundra Esports)", "qualification": "Прямой инвайт (приглашена Tundra; состав продан 1win перед TI)", "groupWL": "3-2", "groupMaps": "8-6", "groupPlace": 5, "playoffEntry": "Elimination Round: 2-0 GamerLegion", "roster": ["Pure", "bzm", "33", "Ari", "Whitemon"], "finalPlace": "7-8", "source": "https://esports.ru/dota-2/news/1win-vistupyat-na-ti2026-kak-iron-wing/", "confidence": "high" },
+    { "name": "Team Falcons", "qualification": "Прямой инвайт (Западная Европа); действующий чемпион TI 2025", "groupWL": "3-2", "groupMaps": "8-7", "groupPlace": 6, "playoffEntry": "Elimination Round: 2-0 Vici Gaming", "finalPlace": "7-8", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "Aurora", "qualification": "Прямой инвайт (Восточная Европа)", "groupWL": "3-2", "groupMaps": "7-5", "groupPlace": 7, "playoffEntry": "Elimination Round: 0-2 BoomBoys — вылет 16.08", "finalPlace": "9-13", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "LGD Gaming", "qualification": "Квалификация: Южная Америка (южноамериканский состав под тегом LGD)", "groupWL": "3-2", "groupMaps": "7-6", "groupPlace": 8, "playoffEntry": "Elimination Round: 1-2 Team Yandex — вылет 16.08", "standIn": "Topson вместо TaiLung", "finalPlace": "9-13", "source": "https://www.gosugamers.net/dota2/news/78704-here-are-all-the-international-2026-qualifier-winners", "confidence": "high" },
+    { "name": "BoomBoys", "realName": "BetBoom Team", "qualification": "Прямой инвайт (Восточная Европа)", "groupWL": "2-3", "groupMaps": "5-7", "groupPlace": 9, "playoffEntry": "Elimination Round: 2-0 Aurora", "finalPlace": "4", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "Vici Gaming", "qualification": "Квалификация: Китай", "groupWL": "2-3", "groupMaps": "4-8", "groupPlace": 10, "playoffEntry": "Elimination Round: 0-2 Team Falcons — вылет 16.08", "finalPlace": "9-13", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "Team Yandex", "qualification": "Прямой инвайт (Восточная Европа)", "groupWL": "2-3", "groupMaps": "7-7", "groupPlace": 11, "playoffEntry": "Elimination Round: 2-1 LGD Gaming", "finalPlace": "3", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "Team Resilience", "qualification": "Квалификация: Китай", "groupWL": "2-3", "groupMaps": "7-6", "groupPlace": 12, "playoffEntry": "Elimination Round: 1-2 Team Spirit — вылет 16.08", "finalPlace": "9-13", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "GamerLegion", "qualification": "Квалификация: Северная Америка", "groupWL": "2-3", "groupMaps": "6-6", "groupPlace": 13, "playoffEntry": "Elimination Round: 0-2 Iron Wing — вылет 16.08", "finalPlace": "9-13", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "Xtreme Gaming", "qualification": "Прямой инвайт (Китай)", "groupWL": "1-4", "groupMaps": "3-8", "groupPlace": 14, "playoffEntry": "вылет в группе", "finalPlace": "14-15", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "OG", "qualification": "Квалификация: Юго-Восточная Азия", "groupWL": "1-4", "groupMaps": "2-9", "groupPlace": 15, "playoffEntry": "вылет в группе", "finalPlace": "14-15", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" },
+    { "name": "HULIGANI", "qualification": "Квалификация: Европа", "groupWL": "0-4", "groupMaps": "2-8", "groupPlace": 16, "playoffEntry": "вылет в группе", "finalPlace": "16", "source": "https://hawk.live/posts/the-international-2026-schedule-standings-results", "confidence": "high" }
+  ],
+  "_teamsNote": "groupWL/groupPlace/playoffEntry известны к 21.08 (группа закончилась 16.08). finalPlace для 1–6 мест — известны только после 21.08 (22–23.08). Для 7–16 — известны к 21.08 (Iron Wing и Falcons выбыли утром 21.08). Seed в плей-офф явно нигде не указан — пары UB QF см. bracket.",
+
+  "bracket": {
+    "groupHeadToHead": { "value": "15.08, группа: TEAM VISION 2:0 Team Spirit", "source": "https://esports.ru/dota-2/news/rezultat-matcha-parivision-team-spirit-v-gruppe-ti-2026/", "confidence": "high", "knownBy21_08": true },
+    "matches": [
+      { "date": "2026-08-20", "mskTime": "05:00", "round": "UB QF", "teamA": "Iron Wing", "teamB": "Team Spirit", "score": "0-2", "knownBy21_08": true },
+      { "date": "2026-08-20", "mskTime": "08:00", "round": "UB QF", "teamA": "TEAM VISION", "teamB": "BoomBoys", "score": "2-1", "knownBy21_08": true },
+      { "date": "2026-08-20", "mskTime": "11:00", "round": "UB QF", "teamA": "Team Liquid", "teamB": "Team Yandex", "score": "0-2", "knownBy21_08": true },
+      { "date": "2026-08-20", "mskTime": "14:00", "round": "UB QF", "teamA": "Nigma Galaxy", "teamB": "Team Falcons", "score": "2-1", "knownBy21_08": true },
+      { "date": "2026-08-21", "mskTime": "05:00", "round": "LB R1 (на вылет)", "teamA": "Iron Wing", "teamB": "BoomBoys", "score": "1-2", "note": "Iron Wing выбыли, 7–8 место (esports.ru 08:44 21.08)", "knownBy21_08": true },
+      { "date": "2026-08-21", "mskTime": "08:00", "round": "LB R1 (на вылет)", "teamA": "Team Liquid", "teamB": "Team Falcons", "score": "2-1", "note": "Falcons (чемпион TI 2025) выбыли, 7–8 место", "knownBy21_08": true },
+      { "date": "2026-08-21", "mskTime": "11:00 по сетке (фактически ~13:20)", "round": "UB SF", "teamA": "Team Spirit", "teamB": "TEAM VISION", "score": "1-2", "note": "в 16:08 МСК — идёт/завершается карта 3 при 1:1; итог 1:2 известен после 16:08", "knownBy21_08": "partial: 1:1 после двух карт" },
+      { "date": "2026-08-21", "mskTime": "14:00 по сетке (dota2.ru: 17:13)", "round": "UB SF", "teamA": "Team Yandex", "teamB": "Nigma Galaxy", "score": "2-1", "note": "в 16:08 МСК ещё не начат", "knownBy21_08": false },
+      { "date": "2026-08-22", "mskTime": "05:00", "round": "LB QF", "teamA": "Team Spirit", "teamB": "Team Liquid", "score": "2-0", "note": "Liquid 5–6", "knownBy21_08": false },
+      { "date": "2026-08-22", "mskTime": "08:00", "round": "LB QF", "teamA": "Nigma Galaxy", "teamB": "BoomBoys", "score": "1-2", "note": "Nigma 5–6", "knownBy21_08": false },
+      { "date": "2026-08-22", "mskTime": "11:00", "round": "UB F", "teamA": "Team Yandex", "teamB": "TEAM VISION", "score": "1-2", "knownBy21_08": false },
+      { "date": "2026-08-22", "mskTime": "14:00", "round": "LB SF", "teamA": "BoomBoys", "teamB": "Team Spirit", "score": "0-2", "note": "BoomBoys 4-е", "knownBy21_08": false },
+      { "date": "2026-08-23", "mskTime": "05:00", "round": "LB F", "teamA": "Team Yandex", "teamB": "Team Spirit", "score": "0-2", "note": "Yandex 3-и", "knownBy21_08": false },
+      { "date": "2026-08-23", "mskTime": "08:00", "round": "Grand Final (Bo5)", "teamA": "TEAM VISION", "teamB": "Team Spirit", "score": "2-3", "knownBy21_08": false }
+    ],
+    "matchesSource": "https://hawk.live/posts/the-international-2026-schedule-standings-results (время UTC, +3 = МСК); раунды — https://esports.ru/dota-2/news/the-international-2026-raspisanie-matchej-plej-off-i-rezultaty/",
+    "matchesConfidence": "high (счета), medium (время)",
+    "stateAt21_08_1608": {
+      "eliminated": [
+        { "team": "HULIGANI", "place": "16", "when": "группа, 13–16.08" },
+        { "team": "Xtreme Gaming", "place": "14-15", "when": "группа, 13–16.08" },
+        { "team": "OG", "place": "14-15", "when": "группа, 13–16.08" },
+        { "team": "Vici Gaming", "place": "9-13", "when": "Elimination Round, 16.08" },
+        { "team": "Aurora", "place": "9-13", "when": "Elimination Round, 16.08" },
+        { "team": "Team Resilience", "place": "9-13", "when": "Elimination Round, 16.08" },
+        { "team": "GamerLegion", "place": "9-13", "when": "Elimination Round, 16.08" },
+        { "team": "LGD Gaming", "place": "9-13", "when": "Elimination Round, 16.08" },
+        { "team": "Iron Wing", "place": "7-8", "when": "LB R1, 21.08 ~05:00–08:00" },
+        { "team": "Team Falcons", "place": "7-8", "when": "LB R1, 21.08 ~08:00–11:00" }
+      ],
+      "alive": ["TEAM VISION", "Team Spirit", "Team Yandex", "Nigma Galaxy", "Team Liquid (LB)", "BoomBoys (LB)"],
+      "live": "UB SF Team Spirit vs TEAM VISION, 1:1, карта 3",
+      "next": "UB SF Team Yandex vs Nigma Galaxy",
+      "confidence": "medium",
+      "note": "6 команд в борьбе — так же esports.ru 21.08"
+    },
+    "spiritVisionMaps21_08": {
+      "value": [
+        { "map": 1, "winner": "TEAM VISION", "kills": "28-20", "vision": "Satanic Nature's Prophet (12/2/12), No[o]ne Slark, Noticed Doom, 9Class Rubick, Dukalis Ogre Magi", "spirit": "Yatoro Terrorblade, Larl Ember Spirit, Collapse Night Stalker, not me Hoodwink, rue Undying", "knownBy21_08": true },
+        { "map": 2, "winner": "Team Spirit", "kills": "29-8", "spirit": "Yatoro Phantom Lancer, Larl Night Stalker (12/1/7), Collapse Doom, not me Clockwerk, rue Winter Wyvern", "vision": "Satanic Drow Ranger, No[o]ne Puck, Noticed Timbersaw, 9Class Dark Willow, Dukalis Undying", "knownBy21_08": true },
+        { "map": 3, "winner": "TEAM VISION", "duration": "46 мин", "vision": "Satanic Shadow Fiend (15/2/6), No[o]ne Ember Spirit, Noticed Doom, 9Class Dark Willow, Dukalis Mirana", "spirit": "Yatoro Sven, Larl Invoker, Collapse Underlord, not me Lion, rue Winter Wyvern", "note": "rue отобрал Аегис на 35-й мин", "knownBy21_08": "драфт — да (карта идёт), победитель — нет" }
+      ],
+      "source": "https://www.gosugamers.net/dota2/news/79020-team-vision-advance-to-upper-bracket-finals-at-ti-2026-with-victory-over-team-spirit",
+      "confidence": "medium"
+    }
+  },
+
+  "day21": {
+    "label": "Пятница, 21.08.2026 — второй день плей-офф",
+    "matches": [
+      { "mskTime": "05:00", "round": "LB R1, Bo3, на вылет", "match": "Iron Wing vs BoomBoys", "result": "1-2" },
+      { "mskTime": "08:00", "round": "LB R1, Bo3, на вылет", "match": "Team Liquid vs Team Falcons", "result": "2-1" },
+      { "mskTime": "11:00", "round": "UB SF, Bo3", "match": "Team Spirit vs TEAM VISION (PARIVISION)", "result": "1-2", "note": "esports.ru (прогноз): старт 13:20 МСК — сдвиг из-за затянувшихся серий" },
+      { "mskTime": "14:00", "round": "UB SF, Bo3", "match": "Team Yandex vs Nigma Galaxy", "result": "2-1", "note": "dota2.ru: фактический старт 17:13" }
+    ],
+    "source": "https://cybersport.metaratings.ru/news/raspisanie-vtorogo-dnya-plei-off-the-international-2026-21-avgusta-645623/",
+    "confidence": "high (сетка), medium (факт. старт)",
+    "extraSources": ["https://esports.ru/dota-2/forecasts/ts-vs-vsn-21-08-2026-dota2/", "https://www.dota2.ru/esport/match/34646-team-yandex-vs-nigma-galaxy/"],
+    "otherNews21_08": { "value": "Cr1t- объявил о завершении карьеры после вылета с TI 2026 (Falcons)", "source": "https://esports.ru/dota-2/news/rezultat-matcha-spirit-parivision-v-play-off-ti-2026/", "confidence": "medium" }
+  },
+
+  "standins": [
+    { "team": "LGD Gaming", "in": "Topson (Topias Taavitsainen), мид", "out": "TaiLung (Santiago Agüero Gustavo), мид", "reason": "PGL и LGD отстранили TaiLung 09.08 за «нарушение спортивной честности» (бан на все турниры PGL); замену подтвердили в Weibo за 3 дня до TI", "source": "https://www.gosugamers.net/dota2/news/78935-topson-will-stand-in-for-lgd-gaming-at-the-international-2026", "confidence": "high", "knownBy21_08": true },
+    { "team": "PARIVISION (TEAM VISION)", "in": "Noticed (Evgeny Ignatenko), офлейн — в основу на постоянной основе 20.06.2026", "out": "SSS (в запас); DM ушёл в запас ещё в начале 2026", "reason": "ротация состава перед квалификацией, не стенд-ин", "source": "https://rdy.gg/en/dota2/news/parivision-bring-in-sss-while-dm-heads-to-the-bench", "confidence": "medium", "knownBy21_08": true },
+    { "team": "PARIVISION", "in": "RAMZES666 (гипотетически)", "out": "DM", "reason": "Высказывание на стриме 12.2025 «только перед Интом, если Димасик заболеет» — не реализовано", "source": "https://hawk.live/posts/ramzes666-revealed-the-condition-for-his-transfer-to-parivision", "confidence": "low", "knownBy21_08": true }
+  ],
+  "_standinsNote": "Других стенд-инов на основном этапе TI 2026 не найдено.",
+
+  "broadcast": {
+    "channels": { "value": "Официально — Twitch (dota2ti, dota2ti_2…; RU — 4 канала dota2ti_ru…), YouTube, Steam; языки: английский, русский, китайский, испанский", "source": "https://www.championat.ru/cybersport/news-6579596-the-international-2026-gde-smotret-translyacii-matchej-po-dota-2.html", "confidence": "medium", "knownBy21_08": true },
+    "ruProduction": { "value": "Студия-партнёр Valve для RU не найдена (в 12.2025 Valve объявила открытый поиск партнёров). Часть RU-кастеров работала удалённо из Алматы", "source": "https://dota2.ru/news/66627-russkoazycnye-kommentatory-ti-2026-stolknulis-s-problemami-s-elektricestvom-v-almaty/", "confidence": "medium", "knownBy21_08": true },
+    "ruTalents": { "value": ["Adekvat", "4ce", "Immersion", "gexsun", "Grayne", "Fng", "RodjER", "IbHUK", "Eiritel", "Maelstorm", "Cloud Fox", "Vasilisa", "Inmateoo", "Autodestruction", "Lex", "Megacreep", "Mortalles", "JAM", "KawaiiSocks", "Zais", "BLACKARXANGEL", "ArsZeeqq", "y0nd", "Smile", "CrystalMay"], "note": "ведущие — Eiritel, Vasilisa, Autodestruction (и NotInMyHouse по metaratings)", "source": "https://dota2.ru/news/66107-kto-budet-kommentirovat-the-international-2026-na-russkom-i-anglijskom-azykah/", "confidence": "high", "knownBy21_08": true },
+    "enTalents": { "value": ["Cap", "NatTea", "Wagamama", "Quinn", "Ephey", "Jenkins", "Tsunami", "syndereN", "Sheever", "MLPDotA", "Trent", "Lyrical", "TeaGuvnor", "Nomad", "Bkop", "lizZard", "iNSaNiA", "Gareth", "Fogged", "johnxfire", "SUNSfan", "ODPixel", "Gunnar", "rkryptic", "Lacoste", "SVG", "SabeRLighT-", "monkeys-forever", "SirActionSlacks", "WinteR", "Fly", "Reya", "PyrionFlax", "ZQuixotix"], "source": "https://dota2.ru/news/66107-kto-budet-kommentirovat-the-international-2026-na-russkom-i-anglijskom-azykah/", "confidence": "high", "knownBy21_08": true },
+    "viewership": {
+      "day1Peak": { "value": 804800, "note": "13.08; в 2,5 раза больше финала EWC 2026 по Dota 2 (325,9k); без китайских платформ", "source": "https://bo3.gg/dota2/news/the-first-day-of-the-international-2026-drew-nearly-2-5-times-more-viewers-than-the-ewc-2026-final", "confidence": "medium", "knownBy21_08": true },
+      "peakBy21_08": { "value": null, "note": "пик дня 20–21.08 / матча Spirit–Vision не найден (escharts 403)", "confidence": "low", "knownBy21_08": true },
+      "eventPeakFinal": { "value": 1790000, "note": "гранд-финал 23.08, Esports Charts, без Китая; 3-й результат в истории TI после 2021 (2,74M) и 2019 (1,97M); TI 2025 — 1,785M", "source": "https://cyberscore.live/en/news/esports-charts-ranks-the-international-2026-among-august-best/", "confidence": "medium", "knownBy21_08": false },
+      "qualifiersPeak": { "value": 216692, "note": "Европа, UB R3 Team Spirit vs Nigma Galaxy", "source": "https://escharts.com/news/international-2026-qualifiers-viewership", "confidence": "medium", "knownBy21_08": true }
+    }
+  },
+
+  "odds": {
+    "spiritVsVision_21_08": {
+      "bookmaker": "PARI (pari.ru)",
+      "value": { "Team Spirit": 2.70, "TEAM VISION": 1.47 },
+      "pick": "прогноз автора (Максим Коржавин) — победа PARIVISION за 1.47",
+      "matchStartMsk": "13:20",
+      "source": "https://esports.ru/dota-2/forecasts/ts-vs-vsn-21-08-2026-dota2/",
+      "confidence": "medium",
+      "note": "предматчевые; в «Победа 2» = TEAM VISION. Тоталы/форы не указаны",
+      "knownBy21_08": true
+    },
+    "yandexVsNigma_21_08": {
+      "bookmaker": "PARI",
+      "value": {
+        "Team Yandex win": 1.47, "Nigma Galaxy win": 2.70, "Yandex 2:0": 2.45,
+        "Yandex фора -15.5 фрагов": 1.85, "тотал карт >2.5": 1.93, "тотал карт <2.5": 1.77,
+        "Nigma фора +1.5 карт": 1.48, "Nigma фора -1.5 карт": 5.10,
+        "1-я карта > 48 мин": 2.15, "тотал убийств >121.5": 1.85,
+        "победитель турнира: Yandex": 3.90, "победитель турнира: Nigma": 15.00
+      },
+      "matchStartMsk": "14:00",
+      "source": "https://esports.ru/dota-2/news/stali-izvestny-koefficienty-na-match-yandex-so-nigma/",
+      "altSources": [
+        { "value": "esports.ru страница матча: П1 1.48 / П2 2.65", "source": "https://esports.ru/dota-2/forecasts/ty-vs-ngx-21-08-2026-dota2/" },
+        { "value": "Robinhood prediction market: Yandex 65¢ / Nigma 35¢", "source": "https://robinhood.com/us/en/prediction-markets/esports/events/nigma-galaxy-vs-team-yandex-aug-21-2026/" }
+      ],
+      "confidence": "high",
+      "knownBy21_08": true,
+      "publishedMsk": "21.08.2026 11:04"
+    }
+  },
+
+  "notFound": [
+    "Явный посев (seed) команд в плей-офф — только пары UB QF",
+    "Пик зрителей на 21.08 и на матче Spirit–Vision (escharts 403)",
+    "Студия/партнёр русскоязычного продакшена (BetBoom Streams/RuHub — не подтверждено)",
+    "Точная (утверждённая) таблица выплат по итоговому фонду — есть только % и сумма за 1-е",
+    "Точное время старта карт 1–3 Spirit–Vision; длительность карт 1–2",
+    "Тоталы/форы PARI на Spirit–Vision",
+    "Liquipedia — 429, не использована",
+    "Расхождение: gosugamers пишет, что Spirit после UB SF играют с BoomBoys, но hawk.live/esports.ru и сам gosugamers (79022) — LB QF Spirit vs Liquid 2:0"
+  ]
+}

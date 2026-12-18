@@ -1,8 +1,0 @@
-.mask8 { flex: none; display: inline-block; background: var(--c-text-2); -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
-.mask8.is-ct { background: var(--c-side-cs-ct); }
-.mask8.is-t { background: var(--c-side-cs-t); }
-.mask8.is-blue { background: var(--c-side-lol-blue); }
-.mask8.is-red { background: var(--c-side-lol-red); }
-.mask8.is-gold { background: var(--c-gold); }
-.feed8__at { color: var(--c-text-3); }
-.event-feed__row > .mask8 { margin-top: var(--space-2); }

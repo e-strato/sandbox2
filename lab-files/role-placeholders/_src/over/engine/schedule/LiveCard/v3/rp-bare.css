@@ -1,6 +1,0 @@
-/* Лаба role-placeholders: голова персонажа в карточке — без круга и подложки, как есть */
-.avatar.rp-bare { background: none; border-radius: 0; overflow: visible; }
-.avatar.rp-bare img { object-fit: contain; }
-/* Тон головы (дирижёр 15.12: «чёрно-белыми или серыми приглушёнными»): gray — ч/б, mute — ч/б и темнее, чтобы не спорить с фото */
-html[data-rp-tone='gray'] .avatar.rp-bare img { filter: grayscale(1); }
-html[data-rp-tone='mute'] .avatar.rp-bare img { filter: grayscale(1) brightness(0.55); }

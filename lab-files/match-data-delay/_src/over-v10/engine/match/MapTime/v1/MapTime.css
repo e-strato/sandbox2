@@ -1,6 +1,0 @@
-/* Плашку рисует .map-graph-now графика; здесь — только состояния. Два класса подряд — чтобы цвет состояния был сильнее цвета плашки */
-.map-time.map-time--at { color: var(--c-text-2); }
-.map-time.map-time--hold { white-space: nowrap; }
-.map-time.map-time--hold.is-warn { color: var(--c-gold); }
-.map-time.map-time--hold.is-bad { color: var(--c-danger); }
-.map-graph .map-time--hold > svg { position: static; flex: none; width: 12px; height: 12px; }

@@ -1,0 +1,183 @@
+{
+  "_meta": {
+    "league": "FISSURE Universe: Episode 7",
+    "opendotaLeagueId": 18633,
+    "collected": "2026-11-03",
+    "sourcesKey": {
+      "hawk": "https://hawk.live/posts/fissure-universe-episode-7-schedule-standings-results",
+      "dota2ru": "https://dota2.ru/esport/tournament/1077-fissure-universe-episode-7/",
+      "strafe": "https://www.strafe.com/news/read/fissure-universe-episode-7-group-stage-results-and-playoffs-schedule/",
+      "esportsru": "https://esports.ru/dota-2/news/fissure-universe-ep7-projdet-s-5-po-12-oktyabrya/",
+      "hawkGF": "https://hawk.live/posts/winner-fissure-universe-episode-7-grand-final-determined",
+      "opendota": "https://api.opendota.com/api/teams/{id}"
+    }
+  },
+  "basics": {
+    "name": { "value": "FISSURE Universe: Episode 7", "source": ["hawk", "dota2ru"], "confidence": "high" },
+    "dates": { "value": { "start": "2025-10-05", "end": "2025-10-12", "groupStage": "2025-10-05..2025-10-08", "playoffs": "2025-10-09..2025-10-12" }, "source": ["hawk", "dota2ru", "esportsru"], "confidence": "high" },
+    "type": { "value": "online, сервер Europe West", "source": ["hawk", "dota2ru"], "confidence": "high" },
+    "organizer": { "value": "FISSURE (Белград)", "source": ["dota2ru", "esportsru"], "confidence": "high" },
+    "broadcastPartnerRu": { "value": "BetBoom — генпартнёр русскоязычной трансляции", "source": ["esportsru"], "confidence": "high" },
+    "patch": { "value": null, "note": "не найдено", "confidence": "none" },
+    "prizePool": { "value": 250000, "currency": "USD", "source": ["hawk", "dota2ru", "esportsru"], "confidence": "high" },
+    "prizeDistribution": {
+      "value": [
+        { "place": "1", "usd": 125000 },
+        { "place": "2", "usd": 60000 },
+        { "place": "3", "usd": 30000 },
+        { "place": "4", "usd": 15000 },
+        { "place": "5-6", "usd": 10000, "each": true },
+        { "place": "7-14", "usd": 0 }
+      ],
+      "source": ["hawk", "dota2ru"], "confidence": "high"
+    },
+    "teamsCount": { "value": 14, "note": "10 в группах + 4 приглашены сразу в плей-офф", "source": ["hawk", "esportsru"], "confidence": "high" }
+  },
+  "format": {
+    "groupStage": {
+      "value": "2 группы по 5 команд, круговой турнир, все матчи Bo2 (возможна ничья 1:1). Из каждой группы в плей-офф выходят 2 лучших (верхняя сетка, UB QF), остальные 3 выбывают.",
+      "source": ["hawk", "dota2ru", "esportsru", "strafe"], "confidence": "high"
+    },
+    "pointsSystem": { "value": null, "note": "очковая система (3/1/0?) не найдена; в таблице hawk.live колонка «очки» = счёт по картам (напр. AVULUS 7-1)", "confidence": "none" },
+    "tiebreakers": { "value": "при равенстве за выходное место — тайбрейк-матч Bo3 (8 окт., 17:00 UTC, VP vs MOUZ)", "source": ["hawk", "strafe"], "confidence": "high" },
+    "playoffs": {
+      "value": "8 команд, double elimination; все матчи Bo3, гранд-финал Bo5; 4 приглашённых команды попадают сразу в UB QF против 4 вышедших из групп",
+      "source": ["hawk", "dota2ru", "esportsru"], "confidence": "high"
+    },
+    "directPlayoffInvites": { "value": ["Nigma Galaxy", "Team Liquid", "HEROIC", "Aurora Gaming"], "source": ["hawk", "dota2ru"], "confidence": "high" }
+  },
+  "groups": {
+    "_note": "record = W-D-L по сериям Bo2; maps = счёт по картам. hawk.live подписывает колонку «W/L/D», но по результатам матчей это W-D-L (проверено пересчётом).",
+    "A": {
+      "source": ["hawk", "strafe"], "confidence": "high",
+      "table": [
+        { "place": 1, "team": "AVULUS", "record": "3-1-0", "maps": "7-1", "status": "advanced (UB QF)" },
+        { "place": 2, "team": "1win Team", "record": "2-2-0", "maps": "6-2", "status": "advanced (UB QF)" },
+        { "place": 3, "team": "Runa Team", "record": "2-0-2", "maps": "4-4", "status": "eliminated (9-10)" },
+        { "place": 4, "team": "Apex Genesis", "record": "0-2-2", "maps": "2-6", "status": "eliminated (11-13)" },
+        { "place": 5, "team": "OG", "record": "0-1-3", "maps": "1-7", "status": "eliminated (14)" }
+      ]
+    },
+    "B": {
+      "source": ["hawk", "strafe"], "confidence": "high",
+      "table": [
+        { "place": 1, "team": "Team Yandex", "record": "2-2-0", "maps": "6-2", "status": "advanced (UB QF)" },
+        { "place": 2, "team": "MOUZ", "record": "2-1-1", "maps": "5-3", "status": "advanced (UB QF) после тайбрейка" },
+        { "place": 3, "team": "Virtus.pro", "record": "2-1-1", "maps": "5-3", "status": "eliminated (9-10) после тайбрейка" },
+        { "place": 4, "team": "L1ga Team", "record": "0-2-2", "maps": "2-6", "status": "eliminated (11-13)" },
+        { "place": 5, "team": "Yellow Submarine", "record": "0-2-2", "maps": "2-6", "status": "eliminated (11-13)" }
+      ]
+    },
+    "matches": {
+      "source": ["hawk"], "confidence": "high",
+      "list": [
+        { "date": "2025-10-05", "group": "A", "a": "AVULUS", "b": "OG", "score": "2-0" },
+        { "date": "2025-10-05", "group": "B", "a": "MOUZ", "b": "Yellow Submarine", "score": "2-0" },
+        { "date": "2025-10-05", "group": "A", "a": "Apex Genesis", "b": "Runa Team", "score": "0-2" },
+        { "date": "2025-10-05", "group": "B", "a": "Team Yandex", "b": "L1ga Team", "score": "1-1" },
+        { "date": "2025-10-05", "group": "A", "a": "1win Team", "b": "Apex Genesis", "score": "1-1" },
+        { "date": "2025-10-06", "group": "B", "a": "MOUZ", "b": "Team Yandex", "score": "0-2" },
+        { "date": "2025-10-06", "group": "A", "a": "AVULUS", "b": "1win Team", "score": "1-1" },
+        { "date": "2025-10-06", "group": "B", "a": "Virtus.pro", "b": "Yellow Submarine", "score": "2-0" },
+        { "date": "2025-10-06", "group": "A", "a": "Runa Team", "b": "OG", "score": "2-0" },
+        { "date": "2025-10-06", "group": "B", "a": "Virtus.pro", "b": "L1ga Team", "score": "2-0" },
+        { "date": "2025-10-07", "group": "A", "a": "1win Team", "b": "Runa Team", "score": "2-0" },
+        { "date": "2025-10-07", "group": "B", "a": "L1ga Team", "b": "MOUZ", "score": "0-2" },
+        { "date": "2025-10-07", "group": "A", "a": "1win Team", "b": "OG", "score": "2-0" },
+        { "date": "2025-10-07", "group": "B", "a": "Virtus.pro", "b": "MOUZ", "score": "1-1" },
+        { "date": "2025-10-07", "group": "A", "a": "AVULUS", "b": "Apex Genesis", "score": "2-0" },
+        { "date": "2025-10-07", "group": "B", "a": "Virtus.pro", "b": "Team Yandex", "score": "0-2" },
+        { "date": "2025-10-08", "group": "B", "a": "L1ga Team", "b": "Yellow Submarine", "score": "1-1" },
+        { "date": "2025-10-08", "group": "A", "a": "AVULUS", "b": "Runa Team", "score": "2-0" },
+        { "date": "2025-10-08", "group": "B", "a": "Yellow Submarine", "b": "Team Yandex", "score": "1-1" },
+        { "date": "2025-10-08", "group": "A", "a": "OG", "b": "Apex Genesis", "score": "1-1" },
+        { "date": "2025-10-08", "group": "B", "round": "Tiebreaker (Bo3, 17:00 UTC)", "a": "Virtus.pro", "b": "MOUZ", "score": "1-2" }
+      ]
+    }
+  },
+  "bracket": {
+    "_note": "Названия раундов и время — dota2.ru (время, вероятно, МСК). hawk.live даёт тот же счёт, но в UB QF пишет «Team Liquid 1-2 MOUZ» — по ходу сетки (MOUZ дальше в LB R1, Liquid в UB SF) верно dota2.ru: Liquid 2-1.",
+    "source": ["dota2ru", "hawk", "strafe"], "confidence": "high",
+    "matches": [
+      { "round": "UB QF", "date": "2025-10-09", "timeLocal": "11:20", "a": "Nigma Galaxy", "b": "Team Yandex", "score": "2-0", "winner": "Nigma Galaxy" },
+      { "round": "UB QF", "date": "2025-10-09", "timeLocal": "14:40", "a": "Team Liquid", "b": "MOUZ", "score": "2-1", "winner": "Team Liquid", "confidence": "medium-high", "note": "hawk.live: 1-2 (порядок/ошибка)" },
+      { "round": "UB QF", "date": "2025-10-09", "timeLocal": "19:40", "a": "HEROIC", "b": "1win Team", "score": "2-0", "winner": "HEROIC" },
+      { "round": "UB QF", "date": "2025-10-09", "timeLocal": "22:20", "a": "Aurora Gaming", "b": "AVULUS", "score": "2-0", "winner": "Aurora Gaming" },
+      { "round": "LB R1", "date": "2025-10-10", "timeLocal": "11:10", "a": "Team Yandex", "b": "MOUZ", "score": "0-2", "winner": "MOUZ" },
+      { "round": "LB R1", "date": "2025-10-10", "timeLocal": "14:50", "a": "1win Team", "b": "AVULUS", "score": "2-0", "winner": "1win Team" },
+      { "round": "UB SF", "date": "2025-10-10", "timeLocal": "18:20", "a": "Nigma Galaxy", "b": "Team Liquid", "score": "1-2", "winner": "Team Liquid" },
+      { "round": "UB SF", "date": "2025-10-10", "timeLocal": "22:05", "a": "HEROIC", "b": "Aurora Gaming", "score": "2-0", "winner": "HEROIC" },
+      { "round": "LB QF", "date": "2025-10-11", "timeLocal": "12:10", "a": "Aurora Gaming", "b": "MOUZ", "score": "0-2", "winner": "MOUZ" },
+      { "round": "LB QF", "date": "2025-10-11", "timeLocal": "14:50", "a": "Nigma Galaxy", "b": "1win Team", "score": "2-0", "winner": "Nigma Galaxy" },
+      { "round": "UB Final", "date": "2025-10-11", "timeLocal": "17:10", "a": "Team Liquid", "b": "HEROIC", "score": "1-2", "winner": "HEROIC" },
+      { "round": "LB SF", "date": "2025-10-11", "timeLocal": "20:40", "a": "MOUZ", "b": "Nigma Galaxy", "score": "2-0", "winner": "MOUZ" },
+      { "round": "LB Final", "date": "2025-10-12", "timeLocal": "15:20", "timeUTC_hawk": "12:00", "a": "Team Liquid", "b": "MOUZ", "score": "0-2", "winner": "MOUZ" },
+      { "round": "Grand Final (Bo5)", "date": "2025-10-12", "timeLocal": "19:10", "timeUTC_hawk": "16:00", "a": "HEROIC", "b": "MOUZ", "score": "3-1", "winner": "HEROIC", "source": ["dota2ru", "hawk", "hawkGF"] }
+    ]
+  },
+  "standings": {
+    "source": ["hawk", "dota2ru"], "confidence": "high",
+    "list": [
+      { "place": "1", "team": "HEROIC", "usd": 125000 },
+      { "place": "2", "team": "MOUZ", "usd": 60000 },
+      { "place": "3", "team": "Team Liquid", "usd": 30000 },
+      { "place": "4", "team": "Nigma Galaxy", "usd": 15000 },
+      { "place": "5-6", "team": "Aurora Gaming", "usd": 10000 },
+      { "place": "5-6", "team": "1win Team", "usd": 10000 },
+      { "place": "7-8", "team": "Team Yandex", "usd": 0 },
+      { "place": "7-8", "team": "AVULUS", "usd": 0 },
+      { "place": "9-10", "team": "Runa Team", "usd": 0 },
+      { "place": "9-10", "team": "Virtus.pro", "usd": 0 },
+      { "place": "11-13", "team": "Apex Genesis", "usd": 0 },
+      { "place": "11-13", "team": "L1ga Team", "usd": 0 },
+      { "place": "11-13", "team": "Yellow Submarine", "usd": 0 },
+      { "place": "14", "team": "OG", "usd": 0 }
+    ],
+    "mvp": { "value": null, "note": "MVP не найден ни в одном источнике", "confidence": "none" }
+  },
+  "teams": {
+    "list": [
+      { "name": "HEROIC", "entry": "invite → playoffs", "confidence": "high" },
+      { "name": "Team Liquid", "entry": "invite → playoffs", "confidence": "high" },
+      { "name": "Nigma Galaxy", "entry": "invite → playoffs", "confidence": "high" },
+      { "name": "Aurora Gaming", "entry": "invite → playoffs", "confidence": "high" },
+      { "name": "AVULUS", "entry": "group A", "opendotaId": 9498970, "confidence": "high" },
+      { "name": "1win Team", "entry": "group A", "confidence": "high" },
+      { "name": "Runa Team", "entry": "group A", "opendotaId": 9758040, "confidence": "high" },
+      { "name": "Apex Genesis", "entry": "group A", "opendotaId": 9381678, "confidence": "high" },
+      { "name": "OG", "entry": "group A", "confidence": "high" },
+      { "name": "Team Yandex", "entry": "group B", "confidence": "high" },
+      { "name": "MOUZ", "entry": "group B", "opendotaId": 9338413, "confidence": "high" },
+      { "name": "Virtus.pro", "entry": "group B", "confidence": "high" },
+      { "name": "L1ga Team", "entry": "group B", "opendotaId": 9303383, "confidence": "high" },
+      { "name": "Yellow Submarine", "entry": "group B", "opendotaId": 2576071, "confidence": "high" }
+    ],
+    "opendotaIds": {
+      "_source": "https://api.opendota.com/api/teams/{id} (запрос 2026-11-03)",
+      "9338413": { "name": "MOUZ", "tag": "MOUZ", "confidence": "high" },
+      "9498970": { "name": "AVULUS", "tag": "AVULUS", "confidence": "high" },
+      "9651185": { "name": "Wildcard", "tag": "WC", "confidence": "medium", "note": "Wildcard в списке 14 участников нет — вероятно, id другой команды/матча вне Ep7 или ошибочная привязка в OpenDota; проверить по матчам лиги" },
+      "9303383": { "name": "L1GA TEAM", "tag": "L1", "confidence": "high" },
+      "2576071": { "name": "Yellow Submarine", "tag": "YeS", "confidence": "high" },
+      "9381678": { "name": "Apex Genesis", "tag": "Apex", "confidence": "high" },
+      "9255039": { "name": "enjoy", "tag": "enj", "confidence": "medium", "note": "enjoy в списке участников нет; вероятно, OpenDota-id под которым играла одна из команд групп (стек без своего team id) — проверить составы" },
+      "9758040": { "name": "Runa Team", "tag": "RT", "confidence": "high", "note": "это НЕ Apex Genesis — Apex Genesis = 9381678" }
+    }
+  },
+  "standins": {
+    "list": [
+      { "team": "Nigma Galaxy", "out": "Amer \"Miracle-\" Al-Barkawi", "in": "Daniel \"Ghost\" Chan Kok Hong", "source": ["dota2ru"], "confidence": "medium", "note": "указано на странице турнира dota2.ru; второй источник не найден" },
+      { "team": "Team Liquid", "note": "новые игроки после решафла: Ace и tOfu (не стендины)", "source": ["hawkGF"], "confidence": "medium" }
+    ],
+    "rostersNote": "Составы на dota2.ru выглядят как актуальные на сегодня, а не на октябрь 2025 (напр. MOUZ, Liquid) — не использовать как составы турнира."
+  },
+  "notFound": [
+    "патч турнира",
+    "очковая система групп (сколько очков за победу/ничью) и правила тай-брейков кроме матча VP–MOUZ",
+    "MVP",
+    "счёт по картам гранд-финала и прочих серий",
+    "достоверные составы на октябрь 2025",
+    "почему в данных лиги есть Wildcard (9651185) и enjoy (9255039)",
+    "Liquipedia — 429, не обходили; dltv.org — 503; rdy.gg — 403"
+  ]
+}

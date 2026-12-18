@@ -1,7 +1,0 @@
-/* ЧЕРНОВИК для ui/ — ToursPage v13 (лаба games-calendar v10): кнопка «Прошедшие турниры» над прошлым месяцем, таблица прошедших, матчи дня — ссылками */
-.tournaments-page-past-btn { width: 100%; margin-bottom: var(--layout-widget-gap); }
-.tournaments-page-past-btn__n { color: var(--c-text-3); }
-.tournaments-page-past-tw { margin-bottom: var(--layout-widget-gap); }
-.tournaments-page-ml__a { display: block; margin: 0 calc(-1 * var(--space-8)); padding: 0 var(--space-8); border-radius: var(--radius-8); color: var(--c-text); text-decoration: none; }
-.tournaments-page-ml__a:hover { background: var(--w-white-6); }
-.tournaments-page-ml__a:focus-visible { outline: 2px solid var(--c-brand); outline-offset: -2px; }

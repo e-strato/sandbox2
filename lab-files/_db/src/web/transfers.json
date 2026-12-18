@@ -1,0 +1,274 @@
+[
+  {
+    "date": "2026-05-04", "approx": false,
+    "nick": "Wisper", "name": "Adrián Céspedes Dobles", "country": "Bolivia", "position": 3,
+    "from": "HEROIC", "to": null, "kind": "leave",
+    "note": "HEROIC распустили весь состав (Wisper, Thiolicor, Yuma, TaiLung, KJ)",
+    "source": "https://www.dota2protips.com/transfers", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-12", "approx": false,
+    "nick": "not me", "name": "Alexey Kosmynin", "country": "Russia", "position": 4,
+    "from": "Yellow Submarine", "to": "Team Spirit", "kind": "join",
+    "note": "Новый саппорт 4-й позиции, дебют на DreamLeague Season 29",
+    "source": "https://www.gosugamers.net/dota2/news/78418-team-spirit-sign-not-me-as-new-position-4-support", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-12", "approx": false,
+    "nick": "Panto", "name": "Nikita Balaganin", "country": "Russia", "position": 5,
+    "from": "Team Spirit", "to": null, "kind": "inactive",
+    "note": "Переведён в запас Team Spirit",
+    "source": "https://www.gosugamers.net/dota2/news/78418-team-spirit-sign-not-me-as-new-position-4-support", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-18", "approx": false,
+    "nick": "Panto", "name": "Nikita Balaganin", "country": "Russia", "position": 5,
+    "from": "Team Spirit", "to": "MOUZ", "kind": "loan",
+    "note": "Аренда; заменил завершившего карьеру Seleri, с MOUZ — слот на EWC 2026",
+    "source": "https://esports.ru/news/panto-prodolzhit-kareru-v-mouz/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-24", "approx": false,
+    "nick": "DM", "name": "Dmitry Dorokhin", "country": "Russia", "position": 3,
+    "from": "PARIVISION", "to": "Team Yandex", "kind": "join",
+    "note": "Был в запасе PARIVISION с февраля; занял место ушедшего в аренду Noticed",
+    "source": "https://dota2news.com/rosters/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-24", "approx": true,
+    "nick": "Noticed", "name": "Evgeny Ignatenko", "country": "Russia", "position": 3,
+    "from": "Team Yandex", "to": "PARIVISION", "kind": "loan",
+    "note": "Аренда (у SSS проблемы с визой); с ним PARIVISION выиграли 1win Essence I и DreamLeague S29",
+    "source": "https://esports.ru/news/noticed-stal-postoyannym-igrokom-parivision/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-26", "approx": false,
+    "nick": "Wisper", "name": "Adrián Céspedes Dobles", "country": "Bolivia", "position": 3,
+    "from": null, "to": "LGD Gaming", "kind": "join",
+    "note": "Весь экс-состав HEROIC (Yuma, TaiLung, Wisper, Thiolicor, KJ) подписан LGD Gaming",
+    "source": "https://dota2news.com/rosters/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-26", "approx": false,
+    "nick": "TaiLung", "name": null, "country": null, "position": 2,
+    "from": null, "to": "LGD Gaming", "kind": "join",
+    "note": "В составе экс-HEROIC",
+    "source": "https://dota2news.com/rosters/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-05-26", "approx": false,
+    "nick": "kaffs", "name": null, "country": null, "position": "coach",
+    "from": null, "to": "LGD Gaming", "kind": "coach",
+    "note": "Главный тренер LGD Gaming",
+    "source": "https://dota2news.com/rosters/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-01", "approx": false,
+    "nick": "Pure", "name": "Ivan Moskalenko", "country": "Russia", "position": 1,
+    "from": "Tundra Esports", "to": "1w Team", "kind": "join",
+    "note": "1win выкупили весь состав Tundra (Pure, bzm, 33, Ari, Whitemon + тренер MoonMeander)",
+    "source": "https://esports.ru/news/tundra-esports-pereshli-v-sostav-1win-team/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-01", "approx": false,
+    "nick": "bzm", "name": "Bozhidar Bogdanov", "country": "Bulgaria", "position": 2,
+    "from": "Tundra Esports", "to": "1w Team", "kind": "join",
+    "note": "Переход всего состава Tundra",
+    "source": "https://esports.gg/news/press-releases/1win-signs-full-tundra-roster-under-the-1win-team-banner/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-01", "approx": false,
+    "nick": "33", "name": "Neta Shapira", "country": "Israel", "position": 3,
+    "from": "Tundra Esports", "to": "1w Team", "kind": "join",
+    "note": "Капитан; переход всего состава Tundra",
+    "source": "https://esports.gg/news/press-releases/1win-signs-full-tundra-roster-under-the-1win-team-banner/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-01", "approx": false,
+    "nick": "Whitemon", "name": "Matthew Filemon", "country": "Indonesia", "position": 5,
+    "from": "Tundra Esports", "to": "1w Team", "kind": "join",
+    "note": "Переход всего состава Tundra",
+    "source": "https://esports.gg/news/press-releases/1win-signs-full-tundra-roster-under-the-1win-team-banner/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-01", "approx": false,
+    "nick": "MoonMeander", "name": "David Tan", "country": "USA", "position": "coach",
+    "from": "Tundra Esports", "to": "1w Team", "kind": "coach",
+    "note": "Тренер вместе с составом",
+    "source": "https://esports.gg/news/press-releases/1win-signs-full-tundra-roster-under-the-1win-team-banner/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-04", "approx": false,
+    "nick": "TORONTOTOKYO", "name": "Alexander Khertek", "country": "Russia", "position": 3,
+    "from": "OG", "to": null, "kind": "leave",
+    "note": "OG досрочно расторгли аренду из Aurora после двух месяцев",
+    "source": "https://www.gosugamers.net/dota2/news/78542-og-part-ways-with-torontotokyo-after-just-two-months", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-05", "approx": false,
+    "nick": "Raven", "name": "Marc Polo Fausto", "country": "Philippines", "position": 3,
+    "from": "Ivory", "to": "OG", "kind": "join",
+    "note": "Замена TORONTOTOKYO к EWC 2026 и отборочным на TI",
+    "source": "https://dota2news.com/rosters/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-08", "approx": false,
+    "nick": "No!ob", "name": "Tony Assaf", "country": null, "position": null,
+    "from": "Nigma Galaxy", "to": null, "kind": "leave",
+    "note": "Nigma Galaxy расстались с No!ob и rincyq за ~2 недели до отборочных на TI",
+    "source": "https://cybersport.metaratings.ru/news/nigma-galaxy-oficialno-rasstalas-s-no-ob-i-rincyq-622939/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-08", "approx": false,
+    "nick": "rincyq", "name": "Denys Bohushev", "country": "Ukraine", "position": null,
+    "from": "Nigma Galaxy", "to": null, "kind": "leave",
+    "note": "Был стендином Nigma Galaxy с января 2026",
+    "source": "https://cybersport.metaratings.ru/news/nigma-galaxy-oficialno-rasstalas-s-no-ob-i-rincyq-622939/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-08", "approx": false,
+    "nick": "SumaiL", "name": "Syed Sumail Hassan", "country": "Pakistan", "position": 1,
+    "from": null, "to": "Nigma Galaxy", "kind": "join",
+    "note": "Возвращение в Nigma (ушёл в марте 2026), теперь на 1-й позиции",
+    "source": "https://esports.ru/news/nigma-galaxy-podpisali-sumail/", "confidence": "high",
+    "earnings_usd": null, "age": 27
+  },
+  {
+    "date": "2026-06-08", "approx": false,
+    "nick": "lorenof", "name": "Artem Melnik", "country": "Ukraine", "position": 2,
+    "from": null, "to": "Nigma Galaxy", "kind": "join",
+    "note": "Новый мидер Nigma Galaxy",
+    "source": "https://gosugamers.net/dota2/news/78591-sumail-and-lorenof-join-nigma-galaxy-ahead-of-dota-2-ewc-and-ti-qualifiers", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-20", "approx": false,
+    "nick": "Noticed", "name": "Evgeny Ignatenko", "country": "Russia", "position": 3,
+    "from": "Team Yandex", "to": "PARIVISION", "kind": "join",
+    "note": "Аренда переведена в постоянный контракт перед отборочными на TI",
+    "source": "https://esports.ru/news/noticed-stal-postoyannym-igrokom-parivision/", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-20", "approx": false,
+    "nick": "SSS", "name": "Valery Lazarev", "country": "Russia", "position": 3,
+    "from": "PARIVISION", "to": null, "kind": "inactive",
+    "note": "Переведён в запас ради Noticed",
+    "source": "https://rdy.gg/en/dota2/news/parivision-bench-sss-sign-noticed-ahead-of-the-international-2026-qualifiers", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-06-20", "approx": false,
+    "nick": "Miposhka", "name": "Yaroslav Naidenov", "country": "Russia", "position": "coach",
+    "from": null, "to": "Team Spirit", "kind": "coach",
+    "note": "Экс-капитан вернулся тренером (вместе с MiLAN) на отборочные TI, EWC и TI",
+    "source": "https://www.gosugamers.net/dota2/news/78645-miposhka-returns-to-team-spirit-as-coach-ahead-of-ti-2026-european-qualifier", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-07-03", "approx": false,
+    "nick": "Emo", "name": null, "country": "China", "position": 2,
+    "from": "GLYPH", "to": "Yakult Brothers", "kind": "join",
+    "note": "Заменил Setsu на миду",
+    "source": "https://dota2news.com/rosters/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-07-14", "approx": false,
+    "nick": "yamich", "name": "Daniil Lazebny", "country": "Russia", "position": 4,
+    "from": "MOUZ", "to": null, "kind": "leave",
+    "note": "После провала MOUZ на EWC 2026",
+    "source": "https://hawk.live/posts/mouz-replaces-panto-midone-yamich-following-disappointing-performance-ewc", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-07-14", "approx": false,
+    "nick": "Panto", "name": "Nikita Balaganin", "country": "Russia", "position": 5,
+    "from": "MOUZ", "to": "Team Spirit", "kind": "inactive",
+    "note": "Аренда закончилась, вернулся в запас Team Spirit",
+    "source": "https://dota2news.com/rosters/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-07-16", "approx": false,
+    "nick": "Astini", "name": null, "country": null, "position": "coach",
+    "from": "Team Nemesis", "to": null, "kind": "leave",
+    "note": "Team Nemesis отпустили тренера и 4 игроков (rubikon155, 4nalog, Lelis, Yamsun)",
+    "source": "https://dota2news.com/rosters/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-07-24", "approx": false,
+    "nick": "Abed", "name": "Abed Azel Yusop", "country": "Philippines", "position": 2,
+    "from": "Virtus.pro", "to": "PlayTime", "kind": "join",
+    "note": "Заменил DarkMago (по крайней мере на Games of the Future)",
+    "source": "https://www.dota2protips.com/transfers", "confidence": "low",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-07-30", "approx": false,
+    "nick": "xiao8", "name": "Zhang Ning", "country": "China", "position": "coach",
+    "from": "Xtreme Gaming", "to": null, "kind": "leave",
+    "note": "Ушёл с поста тренера перед TI; по его словам — личное решение",
+    "source": "https://www.gosugamers.net/dota2/news/78890-lanm-replaces-xiao8-as-xtreme-gaming-s-coach-ahead-of-the-international-2026", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-07-30", "approx": false,
+    "nick": "LaNm", "name": "Zhang Zhicheng", "country": "China", "position": "coach",
+    "from": "Cloud Rising", "to": "Xtreme Gaming", "kind": "coach",
+    "note": "Главный тренер XG на TI 2026; Maps — ассистент",
+    "source": "https://www.gosugamers.net/dota2/news/78890-lanm-replaces-xiao8-as-xtreme-gaming-s-coach-ahead-of-the-international-2026", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-08-09", "approx": false,
+    "nick": "TaiLung", "name": null, "country": null, "position": 2,
+    "from": "LGD Gaming", "to": null, "kind": "inactive",
+    "note": "Отстранён от TI 2026 за нарушение соревновательной честности; PGL забанили навсегда",
+    "source": "https://ggscore.com/en/dota-2/news/80182-tailung-is-disqualified-from-the-international-2026-for-breaking-competitive-integrity", "confidence": "high",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-08-09", "approx": false,
+    "nick": "Topson", "name": "Topias Miikka Taavitsainen", "country": "Finland", "position": 2,
+    "from": null, "to": "LGD Gaming", "kind": "standin",
+    "note": "Стендин LGD на TI 2026 вместо TaiLung; часть источников даёт 10.08",
+    "source": "https://www.gosugamers.net/dota2/news/78935-topson-will-stand-in-for-lgd-gaming-at-the-international-2026", "confidence": "high",
+    "earnings_usd": null, "age": 28
+  },
+  {
+    "date": "2026-08-16", "approx": false,
+    "nick": "Xm", "name": "Guo Hongcheng", "country": "China", "position": 2,
+    "from": "Vici Gaming", "to": null, "kind": "leave",
+    "note": "Vici Gaming распустили состав (shiro, Xm, Bach, XinQ, y`) и тренера Yao",
+    "source": "https://dota2news.com/rosters/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  },
+  {
+    "date": "2026-08-16", "approx": false,
+    "nick": "XinQ", "name": "Zhao Zixing", "country": "China", "position": 4,
+    "from": "Vici Gaming", "to": null, "kind": "leave",
+    "note": "Роспуск состава Vici Gaming",
+    "source": "https://dota2news.com/rosters/", "confidence": "medium",
+    "earnings_usd": null, "age": null
+  }
+]

@@ -1,9 +1,0 @@
-/* ЧЕРНОВИК для ui/ — меню аватара v8: своё только у шапки «кто вошёл» (лаба account-menu v11) */
-.account-menu__me { display: flex; align-items: center; gap: var(--space-10); padding: var(--space-4) var(--space-4) var(--space-4); }
-.account-menu__av { position: relative; display: grid; flex: none; padding: 0; border: 0; border-radius: var(--radius-8); background: none; cursor: pointer; }
-.account-menu__av i { position: absolute; inset: 0; display: grid; place-items: center; border-radius: var(--radius-8); background: var(--w-black-60); color: var(--c-text); opacity: 0; transition: opacity var(--dur-150, .15s); }
-.account-menu__av:hover i, .account-menu__av:focus-visible i { opacity: 1; }
-.account-menu__av:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
-.account-menu__who { display: flex; flex-direction: column; min-width: 0; }
-.account-menu__who b { overflow: hidden; color: var(--c-text); font: var(--type-body-2-strong); text-overflow: ellipsis; white-space: nowrap; }
-.account-menu__who small { display: inline-flex; align-items: center; gap: var(--space-4); color: var(--c-text-3); font: var(--type-caption-1); }
