@@ -1,0 +1,43 @@
+[
+  { "game": "dota2", "players": ["saksa", "gh", "watson", "sumail"] },
+  {
+    "game": "cs2",
+    "players": ["zywoo_R_40", "m0nesy_L_40"],
+    "colors": [
+      [1, 0.835, 0.102],
+      [0.004, 0.745, 0.431]
+    ]
+  },
+  {
+    "game": "lol",
+    "players": ["faker_R_40", "chovy_L_40"],
+    "colors": [
+      [1, 0.188, 0.271],
+      [1, 0.773, 0.384]
+    ]
+  },
+  { "game": "dota2", "players": ["watson", "sumail"] },
+  {
+    "game": "dota2",
+    "players": ["watson", "sumail", "saksa", "gh"],
+    "lineup": "b"
+  },
+  {
+    "game": "cs2",
+    "players": ["zywoo_R_65", "m0nesy_L_65"],
+    "lineup": "b",
+    "colors": [
+      [1, 0.835, 0.102],
+      [0.004, 0.745, 0.431]
+    ]
+  },
+  {
+    "game": "lol",
+    "players": ["Faker", "Chovy"],
+    "lineup": "b",
+    "colors": [
+      [1, 0.188, 0.271],
+      [1, 0.773, 0.384]
+    ]
+  }
+]

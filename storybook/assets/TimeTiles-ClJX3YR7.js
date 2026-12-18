@@ -1,0 +1,1 @@
+import{j as i}from"./iframe-COH-EYE7.js";function t({text:e,struck:a,className:n}){return i.jsx("span",{className:["time-tiles","num",a&&"time-tiles--struck",n].filter(Boolean).join(" "),role:"img","aria-label":e,children:e.split("").map((r,s)=>r===":"?i.jsx("i",{"aria-hidden":!0,children:":"},s):i.jsx("span",{"aria-hidden":!0,children:r},s))})}export{t as T};

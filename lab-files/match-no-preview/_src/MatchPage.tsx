@@ -39,7 +39,7 @@ import { MapTeams } from '@/engine/match/MapTeams'
 import { MapDraft, GRAPH_SHOWN, type DraftPhase } from '@/engine/match/MapDraft'   // v37: драфт v2   // v35: стандартный драфт (лаба match-draft v9, 181-14 … 184-17)   // v34: блок команд движка v1 (171-4 … 178-11), вход в «Разбор»
 import { Razbor, RazborProvider, useRazbor } from '@/engine/match/Razbor'   // v34: сайдбар «Разбор» на месте правой колонки (180-13)
 import { EventLog } from '@/engine/match/EventLog'
-import { SeriesStats } from '@/engine/match/SeriesStats'
+import { SeriesStats } from '@/engine/match/SeriesStats/v3/SeriesStats'   // v3 — с «Превью серии»: v0 «Как сейчас»; подмена — в build.mjs
 import { MatchMedia } from '@/engine/match/MatchMedia'   // 26.11, 138-17 (лаба match-26 v48): медиа матча — под прогнозами
 import { statsStarted } from '@/match/data/stats'  // до матча — один прогноз «до серии» (лаба match-series-stats v28)
 import '@/engine/pages/Match/v38/MatchPage.css'   // вид — v38

@@ -1,0 +1,141 @@
+<!doctype html>
+<meta charset="utf-8" />
+<base href="./art/" />
+<title>GoatScout · Desktop art review</title>
+<link rel="stylesheet" href="./art.css" />
+<style>
+  body {
+    background: #0b0910;
+    color: white;
+    font: 16px system-ui;
+    margin: 32px auto;
+    width: 1080px;
+  }
+  button {
+    background: #292536;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+  }
+  #row {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    overflow: hidden;
+  }
+  #row button {
+    flex: none;
+    width: 200px;
+    height: 300px;
+    transition: width 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  #row button[aria-pressed="true"] {
+    width: 534px;
+  }
+  #row button:focus-visible {
+    outline: 3px solid #c9b8ff;
+    outline-offset: -3px;
+  }
+  #row button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 50%, #080611ee);
+  }
+  #row button strong {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+    right: 0;
+    color: white;
+    z-index: 1;
+    font-size: 15px;
+    transition: font-size 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  #row button[aria-pressed="true"] strong {
+    font-size: 24px;
+  }
+  nav {
+    display: flex;
+    gap: 10px;
+    margin: 16px 0 32px;
+  }
+  nav button {
+    padding: 10px 16px;
+    color: white;
+  }
+  figure {
+    display: inline-grid;
+    text-align: center;
+    margin: 6px;
+    gap: 10px;
+  }
+  figure img {
+    width: 140px;
+    background: #1c1a20;
+    border-radius: 8px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #row * {
+      transition: none !important;
+    }
+  }
+</style>
+<h1>GoatScout · Desktop review</h1>
+<div id="row"></div>
+<nav>
+  <button id="next">Next match →</button><button id="set">Switch A / B</button
+  ><a style="color: #c9b8ff; padding: 10px" href="review/layouts.png">Layouts</a
+  ><a style="color: #c9b8ff; padding: 10px" href="review/timers.png">Timers</a>
+</nav>
+<h2>Match states</h2>
+<section></section>
+<script type="module">
+  import { createStage, poses } from "./art.js";
+  const data = await (await fetch("./fixtures.json")).json();
+  const stage = createStage(),
+    row = document.querySelector("#row");
+  let active = 0,
+    handles = [],
+    alternate = false;
+  function select(i) {
+    active = i;
+    handles.forEach((h, k) => {
+      h.select(i === k);
+      row.children[k].setAttribute("aria-pressed", String(k === i));
+    });
+  }
+  function build() {
+    handles.forEach((h) => h.remove());
+    row.replaceChildren();
+    handles = (alternate ? [4, 5, 6] : [0, 1, 2]).map((index, i) => {
+      const b = document.createElement("button");
+      b.innerHTML =
+        "<strong>" +
+        ["Yandex vs Nigma", "Vitality vs Falcons", "T1 vs Gen.G"][i] +
+        "</strong>";
+      row.append(b);
+      b.onclick = () => select(i);
+      return stage.attach(b, data[index]);
+    });
+    select(active);
+  }
+  build();
+  document.querySelector("#next").onclick = () => select((active + 1) % 3);
+  document.querySelector("#set").onclick = () => {
+    alternate = !alternate;
+    build();
+  };
+  for (const name of poses) {
+    const f = document.createElement("figure");
+    f.innerHTML =
+      '<img alt="" src="mascot/' +
+      name +
+      '.webp"><figcaption>' +
+      name +
+      "</figcaption>";
+    document.querySelector("section").append(f);
+  }
+</script>

@@ -1054,6 +1054,17 @@
         "$ref": "../services/core/story-docs/id-57ec6ba99fe61088.json#/components/движок-турниры-таблица-tourstable-v2"
       }
     },
+    "движок-расписание-главные-матчи-topbanner-v5": {
+      "id": "движок-расписание-главные-матчи-topbanner-v5",
+      "name": "TopBanner",
+      "description": "Баннер «Главные матчи»: показывает матчи списка под ним. ‼️ Картинки — пример, люди выдуманные: баннеры делает Марат",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-854bdce1a8e75ac4.json#/components/движок-расписание-главные-матчи-topbanner-v5"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-854bdce1a8e75ac4.json#/components/движок-расписание-главные-матчи-topbanner-v5"
+      }
+    },
     "движок-расписание-значок-игры-gameicon-v1": {
       "id": "движок-расписание-значок-игры-gameicon-v1",
       "name": "GameIcon",
@@ -3619,17 +3630,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/engine-common-feedback-v1-feedback.json#/components/engine-common-feedback-v1-feedback"
-      }
-    },
-    "engine-schedule-topbanner-v5-topbanner": {
-      "id": "engine-schedule-topbanner-v5-topbanner",
-      "name": "TopBanner",
-      "description": "Баннер «Главные матчи»: показывает матчи списка под ним. ‼️ Картинки — пример, люди выдуманные: баннеры делает Марат",
-      "docgen": {
-        "$ref": "../services/core/docgen/engine-schedule-topbanner-v5-topbanner.json#/components/engine-schedule-topbanner-v5-topbanner"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/engine-schedule-topbanner-v5-topbanner.json#/components/engine-schedule-topbanner-v5-topbanner"
       }
     },
     "engine-tournament-formatbracket-v1-formatbracket": {

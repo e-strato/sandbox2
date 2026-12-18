@@ -40,6 +40,9 @@ import { Razbor, RazborProvider, useRazbor } from '@/engine/match/Razbor'   // v
 import { EventLog } from '@/engine/match/EventLog'
 import { SeriesStats } from '@/engine/match/SeriesStats'
 import { RightWidget } from './RightWidget'
+import { LinkedGraph } from './link'
+/** v23: события — в правой колонке, своей кнопки у графика нет */
+const V23 = document.body.dataset.v === 'v23'
 import { statsStarted } from '@/match/data/stats'  // до матча — один прогноз «до серии» (лаба match-series-stats v28)
 import '@/engine/pages/Match/v38/MatchPage.css'   // вид — v38
 import '@/engine/pages/Match/v39/MatchPage.css'   // планшет одной колонкой — v39
@@ -209,7 +212,7 @@ function MatchSeries({ s, now, tz, feed, onRetry, mapId, matchesHref, viewer, da
   const side = useSideSticky()   // 25.11, 112-5 (лаба header-stick v31): правая колонка — как на всех страницах движка
   const settings = (<>
     {tab !== 0 && !graphWait && <>
-    <Button variant="ghost" size="s" iconOnly className={'match-page-set__button match-page-log' + (log ? ' is-on' : '')} title={log ? t('pages:match.hideEvents') : t('pages:match.showEvents')} aria-label={t('pages:match.events')} aria-pressed={log} onClick={() => setLog((v) => !v)}><Icon name="list" /></Button>
+    {!V23 && <Button variant="ghost" size="s" iconOnly className={'match-page-set__button match-page-log' + (log ? ' is-on' : '')} title={log ? t('pages:match.hideEvents') : t('pages:match.showEvents')} aria-label={t('pages:match.events')} aria-pressed={log} onClick={() => setLog((v) => !v)}><Icon name="list" /></Button>}
     <Popover label={t('pages:match.graphSettings')} align="end" className="match-page-set" trigger={
       <Button variant="ghost" size="s" className="match-page-set__button" title={t('pages:match.graphSettings')} aria-label={t('pages:match.graphSettings')} icon="settings" />}>
       {/* v40 (лаба live-atoms 1B): слои графика — строками меню с галочкой у включённого (MenuRow), не системными флажками */}
@@ -249,7 +252,7 @@ function MatchSeries({ s, now, tz, feed, onRetry, mapId, matchesHref, viewer, da
             {fab && createPortal(settings, fab)}
             {tab === NO_MAP ? <Missing title={t('pages:match.mapMissing')} hint={t('pages:match.mapMissingHint', { id: mapId })} action={<Button variant="secondary" size="s" onClick={() => setTab(0)}>{t('pages:match.toSeries')}</Button>} />
               : tab === 0 && !dota ? <Missing title={t('pages:match.noGameStats')} hint={t('pages:match.noGameStatsHint')} action={null} />
-              : tab === 0 ? (own ? <SeriesStats state={state} /> : <section className="map"><div className="map__big"><p>{t('match:map.noTeams')}</p></div></section>) : noData ? <section className="map"><div className="map__big"><p>{t('match:map.noContract')}</p></div></section> : <MapTab state={state} case={mcase} layers={layers} Graph={MapGraph} Teams={MapTeams} Draft={(p) => <MapDraft {...p} case={mcase} />} onDraftPhase={setDraftPh} graphProps={{ step }} Side={log ? (p) => <EventLog {...p} /> : undefined} map={mapOf} />}
+              : tab === 0 ? (own ? <SeriesStats state={state} /> : <section className="map"><div className="map__big"><p>{t('match:map.noTeams')}</p></div></section>) : noData ? <section className="map"><div className="map__big"><p>{t('match:map.noContract')}</p></div></section> : <MapTab state={state} case={mcase} layers={layers} Graph={V23 ? LinkedGraph : MapGraph} Teams={MapTeams} Draft={(p) => <MapDraft {...p} case={mcase} />} onDraftPhase={setDraftPh} graphProps={{ step }} Side={log ? (p) => <EventLog {...p} /> : undefined} map={mapOf} />}
           </div>
           {tab === 0 && <MatchAbout s={s} />}   {/* 17.12 дирижёр: «О матче» — только на «О серии», на вкладках карт его нет */}
           </div>

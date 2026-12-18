@@ -1,0 +1,1 @@
+.transfers-list>.transfers__footer{display:grid;padding:var(--pad-block)}@media(min-width:1200px){.transfers-list--fill{display:flex;flex-direction:column}.transfers-list--fill>.transfers__body{flex:1 1 0;min-height:0}}

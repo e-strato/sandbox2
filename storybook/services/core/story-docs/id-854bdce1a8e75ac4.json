@@ -1,0 +1,543 @@
+{
+  "components": {
+    "движок-расписание-главные-матчи-topbanner-v5": {
+      "id": "движок-расписание-главные-матчи-topbanner-v5",
+      "name": "TopBanner",
+      "path": "./src/engine/schedule/TopBanner/v5/TopBanner.stories.tsx",
+      "import": "import { TopBanner } from './TopBanner';",
+      "stories": {
+        "движок-расписание-главные-матчи-topbanner-v5--all-games": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--all-games",
+          "name": "Три игры — лента",
+          "snippet": "const AllGames = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(ALL)}\n  />\n);",
+          "template": [
+            "const AllGames = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(ALL)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `ALL` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--filled-to-five": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--filled-to-five",
+          "name": "Во вкладке два матча — добрано до пяти",
+          "snippet": "const FilledToFive = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(CS.slice(0, 2))}\n    more={list(ALL).slice(2)}\n  />\n);",
+          "template": [
+            "const FilledToFive = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(CS.slice(0, 2))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "more",
+              "text": "\n    more={list(ALL).slice(2)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series",
+                "more"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `CS`, `ALL` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--pair": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--pair",
+          "name": "Всего два матча — обе раскрыты",
+          "snippet": "const Pair = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(CS.slice(0, 2))}\n  />\n);",
+          "template": [
+            "const Pair = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(CS.slice(0, 2))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `CS` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--one-game": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--one-game",
+          "name": "Одна игра, три матча — без повторов",
+          "snippet": "const OneGame = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(CS)}\n  />\n);",
+          "template": [
+            "const OneGame = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(CS)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `CS` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--single": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--single",
+          "name": "Один матч — широкая афиша",
+          "snippet": "const Single = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(CS.slice(0, 1))}\n  />\n);",
+          "template": [
+            "const Single = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(CS.slice(0, 1))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `CS` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--no-logos": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--no-logos",
+          "name": "Логотипов нет — полотнища пустые",
+          "snippet": "const NoLogos = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(CS, false)}\n  />\n);",
+          "template": [
+            "const NoLogos = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(CS, false)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `CS` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--timezone": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--timezone",
+          "name": "Другая зона показа",
+          "snippet": "const Timezone = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Asia/Tokyo\"\n    href={(s) => '#match-' + s.id}\n    series={[FAR]}\n  />\n);",
+          "template": [
+            "const Timezone = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Asia/Tokyo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={[FAR]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `FAR` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--delayed": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--delayed",
+          "name": "Старт задержали — новое время",
+          "snippet": "const Delayed = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={[DELAYED]}\n  />\n);",
+          "template": [
+            "const Delayed = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={[DELAYED]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `DELAYED` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--score-hidden": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--score-hidden",
+          "name": "Счёт скрыт — без «Решающей карты»",
+          "snippet": "const ScoreHidden = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(CS.slice(0, 1))}\n    spoil\n  />\n);",
+          "template": [
+            "const ScoreHidden = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(CS.slice(0, 1))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "spoil",
+              "text": "\n    spoil",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series",
+                "spoil"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `CS` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--empty": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--empty",
+          "name": "Матчей нет — блока нет",
+          "snippet": "const Empty = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={[]}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-расписание-главные-матчи-topbanner-v5--narrow": {
+          "id": "движок-расписание-главные-матчи-topbanner-v5--narrow",
+          "name": "Телефон — по одной",
+          "snippet": "const Narrow = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(ALL)}\n  />\n);",
+          "template": [
+            "const Narrow = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(ALL)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `list`, `ALL` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

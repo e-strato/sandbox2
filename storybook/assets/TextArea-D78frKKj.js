@@ -1,1 +1,0 @@
-import{j as m}from"./iframe-CyreZFw4.js";/* empty css                 */function u({value:a,onChange:e,label:t,placeholder:r,rows:o=5,maxLength:s,disabled:x,autoFocus:n}){return m.jsx("textarea",{className:"text-area","aria-label":t,placeholder:r,rows:o,maxLength:s,disabled:x,autoFocus:n,value:a,onChange:i=>e(i.target.value)})}export{u as T};

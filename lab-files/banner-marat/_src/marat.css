@@ -1,0 +1,6 @@
+/* Афиши Марата на нашем баннере: раскрытую не увеличиваем — обрезались метки в углах; знак игры белым — наш файл чёрный */
+.gs-desktop-art .top-banner2__card.is-on .top-banner2__img:has(.gs-art) { transform: none; }
+.gs-desktop-art .gs-art .discipline img { filter: brightness(0) invert(1); }
+/* метка турнира — словами и на узкой афише: «TI» непонятно */
+.gs-desktop-art .gs-art.is-game .ti-mark span { display: inline; }
+.gs-desktop-art .gs-art.is-game .ti-mark b { display: none; }

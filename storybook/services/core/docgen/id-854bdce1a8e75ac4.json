@@ -1,0 +1,234 @@
+{
+  "components": {
+    "движок-расписание-главные-матчи-topbanner-v5": {
+      "id": "движок-расписание-главные-матчи-topbanner-v5",
+      "path": "./src/engine/schedule/TopBanner/v5/TopBanner.stories.tsx",
+      "name": "TopBanner",
+      "description": "Баннер «Главные матчи»: показывает матчи списка под ним. ‼️ Картинки — пример, люди выдуманные: баннеры делает Марат",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TopBanner",
+        "exportName": "TopBanner",
+        "filePath": "src/engine/schedule/TopBanner/v5/TopBanner.tsx",
+        "props": {
+          "series": {
+            "name": "series",
+            "required": true,
+            "type": {
+              "name": "SeriesView[]",
+              "element": {
+                "name": "SeriesView"
+              }
+            },
+            "description": "Серии списка — уже после фильтров страницы",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+              }
+            ]
+          },
+          "more": {
+            "name": "more",
+            "required": false,
+            "type": {
+              "name": "SeriesView[]",
+              "element": {
+                "name": "SeriesView"
+              }
+            },
+            "description": "Чем добрать до пяти афиш: остальные матчи того же фильтра — из вкладок «Live» и «Скоро»",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "«Сейчас» страницы, мс",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+              }
+            ]
+          },
+          "timezone": {
+            "name": "timezone",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Зона показа из входа (ScheduleView.timezone)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+              }
+            ]
+          },
+          "spoil": {
+            "name": "spoil",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "«Скрывать счёт»: афиша не выдаёт равный счёт и события матча",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "(s: SeriesView) => string | undefined"
+            },
+            "description": "Адрес серии; нет — афиша не нажимается",
+            "defaultValue": null,
+            "parent": {
+              "name": "TopBannerProps",
+              "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/TopBanner/v5/TopBanner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "series": {
+          "name": "series",
+          "description": "Серии списка — уже после фильтров страницы",
+          "type": {
+            "required": true,
+            "raw": "SeriesView[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SeriesView"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView[]"
+            }
+          }
+        },
+        "more": {
+          "name": "more",
+          "description": "Чем добрать до пяти афиш: остальные матчи того же фильтра — из вкладок «Live» и «Скоро»",
+          "type": {
+            "required": false,
+            "raw": "SeriesView[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SeriesView"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "«Сейчас» страницы, мс",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "timezone": {
+          "name": "timezone",
+          "description": "Зона показа из входа (ScheduleView.timezone)",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "spoil": {
+          "name": "spoil",
+          "description": "«Скрывать счёт»: афиша не выдаёт равный счёт и события матча",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "Адрес серии; нет — афиша не нажимается",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(s: SeriesView) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(s: SeriesView) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

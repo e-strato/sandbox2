@@ -10,6 +10,7 @@
  *  — двойной клик по шапке: развёрнут только этот, двойной ещё раз — как было.
  *  v17 — в фактах сегмент «Факты · События»: события карты, открытой на странице (на «О серии» — текущей). До старта событий нет — нет и сегмента.
  *  v22 — свернули все виджеты — страница матча расширяется, а каждая шапка сжимается до своей иконки (48 × 48, поле 12, между блоками 12, на тех же местах). Нажал на блок — колонка вернулась, этот виджет развёрнут. На планшете и телефоне — строкой.
+ *  v23 — v22 и «Факты · События» из v17; кнопки списка событий у графика нет, список в колонке связан с графиком (link.tsx).
  *  Кнопки — стандартные Button; значки — как на Маке, одной семьёй. */
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from 'react'
 import { Button } from '@/atoms/Button'
@@ -25,6 +26,7 @@ import type { MatchState, Viewer } from '@/match/state'
 import { EnginePredictions } from './EnginePredictions'
 import { Draft } from './Draft'
 import { FACTS, type Fact } from './facts'
+import { useGraphLink } from './link'
 import './RightWidget.css'
 
 const V = document.body.dataset.v ?? ''
@@ -46,11 +48,11 @@ function Facts({ facts, fresh }: { facts: Fact[]; fresh: boolean }) {
 
 /** v17: факты серии и события карты */
 function FactsEvents({ state, map, children }: { state: MatchState; /** карта страницы; нет — текущая или последняя */ map?: number; children: ReactNode }) {
-  const [tab, setTab] = useState<'facts' | 'ev'>('facts'), c = mapOf(state, map), now = useMapNow(state, c.done ? c.t : undefined)
+  const [tab, setTab] = useState<'facts' | 'ev'>('facts'), c = mapOf(state, map), link = useGraphLink(), now = useMapNow(state, c.done ? c.t : undefined)
   const n = map ?? [1, 2, 3, 4, 5].find((i) => mapOf(state, i).map === c.map)
   return <>
     <Segment fill className="sc-seg" aria-label="Факты и события" value={tab} onChange={setTab} options={[{ value: 'facts', label: 'Факты' }, { value: 'ev', label: n ? `События · Map ${n}` : 'События' }]} />
-    {tab === 'facts' ? children : <EventLog map={c.map} now={now} />}
+    {tab === 'facts' ? children : <EventLog map={c.map} now={link?.now ?? now} moment={link?.moment} onMoment={link?.onMoment} />}
   </>
 }
 
@@ -66,7 +68,7 @@ const press = (o: Id[], id: Id) => (o.includes(id) ? without(o, id) : [id, ...o]
 
 export function RightWidget({ state, viewer, pred, pageLive, cur, map }: { state: MatchState; viewer: Viewer; /** идут прогнозы */ pred: boolean; /** подробный пример: есть драфт */ pageLive: boolean; cur: number; /** открытая вкладка карты */ map?: number }) {
   const live = state === 'live' || state === 'live12', fresh = live && isNew(), base = FACTS[live ? 'live' : state] ?? [], facts = fresh ? [NEW, ...base] : base
-  const events = V === 'v17' && (live || state === 'post')
+  const events = (V === 'v17' || V === 'v23') && (live || state === 'post')
   const [draftFull, setDraftFull] = useState(false)
   const list: W[] = []
   if (pred) list.push({ id: 'pred', title: 'Прогнозы', icon: 'wd-percent', tone: 'purple', body: <EnginePredictions state={state} /> })
@@ -83,16 +85,19 @@ export function RightWidget({ state, viewer, pred, pageLive, cur, map }: { state
     const solo = was.length === 1 && was[0] === id
     if (solo) { setOpen(back.current ?? was); back.current = null } else { back.current = was; setOpen([id]) }
   }
+  /** v22: свернули последний нажатием на шапку — блоки встают не сразу: второму клику двойного нужна эта шапка */
+  const [wait, setWait] = useState(false)
+  useEffect(() => { if (!wait) return; const t = setTimeout(() => setWait(false), 300); return () => clearTimeout(t) }, [wait])
   const click = (e: MouseEvent, id: Id) => {
-    if (e.detail === 2) return only(before.current, id)
-    before.current = open; setOpen(press(open, id))
+    if (e.detail === 2) { setWait(false); return only(before.current, id) }
+    const next = press(open, id); before.current = open; setWait(!next.length); setOpen(next)
   }
   useLayoutEffect(() => {
     const el = box.current; if (!el) return
     const f = () => { if (matchMedia('(min-width: 1200px)').matches && el.scrollHeight > el.clientHeight + 1) setOpen((o) => { const old = o.slice(1), x = old.filter((i) => i !== 'facts').pop() ?? old.pop(); return x ? without(o, x) : o }) }
     f(); addEventListener('resize', f); return () => removeEventListener('resize', f)
   }, [open])
-  if (V === 'v22' && !open.length) return (
+  if ((V === 'v22' || V === 'v23') && !open.length && !wait) return (
     <nav className="sc sc-rail" aria-label="Виджеты матча">
       {list.map((w) => <button key={w.id} type="button" className="sc-rail__b" style={{ '--widget-tone': WIDGET_TONE[w.tone] } as CSSProperties} title={w.title} aria-label={'Развернуть — ' + w.title} onClick={() => { back.current = null; setOpen([w.id]) }}><span className="sc-rail__i"><WidgetIcon name={w.icon} tone={w.tone} />{w.dot && <LiveDot />}</span></button>)}
     </nav>

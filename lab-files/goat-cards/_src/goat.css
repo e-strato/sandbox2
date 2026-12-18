@@ -1,0 +1,5 @@
+/* Козёл — в верхней половине панели, время и подпись — снизу, поверх него (review/timers.png Марата) */
+.live-card-st.is-goat { overflow: hidden; }
+.live-card-st.is-goat .live-card-st__body { justify-content: flex-end; z-index: 1; }
+.live-card-st.is-goat .live-card-st__graph { z-index: -1; }
+.live-card-st.is-goat .live-card-st__lg { position: absolute; top: 0; left: 0; margin: 0; }
