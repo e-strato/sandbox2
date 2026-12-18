@@ -2,7 +2,7 @@
 window.SITEMAP = [
  {
   "id": "schedule",
-  "name": "Матчи",
+  "name": "Matches",
   "sub": "главная",
   "file": "schedule-engine",
   "ver": "v11",
@@ -346,7 +346,7 @@ window.SITEMAP = [
  },
  {
   "id": "match",
-  "name": "Матч",
+  "name": "Match",
   "sub": "",
   "file": "match-engine",
   "ver": "v37",
@@ -820,7 +820,7 @@ window.SITEMAP = [
  },
  {
   "id": "tournaments",
-  "name": "Турниры",
+  "name": "Tournaments",
   "sub": "",
   "file": "tournaments-engine",
   "ver": "v13",
@@ -1014,7 +1014,7 @@ window.SITEMAP = [
  },
  {
   "id": "tournament",
-  "name": "Турнир",
+  "name": "Tournament",
   "sub": "",
   "file": "tournament-engine",
   "ver": "v7",
@@ -1255,7 +1255,7 @@ window.SITEMAP = [
  },
  {
   "id": "team",
-  "name": "Команда",
+  "name": "Team",
   "sub": "",
   "file": "team-engine",
   "ver": "v2",
@@ -1505,7 +1505,7 @@ window.SITEMAP = [
  },
  {
   "id": "player",
-  "name": "Игрок",
+  "name": "Player",
   "sub": "",
   "file": "player-engine",
   "ver": "v2",
@@ -1734,7 +1734,7 @@ window.SITEMAP = [
  },
  {
   "id": "hero",
-  "name": "Герой",
+  "name": "Hero",
   "sub": "",
   "file": "hero-engine",
   "ver": "v2",
@@ -1943,7 +1943,7 @@ window.SITEMAP = [
  },
  {
   "id": "profile",
-  "name": "Профиль",
+  "name": "Profile",
   "sub": "",
   "file": "profile-engine",
   "ver": "v1",
@@ -2132,7 +2132,7 @@ window.SITEMAP = [
  },
  {
   "id": "players",
-  "name": "Все игроки",
+  "name": "Players",
   "sub": "список",
   "file": "players-list-engine",
   "ver": "v2",
@@ -2165,7 +2165,7 @@ window.SITEMAP = [
  },
  {
   "id": "teams",
-  "name": "Все команды",
+  "name": "Teams",
   "sub": "список",
   "file": "teams-list-engine",
   "ver": "v2",
@@ -2198,7 +2198,7 @@ window.SITEMAP = [
  },
  {
   "id": "heroes",
-  "name": "Все герои",
+  "name": "Heroes",
   "sub": "список",
   "file": "heroes-list-engine",
   "ver": "v1",
@@ -2253,7 +2253,7 @@ window.SITEMAP = [
  },
  {
   "id": "login",
-  "name": "Вход",
+  "name": "Login",
   "sub": "Telegram",
   "file": "login-engine",
   "ver": "v2",

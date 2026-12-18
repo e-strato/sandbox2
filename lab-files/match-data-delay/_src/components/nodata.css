@@ -1,0 +1,7 @@
+/* «Нет данных» — как пауза: тот же вид, другой значок; дольше 2 минут — красный */
+.match-score--nodata { display: inline-flex; align-items: center; gap: var(--space-8); }
+.match-score__nodata { display: inline-flex; color: var(--c-gold); }
+.match-score--nodata.is-lost .match-score__nodata { color: var(--c-danger); }
+.map-time.map-time--nodata, .map-time.map-time--delay { color: var(--c-gold); white-space: nowrap; }
+.map-time.map-time--lost { color: var(--c-danger); white-space: nowrap; }
+.map-graph .map-time--delay > svg, .map-graph .map-time--nodata > svg, .map-graph .map-time--lost > svg { position: static; flex: none; width: 12px; height: 12px; }

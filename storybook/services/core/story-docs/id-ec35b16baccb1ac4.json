@@ -1,0 +1,81 @@
+{
+  "components": {
+    "архив-движок-общие-трансферы-transfers-v3": {
+      "id": "архив-движок-общие-трансферы-transfers-v3",
+      "name": "Transfers",
+      "path": "./src/engine/common/Transfers/v3/Transfers.stories.tsx",
+      "import": "import { Transfers } from './Transfers';",
+      "stories": {
+        "архив-движок-общие-трансферы-transfers-v3--все": {
+          "id": "архив-движок-общие-трансферы-transfers-v3--все",
+          "name": "Все",
+          "snippet": "const Все = () => <Transfers />;",
+          "template": [
+            "const Все = () => <Transfers",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-трансферы-transfers-v3--повысотеокна": {
+          "id": "архив-движок-общие-трансферы-transfers-v3--повысотеокна",
+          "name": "По высоте окна · 14 строк",
+          "snippet": "const ПоВысотеОкна = () => <Transfers limit={14} />;",
+          "template": [
+            "const ПоВысотеОкна = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": " limit={14}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "limit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Список турниров: строк по высоте окна — все сразу, без «Показать ещё» (329-14)"
+        },
+        "архив-движок-общие-трансферы-transfers-v3--команда": {
+          "id": "архив-движок-общие-трансферы-transfers-v3--команда",
+          "name": "Команда",
+          "snippet": "const Команда = () => <Transfers team=\"team-spirit\" />;",
+          "template": [
+            "const Команда = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

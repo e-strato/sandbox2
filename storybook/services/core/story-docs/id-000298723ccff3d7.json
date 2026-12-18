@@ -487,6 +487,205 @@
             },
             "\n  />\n);"
           ]
+        },
+        "движок-страницы-матч-v42--paused": {
+          "id": "движок-страницы-матч-v42--paused",
+          "name": "GoatScout · пауза",
+          "snippet": "const Paused = () => <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />;",
+          "template": [
+            "const Paused = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...snap('paused')` could not be resolved statically."
+        },
+        "движок-страницы-матч-v42--stale": {
+          "id": "движок-страницы-матч-v42--stale",
+          "name": "GoatScout · данные отстают",
+          "snippet": "const Stale = () => <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />;",
+          "template": [
+            "const Stale = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Связь во время карты — в счёте и на графике; плашки FeedBar нет",
+          "warning": "Incomplete snippet: `...snap('stale')` could not be resolved statically."
+        },
+        "движок-страницы-матч-v42--offline": {
+          "id": "движок-страницы-матч-v42--offline",
+          "name": "GoatScout · нет данных",
+          "snippet": "const Offline = () => <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />;",
+          "template": [
+            "const Offline = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...snap('offline')` could not be resolved statically."
+        },
+        "движок-страницы-матч-v42--missing-gold": {
+          "id": "движок-страницы-матч-v42--missing-gold",
+          "name": "GoatScout · нет золота",
+          "snippet": "const MissingGold = () => (\n  <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />\n);",
+          "template": [
+            "const MissingGold = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...snap('missing_gold')` could not be resolved statically."
+        },
+        "движок-страницы-матч-v42--cancelled": {
+          "id": "движок-страницы-матч-v42--cancelled",
+          "name": "GoatScout · отменён без победителя",
+          "snippet": "const Cancelled = () => <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />;",
+          "template": [
+            "const Cancelled = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...snap('cancelled')` could not be resolved statically."
+        },
+        "движок-страницы-матч-v42--postponed-no-date": {
+          "id": "движок-страницы-матч-v42--postponed-no-date",
+          "name": "GoatScout · перенесён без даты",
+          "snippet": "const PostponedNoDate = () => (\n  <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />\n);",
+          "template": [
+            "const PostponedNoDate = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...snap('postponed_unknown_date')` could not be resolved statically."
         }
       }
     }

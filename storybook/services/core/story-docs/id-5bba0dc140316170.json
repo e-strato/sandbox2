@@ -1,0 +1,173 @@
+{
+  "components": {
+    "архив-движок-страницы-tournament-v10": {
+      "id": "архив-движок-страницы-tournament-v10",
+      "name": "TournamentPage",
+      "path": "./src/engine/pages/Tournament/v10/TournamentPage.stories.tsx",
+      "import": "import { TournamentPage } from './TournamentPage';",
+      "stories": {
+        "архив-движок-страницы-tournament-v10--universe": {
+          "id": "архив-движок-страницы-tournament-v10--universe",
+          "name": "Universe Ep. 7 · прошёл",
+          "snippet": "const Universe = () => <TournamentPage tour=\"ep7\" who=\"fan\" />;",
+          "template": [
+            "const Universe = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ep7\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-tournament-v10--ti": {
+          "id": "архив-движок-страницы-tournament-v10--ti",
+          "name": "TI 2026 · идёт",
+          "snippet": "const TI = () => <TournamentPage tour=\"ti\" who=\"fan\" />;",
+          "template": [
+            "const TI = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-tournament-v10--cs": {
+          "id": "архив-движок-страницы-tournament-v10--cs",
+          "name": "Демо · CS2 Austin Major",
+          "snippet": "const CS = () => <TournamentPage tour=\"cs-austin\" who=\"fan\" />;",
+          "template": [
+            "const CS = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"cs-austin\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-tournament-v10--dota": {
+          "id": "архив-движок-страницы-tournament-v10--dota",
+          "name": "Демо · Dota 2 BLAST Slam IX",
+          "snippet": "const Dota = () => <TournamentPage tour=\"dota-slam9\" who=\"fan\" />;",
+          "template": [
+            "const Dota = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"dota-slam9\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-страницы-tournament-v10--lo-l": {
+          "id": "архив-движок-страницы-tournament-v10--lo-l",
+          "name": "Демо · LoL Worlds 2026",
+          "snippet": "const LoL = () => <TournamentPage tour=\"lol-worlds\" who=\"fan\" />;",
+          "template": [
+            "const LoL = () => <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"lol-worlds\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": " who=\"fan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "who"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -6,7 +6,8 @@ window.DB = (() => {
   const D = window.DB_DATA, T = D.teams, P = D.players, TR = D.tours
   // пути в данных — от папки lab/; страница лабы лежит на уровень ниже → '../'
   let base = '../'
-  const url = (p) => (p ? base + p : null)
+  // полный адрес (логотип из входа GoatScout) — как есть, свой путь базы — от её папки
+  const url = (p) => (p ? (/^(https?:|data:|blob:|\/\/)/.test(p) ? p : base + p) : null)
   const key = (s) => String(s).toLowerCase().replace(/[^a-z0-9а-я]/g, '')
   const idx = (o, f) => { const m = {}; for (const x of Object.values(o)) for (const s of f(x)) if (s != null) m[key(s)] ??= x; return m }
   const tN = idx(T, (t) => [t.id, t.name, t.mid, t.tag]), tOd = Object.fromEntries(Object.values(T).filter((t) => t.od).map((t) => [t.od, t]))

@@ -302,34 +302,6 @@
               }
             ]
           },
-          "side": {
-            "name": "side",
-            "required": false,
-            "type": {
-              "name": "enum",
-              "raw": "\"radiant\" | \"dire\"",
-              "value": [
-                {
-                  "value": "\"radiant\""
-                },
-                {
-                  "value": "\"dire\""
-                }
-              ]
-            },
-            "description": "Сторона под картинкой — прямая черта цветом стороны: radiant / dire (лента событий матча). Дирижёр 04.12",
-            "defaultValue": null,
-            "parent": {
-              "name": "EntityTagProps",
-              "fileName": "src/atoms/EntityTag/v3/EntityTag.tsx"
-            },
-            "declarations": [
-              {
-                "name": "TypeLiteral",
-                "fileName": "src/atoms/EntityTag/v3/EntityTag.tsx"
-              }
-            ]
-          },
           "dot": {
             "name": "dot",
             "required": false,
@@ -584,24 +556,6 @@
           "table": {
             "type": {
               "summary": "boolean"
-            }
-          }
-        },
-        "side": {
-          "name": "side",
-          "description": "Сторона под картинкой — прямая черта цветом стороны: radiant / dire (лента событий матча). Дирижёр 04.12",
-          "type": {
-            "required": false,
-            "raw": "\"radiant\" | \"dire\"",
-            "name": "enum",
-            "value": [
-              "radiant",
-              "dire"
-            ]
-          },
-          "table": {
-            "type": {
-              "summary": "\"radiant\" | \"dire\""
             }
           }
         },

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "движок-общие-game-filter-v2": {
+      "id": "движок-общие-game-filter-v2",
+      "path": "./src/engine/common/GamesFilter/v2/GamesFilter.stories.tsx",
+      "name": "GamesFilter",
+      "description": "Выбор игр без «Все»: Dota 2, CS2 и LoL включены сразу, нажатие выключает. Выбор общий на все страницы — истории задают его при открытии.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GamesFilter",
+        "exportName": "GamesFilter",
+        "filePath": "src/engine/common/GamesFilter/v2/GamesFilter.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GamesFilterProps",
+              "fileName": "src/engine/common/GamesFilter/v2/GamesFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/GamesFilter/v2/GamesFilter.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "components": {
+    "движок-матч-map-time-v1": {
+      "id": "движок-матч-map-time-v1",
+      "path": "./src/engine/match/MapTime/v1/MapTime.stories.tsx",
+      "name": "MapTime",
+      "description": "Время карты на шкале графика (18.12, лаба match-pause v8): идёт, пауза, задержка, нет данных, момент под курсором, карта кончилась.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapTime",
+        "exportName": "MapTime",
+        "filePath": "src/engine/match/MapTime/v1/MapTime.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Секунда карты; до начала — отрицательная: −1:12",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTimeProps",
+              "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"live\" | \"at\" | \"done\" | \"paused\" | \"delay\" | \"nodata\"",
+              "value": [
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"at\""
+                },
+                {
+                  "value": "\"done\""
+                },
+                {
+                  "value": "\"paused\""
+                },
+                {
+                  "value": "\"delay\""
+                },
+                {
+                  "value": "\"nodata\""
+                }
+              ]
+            },
+            "description": "live — карта идёт (точка); at — момент под курсором; done — карта кончилась; paused / delay / nodata — карта стоит: значок и слово",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTimeProps",
+              "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTimeProps",
+              "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTimeProps",
+              "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "Секунда карты; до начала — отрицательная: −1:12",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "live — карта идёт (точка); at — момент под курсором; done — карта кончилась; paused / delay / nodata — карта стоит: значок и слово",
+          "type": {
+            "required": true,
+            "raw": "\"live\" | \"at\" | \"done\" | \"paused\" | \"delay\" | \"nodata\"",
+            "name": "enum",
+            "value": [
+              "live",
+              "at",
+              "done",
+              "paused",
+              "delay",
+              "nodata"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"live\" | \"at\" | \"done\" | \"paused\" | \"delay\" | \"nodata\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        }
+      }
+    }
+  }
+}

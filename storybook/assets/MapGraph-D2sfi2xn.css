@@ -1,0 +1,1 @@
+.map-graph__horn{stroke:var(--c-border);stroke-width:1;stroke-dasharray:2 4}.map-graph__pre{stroke:var(--c-text-3);stroke-width:2}.map-graph__gap{--gap: var(--c-gold)}.map-graph__gap.is-nodata{--gap: var(--c-danger)}.map-graph__gap pattern line{stroke:var(--gap);stroke-width:2;opacity:.3}.map-graph__gap-ln{stroke:var(--gap);stroke-width:1;stroke-dasharray:3 3;opacity:.8}

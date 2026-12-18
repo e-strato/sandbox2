@@ -1,0 +1,91 @@
+{
+  "components": {
+    "движок-турнир-tournament-teams-v1": {
+      "id": "движок-турнир-tournament-teams-v1",
+      "name": "TourTeams",
+      "path": "./src/engine/tournament/TourTeams/v1/TourTeams.stories.tsx",
+      "import": "import { TourTeams } from './TourTeams';",
+      "stories": {
+        "движок-турнир-tournament-teams-v1--cs": {
+          "id": "движок-турнир-tournament-teams-v1--cs",
+          "name": "CS2 · Austin Major",
+          "snippet": "const CS = () => <TourTeams tour={tour('cs-austin')} />;",
+          "template": [
+            "const CS = () => <TourTeams",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={tour('cs-austin')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        },
+        "движок-турнир-tournament-teams-v1--dota": {
+          "id": "движок-турнир-tournament-teams-v1--dota",
+          "name": "Dota 2 · BLAST Slam IX",
+          "snippet": "const Dota = () => <TourTeams tour={tour('dota-slam9')} />;",
+          "template": [
+            "const Dota = () => <TourTeams",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={tour('dota-slam9')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        },
+        "движок-турнир-tournament-teams-v1--lo-l": {
+          "id": "движок-турнир-tournament-teams-v1--lo-l",
+          "name": "LoL · Worlds 2026",
+          "snippet": "const LoL = () => <TourTeams tour={tour('lol-worlds')} />;",
+          "template": [
+            "const LoL = () => <TourTeams",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={tour('lol-worlds')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

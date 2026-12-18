@@ -1,0 +1,1 @@
+.match-score{white-space:nowrap}.match-score__hold{display:inline-flex;align-items:center;justify-content:center;width:3ch;height:1lh;vertical-align:top}.match-score__hold.is-warn{color:var(--c-gold)}.match-score__hold.is-bad{color:var(--c-danger)}

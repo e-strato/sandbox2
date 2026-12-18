@@ -1,0 +1,13 @@
+/* один матч — афиша во всю ширину: картинка закрывает её целиком, лица — в верхней трети */
+.banner--solo .banner-frame { height: auto; width: 100%; top: 30%; transform: translate(-50%, -30%); }
+.banner--solo .top-banner2__card.is-on .top-banner2__img { transform: none; }
+.banner--solo .top-banner2__card.is-on .top-banner2__cap.top-banner4__big { width: min(60%, 480px); }
+.banner-game { display: inline-block; flex: none; }
+.banner-game--line { margin-right: var(--space-6); vertical-align: -2px; }
+.banner-game--corner { position: absolute; top: var(--space-12); left: var(--space-12); z-index: 1; }
+/* картинка кадром 16 : 9 по центру афиши: места полотнищ — в процентах кадра, при раскрытии остаются на ткани */
+.banner-frame { position: absolute; top: 0; left: 50%; height: 100%; aspect-ratio: 16 / 9; transform: translateX(-50%); background: center / 100% 100% no-repeat; isolation: isolate; }
+.banner-cloth { position: absolute; top: 8%; width: 8.6%; height: 24%; display: grid; place-items: center; mix-blend-mode: hard-light; opacity: .9; }
+.banner-cloth--l { left: 31.7%; }
+.banner-cloth--r { left: 59.7%; }
+.banner-cloth img { width: 74%; aspect-ratio: 1; object-fit: contain; filter: saturate(.85) blur(.2px); }

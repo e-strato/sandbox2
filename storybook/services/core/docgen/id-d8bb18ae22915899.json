@@ -260,7 +260,7 @@
             "name": "Graph",
             "required": false,
             "type": {
-              "name": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight }: MapGraphProps) => Element"
+              "name": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight, link, paused: pausedProp }: MapGraphProps) => Element"
             },
             "description": "Другая версия графика и нижнего блока; не задано — график движка (engine/match/MapGraph)",
             "defaultValue": {
@@ -540,11 +540,11 @@
           "type": {
             "required": false,
             "name": "function",
-            "value": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight }: MapGraphProps) => Element"
+            "value": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight, link, paused: pausedProp }: MapGraphProps) => Element"
           },
           "table": {
             "type": {
-              "summary": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight }: MapGraphProps) => Element"
+              "summary": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight, link, paused: pausedProp }: MapGraphProps) => Element"
             },
             "defaultValue": {
               "summary": "MapGraph"

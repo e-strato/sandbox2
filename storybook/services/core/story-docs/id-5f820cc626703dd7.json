@@ -1,0 +1,159 @@
+{
+  "components": {
+    "движок-матч-match-score-v1": {
+      "id": "движок-матч-match-score-v1",
+      "name": "MatchScore",
+      "path": "./src/engine/match/MatchScore/v1/MatchScore.stories.tsx",
+      "import": "import { MatchScore } from './MatchScore';",
+      "stories": {
+        "движок-матч-match-score-v1--live": {
+          "id": "движок-матч-match-score-v1--live",
+          "name": "Идёт",
+          "snippet": "const Live = () => <MatchScore score={[1, 0]} />;",
+          "template": [
+            "const Live = () => <MatchScore",
+            {
+              "kind": "attr",
+              "arg": "score",
+              "text": " score={[1, 0]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "score"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-match-score-v1--paused": {
+          "id": "движок-матч-match-score-v1--paused",
+          "name": "Пауза",
+          "snippet": "const Paused = () => <MatchScore score={[1, 0]} hold=\"paused\" />;",
+          "template": [
+            "const Paused = () => <MatchScore",
+            {
+              "kind": "attr",
+              "arg": "score",
+              "text": " score={[1, 0]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": " hold=\"paused\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "score",
+                "hold"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-match-score-v1--delay": {
+          "id": "движок-матч-match-score-v1--delay",
+          "name": "Данные отстают",
+          "snippet": "const Delay = () => <MatchScore score={[1, 0]} hold=\"delay\" />;",
+          "template": [
+            "const Delay = () => <MatchScore",
+            {
+              "kind": "attr",
+              "arg": "score",
+              "text": " score={[1, 0]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": " hold=\"delay\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "score",
+                "hold"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-match-score-v1--no-data": {
+          "id": "движок-матч-match-score-v1--no-data",
+          "name": "Нет данных",
+          "snippet": "const NoData = () => <MatchScore score={[1, 0]} hold=\"nodata\" />;",
+          "template": [
+            "const NoData = () => <MatchScore",
+            {
+              "kind": "attr",
+              "arg": "score",
+              "text": " score={[1, 0]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": " hold=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "score",
+                "hold"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-match-score-v1--unknown": {
+          "id": "движок-матч-match-score-v1--unknown",
+          "name": "Счёт неизвестен",
+          "snippet": "const Unknown = () => <MatchScore score={null} />;",
+          "template": [
+            "const Unknown = () => <MatchScore",
+            {
+              "kind": "attr",
+              "arg": "score",
+              "text": " score={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "score"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

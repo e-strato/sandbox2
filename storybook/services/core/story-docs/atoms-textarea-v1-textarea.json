@@ -1,0 +1,166 @@
+{
+  "components": {
+    "atoms-textarea-v1-textarea": {
+      "id": "atoms-textarea-v1-textarea",
+      "name": "TextArea",
+      "path": "./src/atoms/TextArea/v1/TextArea.stories.tsx",
+      "import": "import { TextArea } from './TextArea';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "atoms-textarea-v1-textarea--empty": {
+          "id": "atoms-textarea-v1-textarea--empty",
+          "name": "Пусто",
+          "snippet": "const Empty = () => (\n  <TextArea\n    value=\"\"\n    onChange={fn()}\n    label=\"Текст отзыва\"\n    placeholder=\"Что не так? Например: счёт второй карты неверный\"\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <TextArea",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Текст отзыва\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Что не так? Например: счёт второй карты неверный\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "label",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "atoms-textarea-v1-textarea--filled": {
+          "id": "atoms-textarea-v1-textarea--filled",
+          "name": "С текстом",
+          "snippet": "const Filled = () => (\n  <TextArea\n    value=\"Счёт на второй карте неверный: показывает 1 : 0, а было 0 : 1\"\n    onChange={fn()}\n    label=\"Текст отзыва\"\n    placeholder=\"Что не так? Например: счёт второй карты неверный\"\n  />\n);",
+          "template": [
+            "const Filled = () => (\n  <TextArea",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"Счёт на второй карте неверный: показывает 1 : 0, а было 0 : 1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Текст отзыва\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Что не так? Например: счёт второй карты неверный\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "label",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "atoms-textarea-v1-textarea--disabled": {
+          "id": "atoms-textarea-v1-textarea--disabled",
+          "name": "Недоступно",
+          "snippet": "const Disabled = () => (\n  <TextArea\n    value=\"Отправляем этот текст\"\n    onChange={fn()}\n    label=\"Текст отзыва\"\n    placeholder=\"Что не так? Например: счёт второй карты неверный\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <TextArea",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"Отправляем этот текст\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Текст отзыва\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Что не так? Например: счёт второй карты неверный\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "label",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "atoms-textarea-v1-textarea--typing": {
+          "id": "atoms-textarea-v1-textarea--typing",
+          "name": "Ввод",
+          "snippet": "const Typing = function Live(a) { const [v, set] = useState(''); return <TextArea {...a} value={v} onChange={set} /> };",
+          "template": [
+            "const Typing = function Live(a) { const [v, set] = useState(''); return <TextArea {...a} value={v} onChange={set} /> };"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

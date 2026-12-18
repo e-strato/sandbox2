@@ -6,7 +6,7 @@
 // Виджет: id (как в site-map/_data.js), имя, ver, story — история Storybook текущей версии, h — её высота (px, при ширине кадра ~980), snap — ключ снимков прошлых версий (_widget-snaps/index.json), m — [показатель, источник, 1 = сейчас пример]
 window.WMETRICS_SRC = { prov: 'Провайдер', db: 'База', calc: 'Считаем' }
 window.WMETRICS = {
-  'gs-match-engine': { name: 'Один матч Dota', ver: 'v37', at: '09.12', widgets: [
+  'gs-match-engine': { name: 'Match', ver: 'v37', at: '09.12', widgets: [
     { id: 'MatchCover', name: 'Обложка матча', ver: 'v3', story: 'движок-матч-обложка-matchcover-v3--идёт', h: 188, snap: 'match/MatchCover', m: [
       ['Команды', 'db'], ['Счёт серии', 'db'], ['Формат (Bo)', 'db'], ['Стадия', 'db'], ['Турнир', 'db'], ['Время начала', 'db', 1],
       ['Минута и перевес идущей карты', 'prov', 1], ['Убийства идущей карты', 'prov', 1], ['Очные встречи', 'db', 1], ['Трансляции', 'db', 1], ['Номер идущей карты', 'calc']] },

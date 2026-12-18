@@ -1,0 +1,4 @@
+/* Поле блока — 12 со всех сторон: строка заголовка стоит в 12 от верха блока и в 12 от карточек под ней (было 24 и 16) */
+.eng-surface.eng-surface.eng-surface .mpage__main .series-stats.series-stats { padding: var(--pad-block); }
+.eng-surface.eng-surface.eng-surface .series-stats.series-stats > .series-stats__h3 { min-height: 34px; margin: 0 0 var(--space-12); }
+.eng-surface.eng-surface.eng-surface .series-stats.series-stats > .series-stats__h3:not(:first-child) { margin-top: var(--space-12); }   /* было 24 (surface.css) */

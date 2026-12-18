@@ -1,0 +1,473 @@
+{
+  "components": {
+    "архив-движок-матч-карта-график-mapgraph-v3": {
+      "id": "архив-движок-матч-карта-график-mapgraph-v3",
+      "path": "./src/engine/match/MapGraph/v3/MapGraph.stories.tsx",
+      "name": "MapGraph",
+      "description": "График движка v1 (30.11, лаба match-adv v34): шкала времени каждые 5′, время карты — плашкой на шкале. Поле графика — как на странице матча в окне 1440 × 900: 1032 × 581 (на странице график занимает всё место над командами)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapGraph",
+        "exportName": "MapGraph",
+        "filePath": "src/engine/match/MapGraph/v3/MapGraph.tsx",
+        "props": {
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Линия тиками — ступеньки по минутам (56-42)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "layers": {
+            "name": "layers",
+            "required": false,
+            "type": {
+              "name": "Partial<GraphLayers>"
+            },
+            "description": "Слои графика: выключенный не рисуется. Не задано — всё включено",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "Состояние матча: pre0 / draft / pre — до начала (только прогноз до 12′), live12 — реальный + прогноз, live, post",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "moment": {
+            "name": "moment",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Момент наведения — секунда игры; null — «сейчас» (live) / конец карты. Не задан — график держит его сам",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "onMoment": {
+            "name": "onMoment",
+            "required": false,
+            "type": {
+              "name": "(s: number | null) => void"
+            },
+            "description": "Наведение сдвинулось / ушло с графика",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "«Сейчас» — секунда игры; контейнер передаёт ту же, что нижнему блоку. Не задано — график считает сам",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "glide": {
+            "name": "glide",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Live: линия дорисовывается плавно, время течёт (в лабе ×6 к реальному, чтобы было видно). false — стоит на месте",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "map": {
+            "name": "map",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Номер карты серии (как вкладка в шапке: 1…N). Не задан — карта состояния; другая — сыгранная: полный ряд, без live",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "case": {
+            "name": "case",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"announce\""
+                },
+                {
+                  "value": "\"nodata\""
+                },
+                {
+                  "value": "\"offline\""
+                },
+                {
+                  "value": "\"delayed\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"startDelay\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"subMatch\""
+                },
+                {
+                  "value": "\"subTour\""
+                }
+              ]
+            },
+            "description": "Особый случай: nodata — «Нет данных о золоте — карта идёт» вместо графика",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "defaultMoment": {
+            "name": "defaultMoment",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Для историй: момент при открытии (без управления снаружи)",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          },
+          "defaultFight": {
+            "name": "defaultFight",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "Для историй: открытая подсказка драки — номер драки по порядку",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "MapGraphProps",
+              "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapGraph/v3/MapGraph.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "step": {
+          "name": "step",
+          "description": "Линия тиками — ступеньки по минутам (56-42)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "layers": {
+          "name": "layers",
+          "description": "Слои графика: выключенный не рисуется. Не задано — всё включено",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<GraphLayers>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<GraphLayers>"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "Состояние матча: pre0 / draft / pre — до начала (только прогноз до 12′), live12 — реальный + прогноз, live, post",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "moment": {
+          "name": "moment",
+          "description": "Момент наведения — секунда игры; null — «сейчас» (live) / конец карты. Не задан — график держит его сам",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "onMoment": {
+          "name": "onMoment",
+          "description": "Наведение сдвинулось / ушло с графика",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(s: number | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(s: number | null) => void"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "«Сейчас» — секунда игры; контейнер передаёт ту же, что нижнему блоку. Не задано — график считает сам",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "glide": {
+          "name": "glide",
+          "description": "Live: линия дорисовывается плавно, время течёт (в лабе ×6 к реальному, чтобы было видно). false — стоит на месте",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "map": {
+          "name": "map",
+          "description": "Номер карты серии (как вкладка в шапке: 1…N). Не задан — карта состояния; другая — сыгранная: полный ряд, без live",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "case": {
+          "name": "case",
+          "description": "Особый случай: nodata — «Нет данных о золоте — карта идёт» вместо графика",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "announce",
+              "nodata",
+              "offline",
+              "delayed",
+              "cancel",
+              "startDelay",
+              "waiting",
+              "subMatch",
+              "subTour"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"announce\" | \"nodata\" | \"offline\" | \"delayed\" | \"cancel\" | \"startDelay\" | \"waiting\" | \"subMatch\" | \"subTour\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "defaultMoment": {
+          "name": "defaultMoment",
+          "description": "Для историй: момент при открытии (без управления снаружи)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "defaultFight": {
+          "name": "defaultFight",
+          "description": "Для историй: открытая подсказка драки — номер драки по порядку",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

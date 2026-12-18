@@ -1,0 +1,7 @@
+import{j as e}from"./iframe-CyreZFw4.js";import{E as a}from"./EventIcon-D9CbgIfy.js";import"./preload-helper-PPVm8Dsz.js";import"./Icon-StHrwyUt.js";const m={title:"Ядро/Атомы/Значок события/EventIcon v2",component:a,args:{ev:"Рошан"}},t={decorators:[r=>e.jsx("span",{style:{color:"var(--w-muted-fg)"},children:e.jsx(r,{})})]},n=[["rosh","Рошан"],["tower","Башня"],["rax","Казармы"],["ancient","Трон"],["fight","Драка · Первая кровь"],["clock","Длина"],["map","Карта"],["ev","Событие"]],s={render:()=>e.jsx("div",{style:{display:"grid",gap:8,color:"var(--w-muted-fg)",font:"var(--type-caption-1)"},children:n.map(([r,o])=>e.jsxs("span",{style:{display:"flex",alignItems:"center",gap:8},children:[e.jsx(a,{kind:r}),o]},r))})},l=["Обычный","Все"];t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:"{ decorators: [(St) => <span style={{ color: 'var(--w-muted-fg)' }}><St /></span>] }",...t.parameters?.docs?.source}}};s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  render: () => (
+    <div style={{ display: 'grid', gap: 8, color: 'var(--w-muted-fg)', font: 'var(--type-caption-1)' }}>
+      {ALL.map(([k, t]) => <span key={k} style={{ display: 'flex', alignItems: 'center', gap: 8 }}><EventIcon kind={k} />{t}</span>)}
+    </div>
+  ),
+}`,...s.parameters?.docs?.source}}};export{l as __namedExportsOrder,m as default,s as Все,t as Обычный};

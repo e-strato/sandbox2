@@ -86,7 +86,7 @@
             "name": "icon",
             "required": false,
             "type": {
-              "name": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 99 more ... | undefined"
+              "name": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 101 more ... | undefined"
             },
             "description": "v2 (01.12, дирижёр: «у каких-то виджетов не было иконок — добавить»): иконка шапки, как у всех виджетов правой колонки; по умолчанию — «Новости» (значок notes), синяя",
             "defaultValue": {
@@ -398,11 +398,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 99 more ... | undefined"
+            "value": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 101 more ... | undefined"
           },
           "table": {
             "type": {
-              "summary": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 99 more ... | undefined"
+              "summary": "\"search\" | \"link\" | \"map\" | \"filter\" | \"chevron-left\" | \"chevron-right\" | \"chevron-down\" | \"arrow-right\" | \"arrow-up\" | \"collapse\" | \"expand\" | \"close\" | \"check\" | \"plus\" | \"minus\" | ... 101 more ... | undefined"
             },
             "defaultValue": {
               "summary": "'notes'"

@@ -1,0 +1,16 @@
+/* Лаба live-card-time, v2: время — рядом с меткой карты */
+.lt-head { display: inline-flex; align-items: center; gap: var(--space-8); min-width: 0; }
+.lt-time { font: var(--num-caption-1); color: var(--c-text); white-space: nowrap; }
+
+/* v5, v6: плашка времени — вид .map-graph-now с графика страницы матча */
+.lt-plate { display: inline-flex; align-items: center; gap: var(--space-6); height: 20px; padding: 0 var(--space-8); border-radius: var(--radius-6); background: var(--c-surface-2); box-shadow: inset 0 -1px 0 var(--w-white-8), 0 0 0 1px var(--w-white-8); color: var(--c-text); font: var(--num-caption-1-strong); white-space: nowrap; }
+.lt-plate .live-dot { box-shadow: 0 0 6px var(--c-live); }
+
+/* v3, v4: все состояния подряд */
+body { margin: 0; background: var(--c-bg, black); }
+.lt-states { display: grid; gap: var(--space-40); max-width: 1376px; margin: 0 auto; padding: var(--space-32) var(--space-16) var(--space-64); }
+.lt-group { display: grid; gap: var(--space-16); min-width: 0; }
+.lt-group h2 { margin: 0; font: var(--type-title-2); color: var(--c-text); }
+.lt-group h2 small { font: var(--num-body-1); color: var(--c-text-3); }
+.lt-state { display: grid; gap: var(--space-6); min-width: 0; }
+.lt-state p { margin: 0; font: var(--type-body-2); color: var(--c-text-2); }

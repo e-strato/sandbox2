@@ -1,0 +1,343 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-livecard-v5": {
+      "id": "движок-расписание-карточка-матча-livecard-v5",
+      "path": "./src/engine/schedule/LiveCard/v5/LiveCard.stories.tsx",
+      "name": "Demo",
+      "description": "Карточка матча в списке «Матчи» (v3, на модели данных)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LiveCard",
+        "exportName": "LiveCard",
+        "filePath": "src/engine/schedule/LiveCard/v5/LiveCard.tsx",
+        "props": {
+          "s": {
+            "name": "s",
+            "required": false,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "Серия — модель экрана (строит адаптер из входа)",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "«Сейчас» из входа (clock_now), мс — отсчёт до старта и «опаздывает на»",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          },
+          "timezone": {
+            "name": "timezone",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Зона отображения из входа (display_timezone)",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "ready — карточка · loading — заглушки по форме · error — «Не удалось загрузить» и «Повторить»",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Повторить»",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          },
+          "spoil": {
+            "name": "spoil",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Настройка «Скрывать счёт»: исход и ход игры размыты, у карточки — «Показать счёт»",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          },
+          "feed": {
+            "name": "feed",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"fresh\" | \"stale\" | \"offline\"",
+              "value": [
+                {
+                  "value": "\"fresh\""
+                },
+                {
+                  "value": "\"stale\""
+                },
+                {
+                  "value": "\"offline\""
+                }
+              ]
+            },
+            "description": "Связь с источником (feed из входа): при паузе карты вторая строка — о связи, а не «связь в порядке»",
+            "defaultValue": {
+              "value": "'fresh'"
+            },
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hover\" | \"focus\"",
+              "value": [
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"focus\""
+                }
+              ]
+            },
+            "description": "Только для историй: наведение / фокус без мыши и клавиатуры (как у Button v4)",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v5/LiveCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "s": {
+          "name": "s",
+          "description": "Серия — модель экрана (строит адаптер из входа)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "«Сейчас» из входа (clock_now), мс — отсчёт до старта и «опаздывает на»",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "timezone": {
+          "name": "timezone",
+          "description": "Зона отображения из входа (display_timezone)",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "ready — карточка · loading — заглушки по форме · error — «Не удалось загрузить» и «Повторить»",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "Нажали «Повторить»",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "spoil": {
+          "name": "spoil",
+          "description": "Настройка «Скрывать счёт»: исход и ход игры размыты, у карточки — «Показать счёт»",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "feed": {
+          "name": "feed",
+          "description": "Связь с источником (feed из входа): при паузе карты вторая строка — о связи, а не «связь в порядке»",
+          "type": {
+            "required": false,
+            "raw": "\"fresh\" | \"stale\" | \"offline\"",
+            "name": "enum",
+            "value": [
+              "fresh",
+              "stale",
+              "offline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"fresh\" | \"stale\" | \"offline\""
+            },
+            "defaultValue": {
+              "summary": "'fresh'"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Только для историй: наведение / фокус без мыши и клавиатуры (как у Button v4)",
+          "type": {
+            "required": false,
+            "raw": "\"hover\" | \"focus\"",
+            "name": "enum",
+            "value": [
+              "hover",
+              "focus"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hover\" | \"focus\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

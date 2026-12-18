@@ -1,0 +1,114 @@
+{
+  "components": {
+    "движок-матч-о-серии-seriesstats-v4": {
+      "id": "движок-матч-о-серии-seriesstats-v4",
+      "name": "SeriesStats",
+      "path": "./src/engine/match/SeriesStats/v4/SeriesStats.stories.tsx",
+      "import": "import { SeriesStats } from './SeriesStats';",
+      "stories": {
+        "движок-матч-о-серии-seriesstats-v4--доматча": {
+          "id": "движок-матч-о-серии-seriesstats-v4--доматча",
+          "name": "ДоМатча",
+          "snippet": "const ДоМатча = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v4--идёт": {
+          "id": "движок-матч-о-серии-seriesstats-v4--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <SeriesStats state=\"live\" />;",
+          "template": [
+            "const Идёт = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v4--после": {
+          "id": "движок-матч-о-серии-seriesstats-v4--после",
+          "name": "После",
+          "snippet": "const После = () => <SeriesStats state=\"post\" />;",
+          "template": [
+            "const После = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v4--другаяпозиция": {
+          "id": "движок-матч-о-серии-seriesstats-v4--другаяпозиция",
+          "name": "Выбрана вторая позиция",
+          "snippet": "const ДругаяПозиция = () => <SeriesStats state=\"live\" />;",
+          "template": [
+            "const ДругаяПозиция = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Нажали на строку игрока — в середине сравнение пары на этой позиции"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

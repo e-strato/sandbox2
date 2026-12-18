@@ -1,0 +1,474 @@
+{
+  "components": {
+    "движок-матч-карта-график-mapgraph-v4": {
+      "id": "движок-матч-карта-график-mapgraph-v4",
+      "name": "MapGraph",
+      "path": "./src/engine/match/MapGraph/v4/MapGraph.stories.tsx",
+      "import": "import { MapGraph } from './MapGraph';",
+      "stories": {
+        "движок-матч-карта-график-mapgraph-v4--пикиготовы": {
+          "id": "движок-матч-карта-график-mapgraph-v4--пикиготовы",
+          "name": "Пики готовы",
+          "snippet": "const ПикиГотовы = () => <MapGraph state=\"pre\" />;",
+          "template": [
+            "const ПикиГотовы = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--первые12": {
+          "id": "движок-матч-карта-график-mapgraph-v4--первые12",
+          "name": "Первые 12′",
+          "snippet": "const Первые12 = () => <MapGraph state=\"live12\" />;",
+          "template": [
+            "const Первые12 = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live12\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--live": {
+          "id": "движок-матч-карта-график-mapgraph-v4--live",
+          "name": "Live",
+          "snippet": "const Live = () => <MapGraph state=\"live\" />;",
+          "template": [
+            "const Live = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--после": {
+          "id": "движок-матч-карта-график-mapgraph-v4--после",
+          "name": "После",
+          "snippet": "const После = () => <MapGraph state=\"post\" />;",
+          "template": [
+            "const После = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--наведениенамомент": {
+          "id": "движок-матч-карта-график-mapgraph-v4--наведениенамомент",
+          "name": "Наведение на момент",
+          "snippet": "const НаведениеНаМомент = () => (\n  <MapGraph state=\"live\" glide={false} defaultMoment={1029} />\n);",
+          "template": [
+            "const НаведениеНаМомент = () => (\n  <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultMoment",
+              "text": " defaultMoment={1029}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "glide",
+                "defaultMoment"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Курсор на 17:09 — справа от него график гаснет, перекрестие, значение на шкале, рядом — кто погиб"
+        },
+        "движок-матч-карта-график-mapgraph-v4--подсказкадраки": {
+          "id": "движок-матч-карта-график-mapgraph-v4--подсказкадраки",
+          "name": "Подсказка драки",
+          "snippet": "const ПодсказкаДраки = () => (\n  <MapGraph state=\"live\" glide={false} defaultFight={9} />\n);",
+          "template": [
+            "const ПодсказкаДраки = () => (\n  <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultFight",
+              "text": " defaultFight={9}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "glide",
+                "defaultFight"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Ромб драки 17:09 — заливка долями убийств, подсказка: кто кого"
+        },
+        "движок-матч-карта-график-mapgraph-v4--live-map-1": {
+          "id": "движок-матч-карта-график-mapgraph-v4--live-map-1",
+          "name": "Live · Map 1",
+          "snippet": "const LiveMap1 = () => <MapGraph state=\"live\" map={1} />;",
+          "template": [
+            "const LiveMap1 = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Клик по «Map 1» в шапке во время live — сыгранная карта 1"
+        },
+        "движок-матч-карта-график-mapgraph-v4--live-map-2": {
+          "id": "движок-матч-карта-график-mapgraph-v4--live-map-2",
+          "name": "Live · Map 2",
+          "snippet": "const LiveMap2 = () => <MapGraph state=\"live\" map={2} />;",
+          "template": [
+            "const LiveMap2 = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--после-map-1": {
+          "id": "движок-матч-карта-график-mapgraph-v4--после-map-1",
+          "name": "После · Map 1",
+          "snippet": "const ПослеMap1 = () => <MapGraph state=\"post\" map={1} />;",
+          "template": [
+            "const ПослеMap1 = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--нетданных": {
+          "id": "движок-матч-карта-график-mapgraph-v4--нетданных",
+          "name": "Нет данных",
+          "snippet": "const НетДанных = () => <MapGraph state=\"live\" case=\"nodata\" />;",
+          "template": [
+            "const НетДанных = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "case",
+              "text": " case=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "case"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Особый случай «Нет данных»: подпись карты, вместо графика — текст (поле 480)"
+        },
+        "движок-матч-карта-график-mapgraph-v4--задержка": {
+          "id": "движок-матч-карта-график-mapgraph-v4--задержка",
+          "name": "Live · данные отстают",
+          "snippet": "const Задержка = () => (\n  <MapGraph state=\"live\" glide={false} link={{ kind: 'delay', age: 40 }} />\n);",
+          "template": [
+            "const Задержка = () => (\n  <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": " link={{ kind: 'delay', age: 40 }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "glide",
+                "link"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Данные отстают: карта стоит, справа заштриховано место под непришедшее"
+        },
+        "движок-матч-карта-график-mapgraph-v4--связинет": {
+          "id": "движок-матч-карта-график-mapgraph-v4--связинет",
+          "name": "Live · нет данных",
+          "snippet": "const СвязиНет = () => (\n  <MapGraph state=\"live\" glide={false} link={{ kind: 'nodata', age: 134 }} />\n);",
+          "template": [
+            "const СвязиНет = () => (\n  <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": " link={{ kind: 'nodata', age: 134 }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "glide",
+                "link"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--пауза": {
+          "id": "движок-матч-карта-график-mapgraph-v4--пауза",
+          "name": "Live · пауза",
+          "snippet": "const Пауза = () => <MapGraph state=\"live\" glide={false} paused />;",
+          "template": [
+            "const Пауза = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": " glide={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "paused",
+              "text": " paused",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "glide",
+                "paused"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v4--доначала": {
+          "id": "движок-матч-карта-график-mapgraph-v4--доначала",
+          "name": "Live · до 0:00",
+          "snippet": "const ДоНачала = () => <MapGraph state=\"live\" now={-72} />;",
+          "template": [
+            "const ДоНачала = () => <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": " now={-72}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "now"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "GS-076: карта загрузилась, горна ещё не было"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

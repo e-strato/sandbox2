@@ -1,0 +1,1 @@
+import{j as m}from"./iframe-CyreZFw4.js";function p({pos:i,tone:o,num:s,size:n="md",className:t}){return m.jsx("b",{className:["position",o&&"position--"+o,s&&"position--num",n==="sm"&&"position--sm",t].filter(Boolean).join(" "),children:i??""})}export{p as P};

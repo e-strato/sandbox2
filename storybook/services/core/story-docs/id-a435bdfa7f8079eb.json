@@ -1,0 +1,335 @@
+{
+  "components": {
+    "движок-страницы-tournament-v11": {
+      "id": "движок-страницы-tournament-v11",
+      "name": "TournamentPage",
+      "path": "./src/engine/pages/Tournament/v11/TournamentPage.stories.tsx",
+      "import": "import { TournamentPage } from './TournamentPage';",
+      "stories": {
+        "движок-страницы-tournament-v11--universe": {
+          "id": "движок-страницы-tournament-v11--universe",
+          "name": "Universe Ep. 7 · прошёл",
+          "snippet": "const Universe = () => (\n  <TournamentPage\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"universe-ep7\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const Universe = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"universe-ep7\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-tournament-v11--ti": {
+          "id": "движок-страницы-tournament-v11--ti",
+          "name": "TI 2026 · идёт",
+          "snippet": "const TI = () => (\n  <TournamentPage\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"ti-2026\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const TI = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti-2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-tournament-v11--cs": {
+          "id": "движок-страницы-tournament-v11--cs",
+          "name": "Демо · CS2 Austin Major",
+          "snippet": "const CS = () => (\n  <TournamentPage\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"ex-austin-major\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const CS = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ex-austin-major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-tournament-v11--dota": {
+          "id": "движок-страницы-tournament-v11--dota",
+          "name": "Демо · Dota 2 BLAST Slam IX",
+          "snippet": "const Dota = () => (\n  <TournamentPage\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"blast-slam-9\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const Dota = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"blast-slam-9\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-tournament-v11--lo-l": {
+          "id": "движок-страницы-tournament-v11--lo-l",
+          "name": "Демо · LoL Worlds 2026",
+          "snippet": "const LoL = () => (\n  <TournamentPage\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"ex-worlds\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const LoL = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ex-worlds\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-tournament-v11--not-found": {
+          "id": "движок-страницы-tournament-v11--not-found",
+          "name": "Турнир не найден",
+          "snippet": "const NotFound = () => (\n  <TournamentPage\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"no-such-tour\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const NotFound = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"no-such-tour\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-tournament-v11--group-links": {
+          "id": "движок-страницы-tournament-v11--group-links",
+          "name": "TI 2026 · результат группы ведёт в серию",
+          "snippet": "const GroupLinks = () => (\n  <TournamentPage\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"ti-2026\"\n    who=\"fan\"\n  />\n);",
+          "template": [
+            "const GroupLinks = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti-2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "who"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

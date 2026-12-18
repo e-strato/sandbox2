@@ -1,0 +1,123 @@
+{
+  "components": {
+    "engine-common-feedback-v1-feedback": {
+      "id": "engine-common-feedback-v1-feedback",
+      "path": "./src/engine/common/Feedback/v1/Feedback.stories.tsx",
+      "name": "Feedback",
+      "description": "Кнопка «Отзыв» в углу сайта и форма: вид отзыва, текст, матч и снимок экрана. Ставится один раз в каркас сайта.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Feedback",
+        "exportName": "Feedback",
+        "filePath": "src/engine/common/Feedback/v1/Feedback.tsx",
+        "props": {
+          "onSend": {
+            "name": "onSend",
+            "required": true,
+            "type": {
+              "name": "(body: FeedbackBody) => Promise<void>"
+            },
+            "description": "Отправить; отклонённый промис — «Не отправилось», текст остаётся",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedbackProps",
+              "fileName": "src/engine/common/Feedback/v1/Feedback.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Feedback/v1/Feedback.tsx"
+              }
+            ]
+          },
+          "demo": {
+            "name": "demo",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Прототип: сервера нет, после отправки честно пишем, что отзыв не сохранился",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedbackProps",
+              "fileName": "src/engine/common/Feedback/v1/Feedback.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Feedback/v1/Feedback.tsx"
+              }
+            ]
+          },
+          "shoot": {
+            "name": "shoot",
+            "required": false,
+            "type": {
+              "name": "() => Promise<Shot>"
+            },
+            "description": "Чем снимать экран — для историй",
+            "defaultValue": {
+              "value": "takeShot"
+            },
+            "parent": {
+              "name": "FeedbackProps",
+              "fileName": "src/engine/common/Feedback/v1/Feedback.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Feedback/v1/Feedback.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onSend": {
+          "name": "onSend",
+          "description": "Отправить; отклонённый промис — «Не отправилось», текст остаётся",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(body: FeedbackBody) => Promise<void>"
+          },
+          "table": {
+            "type": {
+              "summary": "(body: FeedbackBody) => Promise<void>"
+            }
+          }
+        },
+        "demo": {
+          "name": "demo",
+          "description": "Прототип: сервера нет, после отправки честно пишем, что отзыв не сохранился",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "shoot": {
+          "name": "shoot",
+          "description": "Чем снимать экран — для историй",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => Promise<Shot>"
+          },
+          "table": {
+            "type": {
+              "summary": "() => Promise<Shot>"
+            },
+            "defaultValue": {
+              "summary": "takeShot"
+            }
+          }
+        }
+      }
+    }
+  }
+}

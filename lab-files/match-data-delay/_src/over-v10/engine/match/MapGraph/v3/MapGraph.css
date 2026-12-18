@@ -1,0 +1,17 @@
+/* MapGraph v3 (17.12, 327-12) — поверх v2. Метка 12′ — атом Button chip XS: здесь только место на графике (вид — у атома); точка «сейчас» — LiveDot с ореолом */
+.map-graph__l12b { position: absolute; z-index: 4; margin: -7px 0 0 -7px; transform: translate(-50%, -50%); white-space: nowrap; }
+/* чип над графиком — непрозрачная подложка, как у прежней метки: линия и точки графика под ним не просвечивают */
+.map-graph__l12b.button--chip:not([aria-pressed="true"]) { background: var(--c-surface-2); }   /* нажатая — вид атома (фон --w-muted); при наведении атом меняет только цвет текста */
+.map-graph__l12b img { width: 16px; height: 16px; object-fit: contain; }
+.map-graph__l12b span { font: var(--num-body-1-strong); }
+.map-graph__l12b .is-up { color: var(--mg-up); } .map-graph__l12b .is-dn { color: var(--mg-dn); }
+.map-graph-now .live-dot { box-shadow: 0 0 6px var(--c-live); }
+.map-graph--nodata.map-graph--fill { height: 100%; }   /* золота во входе нет — на месте графика */
+/* GS-076: 0:00 — горн, слева −1:30…0:00 */
+.map-graph__horn { stroke: var(--c-border); stroke-width: 1; stroke-dasharray: 2 4; }
+.map-graph__pre { stroke: var(--c-text-3); stroke-width: 2; }
+/* данные отстают / нет данных — место, куда они ещё не пришли */
+.map-graph__gap { --gap: var(--c-gold); }
+.map-graph__gap.is-nodata { --gap: var(--c-danger); }
+.map-graph__gap pattern line { stroke: var(--gap); stroke-width: 2; opacity: .3; }
+.map-graph__gap-ln { stroke: var(--gap); stroke-width: 1; stroke-dasharray: 3 3; opacity: .8; }

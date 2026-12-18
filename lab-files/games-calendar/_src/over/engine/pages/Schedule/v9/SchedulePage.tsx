@@ -20,7 +20,7 @@ import { CellTagsProvider } from '@/common/Table/Cell'
 import { DB } from '@/data/db'
 import { LiveCard } from '@/engine/schedule/LiveCard'
 import { fromSchedule, useLiveMatchPage, isPageLive, useLiveDemo, clock, type LiveMatch, type LiveCase } from '@/engine/schedule/liveData'
-import { TopBanner } from '@/engine/schedule/TopBanner'
+import { TopBanner } from '@/engine/schedule/TopBanner/v2/TopBanner'   // закреплено: index указывает на v5 с другими свойствами
 import { wallPool } from '@/engine/schedule/TopBanner/v1/demo'
 import { TAB_LABELS } from '@/engine/schedule/ScheduleBar'
 import { GameIcon } from '@/engine/schedule/GameIcon'

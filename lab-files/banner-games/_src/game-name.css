@@ -1,0 +1,2 @@
+/* v7: название игры над поводом */
+.banner-name { display: inline-flex; align-items: center; gap: var(--space-4); max-width: 100%; white-space: nowrap; color: var(--w-white); font: var(--type-caption-1-strong); }

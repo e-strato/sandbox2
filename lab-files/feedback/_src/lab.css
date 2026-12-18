@@ -1,0 +1,57 @@
+.fb-form { display: flex; flex-direction: column; gap: var(--space-12); }
+.fb-form__text { box-sizing: border-box; width: 100%; min-height: 120px; resize: vertical; padding: var(--space-12); border: 1px solid var(--w-border); border-radius: var(--radius-8); background: var(--w-surface); color: var(--c-text); font: var(--type-body-2); }
+.fb-form__text::placeholder { color: var(--c-text-3); }
+.fb-form__text:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 1px; }
+.fb-form__what { display: flex; flex-direction: column; min-width: 0; white-space: normal; }
+.fb-form__what b { font: var(--type-body-2-strong); }
+.fb-form__what small { color: var(--c-text-3); font: var(--type-caption-1); }
+.fb-form .menu-row { height: auto; padding-block: var(--space-8); }
+.fb-form__err { margin: 0; color: var(--c-danger); font: var(--type-body-2); }
+.fb-form__row { display: flex; justify-content: center; gap: var(--space-8); }
+.fb-form__json { margin: 0; padding: var(--space-12); overflow: auto; border-radius: var(--radius-8); background: var(--w-surface); color: var(--c-text-2); font: 12px/16px var(--font-mono); /* вне-токенов: служебный показ для дирижёра, не продукт */ }
+.eng-surface aside.mpage__side > .match-page-keep > .fb-card.fb-card:last-child { flex: none; height: auto; min-height: 0; align-self: stretch; }
+.fb-card { display: flex; align-items: center; justify-content: space-between; gap: var(--space-12); padding: var(--pad-block); border-radius: var(--radius-widget); background: var(--w-surface); }
+.fb-card span { display: flex; flex-direction: column; gap: var(--space-2); min-width: 0; }
+.fb-card b { font: var(--type-body-2-strong); }
+.fb-card small { color: var(--c-text-3); font: var(--type-caption-1); }
+.fb-float { position: fixed; right: var(--space-24); bottom: var(--space-24); z-index: var(--z-overlay); }
+.fb-float__box { width: 360px; border-radius: var(--radius-widget); box-shadow: var(--shadow-pop); }
+.fb-float__box .side-panel { height: auto; }
+.fb-flag { position: fixed; z-index: var(--z-overlay); transform: translate(-50%, -50%); border-radius: var(--radius-8); box-shadow: var(--shadow-pop); }
+/* подсветка «куда нажать» — только в лабе, гаснет после первого открытия */
+body:not(.fb-seen) .fb-hint { outline: 2px solid #00e5ff; outline-offset: 2px; animation: fb-hint 1.4s ease-in-out infinite; /* вне-токенов: рамка подсказки, нарочно не из продукта */ }
+@keyframes fb-hint { 50% { outline-color: transparent; } }
+/* v4: кнопка 40, круглая, серая; в полную силу — при наведении */
+.fb-float--s { right: var(--space-16); bottom: var(--space-16); }
+.fb-fab.fb-fab { width: 40px; height: 40px; border-radius: var(--radius-full); box-shadow: var(--shadow-pop); color: var(--c-text-2); }
+.fb-fab.fb-fab:hover { color: var(--c-text); }
+.fb-float__box .side-panel { max-height: calc(100vh - 128px); /* ниже шапки сайта */ }
+.fb-form__shot { margin: 0 var(--space-12) var(--space-8); overflow: hidden; border-radius: var(--radius-8); background: var(--w-surface); color: var(--c-text-3); font: var(--type-caption-1); }
+.fb-form__shot.is-wait { display: grid; place-items: center; aspect-ratio: 16 / 10; }
+.fb-form__shot img { display: block; width: 100%; }
+/* v5: открытая форма — над всем: у прилипшей шапки матча слой 1001 */
+body:not([data-v="v4"]) .fb-float--s:has(.fb-float__box) { z-index: var(--z-top); }
+/* v6: 32, полупрозрачный — в полную силу при наведении */
+.fb-b6.fb-b6 { width: 32px; height: 32px; border-radius: var(--radius-full); background: var(--w-black-55); box-shadow: var(--shadow-ring); backdrop-filter: blur(8px); opacity: .6; transition: opacity var(--dur-150); }
+.fb-b6.fb-b6:is(:hover, :focus-visible) { opacity: 1; }
+/* v7: круг 40, слово выезжает влево */
+.fb-b7.fb-b7 { gap: 0; height: 40px; min-width: 40px; padding: 0 var(--space-10); border-radius: var(--radius-full); box-shadow: var(--shadow-pop); color: var(--c-text-2); }
+.fb-b7__t { max-width: 0; overflow: hidden; white-space: nowrap; transition: max-width .2s ease, margin .2s ease; }
+.fb-b7.fb-b7:is(:hover, :focus-visible) { color: var(--c-text); }
+.fb-b7:is(:hover, :focus-visible) .fb-b7__t { max-width: 80px; margin: 0 var(--space-4) 0 var(--space-8); }
+/* v8: пилюля со словом */
+.fb-b8.fb-b8 { height: 32px; padding: 0 var(--space-12); border-radius: var(--radius-full); box-shadow: var(--shadow-pop); color: var(--c-text-2); }
+.fb-b8.fb-b8:hover { color: var(--c-text); }
+/* v9: закладка на правом краю, посередине высоты; форма — в углу, как у всех */
+.fb-b9.fb-b9 { position: fixed; right: 0; top: 50%; width: 28px; height: auto; padding: var(--space-12) 0; writing-mode: vertical-rl; rotate: 180deg; border-radius: 0 var(--radius-8) var(--radius-8) 0; box-shadow: var(--shadow-pop); color: var(--c-text-2); font: var(--type-caption-1-medium); translate: 0 -50%; }
+.fb-b9.fb-b9:hover { color: var(--c-text); }
+/* v10: квадрат 32, как кнопки в шапках виджетов */
+.fb-b10.fb-b10 { width: 32px; height: 32px; border-radius: var(--radius-8); box-shadow: var(--shadow-pop); color: var(--c-text-2); }
+.fb-b10.fb-b10:hover { color: var(--c-text); }
+/* v11–v13: пилюля v8 с фирменным цветом */
+[data-v="v11"] .fb-b8 svg { color: var(--c-brand-glow); }
+[data-v="v12"] .fb-b8.fb-b8 { background: color-mix(in srgb, var(--c-brand) 28%, var(--w-surface)); color: var(--c-text); }
+[data-v="v12"] .fb-b8.fb-b8:hover { background: color-mix(in srgb, var(--c-brand) 45%, var(--w-surface)); }
+[data-v="v12"] .fb-b8 svg { color: var(--c-brand-glow); }
+[data-v="v13"] .fb-b8.fb-b8 { background: color-mix(in srgb, var(--c-brand) 60%, var(--w-surface)); color: var(--c-text); }
+[data-v="v13"] .fb-b8.fb-b8:hover { background: var(--c-brand); }

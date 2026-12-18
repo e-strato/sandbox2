@@ -1,0 +1,261 @@
+{
+  "components": {
+    "ядро-атомы-метка-карты-mapchip-v3": {
+      "id": "ядро-атомы-метка-карты-mapchip-v3",
+      "name": "MapChip",
+      "path": "./src/atoms/MapChip/v3/MapChip.stories.tsx",
+      "import": "import { Icon } from '@/atoms/Icon';\nimport { MapChip } from './MapChip';",
+      "stories": {
+        "ядро-атомы-метка-карты-mapchip-v3--минута": {
+          "id": "ядро-атомы-метка-карты-mapchip-v3--минута",
+          "name": "Идёт · минута карты",
+          "snippet": "const Минута = () => <MapChip live minute={33.8}>Map 3</MapChip>;",
+          "template": [
+            "const Минута = () => <MapChip",
+            {
+              "kind": "attr",
+              "arg": "live",
+              "text": " live",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minute",
+              "text": " minute={33.8}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "live",
+                "minute",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Map 3"
+            },
+            "</MapChip>;"
+          ]
+        },
+        "ядро-атомы-метка-карты-mapchip-v3--минутанеизвестна": {
+          "id": "ядро-атомы-метка-карты-mapchip-v3--минутанеизвестна",
+          "name": "Идёт · время неизвестно",
+          "snippet": "const МинутаНеизвестна = () => <MapChip live minute={null}>Map 3</MapChip>;",
+          "template": [
+            "const МинутаНеизвестна = () => <MapChip",
+            {
+              "kind": "attr",
+              "arg": "live",
+              "text": " live",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minute",
+              "text": " minute={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "live",
+                "minute",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Map 3"
+            },
+            "</MapChip>;"
+          ]
+        },
+        "ядро-атомы-метка-карты-mapchip-v3--идёт": {
+          "id": "ядро-атомы-метка-карты-mapchip-v3--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <MapChip live>Map 2</MapChip>;",
+          "template": [
+            "const Идёт = () => <MapChip",
+            {
+              "kind": "attr",
+              "arg": "live",
+              "text": " live",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "live",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Map 2"
+            },
+            "</MapChip>;"
+          ]
+        },
+        "ядро-атомы-метка-карты-mapchip-v3--карта": {
+          "id": "ядро-атомы-метка-карты-mapchip-v3--карта",
+          "name": "Карта",
+          "snippet": "const Карта = () => <MapChip>Map 3</MapChip>;",
+          "template": [
+            "const Карта = () => <MapChip",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Map 3"
+            },
+            "</MapChip>;"
+          ]
+        },
+        "ядро-атомы-метка-карты-mapchip-v3--дата": {
+          "id": "ядро-атомы-метка-карты-mapchip-v3--дата",
+          "name": "Дата",
+          "snippet": "const Дата = () => (\n  <MapChip icon={<Icon name=\"calendar\" size={14} />}>\n    Вс, 23 августа\n  </MapChip>\n);",
+          "template": [
+            "const Дата = () => (\n  <MapChip",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Icon name=\"calendar\" size={14} />}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Вс, 23 августа",
+              "space": "\n    "
+            },
+            "\n  </MapChip>\n);"
+          ]
+        },
+        "ядро-атомы-метка-карты-mapchip-v3--задержка": {
+          "id": "ядро-атомы-метка-карты-mapchip-v3--задержка",
+          "name": "Задержка",
+          "snippet": "const Задержка = () => (\n  <MapChip tone=\"warn\" icon={<Icon name=\"hourglass\" size={14} />}>\n    Задержка\n  </MapChip>\n);",
+          "template": [
+            "const Задержка = () => (\n  <MapChip",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"warn\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Icon name=\"hourglass\" size={14} />}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Задержка",
+              "space": "\n    "
+            },
+            "\n  </MapChip>\n);"
+          ]
+        },
+        "ядро-атомы-метка-карты-mapchip-v3--отменён": {
+          "id": "ядро-атомы-метка-карты-mapchip-v3--отменён",
+          "name": "Отменён",
+          "snippet": "const Отменён = () => (\n  <MapChip tone=\"bad\" icon={<Icon name=\"cancel\" size={14} />}>\n    Отменён\n  </MapChip>\n);",
+          "template": [
+            "const Отменён = () => (\n  <MapChip",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"bad\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Icon name=\"cancel\" size={14} />}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "icon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Отменён",
+              "space": "\n    "
+            },
+            "\n  </MapChip>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

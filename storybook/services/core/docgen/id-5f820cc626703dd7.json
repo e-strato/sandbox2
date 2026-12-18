@@ -1,0 +1,118 @@
+{
+  "components": {
+    "движок-матч-match-score-v1": {
+      "id": "движок-матч-match-score-v1",
+      "path": "./src/engine/match/MatchScore/v1/MatchScore.stories.tsx",
+      "name": "MatchScore",
+      "description": "Счёт серии в шапке матча (18.12, лаба match-pause v8): идёт — двоеточие, карта стоит (пауза, задержка данных, нет данных) — значок вместо него, ширина та же, неизвестен — «– : –». Размер задаёт место.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchScore",
+        "exportName": "MatchScore",
+        "filePath": "src/engine/match/MatchScore/v1/MatchScore.tsx",
+        "props": {
+          "score": {
+            "name": "score",
+            "required": true,
+            "type": {
+              "name": "[number, number] | null"
+            },
+            "description": "Счёт серии [первая, вторая]; null — неизвестен: «– : –»",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchScoreProps",
+              "fileName": "src/engine/match/MatchScore/v1/MatchScore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchScore/v1/MatchScore.tsx"
+              }
+            ]
+          },
+          "hold": {
+            "name": "hold",
+            "required": false,
+            "type": {
+              "name": "HoldKind | null | undefined"
+            },
+            "description": "Карта стоит: вместо двоеточия — значок (пауза, задержка данных, нет данных)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchScoreProps",
+              "fileName": "src/engine/match/MatchScore/v1/MatchScore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchScore/v1/MatchScore.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchScoreProps",
+              "fileName": "src/engine/match/MatchScore/v1/MatchScore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchScore/v1/MatchScore.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "score": {
+          "name": "score",
+          "description": "Счёт серии [первая, вторая]; null — неизвестен: «– : –»",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "[number, number] | null"
+          },
+          "table": {
+            "type": {
+              "summary": "[number, number] | null"
+            }
+          }
+        },
+        "hold": {
+          "name": "hold",
+          "description": "Карта стоит: вместо двоеточия — значок (пауза, задержка данных, нет данных)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HoldKind | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HoldKind | null | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

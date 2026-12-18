@@ -1,0 +1,108 @@
+{
+  "components": {
+    "движок-общие-трансферы-transfers-v4": {
+      "id": "движок-общие-трансферы-transfers-v4",
+      "name": "Transfers",
+      "path": "./src/engine/common/Transfers/v4/Transfers.stories.tsx",
+      "import": "import { Transfers } from './Transfers';",
+      "stories": {
+        "движок-общие-трансферы-transfers-v4--все": {
+          "id": "движок-общие-трансферы-transfers-v4--все",
+          "name": "Все",
+          "snippet": "const Все = () => <Transfers />;",
+          "template": [
+            "const Все = () => <Transfers",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Все строки одной высоты — с ролью и без; таблица от края до края"
+        },
+        "движок-общие-трансферы-transfers-v4--вовсювысоту": {
+          "id": "движок-общие-трансферы-transfers-v4--вовсювысоту",
+          "name": "Во всю высоту колонки",
+          "snippet": "const ВоВсюВысоту = () => <Transfers fill />;",
+          "template": [
+            "const ВоВсюВысоту = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fill"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Колонка списка турниров: строк столько, сколько входит целиком, без «Показать ещё»"
+        },
+        "движок-общие-трансферы-transfers-v4--команда": {
+          "id": "движок-общие-трансферы-transfers-v4--команда",
+          "name": "Команда",
+          "snippet": "const Команда = () => <Transfers team=\"team-spirit\" />;",
+          "template": [
+            "const Команда = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-трансферы-transfers-v4--пусто": {
+          "id": "движок-общие-трансферы-transfers-v4--пусто",
+          "name": "Переходов нет",
+          "snippet": "const Пусто = () => <Transfers team=\"net-takoy-komandy\" />;",
+          "template": [
+            "const Пусто = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"net-takoy-komandy\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "У команды переходов нет"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

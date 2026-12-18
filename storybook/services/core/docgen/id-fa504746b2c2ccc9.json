@@ -1,0 +1,158 @@
+{
+  "components": {
+    "движок-общие-трансферы-transfers-v4": {
+      "id": "движок-общие-трансферы-transfers-v4",
+      "path": "./src/engine/common/Transfers/v4/Transfers.stories.tsx",
+      "name": "Transfers",
+      "description": "Трансферы движка v4 — общая таблица от края до края виджета, роль под ником (лаба transfers-widget v4). Страницы: список турниров (все, во всю высоту колонки), команда (её переходы).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Transfers",
+        "exportName": "Transfers",
+        "filePath": "src/engine/common/Transfers/v4/Transfers.tsx",
+        "props": {
+          "team": {
+            "name": "team",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "id команды — только её переходы (страница команды); нет — все трансферы Доты",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+              }
+            ]
+          },
+          "limit": {
+            "name": "limit",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сколько строк (дальше — «Все трансферы»)",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Виджет во всю высоту колонки (от 1200): строк столько, сколько входит целиком; уже — limit. Высоту задаёт страница",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+              }
+            ]
+          },
+          "allHref": {
+            "name": "allHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Адрес страницы трансферов (её пока нет)",
+            "defaultValue": {
+              "value": "'#transfers'"
+            },
+            "parent": {
+              "name": "TransfersProps",
+              "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/Transfers/v4/Transfers.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "team": {
+          "name": "team",
+          "description": "id команды — только её переходы (страница команды); нет — все трансферы Доты",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "limit": {
+          "name": "limit",
+          "description": "Сколько строк (дальше — «Все трансферы»)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "Виджет во всю высоту колонки (от 1200): строк столько, сколько входит целиком; уже — limit. Высоту задаёт страница",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "allHref": {
+          "name": "allHref",
+          "description": "Адрес страницы трансферов (её пока нет)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'#transfers'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

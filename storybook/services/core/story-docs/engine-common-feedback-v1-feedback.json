@@ -1,0 +1,457 @@
+{
+  "components": {
+    "engine-common-feedback-v1-feedback": {
+      "id": "engine-common-feedback-v1-feedback",
+      "name": "Feedback",
+      "path": "./src/engine/common/Feedback/v1/Feedback.stories.tsx",
+      "import": "import { Feedback } from './Feedback';\nimport { SidePanel } from '../../SidePanel';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "engine-common-feedback-v1-feedback--closed": {
+          "id": "engine-common-feedback-v1-feedback--closed",
+          "name": "Кнопка",
+          "snippet": "const Closed = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const Closed = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--on-match": {
+          "id": "engine-common-feedback-v1-feedback--on-match",
+          "name": "Форма на странице матча",
+          "snippet": "const OnMatch = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const OnMatch = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--other-page": {
+          "id": "engine-common-feedback-v1-feedback--other-page",
+          "name": "Форма на другой странице — без матча",
+          "snippet": "const OtherPage = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const OtherPage = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--shot-wait": {
+          "id": "engine-common-feedback-v1-feedback--shot-wait",
+          "name": "Экран ещё снимается",
+          "snippet": "const ShotWait = () => (\n  <Feedback\n    onSend={fn(async () => {})}\n    shoot={() => new Promise<Shot>(() => {})}\n  />\n);",
+          "template": [
+            "const ShotWait = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": "\n    onSend={fn(async () => {})}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": "\n    shoot={() => new Promise<Shot>(() => {})}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--shot-fail": {
+          "id": "engine-common-feedback-v1-feedback--shot-fail",
+          "name": "Снимок не получился",
+          "snippet": "const ShotFail = () => (\n  <Feedback\n    onSend={fn(async () => {})}\n    shoot={() => Promise.reject(new Error('нет снимка'))}\n  />\n);",
+          "template": [
+            "const ShotFail = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": "\n    onSend={fn(async () => {})}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": "\n    shoot={() => Promise.reject(new Error('нет снимка'))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "engine-common-feedback-v1-feedback--sending": {
+          "id": "engine-common-feedback-v1-feedback--sending",
+          "name": "Отправляем",
+          "snippet": "const Sending = () => (\n  <Feedback\n    onSend={fn(() => new Promise<void>(() => {}))}\n    shoot={async () => shot}\n  />\n);",
+          "template": [
+            "const Sending = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": "\n    onSend={fn(() => new Promise<void>(() => {}))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": "\n    shoot={async () => shot}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--error-state": {
+          "id": "engine-common-feedback-v1-feedback--error-state",
+          "name": "Не отправилось",
+          "snippet": "const ErrorState = () => (\n  <Feedback\n    onSend={fn(() => Promise.reject(new Error('нет сети')))}\n    shoot={async () => shot}\n  />\n);",
+          "template": [
+            "const ErrorState = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": "\n    onSend={fn(() => Promise.reject(new Error('нет сети')))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": "\n    shoot={async () => shot}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--done": {
+          "id": "engine-common-feedback-v1-feedback--done",
+          "name": "Отправлено",
+          "snippet": "const Done = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const Done = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--demo": {
+          "id": "engine-common-feedback-v1-feedback--demo",
+          "name": "Отправлено в прототипе",
+          "snippet": "const Demo = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} demo />\n);",
+          "template": [
+            "const Demo = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "demo",
+              "text": " demo",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot",
+                "demo"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--escape": {
+          "id": "engine-common-feedback-v1-feedback--escape",
+          "name": "Esc закрывает, фокус на кнопке",
+          "snippet": "const Escape = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const Escape = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--late-shot": {
+          "id": "engine-common-feedback-v1-feedback--late-shot",
+          "name": "Опоздавший снимок не берём",
+          "snippet": "const LateShot = () => (\n  <Feedback\n    onSend={fn(async () => {})}\n    shoot={() => new Promise<Shot>((ok) => { later.push(ok) })}\n  />\n);",
+          "template": [
+            "const LateShot = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": "\n    onSend={fn(async () => {})}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": "\n    shoot={() => new Promise<Shot>((ok) => { later.push(ok) })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Shot`, `later` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--closed-while-sending": {
+          "id": "engine-common-feedback-v1-feedback--closed-while-sending",
+          "name": "Закрыли во время отправки, не ушло",
+          "snippet": "const ClosedWhileSending = () => (\n  <Feedback\n    onSend={fn(() => new Promise<void>((_, no) => { fail = () => no(new Error('нет сети')) }))}\n    shoot={async () => shot}\n  />\n);",
+          "template": [
+            "const ClosedWhileSending = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": "\n    onSend={fn(() => new Promise<void>((_, no) => { fail = () => no(new Error('нет сети')) }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": "\n    shoot={async () => shot}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `fail`, `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--escape-only-top": {
+          "id": "engine-common-feedback-v1-feedback--escape-only-top",
+          "name": "Esc закрывает только форму",
+          "snippet": "const EscapeOnlyTop = (a) => <><SidePanel title=\"Разбор\" label=\"Разбор\" onClose={under}>Панель страницы</SidePanel><Feedback {...a} /></>;",
+          "template": [
+            "const EscapeOnlyTop = (a) => <><SidePanel title=\"Разбор\" label=\"Разбор\" onClose={under}>Панель страницы</SidePanel><Feedback {...a} /></>;"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--without-match": {
+          "id": "engine-common-feedback-v1-feedback--without-match",
+          "name": "Матч не приложен — ID не уходит",
+          "snippet": "const WithoutMatch = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const WithoutMatch = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

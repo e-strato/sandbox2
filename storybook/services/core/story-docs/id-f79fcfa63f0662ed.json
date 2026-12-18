@@ -119,6 +119,46 @@
             },
             " />;"
           ]
+        },
+        "движок-турнир-сетка-плей-офф-bracket-v5--no-time": {
+          "id": "движок-турнир-сетка-плей-офф-bracket-v5--no-time",
+          "name": "TI 2026 · время не назначено",
+          "snippet": "const NoTime = () => (\n  <Bracket\n    tour=\"ti\"\n    cases={{ noTime: ['od-1132426'] }}\n    matchHref={(m) => (m.series ? '#match-' + m.series : undefined)}\n  />\n);",
+          "template": [
+            "const NoTime = () => (\n  <Bracket",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cases",
+              "text": "\n    cases={{ noTime: ['od-1132426'] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchHref",
+              "text": "\n    matchHref={(m) => (m.series ? '#match-' + m.series : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour",
+                "cases",
+                "matchHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Серии не назначили время: в карточке «Время уточняется», переход в серию есть — ID известен. Пары ещё нет — перехода нет (GoatScout DESIGN-03-03)"
         }
       }
     }
