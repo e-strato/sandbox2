@@ -1,0 +1,172 @@
+{
+  "components": {
+    "engine-common-feedbar-v1-feedbar": {
+      "id": "engine-common-feedbar-v1-feedbar",
+      "name": "FeedBar",
+      "path": "./src/engine/common/FeedBar/v1/FeedBar.stories.tsx",
+      "import": "import { FeedBar } from './FeedBar';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "engine-common-feedbar-v1-feedbar--stale": {
+          "id": "engine-common-feedbar-v1-feedbar--stale",
+          "name": "Данные могли устареть",
+          "snippet": "const Stale = () => (\n  <FeedBar\n    timezone=\"Europe/Moscow\"\n    onRetry={fn()}\n    feed={{ kind: 'stale', observedAt: at, errorCode: null }}\n  />\n);",
+          "template": [
+            "const Stale = () => (\n  <FeedBar",
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={{ kind: 'stale', observedAt: at, errorCode: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "timezone",
+                "onRetry",
+                "feed"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `at` could not be resolved statically."
+        },
+        "engine-common-feedbar-v1-feedbar--offline": {
+          "id": "engine-common-feedbar-v1-feedbar--offline",
+          "name": "Нет связи",
+          "snippet": "const Offline = () => (\n  <FeedBar\n    timezone=\"Europe/Moscow\"\n    onRetry={fn()}\n    feed={{ kind: 'offline', observedAt: at, errorCode: null }}\n  />\n);",
+          "template": [
+            "const Offline = () => (\n  <FeedBar",
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={{ kind: 'offline', observedAt: at, errorCode: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "timezone",
+                "onRetry",
+                "feed"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `at` could not be resolved statically."
+        },
+        "engine-common-feedbar-v1-feedbar--no-time": {
+          "id": "engine-common-feedbar-v1-feedbar--no-time",
+          "name": "Время неизвестно",
+          "snippet": "const NoTime = () => (\n  <FeedBar\n    timezone=\"Europe/Moscow\"\n    onRetry={fn()}\n    feed={{ kind: 'stale', observedAt: { known: false }, errorCode: null }}\n  />\n);",
+          "template": [
+            "const NoTime = () => (\n  <FeedBar",
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={{ kind: 'stale', observedAt: { known: false }, errorCode: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "timezone",
+                "onRetry",
+                "feed"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "engine-common-feedbar-v1-feedbar--fresh": {
+          "id": "engine-common-feedbar-v1-feedbar--fresh",
+          "name": "Кадр свежий — плашки нет",
+          "snippet": "const Fresh = () => (\n  <FeedBar\n    timezone=\"Europe/Moscow\"\n    onRetry={fn()}\n    feed={{ kind: 'fresh', observedAt: at, errorCode: null }}\n  />\n);",
+          "template": [
+            "const Fresh = () => (\n  <FeedBar",
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={{ kind: 'fresh', observedAt: at, errorCode: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "timezone",
+                "onRetry",
+                "feed"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `at` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

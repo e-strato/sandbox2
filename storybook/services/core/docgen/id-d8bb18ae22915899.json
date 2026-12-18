@@ -262,7 +262,7 @@
             "type": {
               "name": "({ state, map: mapN, case: mcase, layers, step, moment: mProp, onMoment, now: nowProp, glide, defaultMoment, defaultFight }: MapGraphProps) => Element"
             },
-            "description": "Другая версия графика и нижнего блока (движок v3: MapGraph v2, MapTeams v3); не задано — как было",
+            "description": "Другая версия графика и нижнего блока; не задано — график движка (engine/match/MapGraph)",
             "defaultValue": {
               "value": "MapGraph"
             },
@@ -342,7 +342,7 @@
             "type": {
               "name": "(p: { state: MatchState; onPhase: (ph: DraftPhase) => void; }) => ReactNode"
             },
-            "description": "Драфт движка (engine/match/MapDraft v2): на «Драфте» и «Пиках готовы» сверху строка игроков, драфт под ней; драфт готов — по фазам (onPhase) место под график раскрывается внутри блока,\nдрафт уходит за край блока. Высота блока — до низа окна с самого начала и не меняется. Не задан — драфт сайта поверх графика",
+            "description": "Драфт движка (engine/match/MapDraft v2): на «Драфте» и «Пиках готовы» сверху строка игроков, драфт под ней; драфт готов — по фазам (onPhase) место под график раскрывается внутри блока,\nдрафт уходит за край блока. Высота блока — до низа окна с самого начала и не меняется. Не задан — драфт движка (engine/match/MapDraft) поверх графика",
             "defaultValue": null,
             "parent": {
               "name": "MapTabProps",
@@ -536,7 +536,7 @@
         },
         "Graph": {
           "name": "Graph",
-          "description": "Другая версия графика и нижнего блока (движок v3: MapGraph v2, MapTeams v3); не задано — как было",
+          "description": "Другая версия графика и нижнего блока; не задано — график движка (engine/match/MapGraph)",
           "type": {
             "required": false,
             "name": "function",
@@ -598,7 +598,7 @@
         },
         "Draft": {
           "name": "Draft",
-          "description": "Драфт движка (engine/match/MapDraft v2): на «Драфте» и «Пиках готовы» сверху строка игроков, драфт под ней; драфт готов — по фазам (onPhase) место под график раскрывается внутри блока,\nдрафт уходит за край блока. Высота блока — до низа окна с самого начала и не меняется. Не задан — драфт сайта поверх графика",
+          "description": "Драфт движка (engine/match/MapDraft v2): на «Драфте» и «Пиках готовы» сверху строка игроков, драфт под ней; драфт готов — по фазам (onPhase) место под график раскрывается внутри блока,\nдрафт уходит за край блока. Высота блока — до низа окна с самого начала и не меняется. Не задан — драфт движка (engine/match/MapDraft) поверх графика",
           "type": {
             "required": false,
             "name": "function",

@@ -1,0 +1,1 @@
+import{j as a}from"./iframe-nNkvr2EJ.js";import{L as m}from"./LiveDot-CJQR9fkJ.js";/* empty css                */function c({live:p,icon:o,tone:i,children:r,className:s}){return a.jsxs("span",{className:["map-chip",p&&"map-chip--live",i&&"map-chip--"+i,s].filter(Boolean).join(" "),children:[p&&a.jsx(m,{}),o,r]})}export{c as M};

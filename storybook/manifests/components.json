@@ -634,17 +634,6 @@
         "$ref": "../services/core/story-docs/id-ab0795419ab47d80.json#/components/ядро-особые-ячейка-героя-драфта-drafthero-v1"
       }
     },
-    "движок-общие-выбор-игр-gamesfilter-v1": {
-      "id": "движок-общие-выбор-игр-gamesfilter-v1",
-      "name": "GamesFilter",
-      "description": "Выбор игр — мультивыбор дисциплин (лаба games-calendar v10–v11, GS-016, GS-080): «Все» + Dota 2, CS2, LoL; можно несколько, значок выбранной — цветом игры.\n Выбор общий на все страницы (games.ts, localStorage gs-games) — истории задают его при открытии. Стоит первым в фильтре «Матчей» и «Турниров».",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-95f3ee1211dfbfb5.json#/components/движок-общие-выбор-игр-gamesfilter-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-95f3ee1211dfbfb5.json#/components/движок-общие-выбор-игр-gamesfilter-v1"
-      }
-    },
     "движок-общие-когда-пришли-данные-datatime-v7-·-отвал-крестиком": {
       "id": "движок-общие-когда-пришли-данные-datatime-v7-·-отвал-крестиком",
       "name": "DataTime",
@@ -1184,15 +1173,15 @@
         "$ref": "../services/core/story-docs/id-159556c130840b10.json#/components/движок-страницы-команды-v2"
       }
     },
-    "движок-страницы-матч-v41": {
-      "id": "движок-страницы-матч-v41",
+    "движок-страницы-матч-v42": {
+      "id": "движок-страницы-матч-v42",
       "name": "MatchPage",
-      "description": "v41: карты по очереди, без вкладок до старта, «О матче» внизу (320-5, 321-6, 322-7, 323-8). v38: серия по ID — из того же входа, что «Матчи» (наши матчи в формате GoatScout); состояние — по фазе серии",
+      "description": "v42: серия и карта — только по настоящему ID (GoatScout PR №2). Данные — вход «Матчей»: пакет GoatScout и наши матчи в том же формате",
       "docgen": {
-        "$ref": "../services/core/docgen/id-ff0296df3dcff56a.json#/components/движок-страницы-матч-v41"
+        "$ref": "../services/core/docgen/id-000298723ccff3d7.json#/components/движок-страницы-матч-v42"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-ff0296df3dcff56a.json#/components/движок-страницы-матч-v41"
+        "$ref": "../services/core/story-docs/id-000298723ccff3d7.json#/components/движок-страницы-матч-v42"
       }
     },
     "движок-страницы-профиль-v1-·-концепт": {
@@ -1206,25 +1195,25 @@
         "$ref": "../services/core/story-docs/id-5d6443e0ed03426d.json#/components/движок-страницы-профиль-v1-·-концепт"
       }
     },
-    "движок-страницы-расписание-v14": {
-      "id": "движок-страницы-расписание-v14",
+    "движок-страницы-расписание-v15": {
+      "id": "движок-страницы-расписание-v15",
       "name": "Demo",
       "docgen": {
-        "$ref": "../services/core/docgen/id-6f6dad0daf5628d0.json#/components/движок-страницы-расписание-v14"
+        "$ref": "../services/core/docgen/id-6e6dab7ab0562a63.json#/components/движок-страницы-расписание-v15"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-6f6dad0daf5628d0.json#/components/движок-страницы-расписание-v14"
+        "$ref": "../services/core/story-docs/id-6e6dab7ab0562a63.json#/components/движок-страницы-расписание-v15"
       }
     },
-    "движок-страницы-список-турниров-v14": {
-      "id": "движок-страницы-список-турниров-v14",
+    "движок-страницы-список-турниров-v15": {
+      "id": "движок-страницы-список-турниров-v15",
       "name": "ToursPage",
-      "description": "Список турниров движка v13 (лаба games-calendar v10–v11, созвон 11.12): выбор игр первым в фильтре, календарь v13 — цвет по игре, название на каждой полосе, с прошлого месяца;\n пролистал вверх — «Прошедшие турниры» → таблица; ушёл от текущего месяца — «Вернуться к сегодня»; матчи дня в панели — ссылками. Выбор игр общий (gs-games).",
+      "description": "Список турниров движка v15 (лаба games-calendar v10–v11, созвон 11.12): выбор игр первым в фильтре, календарь v13 — цвет по игре, название на каждой полосе, с прошлого месяца;\n пролистал вверх — «Прошедшие турниры» → таблица; ушёл от текущего месяца — «Вернуться к сегодня»; матчи дня в панели — ссылками. Выбор игр общий (gs-games).",
       "docgen": {
-        "$ref": "../services/core/docgen/id-b54fc424f0236bb3.json#/components/движок-страницы-список-турниров-v14"
+        "$ref": "../services/core/docgen/id-b64fc5b7ef236a20.json#/components/движок-страницы-список-турниров-v15"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-b54fc424f0236bb3.json#/components/движок-страницы-список-турниров-v14"
+        "$ref": "../services/core/story-docs/id-b64fc5b7ef236a20.json#/components/движок-страницы-список-турниров-v15"
       }
     },
     "движок-страницы-юридическая-legalpage-v1": {
@@ -1814,6 +1803,17 @@
         "$ref": "../services/core/story-docs/id-d78806f6f244b901.json#/components/архив-движок-матч-шапка-матча-header-v4"
       }
     },
+    "архив-движок-общие-выбор-игр-gamesfilter-v1": {
+      "id": "архив-движок-общие-выбор-игр-gamesfilter-v1",
+      "name": "GamesFilter",
+      "description": "Выбор игр — мультивыбор дисциплин (лаба games-calendar v10–v11, GS-016, GS-080): «Все» + Dota 2, CS2, LoL; можно несколько, значок выбранной — цветом игры.\n Выбор общий на все страницы (games.ts, localStorage gs-games) — истории задают его при открытии. Стоит первым в фильтре «Матчей» и «Турниров».",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3364f3aee145711d.json#/components/архив-движок-общие-выбор-игр-gamesfilter-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3364f3aee145711d.json#/components/архив-движок-общие-выбор-игр-gamesfilter-v1"
+      }
+    },
     "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком": {
       "id": "архив-движок-общие-когда-пришли-данные-datatime-v6-·-отвал-крестиком",
       "name": "DataTime",
@@ -2359,6 +2359,17 @@
         "$ref": "../services/core/story-docs/id-762e51e8081d72c5.json#/components/архив-движок-страницы-матч-v40"
       }
     },
+    "архив-движок-страницы-матч-v41": {
+      "id": "архив-движок-страницы-матч-v41",
+      "name": "MatchPage",
+      "description": "v41: карты по очереди, без вкладок до старта, «О матче» внизу (320-5, 321-6, 322-7, 323-8). v38: серия по ID — из того же входа, что «Матчи» (наши матчи в формате GoatScout); состояние — по фазе серии",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-772e537b071d7132.json#/components/архив-движок-страницы-матч-v41"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-772e537b071d7132.json#/components/архив-движок-страницы-матч-v41"
+      }
+    },
     "архив-движок-страницы-расписание-v10": {
       "id": "архив-движок-страницы-расписание-v10",
       "name": "Demo",
@@ -2397,6 +2408,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-a43a89c413d204cd.json#/components/архив-движок-страницы-расписание-v13"
+      }
+    },
+    "архив-движок-страницы-расписание-v14": {
+      "id": "архив-движок-страницы-расписание-v14",
+      "name": "Demo",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-a33a88310cd1f9c8.json#/components/архив-движок-страницы-расписание-v14"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-a33a88310cd1f9c8.json#/components/архив-движок-страницы-расписание-v14"
       }
     },
     "архив-движок-страницы-расписание-v5": {
@@ -2496,6 +2517,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-c657cc8503cfa53a.json#/components/архив-движок-страницы-список-турниров-v13"
+      }
+    },
+    "архив-движок-страницы-список-турниров-v14": {
+      "id": "архив-движок-страницы-список-турниров-v14",
+      "name": "ToursPage",
+      "description": "Список турниров движка v13 (лаба games-calendar v10–v11, созвон 11.12): выбор игр первым в фильтре, календарь v13 — цвет по игре, название на каждой полосе, с прошлого месяца;\n пролистал вверх — «Прошедшие турниры» → таблица; ушёл от текущего месяца — «Вернуться к сегодня»; матчи дня в панели — ссылками. Выбор игр общий (gs-games).",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-bf57c180fecf9d5b.json#/components/архив-движок-страницы-список-турниров-v14"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-bf57c180fecf9d5b.json#/components/архив-движок-страницы-список-турниров-v14"
       }
     },
     "архив-движок-страницы-список-турниров-v8": {
@@ -3426,6 +3458,28 @@
         "$ref": "../services/core/story-docs/id-3e9219310bb95e8a.json#/components/служебное-figma-галерея"
       }
     },
+    "engine-common-feedbar-v1-feedbar": {
+      "id": "engine-common-feedbar-v1-feedbar",
+      "name": "FeedBar",
+      "description": "Связь с источником: данные устарели, связи нет, время последнего кадра неизвестно. Свежий кадр — плашки нет.",
+      "docgen": {
+        "$ref": "../services/core/docgen/engine-common-feedbar-v1-feedbar.json#/components/engine-common-feedbar-v1-feedbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/engine-common-feedbar-v1-feedbar.json#/components/engine-common-feedbar-v1-feedbar"
+      }
+    },
+    "engine-common-gamesfilter-v2-gamesfilter": {
+      "id": "engine-common-gamesfilter-v2-gamesfilter",
+      "name": "GamesFilter",
+      "description": "Выбор игр без «Все»: Dota 2, CS2 и LoL включены сразу, нажатие выключает. Выбор общий на все страницы — истории задают его при открытии.",
+      "docgen": {
+        "$ref": "../services/core/docgen/engine-common-gamesfilter-v2-gamesfilter.json#/components/engine-common-gamesfilter-v2-gamesfilter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/engine-common-gamesfilter-v2-gamesfilter.json#/components/engine-common-gamesfilter-v2-gamesfilter"
+      }
+    },
     "engine-pages-tournament-v10-tournamentpage": {
       "id": "engine-pages-tournament-v10-tournamentpage",
       "name": "TournamentPage",
@@ -3435,6 +3489,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/engine-pages-tournament-v10-tournamentpage.json#/components/engine-pages-tournament-v10-tournamentpage"
+      }
+    },
+    "engine-pages-tournament-v11-tournamentpage": {
+      "id": "engine-pages-tournament-v11-tournamentpage",
+      "name": "TournamentPage",
+      "description": "Страница турнира v11 целиком: якоря в шапке-обложке, точка Live у идущего этапа, этапы блоками. Турниры базы (Ep. 7, TI) и три демо форматов. Окно — 1440.",
+      "docgen": {
+        "$ref": "../services/core/docgen/engine-pages-tournament-v11-tournamentpage.json#/components/engine-pages-tournament-v11-tournamentpage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/engine-pages-tournament-v11-tournamentpage.json#/components/engine-pages-tournament-v11-tournamentpage"
       }
     },
     "engine-tournament-formatbracket-v1-formatbracket": {

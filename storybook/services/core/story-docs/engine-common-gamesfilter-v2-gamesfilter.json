@@ -1,0 +1,82 @@
+{
+  "components": {
+    "engine-common-gamesfilter-v2-gamesfilter": {
+      "id": "engine-common-gamesfilter-v2-gamesfilter",
+      "name": "GamesFilter",
+      "path": "./src/engine/common/GamesFilter/v2/GamesFilter.stories.tsx",
+      "import": "import { GamesFilter } from './GamesFilter';",
+      "stories": {
+        "engine-common-gamesfilter-v2-gamesfilter--all-on": {
+          "id": "engine-common-gamesfilter-v2-gamesfilter--all-on",
+          "name": "Включены все",
+          "snippet": "const AllOn = () => <GamesFilter />;",
+          "template": [
+            "const AllOn = () => <GamesFilter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "engine-common-gamesfilter-v2-gamesfilter--one-off": {
+          "id": "engine-common-gamesfilter-v2-gamesfilter--one-off",
+          "name": "Dota 2 выключена",
+          "snippet": "const OneOff = () => <GamesFilter />;",
+          "template": [
+            "const OneOff = () => <GamesFilter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "engine-common-gamesfilter-v2-gamesfilter--one-on": {
+          "id": "engine-common-gamesfilter-v2-gamesfilter--one-on",
+          "name": "Одна игра",
+          "snippet": "const OneOn = () => <GamesFilter />;",
+          "template": [
+            "const OneOn = () => <GamesFilter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "engine-common-gamesfilter-v2-gamesfilter--first-click-turns-off": {
+          "id": "engine-common-gamesfilter-v2-gamesfilter--first-click-turns-off",
+          "name": "Нажатие выключает игру",
+          "snippet": "const FirstClickTurnsOff = () => <GamesFilter />;",
+          "template": [
+            "const FirstClickTurnsOff = () => <GamesFilter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "F10: включены все → первое нажатие выключает Dota 2 → выключили остальные — снова все"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

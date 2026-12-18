@@ -1,0 +1,52 @@
+{
+  "components": {
+    "архив-движок-общие-выбор-игр-gamesfilter-v1": {
+      "id": "архив-движок-общие-выбор-игр-gamesfilter-v1",
+      "path": "./src/engine/common/GamesFilter/v1/GamesFilter.stories.tsx",
+      "name": "GamesFilter",
+      "description": "Выбор игр — мультивыбор дисциплин (лаба games-calendar v10–v11, GS-016, GS-080): «Все» + Dota 2, CS2, LoL; можно несколько, значок выбранной — цветом игры.\n Выбор общий на все страницы (games.ts, localStorage gs-games) — истории задают его при открытии. Стоит первым в фильтре «Матчей» и «Турниров».",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GamesFilter",
+        "exportName": "GamesFilter",
+        "filePath": "src/engine/common/GamesFilter/v1/GamesFilter.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GamesFilterProps",
+              "fileName": "src/engine/common/GamesFilter/v1/GamesFilter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/GamesFilter/v1/GamesFilter.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

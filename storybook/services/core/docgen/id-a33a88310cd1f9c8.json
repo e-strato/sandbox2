@@ -1,0 +1,14 @@
+{
+  "components": {
+    "архив-движок-страницы-расписание-v14": {
+      "id": "архив-движок-страницы-расписание-v14",
+      "path": "./src/engine/pages/Schedule/v14/SchedulePage.stories.tsx",
+      "name": "Demo",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"Demo\" component.\nsrc/engine/pages/Schedule/v14/SchedulePage.stories.tsx: (13:0)\n> 13 | const meta: Meta<typeof Demo> = {\n     | ^\n\n./src/engine/pages/Schedule/v14/SchedulePage.stories.tsx:\nimport type { Meta, StoryObj } from '@storybook/react-vite'\nimport { useState } from 'react'\nimport { GS_FIXTURES, gsView } from '@/data/fixtures/goatscout'\nimport { SchedulePageV11, defaultFilter, type ScheduleFilter } from './SchedulePage'\nimport { SchedulePageV11Site } from './SchedulePageSite'\n\n/** «Матчи» v11 — как v10, выбор игр — GamesFilter (мультивыбор, общий с «Турнирами»); на снимках моков GoatScout 0.2.2 через адаптер; фильтры живут в истории */\nfunction Demo({ fixture, spoil }: { fixture: string; spoil?: boolean }) {\n  const view = gsView(fixture)\n  const [f, setF] = useState<ScheduleFilter>(() => defaultFilter(view))\n  return <SchedulePageV11 key={fixture} view={view} filter={f} onFilterChange={setF} onOpenSeries={() => {}} onRetry={() => {}} spoil={spoil} />\n}\nconst meta: Meta<typeof Demo> = {\n  title: 'Архив/Движок/Страницы/Расписание/v14', component: Demo, parameters: { layout: 'fullscreen' }, tags: ['no-figma', 'архив'],\n  argTypes: { fixture: { control: 'select', options: GS_FIXTURES, description: 'Снимок моков GoatScout 0.2.2' }, spoil: { control: 'boolean', description: 'Скрывать счёт' } },\n}\nexport default meta\ntype S = StoryObj<typeof Demo>\nexport const ПоРасписанию: S = { tags: ['живая'], name: 'По расписанию', args: { fixture: 'scheduled' } }\nexport const Идёт: S = { args: { fixture: 'live_after_event' } }\nexport const ДанныеУстарели: S = { name: 'Данные могли устареть', args: { fixture: 'stale' } }\nexport const НетСвязи: S = { name: 'Нет связи с источником', args: { fixture: 'offline' } }\nexport const Завершён: S = { tags: ['живая'], args: { fixture: 'finished' } }\nexport const МатчейНет: S = { name: 'Матчей нет', args: { fixture: 'empty' } }\nexport const Загрузка: S = { tags: ['живая'], args: { fixture: 'loading' } }\nexport const Ошибка: S = { name: 'Ошибка · «Повторить»', args: { fixture: 'error' } }\nexport const СкрытьСчёт: S = { name: 'Скрывать счёт', args: { fixture: 'live_after_event', spoil: true } }\n/** Как на сайте: наши матчи (база лабы, ‼️ выдуманные идущие) в формате входа GoatScout — тот же путь данных */\nexport const НаСайте: S = { tags: ['живая'], name: 'На сайте · наши матчи', render: () => <SchedulePageV11Site /> }\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "components": {
+    "архив-движок-страницы-список-турниров-v14": {
+      "id": "архив-движок-страницы-список-турниров-v14",
+      "name": "ToursPage",
+      "path": "./src/engine/pages/Tournaments/v14/ToursPage.stories.tsx",
+      "import": "import { ToursPage } from './ToursPage';",
+      "stories": {
+        "архив-движок-страницы-список-турниров-v14--календарь": {
+          "id": "архив-движок-страницы-список-турниров-v14--календарь",
+          "name": "Календарь · все игры",
+          "snippet": "const Календарь = () => (\n  <ToursPage\n    tourHref={(t: { page: boolean }) => (t.page ? `iframe.html?viewMode=story&id=${encodeURIComponent('движок-страницы-турнир-v4--ti')}` : undefined)}\n    matchHref={(m: RealMatch) => `iframe.html?viewMode=story&id=${encodeURIComponent(m.score ? 'движок-страницы-матч-v31--после' : 'движок-страницы-матч-v31--доматча')}`}\n  />\n);",
+          "template": [
+            "const Календарь = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(t: { page: boolean }) => (t.page ? `iframe.html?viewMode=story&id=${encodeURIComponent('движок-страницы-турнир-v4--ti')}` : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchHref",
+              "text": "\n    matchHref={(m: RealMatch) => `iframe.html?viewMode=story&id=${encodeURIComponent(m.score ? 'движок-страницы-матч-v31--после' : 'движок-страницы-матч-v31--доматча')}`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "matchHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-движок-страницы-список-турниров-v14--однаигра": {
+          "id": "архив-движок-страницы-список-турниров-v14--однаигра",
+          "name": "Одна игра · Dota 2",
+          "snippet": "const ОднаИгра = () => (\n  <ToursPage\n    tourHref={(t: { page: boolean }) => (t.page ? `iframe.html?viewMode=story&id=${encodeURIComponent('движок-страницы-турнир-v4--ti')}` : undefined)}\n    matchHref={(m: RealMatch) => `iframe.html?viewMode=story&id=${encodeURIComponent(m.score ? 'движок-страницы-матч-v31--после' : 'движок-страницы-матч-v31--доматча')}`}\n  />\n);",
+          "template": [
+            "const ОднаИгра = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(t: { page: boolean }) => (t.page ? `iframe.html?viewMode=story&id=${encodeURIComponent('движок-страницы-турнир-v4--ti')}` : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchHref",
+              "text": "\n    matchHref={(m: RealMatch) => `iframe.html?viewMode=story&id=${encodeURIComponent(m.score ? 'движок-страницы-матч-v31--после' : 'движок-страницы-матч-v31--доматча')}`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "matchHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-движок-страницы-список-турниров-v14--другиеигры": {
+          "id": "архив-движок-страницы-список-турниров-v14--другиеигры",
+          "name": "CS2 и LoL",
+          "snippet": "const ДругиеИгры = () => (\n  <ToursPage\n    tourHref={(t: { page: boolean }) => (t.page ? `iframe.html?viewMode=story&id=${encodeURIComponent('движок-страницы-турнир-v4--ti')}` : undefined)}\n    matchHref={(m: RealMatch) => `iframe.html?viewMode=story&id=${encodeURIComponent(m.score ? 'движок-страницы-матч-v31--после' : 'движок-страницы-матч-v31--доматча')}`}\n  />\n);",
+          "template": [
+            "const ДругиеИгры = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(t: { page: boolean }) => (t.page ? `iframe.html?viewMode=story&id=${encodeURIComponent('движок-страницы-турнир-v4--ti')}` : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchHref",
+              "text": "\n    matchHref={(m: RealMatch) => `iframe.html?viewMode=story&id=${encodeURIComponent(m.score ? 'движок-страницы-матч-v31--после' : 'движок-страницы-матч-v31--доматча')}`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "matchHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

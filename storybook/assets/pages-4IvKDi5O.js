@@ -1,0 +1,1 @@
+const s={"ti-2026":"ti","the-international-2026":"ti","universe-ep7":"ep7","blast-slam-9":"dota-slam9","ex-worlds":"lol-worlds","ex-austin-major":"cs-austin",ti:"ti",ep7:"ep7","dota-slam9":"dota-slam9","lol-worlds":"lol-worlds","cs-austin":"cs-austin"},a=t=>t&&Object.hasOwn(s,t)?s[t]:void 0;export{a as t};

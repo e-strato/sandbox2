@@ -1,0 +1,64 @@
+{
+  "components": {
+    "архив-движок-общие-выбор-игр-gamesfilter-v1": {
+      "id": "архив-движок-общие-выбор-игр-gamesfilter-v1",
+      "name": "GamesFilter",
+      "path": "./src/engine/common/GamesFilter/v1/GamesFilter.stories.tsx",
+      "import": "import { GamesFilter } from './GamesFilter';",
+      "stories": {
+        "архив-движок-общие-выбор-игр-gamesfilter-v1--все": {
+          "id": "архив-движок-общие-выбор-игр-gamesfilter-v1--все",
+          "name": "Все",
+          "snippet": "const Все = () => <GamesFilter />;",
+          "template": [
+            "const Все = () => <GamesFilter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-выбор-игр-gamesfilter-v1--однаигра": {
+          "id": "архив-движок-общие-выбор-игр-gamesfilter-v1--однаигра",
+          "name": "Одна игра",
+          "snippet": "const ОднаИгра = () => <GamesFilter />;",
+          "template": [
+            "const ОднаИгра = () => <GamesFilter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-движок-общие-выбор-игр-gamesfilter-v1--несколько": {
+          "id": "архив-движок-общие-выбор-игр-gamesfilter-v1--несколько",
+          "name": "Несколько",
+          "snippet": "const Несколько = () => <GamesFilter />;",
+          "template": [
+            "const Несколько = () => <GamesFilter",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

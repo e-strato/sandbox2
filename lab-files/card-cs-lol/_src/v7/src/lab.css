@@ -1,0 +1,13 @@
+/* Лаба card-cs-lol v7 — карточки столбиком, группами */
+body { margin: 0; background: var(--c-page); color: var(--c-text); }
+.lab6 { display: flex; flex-direction: column; gap: var(--space-40); max-width: 1312px; margin: 0 auto; padding: var(--space-32); }
+.lab6__g { display: flex; flex-direction: column; gap: var(--space-20); }
+.lab6__g h2 { margin: 0; font: var(--type-title-2); }
+.lab6__it { display: flex; flex-direction: column; gap: var(--space-8); }
+.lab6__it h3 { margin: 0; font: var(--type-body-1); color: var(--c-text-2); }
+@media (max-width: 700px) { .lab6 { padding: var(--space-12); } }
+.lab6__feed { display: flex; align-items: center; gap: var(--space-8); padding: var(--space-8) var(--space-12); border-radius: var(--radius-widget); background: var(--c-surface-2); font: var(--type-body-1); color: var(--c-text-2); }
+.lab6__feed b { font: var(--type-body-1-strong); color: var(--c-text); }
+.lab6__feed i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--c-gold); }
+.lab6__feed.is-offline i { background: var(--c-danger); }
+.lab6__empty { padding: var(--space-40) 0; border-radius: var(--radius-widget); background: var(--c-surface-2); }

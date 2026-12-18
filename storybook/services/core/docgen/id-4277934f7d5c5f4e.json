@@ -110,6 +110,25 @@
               }
             ]
           },
+          "seriesHref": {
+            "name": "seriesHref",
+            "required": false,
+            "type": {
+              "name": "(seriesId: string) => string | undefined"
+            },
+            "description": "Адрес матча по ID серии — результат в таблице становится ссылкой (18.12, DESIGN-03-02); нет ID — нет ссылки",
+            "defaultValue": null,
+            "parent": {
+              "name": "GroupStageProps",
+              "fileName": "src/engine/tournament/GroupStage/v3/GroupStage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/GroupStage/v3/GroupStage.tsx"
+              }
+            ]
+          },
           "cases": {
             "name": "cases",
             "required": false,
@@ -215,6 +234,20 @@
           "table": {
             "type": {
               "summary": "boolean"
+            }
+          }
+        },
+        "seriesHref": {
+          "name": "seriesHref",
+          "description": "Адрес матча по ID серии — результат в таблице становится ссылкой (18.12, DESIGN-03-02); нет ID — нет ссылки",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(seriesId: string) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(seriesId: string) => string | undefined"
             }
           }
         },

@@ -1,1 +1,0 @@
-import{j as c}from"./iframe-B3N7rJaQ.js";function k({shape:e="line",width:i,height:r,radius:t,className:n,style:s}){const o=i??(e==="circle"?32:void 0),l=r??(e==="circle"?o:void 0);return c.jsx("span",{"aria-hidden":"true",className:"skeleton skeleton--"+e+(t?" skeleton--r-"+t:"")+(n?" "+n:""),style:{width:o,height:l,...s}})}export{k as S};

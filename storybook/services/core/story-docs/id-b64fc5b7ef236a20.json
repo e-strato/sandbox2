@@ -1,0 +1,109 @@
+{
+  "components": {
+    "движок-страницы-список-турниров-v15": {
+      "id": "движок-страницы-список-турниров-v15",
+      "name": "ToursPage",
+      "path": "./src/engine/pages/Tournaments/v15/ToursPage.stories.tsx",
+      "import": "import { ToursPage } from './ToursPage';\nimport { tourPage } from '@/tournament/pages';",
+      "stories": {
+        "движок-страницы-список-турниров-v15--календарь": {
+          "id": "движок-страницы-список-турниров-v15--календарь",
+          "name": "Календарь · все игры",
+          "snippet": "const Календарь = () => (\n  <ToursPage\n    tourHref={(t: { id: string }) => (tourPage(t.id) ? '#tournament/' + t.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const Календарь = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(t: { id: string }) => (tourPage(t.id) ? '#tournament/' + t.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-список-турниров-v15--однаигра": {
+          "id": "движок-страницы-список-турниров-v15--однаигра",
+          "name": "Одна игра · Dota 2",
+          "snippet": "const ОднаИгра = () => (\n  <ToursPage\n    tourHref={(t: { id: string }) => (tourPage(t.id) ? '#tournament/' + t.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const ОднаИгра = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(t: { id: string }) => (tourPage(t.id) ? '#tournament/' + t.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-список-турниров-v15--другиеигры": {
+          "id": "движок-страницы-список-турниров-v15--другиеигры",
+          "name": "CS2 и LoL",
+          "snippet": "const ДругиеИгры = () => (\n  <ToursPage\n    tourHref={(t: { id: string }) => (tourPage(t.id) ? '#tournament/' + t.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const ДругиеИгры = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(t: { id: string }) => (tourPage(t.id) ? '#tournament/' + t.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

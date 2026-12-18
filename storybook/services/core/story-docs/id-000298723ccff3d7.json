@@ -1,0 +1,495 @@
+{
+  "components": {
+    "движок-страницы-матч-v42": {
+      "id": "движок-страницы-матч-v42",
+      "name": "MatchPage",
+      "path": "./src/engine/pages/Match/v42/MatchPage.stories.tsx",
+      "import": "import { MatchPage } from './MatchPage';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-страницы-матч-v42--live": {
+          "id": "движок-страницы-матч-v42--live",
+          "name": "Идёт (PARIVISION — Spirit)",
+          "snippet": "const Live = () => <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />;",
+          "template": [
+            "const Live = () => <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-матч-v42--pack-live": {
+          "id": "движок-страницы-матч-v42--pack-live",
+          "name": "Пакет GoatScout · идёт",
+          "snippet": "const PackLive = () => (\n  <MatchPage\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    seriesId=\"mock:series:dota2:1\"\n    mapId=\"mock:map:dota2:1\"\n  />\n);",
+          "template": [
+            "const PackLive = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": "\n    seriesId=\"mock:series:dota2:1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mapId",
+              "text": "\n    mapId=\"mock:map:dota2:1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId",
+                "mapId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--second-meeting": {
+          "id": "движок-страницы-матч-v42--second-meeting",
+          "name": "Вторая встреча тех же команд",
+          "snippet": "const SecondMeeting = () => (\n  <MatchPage\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    seriesId=\"mock:series:dota2:2\"\n  />\n);",
+          "template": [
+            "const SecondMeeting = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": "\n    seriesId=\"mock:series:dota2:2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--cs-2": {
+          "id": "движок-страницы-матч-v42--cs-2",
+          "name": "CS2 · до старта",
+          "snippet": "const CS2 = () => (\n  <MatchPage\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    seriesId=\"mock:series:cs2:1\"\n  />\n);",
+          "template": [
+            "const CS2 = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": "\n    seriesId=\"mock:series:cs2:1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--lo-l": {
+          "id": "движок-страницы-матч-v42--lo-l",
+          "name": "LoL · до старта",
+          "snippet": "const LoL = () => (\n  <MatchPage\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    seriesId=\"mock:series:lol:1\"\n  />\n);",
+          "template": [
+            "const LoL = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": "\n    seriesId=\"mock:series:lol:1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--драфт": {
+          "id": "движок-страницы-матч-v42--драфт",
+          "name": "Драфт",
+          "snippet": "const Драфт = () => (\n  <MatchPage matchesHref=\"#matches\" onMapChange={fn()} seriesId=\"f-draft\" />\n);",
+          "template": [
+            "const Драфт = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"f-draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--задержкастарта": {
+          "id": "движок-страницы-матч-v42--задержкастарта",
+          "name": "Задержка старта",
+          "snippet": "const ЗадержкаСтарта = () => (\n  <MatchPage matchesHref=\"#matches\" onMapChange={fn()} seriesId=\"f-s1\" />\n);",
+          "template": [
+            "const ЗадержкаСтарта = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"f-s1\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--перенос": {
+          "id": "движок-страницы-матч-v42--перенос",
+          "name": "Перенос",
+          "snippet": "const Перенос = () => (\n  <MatchPage matchesHref=\"#matches\" onMapChange={fn()} seriesId=\"f-s2\" />\n);",
+          "template": [
+            "const Перенос = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"f-s2\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--определится": {
+          "id": "движок-страницы-матч-v42--определится",
+          "name": "Соперник определится",
+          "snippet": "const Определится = () => (\n  <MatchPage matchesHref=\"#matches\" onMapChange={fn()} seriesId=\"tbd-gf\" />\n);",
+          "template": [
+            "const Определится = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": " seriesId=\"tbd-gf\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--not-found": {
+          "id": "движок-страницы-матч-v42--not-found",
+          "name": "Матч не найден",
+          "snippet": "const NotFound = () => (\n  <MatchPage\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    seriesId=\"no-such-series\"\n  />\n);",
+          "template": [
+            "const NotFound = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": "\n    seriesId=\"no-such-series\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--map-missing": {
+          "id": "движок-страницы-матч-v42--map-missing",
+          "name": "Карта недоступна",
+          "snippet": "const MapMissing = () => (\n  <MatchPage\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    seriesId=\"mock:series:dota2:1\"\n    mapId=\"mock:map:other:9\"\n  />\n);",
+          "template": [
+            "const MapMissing = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": "\n    seriesId=\"mock:series:dota2:1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mapId",
+              "text": "\n    mapId=\"mock:map:other:9\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId",
+                "mapId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-матч-v42--map-missing-to-series": {
+          "id": "движок-страницы-матч-v42--map-missing-to-series",
+          "name": "Карта недоступна · «К серии»",
+          "snippet": "const MapMissingToSeries = () => (\n  <MatchPage\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    seriesId=\"mock:series:dota2:1\"\n    mapId=\"mock:map:other:9\"\n  />\n);",
+          "template": [
+            "const MapMissingToSeries = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesId",
+              "text": "\n    seriesId=\"mock:series:dota2:1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mapId",
+              "text": "\n    mapId=\"mock:map:other:9\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange",
+                "seriesId",
+                "mapId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+const e="gs-matches-filter";function s(t){try{sessionStorage.setItem(e,JSON.stringify(t))}catch{}}function n(){try{const t=JSON.parse(sessionStorage.getItem(e)??"{}");return t&&typeof t=="object"?Object.fromEntries(Object.entries(t).filter(r=>typeof r[1]=="string")):{}}catch{return{}}}export{n as l,s as r};

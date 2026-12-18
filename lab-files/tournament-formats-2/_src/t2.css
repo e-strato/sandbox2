@@ -1,0 +1,83 @@
+/* Лаба tournament-formats-2 — страницы: блоки столбиком, подпись над блоком */
+body { margin: 0; background: var(--c-page); color: var(--c-text); }
+.t2 { display: flex; flex-direction: column; gap: var(--space-40); max-width: 1312px; margin: 0 auto; padding: var(--space-32); }
+.t2-it { display: flex; flex-direction: column; gap: var(--layout-widget-gap); min-width: 0; }
+.t2-it > h2 { margin: 0; font: var(--type-title-2); }
+.t2-it > p { margin: 0; max-width: 840px; font: var(--type-body-1); color: var(--c-text-2); }
+.t2-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--layout-widget-gap); align-items: start; }
+.t2-st3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(264px, 1fr)); gap: var(--space-12); padding: var(--space-12); }
+.t2-st3 .t2-m { margin-left: 0; }
+@media (max-width: 700px) { .t2 { padding: var(--space-12); } .t2-cols { grid-template-columns: minmax(0, 1fr); } }
+
+/* пара */
+.bracket.t2-grid { margin-left: var(--space-8); column-gap: var(--space-40); }
+a.t2-m { display: block; color: inherit; text-decoration: none; }
+a.t2-m:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; border-radius: var(--radius-8); }
+.t2-m.is-hl .bracket-m { box-shadow: inset 0 0 0 1px var(--c-text-2); }
+.t2-seed { flex: none; font: var(--num-caption-2); font-style: normal; color: var(--c-text-3); }
+.t2-tag { flex: none; padding: 0 var(--space-4); border-radius: var(--radius-4); background: var(--w-white-10); font: var(--type-tag); font-style: normal; color: var(--c-text-2); }
+.t2-live { display: inline-flex; align-items: center; gap: var(--space-4); color: var(--c-live); }
+.t2-st { color: var(--c-gold); }
+.t2-st.is-cancelled, .t2-st.is-ff { color: var(--c-danger); }
+.t2-st.is-choose { color: var(--c-text-2); }
+.t2-foot { display: flex; flex-direction: column; margin: var(--space-4) var(--space-10) 0; padding: var(--space-4) 0 var(--space-2); border-top: 1px solid var(--c-border); font: var(--type-caption-2); color: var(--c-text-3); }
+.t2-foot .is-note { color: var(--c-text-2); }
+.t2-fin { display: flex; flex-direction: column; justify-content: center; gap: var(--space-24); }
+.t2-fin > .bracket__col .bracket__ms { flex: none; }
+.t2-prizecol { display: flex; align-items: center; }
+.t2-prize { display: flex; align-items: center; gap: var(--space-8); padding: var(--space-12); border-radius: var(--radius-card); background: var(--w-gold-20); color: var(--c-gold); }
+.t2-prize b { font: var(--type-body-1-strong); color: var(--c-text); }
+.t2-list { display: flex; flex-direction: column; gap: var(--space-16); padding: var(--space-12); }
+.t2-list__r { display: flex; flex-direction: column; gap: var(--space-12); }
+.t2-list__r .bracket__rn { margin-bottom: 0; }
+.t2-list .t2-m { margin-left: var(--space-8); }
+.t2-pick { overflow-x: auto; scrollbar-width: none; }
+
+/* окно серии */
+.t2-dlg { display: flex; flex-direction: column; gap: var(--space-12); min-width: 0; }
+.t2-dlg p { margin: 0; font: var(--type-body-1); color: var(--c-text-2); }
+.t2-dlg p b, .t2-path > b { font: var(--type-body-1-strong); color: var(--c-text); }
+.t2-dlg p a { color: var(--c-text); }
+.t2-path { display: flex; flex-direction: column; gap: var(--space-6); }
+.t2-path > span { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.t2-path__s { display: inline-flex; align-items: center; gap: var(--space-4); padding: var(--space-4) var(--space-8); border-radius: var(--radius-6); background: var(--c-surface-2); font: var(--type-caption-1); color: var(--c-text-2); text-decoration: none; }
+.t2-path__s b { font: var(--num-caption-1-strong); color: var(--c-text); }
+.t2-path__s.is-w b { color: var(--c-success); }
+.t2-path__s.is-l b { color: var(--c-danger); }
+.t2-path__s.is-cur { box-shadow: inset 0 0 0 1px var(--c-text-2); }
+.t2-dlg p.t2-id { font: var(--num-caption-2); color: var(--c-text-3); }
+
+/* Group Battle: общий счёт групп */
+.t2-vs { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--space-16); padding: var(--space-16); }
+.t2-vs > span { display: flex; flex-direction: column; gap: var(--space-2); }
+.t2-vs > span:last-child { text-align: right; }
+.t2-vs b { font: var(--type-title-3); }
+.t2-vs small { font: var(--type-caption-1); color: var(--c-text-2); }
+.t2-vs strong { font: var(--num-display); }
+.t2-vs strong i { font-style: normal; color: var(--c-text-3); }
+.t2-x { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; padding: var(--space-4) var(--space-6); border-radius: var(--radius-6); background: var(--w-white-6); font: var(--num-caption-1-strong); color: var(--c-text-2); text-decoration: none; }
+.t2-x:hover { box-shadow: inset 0 0 0 1px var(--c-text-3); }
+.t2-x.is-w { background: color-mix(in srgb, var(--c-success) 20%, transparent); color: var(--c-success); }
+.t2-x.is-l { background: color-mix(in srgb, var(--c-danger) 20%, transparent); color: var(--c-danger); }
+.t2-x.is-live { color: var(--c-live); }
+.t2-mine { display: flex; flex-direction: column; }
+.t2-mine a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); padding: var(--space-8) 0; border-top: 1px solid var(--c-border); font: var(--type-body-1); color: var(--c-text); text-decoration: none; }
+.t2-note { margin: 0; padding: var(--space-10) var(--space-12); font: var(--type-caption-1); color: var(--c-text-2); }
+
+/* этапы турнира и состояния */
+.t2-flow { display: flex; gap: var(--space-8); padding: var(--space-12); overflow-x: auto; }
+.t2-flow > span { flex: 1 0 168px; display: flex; flex-direction: column; gap: var(--space-2); padding: var(--pad-card); border-radius: var(--radius-card); background: var(--c-surface-2); font: var(--type-caption-1); color: var(--c-text-2); }
+.t2-flow b { font: var(--type-body-1-strong); color: var(--c-text); }
+.t2-ban { display: flex; align-items: center; gap: var(--space-8); padding: var(--space-10) var(--space-12); font: var(--type-body-1); color: var(--c-text-2); }
+.t2-ban b { font: var(--type-body-1-strong); color: var(--c-text); }
+.t2-teams { display: flex; flex-wrap: wrap; gap: var(--space-8); padding: 0 var(--space-12) var(--space-12); }
+.t2-sk { display: flex; gap: var(--space-40); padding: var(--space-12); }
+.t2-sk > span { display: flex; flex-direction: column; justify-content: space-around; gap: var(--space-12); }
+.t2-err { display: flex; flex-direction: column; align-items: center; padding-bottom: var(--space-24); }
+.t2-hd { gap: var(--space-12); }
+.t2-x { gap: var(--space-4); }
+.t2-empty { padding: var(--space-24) 0; }
+.t2-off { margin-bottom: var(--layout-widget-gap); border-radius: var(--radius-widget); background: var(--c-surface-widget); }
+.etpage-tour__live { display: inline-flex; align-items: center; gap: var(--space-6); }
+/* идущая серия в шахматке: у клетки продукта нет вида Live — по подписи ссылки */
+.data-table-matrix a[aria-label$=', live'], .data-table-matrix a[aria-label$=', live'] * { background: none; color: var(--c-live); }

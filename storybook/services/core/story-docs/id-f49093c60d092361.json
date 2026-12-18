@@ -4,7 +4,7 @@
       "id": "ядро-таблица-шахматка-crosstable-v1",
       "name": "UniverseCross",
       "path": "./src/common/DataTable/v5/CrossTable.stories.tsx",
-      "import": "import { UniverseCross } from './examples';",
+      "import": "import { CrossTable } from './CrossTable';\nimport { Segment } from '@/atoms/Segment';\nimport { TableSettings } from '@/common/TableTools';\nimport { UniverseCross } from './examples';",
       "stories": {
         "ядро-таблица-шахматка-crosstable-v1--группаa": {
           "id": "ядро-таблица-шахматка-crosstable-v1--группаa",
@@ -87,6 +87,15 @@
             },
             " />;"
           ]
+        },
+        "ядро-таблица-шахматка-crosstable-v1--header-controls": {
+          "id": "ядро-таблица-шахматка-crosstable-v1--header-controls",
+          "name": "Шапка · переключатель и шестерёнка",
+          "snippet": "const HeaderControls = () => (\n  <CrossTable title=\"Group stage\" teams={[{ id: 'Team Spirit' }, { id: 'PARIVISION' }, { id: 'Team Liquid' }]} score={(a, b) => (a < b ? [2, 1] : [1, 2])}\n    head={<span className=\"info-tip-header\"><span>Group stage</span><Segment<string> size=\"sm\" aria-label=\"Round\" value=\"1\" options={[{ value: '1', label: 'Round 1' }, { value: '2', label: 'Round 2' }]} /><TableSettings info={{ title: 'Group stage', rows: [['Format', 'Bo3']] }} /></span>} />);",
+          "template": [
+            "const HeaderControls = () => (\n  <CrossTable title=\"Group stage\" teams={[{ id: 'Team Spirit' }, { id: 'PARIVISION' }, { id: 'Team Liquid' }]} score={(a, b) => (a < b ? [2, 1] : [1, 2])}\n    head={<span className=\"info-tip-header\"><span>Group stage</span><Segment<string> size=\"sm\" aria-label=\"Round\" value=\"1\" options={[{ value: '1', label: 'Round 1' }, { value: '2', label: 'Round 2' }]} /><TableSettings info={{ title: 'Group stage', rows: [['Format', 'Bo3']] }} /></span>} />);"
+          ],
+          "description": "Шапка узлом (head): переключатель и шестерёнка — у правого края, а не у названия (баг 18.12: стиль шапки лежал в InfoTip и терялся, если его нет на странице)"
         }
       }
     }

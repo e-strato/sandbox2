@@ -1,0 +1,118 @@
+{
+  "components": {
+    "engine-common-feedbar-v1-feedbar": {
+      "id": "engine-common-feedbar-v1-feedbar",
+      "path": "./src/engine/common/FeedBar/v1/FeedBar.stories.tsx",
+      "name": "FeedBar",
+      "description": "Связь с источником: данные устарели, связи нет, время последнего кадра неизвестно. Свежий кадр — плашки нет.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FeedBar",
+        "exportName": "FeedBar",
+        "filePath": "src/engine/common/FeedBar/v1/FeedBar.tsx",
+        "props": {
+          "feed": {
+            "name": "feed",
+            "required": true,
+            "type": {
+              "name": "Feed"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedBarProps",
+              "fileName": "src/engine/common/FeedBar/v1/FeedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/FeedBar/v1/FeedBar.tsx"
+              }
+            ]
+          },
+          "timezone": {
+            "name": "timezone",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedBarProps",
+              "fileName": "src/engine/common/FeedBar/v1/FeedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/FeedBar/v1/FeedBar.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeedBarProps",
+              "fileName": "src/engine/common/FeedBar/v1/FeedBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/FeedBar/v1/FeedBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "feed": {
+          "name": "feed",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Feed"
+          },
+          "table": {
+            "type": {
+              "summary": "Feed"
+            }
+          }
+        },
+        "timezone": {
+          "name": "timezone",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}
