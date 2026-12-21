@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-турнир-series-dialog-v1": {
+      "id": "движок-турнир-series-dialog-v1",
+      "path": "./src/engine/tournament/SeriesDialog/v1/SeriesDialog.stories.tsx",
+      "name": "SeriesDialog",
+      "description": "Окно серии турнира: пара, что даёт победа и поражение, путь обеих команд. Открывается нажатием на пару.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SeriesDialog",
+        "exportName": "SeriesDialog",
+        "filePath": "src/engine/tournament/SeriesDialog/v1/SeriesDialog.tsx",
+        "props": {
+          "series": {
+            "name": "series",
+            "required": true,
+            "type": {
+              "name": "SeriesMap"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesDialogProps",
+              "fileName": "src/engine/tournament/SeriesDialog/v1/SeriesDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/SeriesDialog/v1/SeriesDialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "series": {
+          "name": "series",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SeriesMap"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesMap"
+            }
+          }
+        }
+      }
+    }
+  }
+}

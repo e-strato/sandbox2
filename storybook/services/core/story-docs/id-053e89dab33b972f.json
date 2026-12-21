@@ -1,0 +1,79 @@
+{
+  "components": {
+    "движок-матч-phonehead-v1": {
+      "id": "движок-матч-phonehead-v1",
+      "name": "PhoneHead",
+      "path": "./src/engine/match/PhoneHead/v1/PhoneHead.stories.tsx",
+      "import": "import { PhoneHead } from './PhoneHead';",
+      "stories": {
+        "движок-матч-phonehead-v1--live": {
+          "id": "движок-матч-phonehead-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <PhoneHead data={of('live')} matchesHref=\"#matches\" />;",
+          "template": [
+            "const Live = () => <PhoneHead",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={of('live')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "matchesHref"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-матч-phonehead-v1--before-match": {
+          "id": "движок-матч-phonehead-v1--before-match",
+          "name": "Before Match",
+          "snippet": "const BeforeMatch = () => <PhoneHead data={of('pre')} matchesHref=\"#matches\" />;",
+          "template": [
+            "const BeforeMatch = () => <PhoneHead",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={of('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "matchesHref"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

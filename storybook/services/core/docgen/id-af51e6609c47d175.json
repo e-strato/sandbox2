@@ -1,0 +1,284 @@
+{
+  "components": {
+    "движок-lol-champion-champicon-v1": {
+      "id": "движок-lol-champion-champicon-v1",
+      "path": "./src/engine/lol/ChampIcon/v1/ChampIcon.stories.tsx",
+      "name": "ChampIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ChampIcon",
+        "exportName": "ChampIcon",
+        "filePath": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx",
+        "props": {
+          "champ": {
+            "name": "champ",
+            "required": true,
+            "type": {
+              "name": "string | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "24"
+            },
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          },
+          "ban": {
+            "name": "ban",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "бан — серым",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          },
+          "dead": {
+            "name": "dead",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "погиб: через сколько секунд вернётся",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          },
+          "tip": {
+            "name": "tip",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "подсказка; null — нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "поверх портрета: роль, замок",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          },
+          "onHover": {
+            "name": "onHover",
+            "required": false,
+            "type": {
+              "name": "(on: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampIconProps",
+              "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/ChampIcon/v1/ChampIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "champ": {
+          "name": "champ",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "24"
+            }
+          }
+        },
+        "ban": {
+          "name": "ban",
+          "description": "бан — серым",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "dead": {
+          "name": "dead",
+          "description": "погиб: через сколько секунд вернётся",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "tip": {
+          "name": "tip",
+          "description": "подсказка; null — нет",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "поверх портрета: роль, замок",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onHover": {
+          "name": "onHover",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(on: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(on: boolean) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

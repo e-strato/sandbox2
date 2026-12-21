@@ -1,0 +1,112 @@
+{
+  "components": {
+    "движок-cs2-breakdown-csrazbor-v1": {
+      "id": "движок-cs2-breakdown-csrazbor-v1",
+      "name": "CsRazbor",
+      "path": "./src/engine/cs2/CsRazbor/v1/CsRazbor.stories.tsx",
+      "import": "import { CsRazbor } from './CsRazbor';\nimport { RazborProvider } from '@/engine/match/Razbor';\nimport { teamsOf } from '@/engine/cs2/model';",
+      "stories": {
+        "движок-cs2-breakdown-csrazbor-v1--player": {
+          "id": "движок-cs2-breakdown-csrazbor-v1--player",
+          "name": "Player",
+          "snippet": "const Player = () => <CsRazbor map={L.maps[2]} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Player = () => <CsRazbor",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={L.maps[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-breakdown-csrazbor-v1--dead-player": {
+          "id": "движок-cs2-breakdown-csrazbor-v1--dead-player",
+          "name": "Dead Player",
+          "snippet": "const DeadPlayer = () => <CsRazbor map={L.maps[2]} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const DeadPlayer = () => <CsRazbor",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={L.maps[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-breakdown-csrazbor-v1--team": {
+          "id": "движок-cs2-breakdown-csrazbor-v1--team",
+          "name": "Team",
+          "snippet": "const Team = () => <CsRazbor map={L.maps[2]} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Team = () => <CsRazbor",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={L.maps[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

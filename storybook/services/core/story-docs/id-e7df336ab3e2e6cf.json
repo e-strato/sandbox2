@@ -1,0 +1,114 @@
+{
+  "components": {
+    "движок-страницы-юридическая-legalpage-v2": {
+      "id": "движок-страницы-юридическая-legalpage-v2",
+      "name": "LegalPage",
+      "path": "./src/engine/pages/Legal/v2/LegalPage.stories.tsx",
+      "import": "import { LegalPage } from './LegalPage';",
+      "stories": {
+        "движок-страницы-юридическая-legalpage-v2--соглашение": {
+          "id": "движок-страницы-юридическая-legalpage-v2--соглашение",
+          "name": "Terms",
+          "snippet": "const Соглашение = () => <LegalPage doc=\"terms\" />;",
+          "template": [
+            "const Соглашение = () => <LegalPage",
+            {
+              "kind": "attr",
+              "arg": "doc",
+              "text": " doc=\"terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "doc"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-юридическая-legalpage-v2--конфиденциальность": {
+          "id": "движок-страницы-юридическая-legalpage-v2--конфиденциальность",
+          "name": "Privacy",
+          "snippet": "const Конфиденциальность = () => <LegalPage doc=\"privacy\" />;",
+          "template": [
+            "const Конфиденциальность = () => <LegalPage",
+            {
+              "kind": "attr",
+              "arg": "doc",
+              "text": " doc=\"privacy\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "doc"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-юридическая-legalpage-v2--cookies": {
+          "id": "движок-страницы-юридическая-legalpage-v2--cookies",
+          "name": "Cookies",
+          "snippet": "const Cookies = () => <LegalPage doc=\"cookies\" />;",
+          "template": [
+            "const Cookies = () => <LegalPage",
+            {
+              "kind": "attr",
+              "arg": "doc",
+              "text": " doc=\"cookies\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "doc"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-юридическая-legalpage-v2--оглавление": {
+          "id": "движок-страницы-юридическая-legalpage-v2--оглавление",
+          "name": "Contents · section clicked",
+          "snippet": "const Оглавление = () => <LegalPage doc=\"terms\" />;",
+          "template": [
+            "const Оглавление = () => <LegalPage",
+            {
+              "kind": "attr",
+              "arg": "doc",
+              "text": " doc=\"terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "doc"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Нажали раздел в оглавлении — он подсвечен"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

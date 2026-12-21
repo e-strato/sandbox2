@@ -1,0 +1,246 @@
+{
+  "components": {
+    "движок-cs2-round-graph-roundgraph-v1": {
+      "id": "движок-cs2-round-graph-roundgraph-v1",
+      "path": "./src/engine/cs2/RoundGraph/v1/RoundGraph.stories.tsx",
+      "name": "RoundGraph",
+      "description": "График раундов карты CS2: разница или убийства команд, идущий раунд — подсветкой внизу",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RoundGraph",
+        "exportName": "RoundGraph",
+        "filePath": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx",
+        "props": {
+          "map": {
+            "name": "map",
+            "required": true,
+            "type": {
+              "name": "CsMap"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoundGraphProps",
+              "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<CsTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoundGraphProps",
+              "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+              }
+            ]
+          },
+          "view": {
+            "name": "view",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"diff\" | \"kills\"",
+              "value": [
+                {
+                  "value": "\"diff\""
+                },
+                {
+                  "value": "\"kills\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'diff'"
+            },
+            "parent": {
+              "name": "RoundGraphProps",
+              "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+              }
+            ]
+          },
+          "focus": {
+            "name": "focus",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "ID игрока, чьи убийства показать (только в view = kills)",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "RoundGraphProps",
+              "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+              }
+            ]
+          },
+          "still": {
+            "name": "still",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "карта стоит или данные не идут",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RoundGraphProps",
+              "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+              }
+            ]
+          },
+          "waiting": {
+            "name": "waiting",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "перерыв: следующий раунд ещё не начался — не подсвечиваем",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RoundGraphProps",
+              "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/RoundGraph/v1/RoundGraph.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "map": {
+          "name": "map",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsMap"
+          },
+          "table": {
+            "type": {
+              "summary": "CsMap"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<CsTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<CsTeamRef>"
+            }
+          }
+        },
+        "view": {
+          "name": "view",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"diff\" | \"kills\"",
+            "name": "enum",
+            "value": [
+              "diff",
+              "kills"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"diff\" | \"kills\""
+            },
+            "defaultValue": {
+              "summary": "'diff'"
+            }
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "ID игрока, чьи убийства показать (только в view = kills)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "still": {
+          "name": "still",
+          "description": "карта стоит или данные не идут",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "waiting": {
+          "name": "waiting",
+          "description": "перерыв: следующий раунд ещё не начался — не подсвечиваем",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

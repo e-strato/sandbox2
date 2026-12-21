@@ -4,7 +4,7 @@
       "id": "ядро-атомы-счёт-серии-scorebadge-v1",
       "path": "./src/atoms/ScoreBadge/v1/ScoreBadge.stories.tsx",
       "name": "ScoreBadge",
-      "description": "Счёт серии бейджем — квадрат 24 с числом, без подписи (карточка матча, созвон 09.12, 238). В Figma атома пока нет (tags: no-figma).",
+      "description": "Счёт серии бейджем — квадрат 24 с числом, без подписи (карточка матча, созвон 09.12, 238).",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "ScoreBadge",

@@ -108,7 +108,7 @@
           "name": "Tonal",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v2/Button.stories.tsx: (42:24)\n> 42 | export const Tonal: S = ряд('tonal', 'sm', <><Icon name=\"reset\" />Сбросить</>)\n     |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/atoms/Button/v2/Button.stories.tsx: (42:24)\n> 42 | export const Tonal: S = ряд('tonal', 'sm', <><Icon name=\"refresh\" />Сбросить</>)\n     |                         ^"
           }
         },
         "архив-ядро-атомы-кнопка-button-v2--outline": {
@@ -158,7 +158,7 @@
             },
             "\n  </Button>\n);"
           ],
-          "warning": "Incomplete snippet: `...ряд('outline', 'md', <>Dota 2<Icon name=\"chevron-down\" /></>)` could not be resolved statically."
+          "warning": "Incomplete snippet: `...ряд('outline', 'md', <>Dota 2<Icon name=\"keyboard-arrow-down\" /></>)` could not be resolved statically."
         },
         "архив-ядро-атомы-кнопка-button-v2--ghost": {
           "id": "архив-ядро-атомы-кнопка-button-v2--ghost",
@@ -285,9 +285,9 @@
         "архив-ядро-атомы-кнопка-button-v2--размеры": {
           "id": "архив-ядро-атомы-кнопка-button-v2--размеры",
           "name": "Размеры",
-          "snippet": "const Размеры = () => (\n  <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>\n    {(['xs', 'sm', 'md', 'lg', 'xl', '2xl'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s}>{s}</Button>)}\n    {(['icon-xs', 'icon-sm', 'icon-md', 'icon-lg'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s} aria-label={s}><Icon name=\"plus\" /></Button>)}\n  </div>\n);",
+          "snippet": "const Размеры = () => (\n  <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>\n    {(['xs', 'sm', 'md', 'lg', 'xl', '2xl'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s}>{s}</Button>)}\n    {(['icon-xs', 'icon-sm', 'icon-md', 'icon-lg'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s} aria-label={s}><Icon name=\"add\" /></Button>)}\n  </div>\n);",
           "template": [
-            "const Размеры = () => (\n  <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>\n    {(['xs', 'sm', 'md', 'lg', 'xl', '2xl'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s}>{s}</Button>)}\n    {(['icon-xs', 'icon-sm', 'icon-md', 'icon-lg'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s} aria-label={s}><Icon name=\"plus\" /></Button>)}\n  </div>\n);"
+            "const Размеры = () => (\n  <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>\n    {(['xs', 'sm', 'md', 'lg', 'xl', '2xl'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s}>{s}</Button>)}\n    {(['icon-xs', 'icon-sm', 'icon-md', 'icon-lg'] as ButtonSize[]).map((s) => <Button key={s} variant=\"secondary\" size={s} aria-label={s}><Icon name=\"add\" /></Button>)}\n  </div>\n);"
           ],
           "description": "Все размеры одного вида"
         },

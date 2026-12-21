@@ -4,7 +4,7 @@
       "id": "ядро-атомы-тег-entitytag-v3",
       "name": "EntityTag",
       "path": "./src/atoms/EntityTag/v3/EntityTag.stories.tsx",
-      "import": "import { EntityTag } from './EntityTag';\nimport { PosIcon } from '@/atoms/PosIcon';",
+      "import": "import { EntityTag } from './EntityTag';\nimport { Icon } from '@/atoms/Icon';",
       "stories": {
         "ядро-атомы-тег-entitytag-v3--команда": {
           "id": "ядро-атомы-тег-entitytag-v3--команда",
@@ -56,9 +56,9 @@
         "ядро-атомы-тег-entitytag-v3--справа": {
           "id": "ядро-атомы-тег-entitytag-v3--справа",
           "name": "Справа — по месту",
-          "snippet": "const Справа = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"team-spirit\" end=\"#1\" /><EntityTag kind=\"team\" id=\"parivision\" end=\"4–1\" /><EntityTag kind=\"player\" id=\"yatoro\" end={<PosIcon pos={1} />} /><EntityTag kind=\"tour\" id=\"ti-2026\" label=\"TI 2026\" end=\"Плей-офф\" /></div>;",
+          "snippet": "const Справа = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"team-spirit\" end=\"#1\" /><EntityTag kind=\"team\" id=\"parivision\" end=\"4–1\" /><EntityTag kind=\"player\" id=\"yatoro\" end={<Icon name={POS_ICON[1]} colored size={16} />} /><EntityTag kind=\"tour\" id=\"ti-2026\" label=\"TI 2026\" end=\"Плей-офф\" /></div>;",
           "template": [
-            "const Справа = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"team-spirit\" end=\"#1\" /><EntityTag kind=\"team\" id=\"parivision\" end=\"4–1\" /><EntityTag kind=\"player\" id=\"yatoro\" end={<PosIcon pos={1} />} /><EntityTag kind=\"tour\" id=\"ti-2026\" label=\"TI 2026\" end=\"Плей-офф\" /></div>;"
+            "const Справа = () => <div style={{ display: 'flex', gap: 24 }}><EntityTag kind=\"team\" id=\"team-spirit\" end=\"#1\" /><EntityTag kind=\"team\" id=\"parivision\" end=\"4–1\" /><EntityTag kind=\"player\" id=\"yatoro\" end={<Icon name={POS_ICON[1]} colored size={16} />} /><EntityTag kind=\"tour\" id=\"ti-2026\" label=\"TI 2026\" end=\"Плей-офф\" /></div>;"
           ]
         },
         "ядро-атомы-тег-entitytag-v3--состояния": {

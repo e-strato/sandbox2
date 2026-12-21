@@ -1,0 +1,86 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-все-герои-champboard-v1": {
+      "id": "движок-расписание-карточка-матча-все-герои-champboard-v1",
+      "path": "./src/engine/schedule/LiveCard/ChampBoard/v1/ChampBoard.stories.tsx",
+      "name": "ChampBoard",
+      "description": "Все чемпионы LoL сеткой — как HeroBoard Доты (341-3, лаба lol-card-draft v4, дирижёр 21.12): выбранные — рамкой стороны, баны этой игры — крестом,\nсыгранные в прошлых играх серии (Fearless) — замком. Подсказка — имя и почему недоступен. Цвета сторон — --c-radiant / --c-dire карточки.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ChampBoard",
+        "exportName": "ChampBoard",
+        "filePath": "src/engine/schedule/LiveCard/ChampBoard/v1/ChampBoard.tsx",
+        "props": {
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "Pick<LolGame, \"draft\" | \"champs\" | \"used\">"
+            },
+            "description": "Игра: пики, баны и чемпионы прошлых игр серии (used)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampBoardProps",
+              "fileName": "src/engine/schedule/LiveCard/ChampBoard/v1/ChampBoard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/ChampBoard/v1/ChampBoard.tsx"
+              }
+            ]
+          },
+          "names": {
+            "name": "names",
+            "required": true,
+            "type": {
+              "name": "Two<string>"
+            },
+            "description": "Имена команд — в подсказку",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChampBoardProps",
+              "fileName": "src/engine/schedule/LiveCard/ChampBoard/v1/ChampBoard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/ChampBoard/v1/ChampBoard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "game": {
+          "name": "game",
+          "description": "Игра: пики, баны и чемпионы прошлых игр серии (used)",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Pick<LolGame, \"draft\" | \"champs\" | \"used\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Pick<LolGame, \"draft\" | \"champs\" | \"used\">"
+            }
+          }
+        },
+        "names": {
+          "name": "names",
+          "description": "Имена команд — в подсказку",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<string>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

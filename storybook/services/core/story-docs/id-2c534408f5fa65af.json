@@ -66,13 +66,13 @@
         "архив-ядро-атомы-метка-карты-mapchip-v2--дата": {
           "id": "архив-ядро-атомы-метка-карты-mapchip-v2--дата",
           "name": "Дата",
-          "snippet": "const Дата = () => (\n  <MapChip icon={<Icon name=\"calendar\" size={14} />}>\n    Вс, 23 августа\n  </MapChip>\n);",
+          "snippet": "const Дата = () => (\n  <MapChip icon={<Icon name=\"calendar-month\" size={14} />}>\n    Вс, 23 августа\n  </MapChip>\n);",
           "template": [
             "const Дата = () => (\n  <MapChip",
             {
               "kind": "attr",
               "arg": "icon",
-              "text": " icon={<Icon name=\"calendar\" size={14} />}",
+              "text": " icon={<Icon name=\"calendar-month\" size={14} />}",
               "space": " "
             },
             {
@@ -99,7 +99,7 @@
         "архив-ядро-атомы-метка-карты-mapchip-v2--задержка": {
           "id": "архив-ядро-атомы-метка-карты-mapchip-v2--задержка",
           "name": "Задержка",
-          "snippet": "const Задержка = () => (\n  <MapChip tone=\"warn\" icon={<Icon name=\"hourglass\" size={14} />}>\n    Задержка\n  </MapChip>\n);",
+          "snippet": "const Задержка = () => (\n  <MapChip tone=\"warn\" icon={<Icon name=\"hourglass-top\" size={14} />}>\n    Задержка\n  </MapChip>\n);",
           "template": [
             "const Задержка = () => (\n  <MapChip",
             {
@@ -111,7 +111,7 @@
             {
               "kind": "attr",
               "arg": "icon",
-              "text": " icon={<Icon name=\"hourglass\" size={14} />}",
+              "text": " icon={<Icon name=\"hourglass-top\" size={14} />}",
               "space": " "
             },
             {

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "движок-матч-side-draft-sidedraft-v1": {
+      "id": "движок-матч-side-draft-sidedraft-v1",
+      "name": "SideDraft",
+      "path": "./src/engine/match/SideDraft/v1/SideDraft.stories.tsx",
+      "import": "import { SideDraft } from './SideDraft';\nimport { SideWidget } from '@/engine/common/SideWidget';",
+      "stories": {
+        "движок-матч-side-draft-sidedraft-v1--column": {
+          "id": "движок-матч-side-draft-sidedraft-v1--column",
+          "name": "In the column",
+          "snippet": "const Column = ({ cur }) => <Demo cur={cur} />;",
+          "template": [
+            "const Column = ({ cur }) => <Demo cur={cur} />;"
+          ]
+        },
+        "движок-матч-side-draft-sidedraft-v1--window": {
+          "id": "движок-матч-side-draft-sidedraft-v1--window",
+          "name": "Full view",
+          "snippet": "const Window = ({ cur }) => <Demo cur={cur} />;",
+          "template": [
+            "const Window = ({ cur }) => <Demo cur={cur} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

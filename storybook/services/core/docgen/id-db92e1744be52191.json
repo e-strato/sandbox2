@@ -4,7 +4,7 @@
       "id": "ядро-атомы-перевес-строкой-advantagebar-v1",
       "path": "./src/atoms/AdvantageBar/v1/AdvantageBar.stories.tsx",
       "name": "AdvantageBar",
-      "description": "Перевес строкой: две доли цветами сторон (Radiant слева, Dire справа), граница — со скосом, проценты внутри; доля меняется плавно.\nДрафт движка — перевес по драфту (лаба match-draft v19, 09.12). В Figma атома пока нет (tags: no-figma).",
+      "description": "Перевес строкой: две доли цветами сторон (Radiant слева, Dire справа), граница — со скосом, проценты внутри; доля меняется плавно.\nДрафт движка — перевес по драфту (лаба match-draft v19, 09.12).",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "AdvantageBar",

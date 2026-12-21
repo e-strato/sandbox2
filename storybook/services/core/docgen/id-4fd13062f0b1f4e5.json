@@ -1,0 +1,104 @@
+{
+  "components": {
+    "движок-матч-side-draft-sidedraft-v1": {
+      "id": "движок-матч-side-draft-sidedraft-v1",
+      "path": "./src/engine/match/SideDraft/v1/SideDraft.stories.tsx",
+      "name": "SideDraft",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SideDraft",
+        "exportName": "SideDraft",
+        "filePath": "src/engine/match/SideDraft/v1/SideDraft.tsx",
+        "props": {
+          "cur": {
+            "name": "cur",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SideDraft/v1/SideDraft.tsx"
+              }
+            ]
+          },
+          "full": {
+            "name": "full",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SideDraft/v1/SideDraft.tsx"
+              }
+            ]
+          },
+          "setFull": {
+            "name": "setFull",
+            "required": true,
+            "type": {
+              "name": "(v: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SideDraft/v1/SideDraft.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "cur": {
+          "name": "cur",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "full": {
+          "name": "full",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "setFull": {
+          "name": "setFull",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(v: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: boolean) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

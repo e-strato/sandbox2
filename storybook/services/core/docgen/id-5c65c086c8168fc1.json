@@ -1,0 +1,49 @@
+{
+  "components": {
+    "движок-матч-matchabout-v1": {
+      "id": "движок-матч-matchabout-v1",
+      "path": "./src/engine/match/MatchAbout/v1/MatchAbout.stories.tsx",
+      "name": "MatchAbout",
+      "description": "«О матче A — B» внизу страницы (323-8; вынесено из MatchPage 21.12 — общее для Dota 2, CS2 и LoL, только на «О серии») — описание серии из её данных; соперник не определён — блока нет",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchAbout",
+        "exportName": "MatchAbout",
+        "filePath": "src/engine/match/MatchAbout/v1/MatchAbout.tsx",
+        "props": {
+          "s": {
+            "name": "s",
+            "required": true,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchAbout/v1/MatchAbout.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "s": {
+          "name": "s",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        }
+      }
+    }
+  }
+}

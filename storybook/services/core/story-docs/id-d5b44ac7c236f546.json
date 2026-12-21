@@ -1,0 +1,50 @@
+{
+  "components": {
+    "движок-cs2-overview-csseriesstats-v1": {
+      "id": "движок-cs2-overview-csseriesstats-v1",
+      "name": "CsSeriesStats",
+      "path": "./src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.stories.tsx",
+      "import": "import { CsSeriesStats } from './CsSeriesStats';",
+      "stories": {
+        "движок-cs2-overview-csseriesstats-v1--finished": {
+          "id": "движок-cs2-overview-csseriesstats-v1--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => <CsSeriesStats />;",
+          "template": [
+            "const Finished = () => <CsSeriesStats",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: of('fin21')` could not be resolved statically."
+        },
+        "движок-cs2-overview-csseriesstats-v1--before-match": {
+          "id": "движок-cs2-overview-csseriesstats-v1--before-match",
+          "name": "Before Match",
+          "snippet": "const BeforeMatch = () => <CsSeriesStats />;",
+          "template": [
+            "const BeforeMatch = () => <CsSeriesStats",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "До матча вето ещё нет — прочерки, периода «Серия» нет",
+          "warning": "Incomplete snippet: `args: of('fin21')`, `args: of('pre')` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

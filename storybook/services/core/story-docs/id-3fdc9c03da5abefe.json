@@ -9,13 +9,13 @@
         "ядро-атомы-плашка-события-eventchip-v1--важное": {
           "id": "ядро-атомы-плашка-события-eventchip-v1--важное",
           "name": "Важное",
-          "snippet": "const Важное = () => (\n  <EventChip icon=\"ev-barracks\" side=\"dire\" tone=\"strong\">\n    PARI сломали бараки\n  </EventChip>\n);",
+          "snippet": "const Важное = () => (\n  <EventChip icon=\"fort\" side=\"dire\" tone=\"strong\">\n    PARI сломали бараки\n  </EventChip>\n);",
           "template": [
             "const Важное = () => (\n  <EventChip",
             {
               "kind": "attr",
               "arg": "icon",
-              "text": " icon=\"ev-barracks\"",
+              "text": " icon=\"fort\"",
               "space": " "
             },
             {
@@ -56,13 +56,13 @@
         "ядро-атомы-плашка-события-eventchip-v1--обычное": {
           "id": "ядро-атомы-плашка-события-eventchip-v1--обычное",
           "name": "Обычное",
-          "snippet": "const Обычное = () => (\n  <EventChip icon=\"ev-tower\" side=\"radiant\">\n    Spirit снесли башню\n  </EventChip>\n);",
+          "snippet": "const Обычное = () => (\n  <EventChip icon=\"castle\" side=\"radiant\">\n    Spirit снесли башню\n  </EventChip>\n);",
           "template": [
             "const Обычное = () => (\n  <EventChip",
             {
               "kind": "attr",
               "arg": "icon",
-              "text": " icon=\"ev-tower\"",
+              "text": " icon=\"castle\"",
               "space": " "
             },
             {

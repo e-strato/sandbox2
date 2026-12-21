@@ -9,9 +9,21 @@
         "движок-страницы-вход-v2--вход": {
           "id": "движок-страницы-вход-v2--вход",
           "name": "Вход",
-          "snippet": "const Вход = () => <LoginPage step=\"login\" />;",
+          "snippet": "const Вход = () => (\n  <LoginPage termsHref=\"#terms\" privacyHref=\"#privacy\" step=\"login\" />\n);",
           "template": [
-            "const Вход = () => <LoginPage",
+            "const Вход = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": " termsHref=\"#terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": " privacyHref=\"#privacy\"",
+              "space": " "
+            },
             {
               "kind": "attr",
               "arg": "step",
@@ -22,21 +34,35 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "termsHref",
+                "privacyHref",
                 "step"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
+            " />\n);"
           ]
         },
         "движок-страницы-вход-v2--кодприглашения": {
           "id": "движок-страницы-вход-v2--кодприглашения",
           "name": "Регистрация: код",
-          "snippet": "const КодПриглашения = () => <LoginPage step=\"code\" />;",
+          "snippet": "const КодПриглашения = () => (\n  <LoginPage termsHref=\"#terms\" privacyHref=\"#privacy\" step=\"code\" />\n);",
           "template": [
-            "const КодПриглашения = () => <LoginPage",
+            "const КодПриглашения = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": " termsHref=\"#terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": " privacyHref=\"#privacy\"",
+              "space": " "
+            },
             {
               "kind": "attr",
               "arg": "step",
@@ -47,21 +73,35 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "termsHref",
+                "privacyHref",
                 "step"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
+            " />\n);"
           ]
         },
         "движок-страницы-вход-v2--telegram": {
           "id": "движок-страницы-вход-v2--telegram",
           "name": "Регистрация: Telegram",
-          "snippet": "const Telegram = () => <LoginPage step=\"tg\" />;",
+          "snippet": "const Telegram = () => (\n  <LoginPage termsHref=\"#terms\" privacyHref=\"#privacy\" step=\"tg\" />\n);",
           "template": [
-            "const Telegram = () => <LoginPage",
+            "const Telegram = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": " termsHref=\"#terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": " privacyHref=\"#privacy\"",
+              "space": " "
+            },
             {
               "kind": "attr",
               "arg": "step",
@@ -72,13 +112,15 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "termsHref",
+                "privacyHref",
                 "step"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
+            " />\n);"
           ]
         }
       }

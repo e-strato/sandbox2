@@ -1,0 +1,1 @@
+.champ-board__h .champ-icon>img{border-radius:var(--radius-2)}.champ-board__h:after,.champ-board__lock{pointer-events:none}.champ-board__lock{position:absolute;inset:0;margin:auto;color:var(--c-text)}.champ-board__h.is-used .hero-icon>img{opacity:.3}

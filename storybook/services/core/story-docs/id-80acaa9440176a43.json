@@ -1,0 +1,149 @@
+{
+  "components": {
+    "движок-матч-match-side-matchside-v1": {
+      "id": "движок-матч-match-side-matchside-v1",
+      "name": "MatchSide",
+      "path": "./src/engine/match/MatchSide/v1/MatchSide.stories.tsx",
+      "import": "import { MatchSide } from './MatchSide';",
+      "stories": {
+        "движок-матч-match-side-matchside-v1--live": {
+          "id": "движок-матч-match-side-matchside-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <MatchSide\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}\n    state=\"live\"\n    draft={3}\n  />\n);",
+          "template": [
+            "const Live = () => (\n  <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "draft",
+              "text": "\n    draft={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state",
+                "draft"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-match-side-matchside-v1--before-start": {
+          "id": "движок-матч-match-side-matchside-v1--before-start",
+          "name": "Before start",
+          "snippet": "const BeforeStart = () => (\n  <MatchSide\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}\n    state=\"pre0\"\n  />\n);",
+          "template": [
+            "const BeforeStart = () => (\n  <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"pre0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-match-side-matchside-v1--finished": {
+          "id": "движок-матч-match-side-matchside-v1--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <MatchSide\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}\n    state=\"post\"\n  />\n);",
+          "template": [
+            "const Finished = () => (\n  <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"post\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-match-side-matchside-v1--no-facts": {
+          "id": "движок-матч-match-side-matchside-v1--no-facts",
+          "name": "No facts",
+          "snippet": "const NoFacts = () => <MatchSide facts={[]} state=\"live\" />;",
+          "template": [
+            "const NoFacts = () => <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": " facts={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Фактов во входе нет — виджета нет"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -109,43 +109,49 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+              "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
               "value": [
                 {
-                  "value": "\"arrow-right\""
+                  "value": "\"account-balance-wallet-bold\""
                 },
                 {
-                  "value": "\"arrow-up\""
+                  "value": "\"account-tree\""
                 },
                 {
-                  "value": "\"auto\""
+                  "value": "\"add\""
                 },
                 {
-                  "value": "\"barracks\""
+                  "value": "\"arrow-forward\""
                 },
                 {
-                  "value": "\"bell\""
+                  "value": "\"arrow-upward\""
                 },
                 {
-                  "value": "\"bell-off\""
+                  "value": "\"autorenew\""
+                },
+                {
+                  "value": "\"bar-chart-bold\""
                 },
                 {
                   "value": "\"bolt\""
                 },
                 {
-                  "value": "\"calendar\""
+                  "value": "\"calendar-month\""
+                },
+                {
+                  "value": "\"calendar-month-bold\""
                 },
                 {
                   "value": "\"cancel\""
                 },
                 {
-                  "value": "\"chat\""
+                  "value": "\"castle\""
+                },
+                {
+                  "value": "\"chat-bubble\""
                 },
                 {
                   "value": "\"check\""
-                },
-                {
-                  "value": "\"chevron-down\""
                 },
                 {
                   "value": "\"chevron-left\""
@@ -154,55 +160,67 @@
                   "value": "\"chevron-right\""
                 },
                 {
-                  "value": "\"chevron-up\""
-                },
-                {
-                  "value": "\"clock\""
+                  "value": "\"clinical-notes\""
                 },
                 {
                   "value": "\"close\""
                 },
                 {
-                  "value": "\"coach\""
+                  "value": "\"close-fullscreen\""
                 },
                 {
-                  "value": "\"coin\""
-                },
-                {
-                  "value": "\"collapse\""
+                  "value": "\"cloud-off\""
                 },
                 {
                   "value": "\"collapse-content\""
                 },
                 {
+                  "value": "\"contrast-bold\""
+                },
+                {
+                  "value": "\"corporate-fare\""
+                },
+                {
+                  "value": "\"description\""
+                },
+                {
                   "value": "\"discord\""
                 },
                 {
-                  "value": "\"doc\""
+                  "value": "\"dota-ancient\""
                 },
                 {
-                  "value": "\"ev-ancient\""
+                  "value": "\"dota-carry\""
                 },
                 {
-                  "value": "\"ev-barracks\""
+                  "value": "\"dota-gold\""
                 },
                 {
-                  "value": "\"ev-event\""
+                  "value": "\"dota-hard-support\""
                 },
                 {
-                  "value": "\"ev-fight\""
+                  "value": "\"dota-map\""
+                },
+                {
+                  "value": "\"dota-mid\""
+                },
+                {
+                  "value": "\"dota-offlane\""
+                },
+                {
+                  "value": "\"dota-roshan\""
+                },
+                {
+                  "value": "\"dota-support\""
+                },
+                {
+                  "value": "\"drag-indicator\""
+                },
+                {
+                  "value": "\"electric-bolt\""
                 },
                 {
                   "value": "\"ev-length\""
-                },
-                {
-                  "value": "\"ev-map\""
-                },
-                {
-                  "value": "\"ev-roshan\""
-                },
-                {
-                  "value": "\"ev-tower\""
                 },
                 {
                   "value": "\"event\""
@@ -211,52 +229,37 @@
                   "value": "\"event-repeat\""
                 },
                 {
-                  "value": "\"expand\""
-                },
-                {
                   "value": "\"expand-content\""
                 },
                 {
-                  "value": "\"external\""
+                  "value": "\"filter-list\""
                 },
                 {
-                  "value": "\"eye\""
-                },
-                {
-                  "value": "\"fight\""
-                },
-                {
-                  "value": "\"filter\""
-                },
-                {
-                  "value": "\"finish\""
-                },
-                {
-                  "value": "\"fit\""
+                  "value": "\"fit-screen\""
                 },
                 {
                   "value": "\"flag\""
                 },
                 {
-                  "value": "\"flame\""
+                  "value": "\"fort\""
                 },
                 {
-                  "value": "\"gamepad\""
+                  "value": "\"grid-view\""
                 },
                 {
-                  "value": "\"gold\""
-                },
-                {
-                  "value": "\"grid\""
-                },
-                {
-                  "value": "\"grip\""
+                  "value": "\"group-bold\""
                 },
                 {
                   "value": "\"groups\""
                 },
                 {
-                  "value": "\"hourglass\""
+                  "value": "\"groups-bold\""
+                },
+                {
+                  "value": "\"history-bold\""
+                },
+                {
+                  "value": "\"hourglass-top\""
                 },
                 {
                   "value": "\"info\""
@@ -265,10 +268,28 @@
                   "value": "\"info-outline\""
                 },
                 {
+                  "value": "\"ios-share\""
+                },
+                {
+                  "value": "\"keyboard-arrow-down\""
+                },
+                {
+                  "value": "\"keyboard-arrow-up\""
+                },
+                {
+                  "value": "\"leaderboard\""
+                },
+                {
                   "value": "\"link\""
                 },
                 {
                   "value": "\"list\""
+                },
+                {
+                  "value": "\"local-fire-department\""
+                },
+                {
+                  "value": "\"local-fire-department-bold\""
                 },
                 {
                   "value": "\"lock\""
@@ -277,61 +298,43 @@
                   "value": "\"lock-nokey\""
                 },
                 {
-                  "value": "\"lock-solid\""
-                },
-                {
-                  "value": "\"map\""
-                },
-                {
-                  "value": "\"minimize\""
-                },
-                {
-                  "value": "\"minus\""
-                },
-                {
-                  "value": "\"nodata\""
-                },
-                {
                   "value": "\"notes\""
                 },
                 {
-                  "value": "\"notv\""
+                  "value": "\"notifications\""
                 },
                 {
-                  "value": "\"operator\""
+                  "value": "\"notifications-off\""
+                },
+                {
+                  "value": "\"open-in-new\""
                 },
                 {
                   "value": "\"pause\""
                 },
                 {
+                  "value": "\"percent-bold\""
+                },
+                {
+                  "value": "\"person\""
+                },
+                {
                   "value": "\"person-add\""
                 },
                 {
-                  "value": "\"ph-player\""
-                },
-                {
-                  "value": "\"ph-team\""
-                },
-                {
-                  "value": "\"play\""
-                },
-                {
-                  "value": "\"plus\""
-                },
-                {
-                  "value": "\"q-live\""
+                  "value": "\"play-circle\""
                 },
                 {
                   "value": "\"q-pre\""
                 },
                 {
-                  "value": "\"ranks\""
+                  "value": "\"refresh\""
                 },
                 {
-                  "value": "\"reset\""
+                  "value": "\"remove\""
                 },
                 {
-                  "value": "\"roshan\""
+                  "value": "\"schedule\""
                 },
                 {
                   "value": "\"search\""
@@ -343,10 +346,10 @@
                   "value": "\"settings\""
                 },
                 {
-                  "value": "\"share\""
+                  "value": "\"shield\""
                 },
                 {
-                  "value": "\"shield\""
+                  "value": "\"shield-bold\""
                 },
                 {
                   "value": "\"shuffle\""
@@ -355,37 +358,52 @@
                   "value": "\"signal-low\""
                 },
                 {
-                  "value": "\"skip\""
+                  "value": "\"skip-next\""
                 },
                 {
                   "value": "\"skull\""
                 },
                 {
-                  "value": "\"stage\""
+                  "value": "\"sports-esports\""
                 },
                 {
-                  "value": "\"swap\""
+                  "value": "\"sports-score\""
+                },
+                {
+                  "value": "\"stars-bold\""
+                },
+                {
+                  "value": "\"swap-horiz\""
+                },
+                {
+                  "value": "\"swap-horiz-bold\""
                 },
                 {
                   "value": "\"swords\""
                 },
                 {
+                  "value": "\"swords-bold\""
+                },
+                {
                   "value": "\"telegram\""
                 },
                 {
-                  "value": "\"tower\""
+                  "value": "\"trending-up\""
                 },
                 {
-                  "value": "\"trending\""
+                  "value": "\"trending-up-bold\""
                 },
                 {
                   "value": "\"trophy\""
                 },
                 {
-                  "value": "\"tune\""
+                  "value": "\"trophy-bold\""
                 },
                 {
                   "value": "\"tv\""
+                },
+                {
+                  "value": "\"tv-off\""
                 },
                 {
                   "value": "\"twitch\""
@@ -394,61 +412,25 @@
                   "value": "\"undo\""
                 },
                 {
-                  "value": "\"wand\""
+                  "value": "\"unfold-less\""
                 },
                 {
-                  "value": "\"wd-calendar\""
+                  "value": "\"unfold-more\""
                 },
                 {
-                  "value": "\"wd-career\""
+                  "value": "\"visibility\""
                 },
                 {
-                  "value": "\"wd-chart\""
-                },
-                {
-                  "value": "\"wd-fire\""
-                },
-                {
-                  "value": "\"wd-group\""
-                },
-                {
-                  "value": "\"wd-groups\""
-                },
-                {
-                  "value": "\"wd-history\""
-                },
-                {
-                  "value": "\"wd-mvp\""
-                },
-                {
-                  "value": "\"wd-percent\""
-                },
-                {
-                  "value": "\"wd-shield\""
-                },
-                {
-                  "value": "\"wd-sides\""
-                },
-                {
-                  "value": "\"wd-stars\""
-                },
-                {
-                  "value": "\"wd-swords\""
-                },
-                {
-                  "value": "\"wd-transfers\""
-                },
-                {
-                  "value": "\"wd-trend\""
-                },
-                {
-                  "value": "\"wd-trophy\""
-                },
-                {
-                  "value": "\"wd-wallet\""
+                  "value": "\"wand-stars\""
                 },
                 {
                   "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"work-history-bold\""
+                },
+                {
+                  "value": "\"workspace-premium-bold\""
                 },
                 {
                   "value": "\"x-logo\""
@@ -476,43 +458,49 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+              "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
               "value": [
                 {
-                  "value": "\"arrow-right\""
+                  "value": "\"account-balance-wallet-bold\""
                 },
                 {
-                  "value": "\"arrow-up\""
+                  "value": "\"account-tree\""
                 },
                 {
-                  "value": "\"auto\""
+                  "value": "\"add\""
                 },
                 {
-                  "value": "\"barracks\""
+                  "value": "\"arrow-forward\""
                 },
                 {
-                  "value": "\"bell\""
+                  "value": "\"arrow-upward\""
                 },
                 {
-                  "value": "\"bell-off\""
+                  "value": "\"autorenew\""
+                },
+                {
+                  "value": "\"bar-chart-bold\""
                 },
                 {
                   "value": "\"bolt\""
                 },
                 {
-                  "value": "\"calendar\""
+                  "value": "\"calendar-month\""
+                },
+                {
+                  "value": "\"calendar-month-bold\""
                 },
                 {
                   "value": "\"cancel\""
                 },
                 {
-                  "value": "\"chat\""
+                  "value": "\"castle\""
+                },
+                {
+                  "value": "\"chat-bubble\""
                 },
                 {
                   "value": "\"check\""
-                },
-                {
-                  "value": "\"chevron-down\""
                 },
                 {
                   "value": "\"chevron-left\""
@@ -521,55 +509,67 @@
                   "value": "\"chevron-right\""
                 },
                 {
-                  "value": "\"chevron-up\""
-                },
-                {
-                  "value": "\"clock\""
+                  "value": "\"clinical-notes\""
                 },
                 {
                   "value": "\"close\""
                 },
                 {
-                  "value": "\"coach\""
+                  "value": "\"close-fullscreen\""
                 },
                 {
-                  "value": "\"coin\""
-                },
-                {
-                  "value": "\"collapse\""
+                  "value": "\"cloud-off\""
                 },
                 {
                   "value": "\"collapse-content\""
                 },
                 {
+                  "value": "\"contrast-bold\""
+                },
+                {
+                  "value": "\"corporate-fare\""
+                },
+                {
+                  "value": "\"description\""
+                },
+                {
                   "value": "\"discord\""
                 },
                 {
-                  "value": "\"doc\""
+                  "value": "\"dota-ancient\""
                 },
                 {
-                  "value": "\"ev-ancient\""
+                  "value": "\"dota-carry\""
                 },
                 {
-                  "value": "\"ev-barracks\""
+                  "value": "\"dota-gold\""
                 },
                 {
-                  "value": "\"ev-event\""
+                  "value": "\"dota-hard-support\""
                 },
                 {
-                  "value": "\"ev-fight\""
+                  "value": "\"dota-map\""
+                },
+                {
+                  "value": "\"dota-mid\""
+                },
+                {
+                  "value": "\"dota-offlane\""
+                },
+                {
+                  "value": "\"dota-roshan\""
+                },
+                {
+                  "value": "\"dota-support\""
+                },
+                {
+                  "value": "\"drag-indicator\""
+                },
+                {
+                  "value": "\"electric-bolt\""
                 },
                 {
                   "value": "\"ev-length\""
-                },
-                {
-                  "value": "\"ev-map\""
-                },
-                {
-                  "value": "\"ev-roshan\""
-                },
-                {
-                  "value": "\"ev-tower\""
                 },
                 {
                   "value": "\"event\""
@@ -578,52 +578,37 @@
                   "value": "\"event-repeat\""
                 },
                 {
-                  "value": "\"expand\""
-                },
-                {
                   "value": "\"expand-content\""
                 },
                 {
-                  "value": "\"external\""
+                  "value": "\"filter-list\""
                 },
                 {
-                  "value": "\"eye\""
-                },
-                {
-                  "value": "\"fight\""
-                },
-                {
-                  "value": "\"filter\""
-                },
-                {
-                  "value": "\"finish\""
-                },
-                {
-                  "value": "\"fit\""
+                  "value": "\"fit-screen\""
                 },
                 {
                   "value": "\"flag\""
                 },
                 {
-                  "value": "\"flame\""
+                  "value": "\"fort\""
                 },
                 {
-                  "value": "\"gamepad\""
+                  "value": "\"grid-view\""
                 },
                 {
-                  "value": "\"gold\""
-                },
-                {
-                  "value": "\"grid\""
-                },
-                {
-                  "value": "\"grip\""
+                  "value": "\"group-bold\""
                 },
                 {
                   "value": "\"groups\""
                 },
                 {
-                  "value": "\"hourglass\""
+                  "value": "\"groups-bold\""
+                },
+                {
+                  "value": "\"history-bold\""
+                },
+                {
+                  "value": "\"hourglass-top\""
                 },
                 {
                   "value": "\"info\""
@@ -632,10 +617,28 @@
                   "value": "\"info-outline\""
                 },
                 {
+                  "value": "\"ios-share\""
+                },
+                {
+                  "value": "\"keyboard-arrow-down\""
+                },
+                {
+                  "value": "\"keyboard-arrow-up\""
+                },
+                {
+                  "value": "\"leaderboard\""
+                },
+                {
                   "value": "\"link\""
                 },
                 {
                   "value": "\"list\""
+                },
+                {
+                  "value": "\"local-fire-department\""
+                },
+                {
+                  "value": "\"local-fire-department-bold\""
                 },
                 {
                   "value": "\"lock\""
@@ -644,61 +647,43 @@
                   "value": "\"lock-nokey\""
                 },
                 {
-                  "value": "\"lock-solid\""
-                },
-                {
-                  "value": "\"map\""
-                },
-                {
-                  "value": "\"minimize\""
-                },
-                {
-                  "value": "\"minus\""
-                },
-                {
-                  "value": "\"nodata\""
-                },
-                {
                   "value": "\"notes\""
                 },
                 {
-                  "value": "\"notv\""
+                  "value": "\"notifications\""
                 },
                 {
-                  "value": "\"operator\""
+                  "value": "\"notifications-off\""
+                },
+                {
+                  "value": "\"open-in-new\""
                 },
                 {
                   "value": "\"pause\""
                 },
                 {
+                  "value": "\"percent-bold\""
+                },
+                {
+                  "value": "\"person\""
+                },
+                {
                   "value": "\"person-add\""
                 },
                 {
-                  "value": "\"ph-player\""
-                },
-                {
-                  "value": "\"ph-team\""
-                },
-                {
-                  "value": "\"play\""
-                },
-                {
-                  "value": "\"plus\""
-                },
-                {
-                  "value": "\"q-live\""
+                  "value": "\"play-circle\""
                 },
                 {
                   "value": "\"q-pre\""
                 },
                 {
-                  "value": "\"ranks\""
+                  "value": "\"refresh\""
                 },
                 {
-                  "value": "\"reset\""
+                  "value": "\"remove\""
                 },
                 {
-                  "value": "\"roshan\""
+                  "value": "\"schedule\""
                 },
                 {
                   "value": "\"search\""
@@ -710,10 +695,10 @@
                   "value": "\"settings\""
                 },
                 {
-                  "value": "\"share\""
+                  "value": "\"shield\""
                 },
                 {
-                  "value": "\"shield\""
+                  "value": "\"shield-bold\""
                 },
                 {
                   "value": "\"shuffle\""
@@ -722,37 +707,52 @@
                   "value": "\"signal-low\""
                 },
                 {
-                  "value": "\"skip\""
+                  "value": "\"skip-next\""
                 },
                 {
                   "value": "\"skull\""
                 },
                 {
-                  "value": "\"stage\""
+                  "value": "\"sports-esports\""
                 },
                 {
-                  "value": "\"swap\""
+                  "value": "\"sports-score\""
+                },
+                {
+                  "value": "\"stars-bold\""
+                },
+                {
+                  "value": "\"swap-horiz\""
+                },
+                {
+                  "value": "\"swap-horiz-bold\""
                 },
                 {
                   "value": "\"swords\""
                 },
                 {
+                  "value": "\"swords-bold\""
+                },
+                {
                   "value": "\"telegram\""
                 },
                 {
-                  "value": "\"tower\""
+                  "value": "\"trending-up\""
                 },
                 {
-                  "value": "\"trending\""
+                  "value": "\"trending-up-bold\""
                 },
                 {
                   "value": "\"trophy\""
                 },
                 {
-                  "value": "\"tune\""
+                  "value": "\"trophy-bold\""
                 },
                 {
                   "value": "\"tv\""
+                },
+                {
+                  "value": "\"tv-off\""
                 },
                 {
                   "value": "\"twitch\""
@@ -761,61 +761,25 @@
                   "value": "\"undo\""
                 },
                 {
-                  "value": "\"wand\""
+                  "value": "\"unfold-less\""
                 },
                 {
-                  "value": "\"wd-calendar\""
+                  "value": "\"unfold-more\""
                 },
                 {
-                  "value": "\"wd-career\""
+                  "value": "\"visibility\""
                 },
                 {
-                  "value": "\"wd-chart\""
-                },
-                {
-                  "value": "\"wd-fire\""
-                },
-                {
-                  "value": "\"wd-group\""
-                },
-                {
-                  "value": "\"wd-groups\""
-                },
-                {
-                  "value": "\"wd-history\""
-                },
-                {
-                  "value": "\"wd-mvp\""
-                },
-                {
-                  "value": "\"wd-percent\""
-                },
-                {
-                  "value": "\"wd-shield\""
-                },
-                {
-                  "value": "\"wd-sides\""
-                },
-                {
-                  "value": "\"wd-stars\""
-                },
-                {
-                  "value": "\"wd-swords\""
-                },
-                {
-                  "value": "\"wd-transfers\""
-                },
-                {
-                  "value": "\"wd-trend\""
-                },
-                {
-                  "value": "\"wd-trophy\""
-                },
-                {
-                  "value": "\"wd-wallet\""
+                  "value": "\"wand-stars\""
                 },
                 {
                   "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"work-history-bold\""
+                },
+                {
+                  "value": "\"workspace-premium-bold\""
                 },
                 {
                   "value": "\"x-logo\""
@@ -843,43 +807,49 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+              "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
               "value": [
                 {
-                  "value": "\"arrow-right\""
+                  "value": "\"account-balance-wallet-bold\""
                 },
                 {
-                  "value": "\"arrow-up\""
+                  "value": "\"account-tree\""
                 },
                 {
-                  "value": "\"auto\""
+                  "value": "\"add\""
                 },
                 {
-                  "value": "\"barracks\""
+                  "value": "\"arrow-forward\""
                 },
                 {
-                  "value": "\"bell\""
+                  "value": "\"arrow-upward\""
                 },
                 {
-                  "value": "\"bell-off\""
+                  "value": "\"autorenew\""
+                },
+                {
+                  "value": "\"bar-chart-bold\""
                 },
                 {
                   "value": "\"bolt\""
                 },
                 {
-                  "value": "\"calendar\""
+                  "value": "\"calendar-month\""
+                },
+                {
+                  "value": "\"calendar-month-bold\""
                 },
                 {
                   "value": "\"cancel\""
                 },
                 {
-                  "value": "\"chat\""
+                  "value": "\"castle\""
+                },
+                {
+                  "value": "\"chat-bubble\""
                 },
                 {
                   "value": "\"check\""
-                },
-                {
-                  "value": "\"chevron-down\""
                 },
                 {
                   "value": "\"chevron-left\""
@@ -888,55 +858,67 @@
                   "value": "\"chevron-right\""
                 },
                 {
-                  "value": "\"chevron-up\""
-                },
-                {
-                  "value": "\"clock\""
+                  "value": "\"clinical-notes\""
                 },
                 {
                   "value": "\"close\""
                 },
                 {
-                  "value": "\"coach\""
+                  "value": "\"close-fullscreen\""
                 },
                 {
-                  "value": "\"coin\""
-                },
-                {
-                  "value": "\"collapse\""
+                  "value": "\"cloud-off\""
                 },
                 {
                   "value": "\"collapse-content\""
                 },
                 {
+                  "value": "\"contrast-bold\""
+                },
+                {
+                  "value": "\"corporate-fare\""
+                },
+                {
+                  "value": "\"description\""
+                },
+                {
                   "value": "\"discord\""
                 },
                 {
-                  "value": "\"doc\""
+                  "value": "\"dota-ancient\""
                 },
                 {
-                  "value": "\"ev-ancient\""
+                  "value": "\"dota-carry\""
                 },
                 {
-                  "value": "\"ev-barracks\""
+                  "value": "\"dota-gold\""
                 },
                 {
-                  "value": "\"ev-event\""
+                  "value": "\"dota-hard-support\""
                 },
                 {
-                  "value": "\"ev-fight\""
+                  "value": "\"dota-map\""
+                },
+                {
+                  "value": "\"dota-mid\""
+                },
+                {
+                  "value": "\"dota-offlane\""
+                },
+                {
+                  "value": "\"dota-roshan\""
+                },
+                {
+                  "value": "\"dota-support\""
+                },
+                {
+                  "value": "\"drag-indicator\""
+                },
+                {
+                  "value": "\"electric-bolt\""
                 },
                 {
                   "value": "\"ev-length\""
-                },
-                {
-                  "value": "\"ev-map\""
-                },
-                {
-                  "value": "\"ev-roshan\""
-                },
-                {
-                  "value": "\"ev-tower\""
                 },
                 {
                   "value": "\"event\""
@@ -945,52 +927,37 @@
                   "value": "\"event-repeat\""
                 },
                 {
-                  "value": "\"expand\""
-                },
-                {
                   "value": "\"expand-content\""
                 },
                 {
-                  "value": "\"external\""
+                  "value": "\"filter-list\""
                 },
                 {
-                  "value": "\"eye\""
-                },
-                {
-                  "value": "\"fight\""
-                },
-                {
-                  "value": "\"filter\""
-                },
-                {
-                  "value": "\"finish\""
-                },
-                {
-                  "value": "\"fit\""
+                  "value": "\"fit-screen\""
                 },
                 {
                   "value": "\"flag\""
                 },
                 {
-                  "value": "\"flame\""
+                  "value": "\"fort\""
                 },
                 {
-                  "value": "\"gamepad\""
+                  "value": "\"grid-view\""
                 },
                 {
-                  "value": "\"gold\""
-                },
-                {
-                  "value": "\"grid\""
-                },
-                {
-                  "value": "\"grip\""
+                  "value": "\"group-bold\""
                 },
                 {
                   "value": "\"groups\""
                 },
                 {
-                  "value": "\"hourglass\""
+                  "value": "\"groups-bold\""
+                },
+                {
+                  "value": "\"history-bold\""
+                },
+                {
+                  "value": "\"hourglass-top\""
                 },
                 {
                   "value": "\"info\""
@@ -999,10 +966,28 @@
                   "value": "\"info-outline\""
                 },
                 {
+                  "value": "\"ios-share\""
+                },
+                {
+                  "value": "\"keyboard-arrow-down\""
+                },
+                {
+                  "value": "\"keyboard-arrow-up\""
+                },
+                {
+                  "value": "\"leaderboard\""
+                },
+                {
                   "value": "\"link\""
                 },
                 {
                   "value": "\"list\""
+                },
+                {
+                  "value": "\"local-fire-department\""
+                },
+                {
+                  "value": "\"local-fire-department-bold\""
                 },
                 {
                   "value": "\"lock\""
@@ -1011,61 +996,43 @@
                   "value": "\"lock-nokey\""
                 },
                 {
-                  "value": "\"lock-solid\""
-                },
-                {
-                  "value": "\"map\""
-                },
-                {
-                  "value": "\"minimize\""
-                },
-                {
-                  "value": "\"minus\""
-                },
-                {
-                  "value": "\"nodata\""
-                },
-                {
                   "value": "\"notes\""
                 },
                 {
-                  "value": "\"notv\""
+                  "value": "\"notifications\""
                 },
                 {
-                  "value": "\"operator\""
+                  "value": "\"notifications-off\""
+                },
+                {
+                  "value": "\"open-in-new\""
                 },
                 {
                   "value": "\"pause\""
                 },
                 {
+                  "value": "\"percent-bold\""
+                },
+                {
+                  "value": "\"person\""
+                },
+                {
                   "value": "\"person-add\""
                 },
                 {
-                  "value": "\"ph-player\""
-                },
-                {
-                  "value": "\"ph-team\""
-                },
-                {
-                  "value": "\"play\""
-                },
-                {
-                  "value": "\"plus\""
-                },
-                {
-                  "value": "\"q-live\""
+                  "value": "\"play-circle\""
                 },
                 {
                   "value": "\"q-pre\""
                 },
                 {
-                  "value": "\"ranks\""
+                  "value": "\"refresh\""
                 },
                 {
-                  "value": "\"reset\""
+                  "value": "\"remove\""
                 },
                 {
-                  "value": "\"roshan\""
+                  "value": "\"schedule\""
                 },
                 {
                   "value": "\"search\""
@@ -1077,10 +1044,10 @@
                   "value": "\"settings\""
                 },
                 {
-                  "value": "\"share\""
+                  "value": "\"shield\""
                 },
                 {
-                  "value": "\"shield\""
+                  "value": "\"shield-bold\""
                 },
                 {
                   "value": "\"shuffle\""
@@ -1089,37 +1056,52 @@
                   "value": "\"signal-low\""
                 },
                 {
-                  "value": "\"skip\""
+                  "value": "\"skip-next\""
                 },
                 {
                   "value": "\"skull\""
                 },
                 {
-                  "value": "\"stage\""
+                  "value": "\"sports-esports\""
                 },
                 {
-                  "value": "\"swap\""
+                  "value": "\"sports-score\""
+                },
+                {
+                  "value": "\"stars-bold\""
+                },
+                {
+                  "value": "\"swap-horiz\""
+                },
+                {
+                  "value": "\"swap-horiz-bold\""
                 },
                 {
                   "value": "\"swords\""
                 },
                 {
+                  "value": "\"swords-bold\""
+                },
+                {
                   "value": "\"telegram\""
                 },
                 {
-                  "value": "\"tower\""
+                  "value": "\"trending-up\""
                 },
                 {
-                  "value": "\"trending\""
+                  "value": "\"trending-up-bold\""
                 },
                 {
                   "value": "\"trophy\""
                 },
                 {
-                  "value": "\"tune\""
+                  "value": "\"trophy-bold\""
                 },
                 {
                   "value": "\"tv\""
+                },
+                {
+                  "value": "\"tv-off\""
                 },
                 {
                   "value": "\"twitch\""
@@ -1128,61 +1110,25 @@
                   "value": "\"undo\""
                 },
                 {
-                  "value": "\"wand\""
+                  "value": "\"unfold-less\""
                 },
                 {
-                  "value": "\"wd-calendar\""
+                  "value": "\"unfold-more\""
                 },
                 {
-                  "value": "\"wd-career\""
+                  "value": "\"visibility\""
                 },
                 {
-                  "value": "\"wd-chart\""
-                },
-                {
-                  "value": "\"wd-fire\""
-                },
-                {
-                  "value": "\"wd-group\""
-                },
-                {
-                  "value": "\"wd-groups\""
-                },
-                {
-                  "value": "\"wd-history\""
-                },
-                {
-                  "value": "\"wd-mvp\""
-                },
-                {
-                  "value": "\"wd-percent\""
-                },
-                {
-                  "value": "\"wd-shield\""
-                },
-                {
-                  "value": "\"wd-sides\""
-                },
-                {
-                  "value": "\"wd-stars\""
-                },
-                {
-                  "value": "\"wd-swords\""
-                },
-                {
-                  "value": "\"wd-transfers\""
-                },
-                {
-                  "value": "\"wd-trend\""
-                },
-                {
-                  "value": "\"wd-trophy\""
-                },
-                {
-                  "value": "\"wd-wallet\""
+                  "value": "\"wand-stars\""
                 },
                 {
                   "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"work-history-bold\""
+                },
+                {
+                  "value": "\"workspace-premium-bold\""
                 },
                 {
                   "value": "\"x-logo\""
@@ -1414,129 +1360,123 @@
           "description": "Иконка слева от текста — отступ с её стороны меньше на 4",
           "type": {
             "required": false,
-            "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+            "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
             "name": "enum",
             "value": [
-              "arrow-right",
-              "arrow-up",
-              "auto",
-              "barracks",
-              "bell",
-              "bell-off",
+              "account-balance-wallet-bold",
+              "account-tree",
+              "add",
+              "arrow-forward",
+              "arrow-upward",
+              "autorenew",
+              "bar-chart-bold",
               "bolt",
-              "calendar",
+              "calendar-month",
+              "calendar-month-bold",
               "cancel",
-              "chat",
+              "castle",
+              "chat-bubble",
               "check",
-              "chevron-down",
               "chevron-left",
               "chevron-right",
-              "chevron-up",
-              "clock",
+              "clinical-notes",
               "close",
-              "coach",
-              "coin",
-              "collapse",
+              "close-fullscreen",
+              "cloud-off",
               "collapse-content",
+              "contrast-bold",
+              "corporate-fare",
+              "description",
               "discord",
-              "doc",
-              "ev-ancient",
-              "ev-barracks",
-              "ev-event",
-              "ev-fight",
+              "dota-ancient",
+              "dota-carry",
+              "dota-gold",
+              "dota-hard-support",
+              "dota-map",
+              "dota-mid",
+              "dota-offlane",
+              "dota-roshan",
+              "dota-support",
+              "drag-indicator",
+              "electric-bolt",
               "ev-length",
-              "ev-map",
-              "ev-roshan",
-              "ev-tower",
               "event",
               "event-repeat",
-              "expand",
               "expand-content",
-              "external",
-              "eye",
-              "fight",
-              "filter",
-              "finish",
-              "fit",
+              "filter-list",
+              "fit-screen",
               "flag",
-              "flame",
-              "gamepad",
-              "gold",
-              "grid",
-              "grip",
+              "fort",
+              "grid-view",
+              "group-bold",
               "groups",
-              "hourglass",
+              "groups-bold",
+              "history-bold",
+              "hourglass-top",
               "info",
               "info-outline",
+              "ios-share",
+              "keyboard-arrow-down",
+              "keyboard-arrow-up",
+              "leaderboard",
               "link",
               "list",
+              "local-fire-department",
+              "local-fire-department-bold",
               "lock",
               "lock-nokey",
-              "lock-solid",
-              "map",
-              "minimize",
-              "minus",
-              "nodata",
               "notes",
-              "notv",
-              "operator",
+              "notifications",
+              "notifications-off",
+              "open-in-new",
               "pause",
+              "percent-bold",
+              "person",
               "person-add",
-              "ph-player",
-              "ph-team",
-              "play",
-              "plus",
-              "q-live",
+              "play-circle",
               "q-pre",
-              "ranks",
-              "reset",
-              "roshan",
+              "refresh",
+              "remove",
+              "schedule",
               "search",
               "sensors",
               "settings",
-              "share",
               "shield",
+              "shield-bold",
               "shuffle",
               "signal-low",
-              "skip",
+              "skip-next",
               "skull",
-              "stage",
-              "swap",
+              "sports-esports",
+              "sports-score",
+              "stars-bold",
+              "swap-horiz",
+              "swap-horiz-bold",
               "swords",
+              "swords-bold",
               "telegram",
-              "tower",
-              "trending",
+              "trending-up",
+              "trending-up-bold",
               "trophy",
-              "tune",
+              "trophy-bold",
               "tv",
+              "tv-off",
               "twitch",
               "undo",
-              "wand",
-              "wd-calendar",
-              "wd-career",
-              "wd-chart",
-              "wd-fire",
-              "wd-group",
-              "wd-groups",
-              "wd-history",
-              "wd-mvp",
-              "wd-percent",
-              "wd-shield",
-              "wd-sides",
-              "wd-stars",
-              "wd-swords",
-              "wd-transfers",
-              "wd-trend",
-              "wd-trophy",
-              "wd-wallet",
+              "unfold-less",
+              "unfold-more",
+              "visibility",
+              "wand-stars",
               "wifi-off",
+              "work-history-bold",
+              "workspace-premium-bold",
               "x-logo",
               "youtube"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\""
+              "summary": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\""
             }
           }
         },
@@ -1545,129 +1485,123 @@
           "description": "Иконка справа от текста (меню ▾, «дальше ›»)",
           "type": {
             "required": false,
-            "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+            "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
             "name": "enum",
             "value": [
-              "arrow-right",
-              "arrow-up",
-              "auto",
-              "barracks",
-              "bell",
-              "bell-off",
+              "account-balance-wallet-bold",
+              "account-tree",
+              "add",
+              "arrow-forward",
+              "arrow-upward",
+              "autorenew",
+              "bar-chart-bold",
               "bolt",
-              "calendar",
+              "calendar-month",
+              "calendar-month-bold",
               "cancel",
-              "chat",
+              "castle",
+              "chat-bubble",
               "check",
-              "chevron-down",
               "chevron-left",
               "chevron-right",
-              "chevron-up",
-              "clock",
+              "clinical-notes",
               "close",
-              "coach",
-              "coin",
-              "collapse",
+              "close-fullscreen",
+              "cloud-off",
               "collapse-content",
+              "contrast-bold",
+              "corporate-fare",
+              "description",
               "discord",
-              "doc",
-              "ev-ancient",
-              "ev-barracks",
-              "ev-event",
-              "ev-fight",
+              "dota-ancient",
+              "dota-carry",
+              "dota-gold",
+              "dota-hard-support",
+              "dota-map",
+              "dota-mid",
+              "dota-offlane",
+              "dota-roshan",
+              "dota-support",
+              "drag-indicator",
+              "electric-bolt",
               "ev-length",
-              "ev-map",
-              "ev-roshan",
-              "ev-tower",
               "event",
               "event-repeat",
-              "expand",
               "expand-content",
-              "external",
-              "eye",
-              "fight",
-              "filter",
-              "finish",
-              "fit",
+              "filter-list",
+              "fit-screen",
               "flag",
-              "flame",
-              "gamepad",
-              "gold",
-              "grid",
-              "grip",
+              "fort",
+              "grid-view",
+              "group-bold",
               "groups",
-              "hourglass",
+              "groups-bold",
+              "history-bold",
+              "hourglass-top",
               "info",
               "info-outline",
+              "ios-share",
+              "keyboard-arrow-down",
+              "keyboard-arrow-up",
+              "leaderboard",
               "link",
               "list",
+              "local-fire-department",
+              "local-fire-department-bold",
               "lock",
               "lock-nokey",
-              "lock-solid",
-              "map",
-              "minimize",
-              "minus",
-              "nodata",
               "notes",
-              "notv",
-              "operator",
+              "notifications",
+              "notifications-off",
+              "open-in-new",
               "pause",
+              "percent-bold",
+              "person",
               "person-add",
-              "ph-player",
-              "ph-team",
-              "play",
-              "plus",
-              "q-live",
+              "play-circle",
               "q-pre",
-              "ranks",
-              "reset",
-              "roshan",
+              "refresh",
+              "remove",
+              "schedule",
               "search",
               "sensors",
               "settings",
-              "share",
               "shield",
+              "shield-bold",
               "shuffle",
               "signal-low",
-              "skip",
+              "skip-next",
               "skull",
-              "stage",
-              "swap",
+              "sports-esports",
+              "sports-score",
+              "stars-bold",
+              "swap-horiz",
+              "swap-horiz-bold",
               "swords",
+              "swords-bold",
               "telegram",
-              "tower",
-              "trending",
+              "trending-up",
+              "trending-up-bold",
               "trophy",
-              "tune",
+              "trophy-bold",
               "tv",
+              "tv-off",
               "twitch",
               "undo",
-              "wand",
-              "wd-calendar",
-              "wd-career",
-              "wd-chart",
-              "wd-fire",
-              "wd-group",
-              "wd-groups",
-              "wd-history",
-              "wd-mvp",
-              "wd-percent",
-              "wd-shield",
-              "wd-sides",
-              "wd-stars",
-              "wd-swords",
-              "wd-transfers",
-              "wd-trend",
-              "wd-trophy",
-              "wd-wallet",
+              "unfold-less",
+              "unfold-more",
+              "visibility",
+              "wand-stars",
               "wifi-off",
+              "work-history-bold",
+              "workspace-premium-bold",
               "x-logo",
               "youtube"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\""
+              "summary": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\""
             }
           }
         },
@@ -1676,129 +1610,123 @@
           "description": "Кнопка-иконка: квадрат высоты размера, только иконка. Обязательно aria-label",
           "type": {
             "required": false,
-            "raw": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\"",
+            "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
             "name": "enum",
             "value": [
-              "arrow-right",
-              "arrow-up",
-              "auto",
-              "barracks",
-              "bell",
-              "bell-off",
+              "account-balance-wallet-bold",
+              "account-tree",
+              "add",
+              "arrow-forward",
+              "arrow-upward",
+              "autorenew",
+              "bar-chart-bold",
               "bolt",
-              "calendar",
+              "calendar-month",
+              "calendar-month-bold",
               "cancel",
-              "chat",
+              "castle",
+              "chat-bubble",
               "check",
-              "chevron-down",
               "chevron-left",
               "chevron-right",
-              "chevron-up",
-              "clock",
+              "clinical-notes",
               "close",
-              "coach",
-              "coin",
-              "collapse",
+              "close-fullscreen",
+              "cloud-off",
               "collapse-content",
+              "contrast-bold",
+              "corporate-fare",
+              "description",
               "discord",
-              "doc",
-              "ev-ancient",
-              "ev-barracks",
-              "ev-event",
-              "ev-fight",
+              "dota-ancient",
+              "dota-carry",
+              "dota-gold",
+              "dota-hard-support",
+              "dota-map",
+              "dota-mid",
+              "dota-offlane",
+              "dota-roshan",
+              "dota-support",
+              "drag-indicator",
+              "electric-bolt",
               "ev-length",
-              "ev-map",
-              "ev-roshan",
-              "ev-tower",
               "event",
               "event-repeat",
-              "expand",
               "expand-content",
-              "external",
-              "eye",
-              "fight",
-              "filter",
-              "finish",
-              "fit",
+              "filter-list",
+              "fit-screen",
               "flag",
-              "flame",
-              "gamepad",
-              "gold",
-              "grid",
-              "grip",
+              "fort",
+              "grid-view",
+              "group-bold",
               "groups",
-              "hourglass",
+              "groups-bold",
+              "history-bold",
+              "hourglass-top",
               "info",
               "info-outline",
+              "ios-share",
+              "keyboard-arrow-down",
+              "keyboard-arrow-up",
+              "leaderboard",
               "link",
               "list",
+              "local-fire-department",
+              "local-fire-department-bold",
               "lock",
               "lock-nokey",
-              "lock-solid",
-              "map",
-              "minimize",
-              "minus",
-              "nodata",
               "notes",
-              "notv",
-              "operator",
+              "notifications",
+              "notifications-off",
+              "open-in-new",
               "pause",
+              "percent-bold",
+              "person",
               "person-add",
-              "ph-player",
-              "ph-team",
-              "play",
-              "plus",
-              "q-live",
+              "play-circle",
               "q-pre",
-              "ranks",
-              "reset",
-              "roshan",
+              "refresh",
+              "remove",
+              "schedule",
               "search",
               "sensors",
               "settings",
-              "share",
               "shield",
+              "shield-bold",
               "shuffle",
               "signal-low",
-              "skip",
+              "skip-next",
               "skull",
-              "stage",
-              "swap",
+              "sports-esports",
+              "sports-score",
+              "stars-bold",
+              "swap-horiz",
+              "swap-horiz-bold",
               "swords",
+              "swords-bold",
               "telegram",
-              "tower",
-              "trending",
+              "trending-up",
+              "trending-up-bold",
               "trophy",
-              "tune",
+              "trophy-bold",
               "tv",
+              "tv-off",
               "twitch",
               "undo",
-              "wand",
-              "wd-calendar",
-              "wd-career",
-              "wd-chart",
-              "wd-fire",
-              "wd-group",
-              "wd-groups",
-              "wd-history",
-              "wd-mvp",
-              "wd-percent",
-              "wd-shield",
-              "wd-sides",
-              "wd-stars",
-              "wd-swords",
-              "wd-transfers",
-              "wd-trend",
-              "wd-trophy",
-              "wd-wallet",
+              "unfold-less",
+              "unfold-more",
+              "visibility",
+              "wand-stars",
               "wifi-off",
+              "work-history-bold",
+              "workspace-premium-bold",
               "x-logo",
               "youtube"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"arrow-right\" | \"arrow-up\" | \"auto\" | \"barracks\" | \"bell\" | \"bell-off\" | \"bolt\" | \"calendar\" | \"cancel\" | \"chat\" | \"check\" | \"chevron-down\" | \"chevron-left\" | \"chevron-right\" | \"chevron-up\" | \"clock\" | \"close\" | \"coach\" | \"coin\" | \"collapse\" | \"collapse-content\" | \"discord\" | \"doc\" | \"ev-ancient\" | \"ev-barracks\" | \"ev-event\" | \"ev-fight\" | \"ev-length\" | \"ev-map\" | \"ev-roshan\" | \"ev-tower\" | \"event\" | \"event-repeat\" | \"expand\" | \"expand-content\" | \"external\" | \"eye\" | \"fight\" | \"filter\" | \"finish\" | \"fit\" | \"flag\" | \"flame\" | \"gamepad\" | \"gold\" | \"grid\" | \"grip\" | \"groups\" | \"hourglass\" | \"info\" | \"info-outline\" | \"link\" | \"list\" | \"lock\" | \"lock-nokey\" | \"lock-solid\" | \"map\" | \"minimize\" | \"minus\" | \"nodata\" | \"notes\" | \"notv\" | \"operator\" | \"pause\" | \"person-add\" | \"ph-player\" | \"ph-team\" | \"play\" | \"plus\" | \"q-live\" | \"q-pre\" | \"ranks\" | \"reset\" | \"roshan\" | \"search\" | \"sensors\" | \"settings\" | \"share\" | \"shield\" | \"shuffle\" | \"signal-low\" | \"skip\" | \"skull\" | \"stage\" | \"swap\" | \"swords\" | \"telegram\" | \"tower\" | \"trending\" | \"trophy\" | \"tune\" | \"tv\" | \"twitch\" | \"undo\" | \"wand\" | \"wd-calendar\" | \"wd-career\" | \"wd-chart\" | \"wd-fire\" | \"wd-group\" | \"wd-groups\" | \"wd-history\" | \"wd-mvp\" | \"wd-percent\" | \"wd-shield\" | \"wd-sides\" | \"wd-stars\" | \"wd-swords\" | \"wd-transfers\" | \"wd-trend\" | \"wd-trophy\" | \"wd-wallet\" | \"wifi-off\" | \"x-logo\" | \"youtube\""
+              "summary": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\""
             }
           }
         },

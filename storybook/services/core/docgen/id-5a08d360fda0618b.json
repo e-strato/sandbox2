@@ -4,7 +4,7 @@
       "id": "ядро-атомы-лого-команды-teamlogo-v2",
       "path": "./src/atoms/TeamLogo/v2/TeamLogo.stories.tsx",
       "name": "TeamLogo",
-      "description": "Лого команды v2 — Avatar kind=\"team\" (один атом картинки, 03.12). Класс team-logo сохранён: по нему места задают размер.",
+      "description": "Логотип команды. В примерах один знак — козёл GoatScout (дирижёр 21.12), чтобы не путать пример с командой",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "TeamLogo",

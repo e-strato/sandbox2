@@ -1,0 +1,832 @@
+{
+  "components": {
+    "ядро-атомы-карточка-виджета-widget-v2": {
+      "id": "ядро-атомы-карточка-виджета-widget-v2",
+      "path": "./src/atoms/Widget/v2/Widget.stories.tsx",
+      "name": "Widget",
+      "description": "Два вида, как на сайте. **Main** — главная колонка: таблица от края до края. **Side** — правая колонка: иконка, поле 12.\n У обоих шапка 48, заголовок 14, без черты. Виджет правой колонки с кнопками «свернуть» и «на всю колонку» — SideWidget (Engine / Common), он собран на Side.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Widget",
+        "exportName": "Widget",
+        "filePath": "src/atoms/Widget/v2/Widget.tsx",
+        "props": {
+          "kind": {
+            "name": "kind",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"main\" | \"side\"",
+              "value": [
+                {
+                  "value": "\"main\""
+                },
+                {
+                  "value": "\"side\""
+                }
+              ]
+            },
+            "description": "main — главная колонка: содержимое от края до края (таблицы) · side — правая колонка: иконка, поле 12 вокруг содержимого.\nВиджет правой колонки с кнопками «свернуть» и «на всю колонку» — SideWidget, он собран на side.",
+            "defaultValue": {
+              "value": "'main'"
+            },
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "sub": {
+            "name": "sub",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Серым после заголовка",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Справа в шапке: сегмент, фильтр, кнопки",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
+              "value": [
+                {
+                  "value": "\"account-balance-wallet-bold\""
+                },
+                {
+                  "value": "\"account-tree\""
+                },
+                {
+                  "value": "\"add\""
+                },
+                {
+                  "value": "\"arrow-forward\""
+                },
+                {
+                  "value": "\"arrow-upward\""
+                },
+                {
+                  "value": "\"autorenew\""
+                },
+                {
+                  "value": "\"bar-chart-bold\""
+                },
+                {
+                  "value": "\"bolt\""
+                },
+                {
+                  "value": "\"calendar-month\""
+                },
+                {
+                  "value": "\"calendar-month-bold\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"castle\""
+                },
+                {
+                  "value": "\"chat-bubble\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"chevron-left\""
+                },
+                {
+                  "value": "\"chevron-right\""
+                },
+                {
+                  "value": "\"clinical-notes\""
+                },
+                {
+                  "value": "\"close\""
+                },
+                {
+                  "value": "\"close-fullscreen\""
+                },
+                {
+                  "value": "\"cloud-off\""
+                },
+                {
+                  "value": "\"collapse-content\""
+                },
+                {
+                  "value": "\"contrast-bold\""
+                },
+                {
+                  "value": "\"corporate-fare\""
+                },
+                {
+                  "value": "\"description\""
+                },
+                {
+                  "value": "\"discord\""
+                },
+                {
+                  "value": "\"dota-ancient\""
+                },
+                {
+                  "value": "\"dota-carry\""
+                },
+                {
+                  "value": "\"dota-gold\""
+                },
+                {
+                  "value": "\"dota-hard-support\""
+                },
+                {
+                  "value": "\"dota-map\""
+                },
+                {
+                  "value": "\"dota-mid\""
+                },
+                {
+                  "value": "\"dota-offlane\""
+                },
+                {
+                  "value": "\"dota-roshan\""
+                },
+                {
+                  "value": "\"dota-support\""
+                },
+                {
+                  "value": "\"drag-indicator\""
+                },
+                {
+                  "value": "\"electric-bolt\""
+                },
+                {
+                  "value": "\"ev-length\""
+                },
+                {
+                  "value": "\"event\""
+                },
+                {
+                  "value": "\"event-repeat\""
+                },
+                {
+                  "value": "\"expand-content\""
+                },
+                {
+                  "value": "\"filter-list\""
+                },
+                {
+                  "value": "\"fit-screen\""
+                },
+                {
+                  "value": "\"flag\""
+                },
+                {
+                  "value": "\"fort\""
+                },
+                {
+                  "value": "\"grid-view\""
+                },
+                {
+                  "value": "\"group-bold\""
+                },
+                {
+                  "value": "\"groups\""
+                },
+                {
+                  "value": "\"groups-bold\""
+                },
+                {
+                  "value": "\"history-bold\""
+                },
+                {
+                  "value": "\"hourglass-top\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"info-outline\""
+                },
+                {
+                  "value": "\"ios-share\""
+                },
+                {
+                  "value": "\"keyboard-arrow-down\""
+                },
+                {
+                  "value": "\"keyboard-arrow-up\""
+                },
+                {
+                  "value": "\"leaderboard\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"local-fire-department\""
+                },
+                {
+                  "value": "\"local-fire-department-bold\""
+                },
+                {
+                  "value": "\"lock\""
+                },
+                {
+                  "value": "\"lock-nokey\""
+                },
+                {
+                  "value": "\"notes\""
+                },
+                {
+                  "value": "\"notifications\""
+                },
+                {
+                  "value": "\"notifications-off\""
+                },
+                {
+                  "value": "\"open-in-new\""
+                },
+                {
+                  "value": "\"pause\""
+                },
+                {
+                  "value": "\"percent-bold\""
+                },
+                {
+                  "value": "\"person\""
+                },
+                {
+                  "value": "\"person-add\""
+                },
+                {
+                  "value": "\"play-circle\""
+                },
+                {
+                  "value": "\"q-pre\""
+                },
+                {
+                  "value": "\"refresh\""
+                },
+                {
+                  "value": "\"remove\""
+                },
+                {
+                  "value": "\"schedule\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"sensors\""
+                },
+                {
+                  "value": "\"settings\""
+                },
+                {
+                  "value": "\"shield\""
+                },
+                {
+                  "value": "\"shield-bold\""
+                },
+                {
+                  "value": "\"shuffle\""
+                },
+                {
+                  "value": "\"signal-low\""
+                },
+                {
+                  "value": "\"skip-next\""
+                },
+                {
+                  "value": "\"skull\""
+                },
+                {
+                  "value": "\"sports-esports\""
+                },
+                {
+                  "value": "\"sports-score\""
+                },
+                {
+                  "value": "\"stars-bold\""
+                },
+                {
+                  "value": "\"swap-horiz\""
+                },
+                {
+                  "value": "\"swap-horiz-bold\""
+                },
+                {
+                  "value": "\"swords\""
+                },
+                {
+                  "value": "\"swords-bold\""
+                },
+                {
+                  "value": "\"telegram\""
+                },
+                {
+                  "value": "\"trending-up\""
+                },
+                {
+                  "value": "\"trending-up-bold\""
+                },
+                {
+                  "value": "\"trophy\""
+                },
+                {
+                  "value": "\"trophy-bold\""
+                },
+                {
+                  "value": "\"tv\""
+                },
+                {
+                  "value": "\"tv-off\""
+                },
+                {
+                  "value": "\"twitch\""
+                },
+                {
+                  "value": "\"undo\""
+                },
+                {
+                  "value": "\"unfold-less\""
+                },
+                {
+                  "value": "\"unfold-more\""
+                },
+                {
+                  "value": "\"visibility\""
+                },
+                {
+                  "value": "\"wand-stars\""
+                },
+                {
+                  "value": "\"wifi-off\""
+                },
+                {
+                  "value": "\"work-history-bold\""
+                },
+                {
+                  "value": "\"workspace-premium-bold\""
+                },
+                {
+                  "value": "\"x-logo\""
+                },
+                {
+                  "value": "\"youtube\""
+                }
+              ]
+            },
+            "description": "Иконка перед заголовком — в плитке 24 цвета tone, у виджета — мягкое свечение этого цвета",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\"",
+              "value": [
+                {
+                  "value": "\"grey\""
+                },
+                {
+                  "value": "\"gold\""
+                },
+                {
+                  "value": "\"yellow\""
+                },
+                {
+                  "value": "\"purple\""
+                },
+                {
+                  "value": "\"blue\""
+                },
+                {
+                  "value": "\"indigo\""
+                },
+                {
+                  "value": "\"cyan\""
+                },
+                {
+                  "value": "\"teal\""
+                },
+                {
+                  "value": "\"green\""
+                },
+                {
+                  "value": "\"red\""
+                },
+                {
+                  "value": "\"orange\""
+                },
+                {
+                  "value": "\"sand\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'grey'"
+            },
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "overflow": {
+            "name": "overflow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Не обрезать содержимое по краю (раскрытый состав команды)",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WidgetProps",
+              "fileName": "src/atoms/Widget/v2/Widget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Widget/v2/Widget.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "kind": {
+          "name": "kind",
+          "description": "main — главная колонка: содержимое от края до края (таблицы) · side — правая колонка: иконка, поле 12 вокруг содержимого.\nВиджет правой колонки с кнопками «свернуть» и «на всю колонку» — SideWidget, он собран на side.",
+          "type": {
+            "required": false,
+            "raw": "\"main\" | \"side\"",
+            "name": "enum",
+            "value": [
+              "main",
+              "side"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"main\" | \"side\""
+            },
+            "defaultValue": {
+              "summary": "'main'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "sub": {
+          "name": "sub",
+          "description": "Серым после заголовка",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "Справа в шапке: сегмент, фильтр, кнопки",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Иконка перед заголовком — в плитке 24 цвета tone, у виджета — мягкое свечение этого цвета",
+          "type": {
+            "required": false,
+            "raw": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\"",
+            "name": "enum",
+            "value": [
+              "account-balance-wallet-bold",
+              "account-tree",
+              "add",
+              "arrow-forward",
+              "arrow-upward",
+              "autorenew",
+              "bar-chart-bold",
+              "bolt",
+              "calendar-month",
+              "calendar-month-bold",
+              "cancel",
+              "castle",
+              "chat-bubble",
+              "check",
+              "chevron-left",
+              "chevron-right",
+              "clinical-notes",
+              "close",
+              "close-fullscreen",
+              "cloud-off",
+              "collapse-content",
+              "contrast-bold",
+              "corporate-fare",
+              "description",
+              "discord",
+              "dota-ancient",
+              "dota-carry",
+              "dota-gold",
+              "dota-hard-support",
+              "dota-map",
+              "dota-mid",
+              "dota-offlane",
+              "dota-roshan",
+              "dota-support",
+              "drag-indicator",
+              "electric-bolt",
+              "ev-length",
+              "event",
+              "event-repeat",
+              "expand-content",
+              "filter-list",
+              "fit-screen",
+              "flag",
+              "fort",
+              "grid-view",
+              "group-bold",
+              "groups",
+              "groups-bold",
+              "history-bold",
+              "hourglass-top",
+              "info",
+              "info-outline",
+              "ios-share",
+              "keyboard-arrow-down",
+              "keyboard-arrow-up",
+              "leaderboard",
+              "link",
+              "list",
+              "local-fire-department",
+              "local-fire-department-bold",
+              "lock",
+              "lock-nokey",
+              "notes",
+              "notifications",
+              "notifications-off",
+              "open-in-new",
+              "pause",
+              "percent-bold",
+              "person",
+              "person-add",
+              "play-circle",
+              "q-pre",
+              "refresh",
+              "remove",
+              "schedule",
+              "search",
+              "sensors",
+              "settings",
+              "shield",
+              "shield-bold",
+              "shuffle",
+              "signal-low",
+              "skip-next",
+              "skull",
+              "sports-esports",
+              "sports-score",
+              "stars-bold",
+              "swap-horiz",
+              "swap-horiz-bold",
+              "swords",
+              "swords-bold",
+              "telegram",
+              "trending-up",
+              "trending-up-bold",
+              "trophy",
+              "trophy-bold",
+              "tv",
+              "tv-off",
+              "twitch",
+              "undo",
+              "unfold-less",
+              "unfold-more",
+              "visibility",
+              "wand-stars",
+              "wifi-off",
+              "work-history-bold",
+              "workspace-premium-bold",
+              "x-logo",
+              "youtube"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"account-balance-wallet-bold\" | \"account-tree\" | \"add\" | \"arrow-forward\" | \"arrow-upward\" | \"autorenew\" | \"bar-chart-bold\" | \"bolt\" | \"calendar-month\" | \"calendar-month-bold\" | \"cancel\" | \"castle\" | \"chat-bubble\" | \"check\" | \"chevron-left\" | \"chevron-right\" | \"clinical-notes\" | \"close\" | \"close-fullscreen\" | \"cloud-off\" | \"collapse-content\" | \"contrast-bold\" | \"corporate-fare\" | \"description\" | \"discord\" | \"dota-ancient\" | \"dota-carry\" | \"dota-gold\" | \"dota-hard-support\" | \"dota-map\" | \"dota-mid\" | \"dota-offlane\" | \"dota-roshan\" | \"dota-support\" | \"drag-indicator\" | \"electric-bolt\" | \"ev-length\" | \"event\" | \"event-repeat\" | \"expand-content\" | \"filter-list\" | \"fit-screen\" | \"flag\" | \"fort\" | \"grid-view\" | \"group-bold\" | \"groups\" | \"groups-bold\" | \"history-bold\" | \"hourglass-top\" | \"info\" | \"info-outline\" | \"ios-share\" | \"keyboard-arrow-down\" | \"keyboard-arrow-up\" | \"leaderboard\" | \"link\" | \"list\" | \"local-fire-department\" | \"local-fire-department-bold\" | \"lock\" | \"lock-nokey\" | \"notes\" | \"notifications\" | \"notifications-off\" | \"open-in-new\" | \"pause\" | \"percent-bold\" | \"person\" | \"person-add\" | \"play-circle\" | \"q-pre\" | \"refresh\" | \"remove\" | \"schedule\" | \"search\" | \"sensors\" | \"settings\" | \"shield\" | \"shield-bold\" | \"shuffle\" | \"signal-low\" | \"skip-next\" | \"skull\" | \"sports-esports\" | \"sports-score\" | \"stars-bold\" | \"swap-horiz\" | \"swap-horiz-bold\" | \"swords\" | \"swords-bold\" | \"telegram\" | \"trending-up\" | \"trending-up-bold\" | \"trophy\" | \"trophy-bold\" | \"tv\" | \"tv-off\" | \"twitch\" | \"undo\" | \"unfold-less\" | \"unfold-more\" | \"visibility\" | \"wand-stars\" | \"wifi-off\" | \"work-history-bold\" | \"workspace-premium-bold\" | \"x-logo\" | \"youtube\""
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\"",
+            "name": "enum",
+            "value": [
+              "grey",
+              "gold",
+              "yellow",
+              "purple",
+              "blue",
+              "indigo",
+              "cyan",
+              "teal",
+              "green",
+              "red",
+              "orange",
+              "sand"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"grey\" | \"gold\" | \"yellow\" | \"purple\" | \"blue\" | \"indigo\" | \"cyan\" | \"teal\" | \"green\" | \"red\" | \"orange\" | \"sand\""
+            },
+            "defaultValue": {
+              "summary": "'grey'"
+            }
+          }
+        },
+        "overflow": {
+          "name": "overflow",
+          "description": "Не обрезать содержимое по краю (раскрытый состав команды)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

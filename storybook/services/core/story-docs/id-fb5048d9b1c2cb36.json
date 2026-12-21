@@ -1,0 +1,134 @@
+{
+  "components": {
+    "движок-общие-трансферы-transfers-v5": {
+      "id": "движок-общие-трансферы-transfers-v5",
+      "name": "Transfers",
+      "path": "./src/engine/common/Transfers/v5/Transfers.stories.tsx",
+      "import": "import { Transfers } from './Transfers';",
+      "stories": {
+        "движок-общие-трансферы-transfers-v5--все": {
+          "id": "движок-общие-трансферы-transfers-v5--все",
+          "name": "Все",
+          "snippet": "const Все = () => <Transfers />;",
+          "template": [
+            "const Все = () => <Transfers",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Все строки одной высоты — с ролью и без; таблица от края до края"
+        },
+        "движок-общие-трансферы-transfers-v5--вовсювысоту": {
+          "id": "движок-общие-трансферы-transfers-v5--вовсювысоту",
+          "name": "Во всю высоту колонки",
+          "snippet": "const ВоВсюВысоту = () => <Transfers fill />;",
+          "template": [
+            "const ВоВсюВысоту = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fill"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Колонка списка турниров: строк столько, сколько входит целиком, без «Показать ещё»"
+        },
+        "движок-общие-трансферы-transfers-v5--команда": {
+          "id": "движок-общие-трансферы-transfers-v5--команда",
+          "name": "Команда",
+          "snippet": "const Команда = () => <Transfers team=\"team-spirit\" />;",
+          "template": [
+            "const Команда = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-трансферы-transfers-v5--пусто": {
+          "id": "движок-общие-трансферы-transfers-v5--пусто",
+          "name": "Переходов нет",
+          "snippet": "const Пусто = () => <Transfers team=\"net-takoy-komandy\" />;",
+          "template": [
+            "const Пусто = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "team",
+              "text": " team=\"net-takoy-komandy\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "team"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "У команды переходов нет"
+        },
+        "движок-общие-трансферы-transfers-v5--folded": {
+          "id": "движок-общие-трансферы-transfers-v5--folded",
+          "name": "Folded",
+          "snippet": "const Folded = () => <Transfers limit={4} />;",
+          "template": [
+            "const Folded = () => <Transfers",
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": " limit={4}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "limit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Свёрнут — только шапка 48"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

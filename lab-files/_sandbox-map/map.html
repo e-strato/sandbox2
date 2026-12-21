@@ -108,11 +108,16 @@
   }
   const AREAS = [['Match', ['match']], ['Tournaments', ['tournaments', 'tournament']], ['Teams', ['teams', 'team']], ['Players', ['players', 'player']], ['Heroes', ['heroes', 'hero']], ['Profile', ['profile']]]
   const CS_MATCH = { id: 'match-cs', file: 'match-cs-engine', name: 'Match · Counter-Strike', ver: 'концепт', cover: '../_covers/gs-match-cs-engine.jpg' }
+  // 21.12: Tournament у CS2 и LoL — та же страница, свой набор турниров (blocks.ts, СТРАНИЦЫ_ТУРНИРА_ИГР). На Стенде их в списке страниц нет — там заглушка
+  const tourOf = g => ({ id: 'tour-' + g, file: 'tour-' + g, name: 'Tournament', ver: by('tournament').ver, cover: `../_covers/gs-tour-${g}.jpg`, dateOf: 'gs-tournament-engine' })
+  const OWN = Object.fromEntries([CS_MATCH, tourOf('cs'), tourOf('lol')].map(p => [p.id, p]))
+  const pageOf = id => OWN[id] || by(id)
+  const tourNode = g => (demoPages && !demoPages.has('gs-tour-' + g) ? 'planned-tournament' : 'tour-' + g)
   const VIEWS = [['dota', 'Dota 2'], ['cs', 'CS2'], ['lol', 'LoL']]
   const sharedAreas = [['Login', ['login']], ['Matches', ['schedule']], ['Tournaments', ['tournaments']], ['Profile', ['profile']]]
   const dotaAreas = [['Match · Tournament', ['match', 'tournament']], ...AREAS.slice(2, 5)]
-  const plannedAreas = availableMatch => [
-    ['Match · Tournament', [availableMatch || 'planned-match', 'planned-tournament']],
+  const plannedAreas = (g, availableMatch) => [
+    ['Match · Tournament', [availableMatch || 'planned-match', tourNode(g)]],
     ['Teams', ['planned-teams', 'planned-team']],
     ['Players', ['planned-players', 'planned-player']],
   ]
@@ -151,7 +156,7 @@
     const node10 = id => {
       if (planned[id]) return `<div class="node planned c10"><span class="c10-rib k-nopage" title="Нет страницы">${S10('close')}</span><span class="c10-ph">${S10('close')}</span>
         <div class="c10-row"><span class="c10-ty">${S10('close')}</span><div class="c10-tx"><b>${planned[id]}</b></div><div class="c10-side"><b>—</b><span>—</span></div></div></div>`
-      const p = id === CS_MATCH.id ? CS_MATCH : by(id), x = PAGE[id] || {}
+      const p = pageOf(id), x = PAGE[id] || {}
       if (demoPages && !demoPages.has('gs-' + p.file)) return ''
       const tag = listView ? 'button' : 'div', gs = 'gs-' + p.file
       const kind = id === CS_MATCH.id ? 'concept' : sharedAreas.some(([, ids]) => ids.includes(id)) ? 'shared' : 'page'
@@ -159,9 +164,9 @@
       const name = p.name
       return `<${tag} class="node c10" id="n-${id}" data-id="${id}">${rib}<img src="${p.cover}" alt="" draggable="false">
         <div class="c10-row"><span class="c10-ty k-${kind}">${S10(K10[kind][0])}</span><div class="c10-tx"><b>${name}</b></div>
-        <div class="c10-side"><b>${kind === 'concept' ? '—' : pubVer(p.ver, gs)}</b><span>${DATES[gs] || '—'}</span></div></div>
+        <div class="c10-side"><b>${kind === 'concept' ? '—' : pubVer(p.ver, gs)}</b><span>${DATES[p.dateOf || gs] || '—'}</span></div></div>
         ${x.subs ? `<div class="wl">${x.subs.map(s => `<span class="chip sub">${s}</span>`).join('')}</div>` : ''}
-        ${Number(markerVariant) >= 30 && ['tournament', 'player', 'hero'].includes(id) ? `<div class="wl" data-map-subpages="${gs}"></div>` : ''}</${tag}>`
+        ${Number(markerVariant) >= 30 && ['tournament', 'tour-cs', 'tour-lol', 'player', 'hero'].includes(id) ? `<div class="wl" data-map-subpages="${gs}"></div>` : ''}</${tag}>`
     }
     const node = id => {
       if (cards10) return node10(id)
@@ -173,7 +178,7 @@
         return `<div class="node planned" data-marker-kind="planned">${cover}
           <b class="marker-name"><span>${planned[id]}</span>${inline ? status : ''}</b>${inline ? '' : status}</div>`
       }
-      const p = id === CS_MATCH.id ? CS_MATCH : by(id), x = PAGE[id] || {}
+      const p = pageOf(id), x = PAGE[id] || {}
       if (demoPages && !demoPages.has('gs-' + p.file)) return ''
       const tag = listView ? 'button' : 'div'
       const name = p.name
@@ -185,7 +190,7 @@
         : `<b>${prefix}${name} <span class="v">${pubVer(p.ver, 'gs-' + p.file)}</span></b>`
       return `<${tag} class="node" id="n-${id}" data-id="${id}"${common ? ' data-marker-kind="shared"' : ''}><img src="${p.cover}" alt="" draggable="false">${title}${inlineStatus ? '' : mark}
         ${x.subs ? `<div class="wl">${x.subs.map(s => `<span class="chip sub">${s}</span>`).join('')}</div>` : ''}
-        ${Number(markerVariant) >= 30 && ['tournament', 'player', 'hero'].includes(id) ? `<div class="wl" data-map-subpages="gs-${p.file}"></div>` : ''}</${tag}>`
+        ${Number(markerVariant) >= 30 && ['tournament', 'tour-cs', 'tour-lol', 'player', 'hero'].includes(id) ? `<div class="wl" data-map-subpages="gs-${p.file}"></div>` : ''}</${tag}>`
     }
     const area = (title, ids) => {
       const nodes = ids.map(node).join('')
@@ -199,8 +204,8 @@
     }
     const gameAreas = [
       group('dota', 'Dota 2', dotaAreas),
-      group('cs', 'CS2', plannedAreas('match-cs')),
-      group('lol', 'LoL', [...plannedAreas(), ['Чемпионы', ['planned-champions', 'planned-champion']]]),
+      group('cs', 'CS2', plannedAreas('cs', 'match-cs')),
+      group('lol', 'LoL', [...plannedAreas('lol'), ['Чемпионы', ['planned-champions', 'planned-champion']]]),
     ].join('')
     const views = componentSegment
       ? `<div data-map-segment="${activeView}"></div>`
@@ -212,7 +217,7 @@
       ws.querySelectorAll('[data-view]').forEach(item => item.setAttribute('aria-pressed', String(item.dataset.view === view)))
       ws.querySelectorAll('[data-group]').forEach(section => { section.hidden = section.dataset.group !== 'shared' && section.dataset.group !== view })
     }
-    const openPage = id => go(`#/страница/gs-${(id === CS_MATCH.id ? CS_MATCH : by(id)).file}`)
+    const openPage = id => go(`#/страница/gs-${pageOf(id).file}`)
     if (listView) {
       ws.classList.add('list')
       ws.innerHTML = `<div class="tb">${views}</div><div class="world">${group('shared', 'Общие страницы', sharedAreas)}${gameAreas}</div>`

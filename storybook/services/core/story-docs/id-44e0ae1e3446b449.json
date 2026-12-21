@@ -1,0 +1,88 @@
+{
+  "components": {
+    "движок-турнир-tournament-teams-v2": {
+      "id": "движок-турнир-tournament-teams-v2",
+      "name": "TourTeams",
+      "path": "./src/engine/tournament/TourTeams/v2/TourTeams.stories.tsx",
+      "import": "import { TourTeams } from './TourTeams';\nimport { formatTour } from '@/tournament/formats/tours';",
+      "stories": {
+        "движок-турнир-tournament-teams-v2--finished": {
+          "id": "движок-турнир-tournament-teams-v2--finished",
+          "name": "Турнир сыгран",
+          "snippet": "const Finished = () => <TourTeams tour={formatTour('ti-final')} />;",
+          "template": [
+            "const Finished = () => <TourTeams",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('ti-final')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-tournament-teams-v2--playing": {
+          "id": "движок-турнир-tournament-teams-v2--playing",
+          "name": "Группы идут",
+          "snippet": "const Playing = () => <TourTeams tour={formatTour('worlds')} />;",
+          "template": [
+            "const Playing = () => <TourTeams",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('worlds')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-tournament-teams-v2--soon": {
+          "id": "движок-турнир-tournament-teams-v2--soon",
+          "name": "До старта",
+          "snippet": "const Soon = () => (\n  <TourTeams tour={formatTour('slam9', { groups: 'unpub' })} />\n);",
+          "template": [
+            "const Soon = () => (\n  <TourTeams",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('slam9', { groups: 'unpub' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

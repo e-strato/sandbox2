@@ -1,0 +1,83 @@
+{
+  "components": {
+    "движок-матч-series-facts-seriesfacts-v1": {
+      "id": "движок-матч-series-facts-seriesfacts-v1",
+      "path": "./src/engine/match/SeriesFacts/v1/SeriesFacts.stories.tsx",
+      "name": "SeriesFacts",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SeriesFacts",
+        "exportName": "SeriesFacts",
+        "filePath": "src/engine/match/SeriesFacts/v1/SeriesFacts.tsx",
+        "props": {
+          "facts": {
+            "name": "facts",
+            "required": true,
+            "type": {
+              "name": "Fact[]",
+              "element": {
+                "name": "Fact"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesFacts/v1/SeriesFacts.tsx"
+              }
+            ]
+          },
+          "fresh": {
+            "name": "fresh",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesFacts/v1/SeriesFacts.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "facts": {
+          "name": "facts",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Fact[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Fact"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Fact[]"
+            }
+          }
+        },
+        "fresh": {
+          "name": "fresh",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

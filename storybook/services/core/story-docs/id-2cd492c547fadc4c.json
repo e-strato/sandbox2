@@ -1,0 +1,31 @@
+{
+  "components": {
+    "движок-турнир-series-dialog-v1": {
+      "id": "движок-турнир-series-dialog-v1",
+      "name": "SeriesDialog",
+      "path": "./src/engine/tournament/SeriesDialog/v1/SeriesDialog.stories.tsx",
+      "import": "import { MatchCard } from '@/engine/tournament/FormatBracket';\nimport { SeriesDialog } from './SeriesDialog';\nimport { SeriesLinkProvider } from '@/tournament/formats/series-link';",
+      "stories": {
+        "движок-турнир-series-dialog-v1--final": {
+          "id": "движок-турнир-series-dialog-v1--final",
+          "name": "Гранд-финал",
+          "snippet": "const Final = (a) => <SeriesLinkProvider><Demo series={a.series} id=\"ti-gf\" /><SeriesDialog {...a} /></SeriesLinkProvider>;",
+          "template": [
+            "const Final = (a) => <SeriesLinkProvider><Demo series={a.series} id=\"ti-gf\" /><SeriesDialog {...a} /></SeriesLinkProvider>;"
+          ],
+          "warning": "Incomplete snippet: `T` could not be resolved statically."
+        },
+        "движок-турнир-series-dialog-v1--draw": {
+          "id": "движок-турнир-series-dialog-v1--draw",
+          "name": "Ничья и другая встреча",
+          "snippet": "const Draw = (a) => <SeriesLinkProvider><Demo series={a.series} id=\"rr-12-round1\" /><SeriesDialog {...a} /></SeriesLinkProvider>;",
+          "template": [
+            "const Draw = (a) => <SeriesLinkProvider><Demo series={a.series} id=\"rr-12-round1\" /><SeriesDialog {...a} /></SeriesLinkProvider>;"
+          ],
+          "warning": "Incomplete snippet: `T` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

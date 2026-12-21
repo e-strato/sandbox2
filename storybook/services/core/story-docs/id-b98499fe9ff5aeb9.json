@@ -34,20 +34,11 @@
         "ядро-иконки-icon-v1--все": {
           "id": "ядро-иконки-icon-v1--все",
           "name": "Все",
-          "snippet": "const Все = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 112px)', gap: 8, color: 'var(--c-text)' }}>\n    {ICON_NAMES.map((n) => (\n      <div key={n} style={{ display: 'grid', justifyItems: 'center', gap: 8, padding: 12, borderRadius: 8, background: 'var(--c-surface-2)' }}>\n        <Icon name={n} />\n        <small style={{ font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>{n}</small>\n      </div>\n    ))}\n  </div>\n);",
+          "snippet": "const Все = () => (\n  <div style={{ display: 'grid', gap: 'var(--space-32)', color: 'var(--c-text)' }}>\n    {GROUPS.map((g) => (\n      <section key={g.title} style={{ display: 'grid', gap: 'var(--space-12)' }}>\n        <h2 style={{ margin: 0, font: 'var(--type-headline)' }}>{g.title} <span style={{ color: 'var(--c-text-2)' }}>{g.names.length}</span></h2>\n        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 112px)', gap: 'var(--space-8)' }}>\n          {g.names.map((n) => (\n            <div key={n} style={{ display: 'grid', justifyItems: 'center', gap: 'var(--space-8)', padding: 'var(--space-12)', borderRadius: 'var(--radius-8)', background: 'var(--c-surface-2)' }}>\n              <Icon name={n} colored={Object.values(POS_ICON).includes(n)} />\n              <small style={{ font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>{n}</small>\n            </div>\n          ))}\n        </div>\n      </section>\n    ))}\n  </div>\n);",
           "template": [
-            "const Все = () => (\n  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 112px)', gap: 8, color: 'var(--c-text)' }}>\n    {ICON_NAMES.map((n) => (\n      <div key={n} style={{ display: 'grid', justifyItems: 'center', gap: 8, padding: 12, borderRadius: 8, background: 'var(--c-surface-2)' }}>\n        <Icon name={n} />\n        <small style={{ font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>{n}</small>\n      </div>\n    ))}\n  </div>\n);"
+            "const Все = () => (\n  <div style={{ display: 'grid', gap: 'var(--space-32)', color: 'var(--c-text)' }}>\n    {GROUPS.map((g) => (\n      <section key={g.title} style={{ display: 'grid', gap: 'var(--space-12)' }}>\n        <h2 style={{ margin: 0, font: 'var(--type-headline)' }}>{g.title} <span style={{ color: 'var(--c-text-2)' }}>{g.names.length}</span></h2>\n        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 112px)', gap: 'var(--space-8)' }}>\n          {g.names.map((n) => (\n            <div key={n} style={{ display: 'grid', justifyItems: 'center', gap: 'var(--space-8)', padding: 'var(--space-12)', borderRadius: 'var(--radius-8)', background: 'var(--c-surface-2)' }}>\n              <Icon name={n} colored={Object.values(POS_ICON).includes(n)} />\n              <small style={{ font: 'var(--type-caption-2)', color: 'var(--c-text-2)' }}>{n}</small>\n            </div>\n          ))}\n        </div>\n      </section>\n    ))}\n  </div>\n);"
           ],
-          "description": "Весь реестр: размер — как в компоненте-источнике"
-        },
-        "ядро-иконки-icon-v1--размер16": {
-          "id": "ядро-иконки-icon-v1--размер16",
-          "name": "Размер 16",
-          "snippet": "const Размер16 = () => <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, width: 520, color: 'var(--c-text-2)' }}>{ICON_NAMES.map((n) => <Icon key={n} name={n} size={16} />)}</div>;",
-          "template": [
-            "const Размер16 = () => <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, width: 520, color: 'var(--c-text-2)' }}>{ICON_NAMES.map((n) => <Icon key={n} name={n} size={16} />)}</div>;"
-          ],
-          "description": "Один размер для всех — 16 px"
+          "description": "Весь реестр по источнику: Google Material · Dota 2 · Наши · Бренды. Размер — как в компоненте-источнике"
         }
       }
     }

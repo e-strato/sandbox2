@@ -1,0 +1,79 @@
+{
+  "components": {
+    "движок-cs2-map-events-roundevents-v1": {
+      "id": "движок-cs2-map-events-roundevents-v1",
+      "name": "RoundEvents",
+      "path": "./src/engine/cs2/RoundEvents/v1/RoundEvents.stories.tsx",
+      "import": "import { RoundEvents } from './RoundEvents';\nimport { teamsOf } from '@/engine/cs2/model';\nimport { csExample } from '@/data/fixtures/cs2-match';",
+      "stories": {
+        "движок-cs2-map-events-roundevents-v1--live": {
+          "id": "движок-cs2-map-events-roundevents-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <RoundEvents map={L.maps[2]} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Live = () => <RoundEvents",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={L.maps[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-map-events-roundevents-v1--finished": {
+          "id": "движок-cs2-map-events-roundevents-v1--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <RoundEvents map={csExample('fin21').maps[0]} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const Finished = () => (\n  <RoundEvents",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={csExample('fin21').maps[0]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

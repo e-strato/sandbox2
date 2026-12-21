@@ -1,0 +1,117 @@
+{
+  "components": {
+    "движок-матч-phonehead-v1": {
+      "id": "движок-матч-phonehead-v1",
+      "path": "./src/engine/match/PhoneHead/v1/PhoneHead.stories.tsx",
+      "name": "PhoneHead",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PhoneHead",
+        "exportName": "PhoneHead",
+        "filePath": "src/engine/match/PhoneHead/v1/PhoneHead.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "CoverData"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneHeadProps",
+              "fileName": "src/engine/match/PhoneHead/v1/PhoneHead.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/PhoneHead/v1/PhoneHead.tsx"
+              }
+            ]
+          },
+          "tabs": {
+            "name": "tabs",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneHeadProps",
+              "fileName": "src/engine/match/PhoneHead/v1/PhoneHead.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/PhoneHead/v1/PhoneHead.tsx"
+              }
+            ]
+          },
+          "matchesHref": {
+            "name": "matchesHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneHeadProps",
+              "fileName": "src/engine/match/PhoneHead/v1/PhoneHead.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/PhoneHead/v1/PhoneHead.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CoverData"
+          },
+          "table": {
+            "type": {
+              "summary": "CoverData"
+            }
+          }
+        },
+        "tabs": {
+          "name": "tabs",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "matchesHref": {
+          "name": "matchesHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

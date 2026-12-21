@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-общие-side-widget-sidewidget-v1": {
+      "id": "движок-общие-side-widget-sidewidget-v1",
+      "name": "SideWidget",
+      "path": "./src/engine/common/SideWidget/v1/SideWidget.stories.tsx",
+      "import": "import { SideWidget } from './SideWidget';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-общие-side-widget-sidewidget-v1--no-buttons": {
+          "id": "движок-общие-side-widget-sidewidget-v1--no-buttons",
+          "name": "No buttons",
+          "snippet": "const NoButtons = (a) => <Demo {...a} />;",
+          "template": [
+            "const NoButtons = (a) => <Demo {...a} />;"
+          ]
+        },
+        "движок-общие-side-widget-sidewidget-v1--folds": {
+          "id": "движок-общие-side-widget-sidewidget-v1--folds",
+          "name": "Folds",
+          "snippet": "const Folds = (a) => <Demo {...a} />;",
+          "template": [
+            "const Folds = (a) => <Demo {...a} />;"
+          ]
+        },
+        "движок-общие-side-widget-sidewidget-v1--folded-new": {
+          "id": "движок-общие-side-widget-sidewidget-v1--folded-new",
+          "name": "Folded, something new",
+          "snippet": "const FoldedNew = (a) => <Demo {...a} />;",
+          "template": [
+            "const FoldedNew = (a) => <Demo {...a} />;"
+          ]
+        },
+        "движок-общие-side-widget-sidewidget-v1--full-column": {
+          "id": "движок-общие-side-widget-sidewidget-v1--full-column",
+          "name": "To full column",
+          "snippet": "const FullColumn = (a) => <Demo {...a} />;",
+          "template": [
+            "const FullColumn = (a) => <Demo {...a} />;"
+          ]
+        },
+        "движок-общие-side-widget-sidewidget-v1--full-screen": {
+          "id": "движок-общие-side-widget-sidewidget-v1--full-screen",
+          "name": "To full screen",
+          "snippet": "const FullScreen = (a) => <Demo {...a} />;",
+          "template": [
+            "const FullScreen = (a) => <Demo {...a} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

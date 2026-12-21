@@ -1,0 +1,61 @@
+{
+  "components": {
+    "движок-cs2-icons-csicon-v1": {
+      "id": "движок-cs2-icons-csicon-v1",
+      "name": "CsIcon",
+      "path": "./src/engine/cs2/CsIcon/v1/CsIcon.stories.tsx",
+      "import": "import { CsIcon, Weapon } from './CsIcon';",
+      "stories": {
+        "движок-cs2-icons-csicon-v1--one": {
+          "id": "движок-cs2-icons-csicon-v1--one",
+          "name": "One",
+          "snippet": "const One = () => <CsIcon name=\"elim\" size={24} />;",
+          "template": [
+            "const One = () => <CsIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"elim\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-cs2-icons-csicon-v1--all-icons": {
+          "id": "движок-cs2-icons-csicon-v1--all-icons",
+          "name": "All Icons",
+          "snippet": "const AllIcons = () => <div style={{ display: 'flex', gap: 16 }}>{ICONS.map((n) => <CsIcon key={n} name={n} size={24} />)}</div>;",
+          "template": [
+            "const AllIcons = () => <div style={{ display: 'flex', gap: 16 }}>{ICONS.map((n) => <CsIcon key={n} name={n} size={24} />)}</div>;"
+          ]
+        },
+        "движок-cs2-icons-csicon-v1--weapons": {
+          "id": "движок-cs2-icons-csicon-v1--weapons",
+          "name": "Weapons",
+          "snippet": "const Weapons = () => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 80px)', gap: 16 }}>{GUNS.map((w) => <Weapon key={w} id={w} size={20} />)}</div>;",
+          "template": [
+            "const Weapons = () => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 80px)', gap: 16 }}>{GUNS.map((w) => <Weapon key={w} id={w} size={20} />)}</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

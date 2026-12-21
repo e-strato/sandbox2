@@ -1,0 +1,63 @@
+{
+  "components": {
+    "движок-матч-matchabout-v1": {
+      "id": "движок-матч-matchabout-v1",
+      "name": "MatchAbout",
+      "path": "./src/engine/match/MatchAbout/v1/MatchAbout.stories.tsx",
+      "import": "import { MatchAbout } from './MatchAbout';\nimport { gsSeries } from '@/data/fixtures/goatscout';\nimport { lolExample } from '@/data/fixtures/lol-match';",
+      "stories": {
+        "движок-матч-matchabout-v1--dota": {
+          "id": "движок-матч-matchabout-v1--dota",
+          "name": "Dota",
+          "snippet": "const Dota = () => <MatchAbout s={gsSeries('scheduled').s} />;",
+          "template": [
+            "const Dota = () => <MatchAbout",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": " s={gsSeries('scheduled').s}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-matchabout-v1--lol": {
+          "id": "движок-матч-matchabout-v1--lol",
+          "name": "Lol",
+          "snippet": "const Lol = () => <MatchAbout s={lolExample('pre').series} />;",
+          "template": [
+            "const Lol = () => <MatchAbout",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": " s={lolExample('pre').series}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

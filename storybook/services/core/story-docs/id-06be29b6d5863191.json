@@ -1,0 +1,141 @@
+{
+  "components": {
+    "движок-cs2-veto-csveto-v1": {
+      "id": "движок-cs2-veto-csveto-v1",
+      "name": "CsVeto",
+      "path": "./src/engine/cs2/CsVeto/v1/CsVeto.stories.tsx",
+      "import": "import { CsVeto } from './CsVeto';\nimport { csExample } from '@/data/fixtures/cs2-match';\nimport { teamsOf } from '@/engine/cs2/model';",
+      "stories": {
+        "движок-cs2-veto-csveto-v1--bo-3": {
+          "id": "движок-cs2-veto-csveto-v1--bo-3",
+          "name": "Bo 3",
+          "snippet": "const Bo3 = () => (\n  <CsVeto\n    veto={csExample('veto').veto}\n    teams={teamsOf(csExample('veto').series)}\n  />\n);",
+          "template": [
+            "const Bo3 = () => (\n  <CsVeto",
+            {
+              "kind": "attr",
+              "arg": "veto",
+              "text": "\n    veto={csExample('veto').veto}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(csExample('veto').series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "veto",
+                "teams"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-cs2-veto-csveto-v1--bo-1": {
+          "id": "движок-cs2-veto-csveto-v1--bo-1",
+          "name": "Bo 1",
+          "snippet": "const Bo1 = () => (\n  <CsVeto\n    veto={csExample('veto1').veto}\n    teams={teamsOf(csExample('veto').series)}\n  />\n);",
+          "template": [
+            "const Bo1 = () => (\n  <CsVeto",
+            {
+              "kind": "attr",
+              "arg": "veto",
+              "text": "\n    veto={csExample('veto1').veto}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(csExample('veto').series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "veto",
+                "teams"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-cs2-veto-csveto-v1--bo-5": {
+          "id": "движок-cs2-veto-csveto-v1--bo-5",
+          "name": "Bo 5",
+          "snippet": "const Bo5 = () => (\n  <CsVeto\n    veto={csExample('veto5').veto}\n    teams={teamsOf(csExample('veto').series)}\n  />\n);",
+          "template": [
+            "const Bo5 = () => (\n  <CsVeto",
+            {
+              "kind": "attr",
+              "arg": "veto",
+              "text": "\n    veto={csExample('veto5').veto}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(csExample('veto').series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "veto",
+                "teams"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-cs2-veto-csveto-v1--maps-selected": {
+          "id": "движок-cs2-veto-csveto-v1--maps-selected",
+          "name": "Maps Selected",
+          "snippet": "const MapsSelected = () => (\n  <CsVeto\n    veto={csExample('intro').veto}\n    teams={teamsOf(csExample('veto').series)}\n  />\n);",
+          "template": [
+            "const MapsSelected = () => (\n  <CsVeto",
+            {
+              "kind": "attr",
+              "arg": "veto",
+              "text": "\n    veto={csExample('intro').veto}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(csExample('veto').series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "veto",
+                "teams"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

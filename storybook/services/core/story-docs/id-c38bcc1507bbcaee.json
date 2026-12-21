@@ -1,0 +1,110 @@
+{
+  "components": {
+    "движок-lol-overview-lolseriesstats-v1": {
+      "id": "движок-lol-overview-lolseriesstats-v1",
+      "name": "LolSeriesStats",
+      "path": "./src/engine/lol/LolSeriesStats/v1/LolSeriesStats.stories.tsx",
+      "import": "import { LolSeriesStats } from './LolSeriesStats';\nimport { lolExample } from '@/data/fixtures/lol-match';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-lol-overview-lolseriesstats-v1--finished": {
+          "id": "движок-lol-overview-lolseriesstats-v1--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <LolSeriesStats match={lolExample('fin21')} onGame={fn()} />\n);",
+          "template": [
+            "const Finished = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('fin21')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-lol-overview-lolseriesstats-v1--before-match": {
+          "id": "движок-lol-overview-lolseriesstats-v1--before-match",
+          "name": "Before Match",
+          "snippet": "const BeforeMatch = () => (\n  <LolSeriesStats match={lolExample('pre')} onGame={fn()} />\n);",
+          "template": [
+            "const BeforeMatch = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-lol-overview-lolseriesstats-v1--no-stats": {
+          "id": "движок-lol-overview-lolseriesstats-v1--no-stats",
+          "name": "No Stats",
+          "snippet": "const NoStats = () => (\n  <LolSeriesStats\n    match={{ ...lolExample('fin20'), info: null }}\n    onGame={fn()}\n  />\n);",
+          "template": [
+            "const NoStats = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...lolExample('fin20'), info: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": "\n    onGame={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...lolExample('fin20')` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

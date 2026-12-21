@@ -1,0 +1,92 @@
+{
+  "components": {
+    "движок-lol-icons-lolicon-v1": {
+      "id": "движок-lol-icons-lolicon-v1",
+      "name": "LolIcon",
+      "path": "./src/engine/lol/LolIcon/v1/LolIcon.stories.tsx",
+      "import": "import { LolIcon } from './LolIcon';",
+      "stories": {
+        "движок-lol-icons-lolicon-v1--one": {
+          "id": "движок-lol-icons-lolicon-v1--one",
+          "name": "One",
+          "snippet": "const One = () => <LolIcon name=\"dragon\" size={24} />;",
+          "template": [
+            "const One = () => <LolIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"dragon\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-lol-icons-lolicon-v1--blue": {
+          "id": "движок-lol-icons-lolicon-v1--blue",
+          "name": "Blue",
+          "snippet": "const Blue = () => <LolIcon name=\"dragon\" size={24} tone=\"blue\" />;",
+          "template": [
+            "const Blue = () => <LolIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"dragon\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"blue\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-lol-icons-lolicon-v1--all": {
+          "id": "движок-lol-icons-lolicon-v1--all",
+          "name": "All",
+          "snippet": "const All = () => <div style={{ display: 'flex', gap: 16 }}>{[...OBJECTS, ...ROLE_ICONS].map((n) => <LolIcon key={n} name={n} size={24} />)}</div>;",
+          "template": [
+            "const All = () => <div style={{ display: 'flex', gap: 16 }}>{[...OBJECTS, ...ROLE_ICONS].map((n) => <LolIcon key={n} name={n} size={24} />)}</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,264 @@
+{
+  "components": {
+    "движок-cs2-maps-csmaplist-v1": {
+      "id": "движок-cs2-maps-csmaplist-v1",
+      "path": "./src/engine/cs2/CsMapList/v1/CsMapList.stories.tsx",
+      "name": "CsMapList",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CsMapList",
+        "exportName": "CsMapList",
+        "filePath": "src/engine/cs2/CsMapList/v1/CsMapList.tsx",
+        "props": {
+          "veto": {
+            "name": "veto",
+            "required": true,
+            "type": {
+              "name": "CsVeto"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsMapListProps",
+              "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+              }
+            ]
+          },
+          "maps": {
+            "name": "maps",
+            "required": true,
+            "type": {
+              "name": "CsMap[]",
+              "element": {
+                "name": "CsMap"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsMapListProps",
+              "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<CsTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsMapListProps",
+              "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+              }
+            ]
+          },
+          "over": {
+            "name": "over",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CsMapListProps",
+              "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+              }
+            ]
+          },
+          "still": {
+            "name": "still",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CsMapListProps",
+              "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsMapListProps",
+              "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(no: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsMapListProps",
+              "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsMapList/v1/CsMapList.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "veto": {
+          "name": "veto",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsVeto"
+          },
+          "table": {
+            "type": {
+              "summary": "CsVeto"
+            }
+          }
+        },
+        "maps": {
+          "name": "maps",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CsMap[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CsMap"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CsMap[]"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<CsTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<CsTeamRef>"
+            }
+          }
+        },
+        "over": {
+          "name": "over",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "still": {
+          "name": "still",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(no: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(no: number) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

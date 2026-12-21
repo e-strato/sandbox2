@@ -1,0 +1,95 @@
+{
+  "components": {
+    "движок-матч-series-facts-seriesfacts-v1": {
+      "id": "движок-матч-series-facts-seriesfacts-v1",
+      "name": "SeriesFacts",
+      "path": "./src/engine/match/SeriesFacts/v1/SeriesFacts.stories.tsx",
+      "import": "import { SeriesFacts } from './SeriesFacts';\nimport { SideWidget } from '@/engine/common/SideWidget';",
+      "stories": {
+        "движок-матч-series-facts-seriesfacts-v1--all": {
+          "id": "движок-матч-series-facts-seriesfacts-v1--all",
+          "name": "All",
+          "snippet": "const All = () => (\n  <SeriesFacts facts={[['Map 3', 'Doom has been picked on all three maps of the series'], ['Map 2', 'Team Spirit took the map, 29 : 8'], ['Map 1', 'Satanic — 12 / 2 / 12'], ['Series', 'Team Spirit have won 5 of 7 series at TI'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))} />\n);",
+          "template": [
+            "const All = () => (\n  <SeriesFacts",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": " facts={[['Map 3', 'Doom has been picked on all three maps of the series'], ['Map 2', 'Team Spirit took the map, 29 : 8'], ['Map 1', 'Satanic — 12 / 2 / 12'], ['Series', 'Team Spirit have won 5 of 7 series at TI'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-series-facts-seriesfacts-v1--scrolls": {
+          "id": "движок-матч-series-facts-seriesfacts-v1--scrolls",
+          "name": "Does not fit — scrolls",
+          "snippet": "const Scrolls = () => (\n  <SeriesFacts facts={[['Map 3', 'Doom has been picked on all three maps of the series'], ['Map 2', 'Team Spirit took the map, 29 : 8'], ['Map 1', 'Satanic — 12 / 2 / 12'], ['Series', 'Team Spirit have won 5 of 7 series at TI'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))} />\n);",
+          "template": [
+            "const Scrolls = () => (\n  <SeriesFacts",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": " facts={[['Map 3', 'Doom has been picked on all three maps of the series'], ['Map 2', 'Team Spirit took the map, 29 : 8'], ['Map 1', 'Satanic — 12 / 2 / 12'], ['Series', 'Team Spirit have won 5 of 7 series at TI'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-series-facts-seriesfacts-v1--new-fact": {
+          "id": "движок-матч-series-facts-seriesfacts-v1--new-fact",
+          "name": "New fact on top",
+          "snippet": "const NewFact = () => (\n  <SeriesFacts\n    facts={[['Map 3', 'Doom has been picked on all three maps of the series'], ['Map 2', 'Team Spirit took the map, 29 : 8'], ['Map 1', 'Satanic — 12 / 2 / 12'], ['Series', 'Team Spirit have won 5 of 7 series at TI'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}\n    fresh\n  />\n);",
+          "template": [
+            "const NewFact = () => (\n  <SeriesFacts",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[['Map 3', 'Doom has been picked on all three maps of the series'], ['Map 2', 'Team Spirit took the map, 29 : 8'], ['Map 1', 'Satanic — 12 / 2 / 12'], ['Series', 'Team Spirit have won 5 of 7 series at TI'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fresh",
+              "text": "\n    fresh",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "fresh"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

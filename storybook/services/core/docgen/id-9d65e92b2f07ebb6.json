@@ -1,0 +1,77 @@
+{
+  "components": {
+    "движок-cs2-breakdown-csrazbor-v1": {
+      "id": "движок-cs2-breakdown-csrazbor-v1",
+      "path": "./src/engine/cs2/CsRazbor/v1/CsRazbor.stories.tsx",
+      "name": "CsRazbor",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CsRazbor",
+        "exportName": "CsRazbor",
+        "filePath": "src/engine/cs2/CsRazbor/v1/CsRazbor.tsx",
+        "props": {
+          "map": {
+            "name": "map",
+            "required": true,
+            "type": {
+              "name": "CsMap"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsRazbor/v1/CsRazbor.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<CsTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsRazbor/v1/CsRazbor.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "map": {
+          "name": "map",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsMap"
+          },
+          "table": {
+            "type": {
+              "summary": "CsMap"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<CsTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<CsTeamRef>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

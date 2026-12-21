@@ -1,0 +1,158 @@
+{
+  "components": {
+    "движок-cs2-overview-csseriesstats-v1": {
+      "id": "движок-cs2-overview-csseriesstats-v1",
+      "path": "./src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.stories.tsx",
+      "name": "CsSeriesStats",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CsSeriesStats",
+        "exportName": "CsSeriesStats",
+        "filePath": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx",
+        "props": {
+          "info": {
+            "name": "info",
+            "required": true,
+            "type": {
+              "name": "CsSeriesInfo"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "veto": {
+            "name": "veto",
+            "required": true,
+            "type": {
+              "name": "CsVeto | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "maps": {
+            "name": "maps",
+            "required": true,
+            "type": {
+              "name": "CsMap[]",
+              "element": {
+                "name": "CsMap"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<CsTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v1/CsSeriesStats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "info": {
+          "name": "info",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsSeriesInfo"
+          },
+          "table": {
+            "type": {
+              "summary": "CsSeriesInfo"
+            }
+          }
+        },
+        "veto": {
+          "name": "veto",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsVeto | null"
+          },
+          "table": {
+            "type": {
+              "summary": "CsVeto | null"
+            }
+          }
+        },
+        "maps": {
+          "name": "maps",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CsMap[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CsMap"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CsMap[]"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<CsTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<CsTeamRef>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

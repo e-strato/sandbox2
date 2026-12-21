@@ -1,0 +1,105 @@
+{
+  "components": {
+    "движок-матч-matchmissing-v1": {
+      "id": "движок-матч-matchmissing-v1",
+      "path": "./src/engine/match/MatchMissing/v1/MatchMissing.stories.tsx",
+      "name": "MatchMissing",
+      "description": "Вместо содержимого страницы матча (вынесено из MatchPage 21.12 — общее для Dota 2, CS2 и LoL): чего нет и куда идти",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchMissing",
+        "exportName": "MatchMissing",
+        "filePath": "src/engine/match/MatchMissing/v1/MatchMissing.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchMissing/v1/MatchMissing.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchMissing/v1/MatchMissing.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchMissing/v1/MatchMissing.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

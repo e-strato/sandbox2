@@ -1,0 +1,159 @@
+{
+  "components": {
+    "движок-cs2-maps-csmaplist-v1": {
+      "id": "движок-cs2-maps-csmaplist-v1",
+      "name": "CsMapList",
+      "path": "./src/engine/cs2/CsMapList/v1/CsMapList.stories.tsx",
+      "import": "import { CsMapList } from './CsMapList';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-cs2-maps-csmaplist-v1--live": {
+          "id": "движок-cs2-maps-csmaplist-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <CsMapList value={3} onChange={fn()} still />;",
+          "template": [
+            "const Live = () => <CsMapList",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "still",
+              "text": " still",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "still"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...of('live')` could not be resolved statically."
+        },
+        "движок-cs2-maps-csmaplist-v1--maps-selected": {
+          "id": "движок-cs2-maps-csmaplist-v1--maps-selected",
+          "name": "Maps Selected",
+          "snippet": "const MapsSelected = () => <CsMapList value={-1} onChange={fn()} />;",
+          "template": [
+            "const MapsSelected = () => <CsMapList",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={-1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...of('live')`, `...of('intro')` could not be resolved statically."
+        },
+        "движок-cs2-maps-csmaplist-v1--between-maps": {
+          "id": "движок-cs2-maps-csmaplist-v1--between-maps",
+          "name": "Between Maps",
+          "snippet": "const BetweenMaps = () => <CsMapList value={2} onChange={fn()} />;",
+          "template": [
+            "const BetweenMaps = () => <CsMapList",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...of('live')`, `...of('between')` could not be resolved statically."
+        },
+        "движок-cs2-maps-csmaplist-v1--finished-in-two": {
+          "id": "движок-cs2-maps-csmaplist-v1--finished-in-two",
+          "name": "Finished In Two",
+          "snippet": "const FinishedInTwo = () => <CsMapList value={2} onChange={fn()} over />;",
+          "template": [
+            "const FinishedInTwo = () => <CsMapList",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "over",
+              "text": " over",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "over"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...of('live')`, `...of('fin20')` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

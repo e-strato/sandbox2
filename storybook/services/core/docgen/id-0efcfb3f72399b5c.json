@@ -1,0 +1,220 @@
+{
+  "components": {
+    "движок-lol-icons-lolicon-v1": {
+      "id": "движок-lol-icons-lolicon-v1",
+      "path": "./src/engine/lol/LolIcon/v1/LolIcon.stories.tsx",
+      "name": "LolIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LolIcon",
+        "exportName": "LolIcon",
+        "filePath": "src/engine/lol/LolIcon/v1/LolIcon.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"baron\" | \"bot\" | \"dragon\" | \"elder\" | \"herald\" | \"inhib\" | \"jungle\" | \"mid\" | \"support\" | \"top\" | \"tower\"",
+              "value": [
+                {
+                  "value": "\"baron\""
+                },
+                {
+                  "value": "\"bot\""
+                },
+                {
+                  "value": "\"dragon\""
+                },
+                {
+                  "value": "\"elder\""
+                },
+                {
+                  "value": "\"herald\""
+                },
+                {
+                  "value": "\"inhib\""
+                },
+                {
+                  "value": "\"jungle\""
+                },
+                {
+                  "value": "\"mid\""
+                },
+                {
+                  "value": "\"support\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"tower\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolIconProps",
+              "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "14"
+            },
+            "parent": {
+              "name": "LolIconProps",
+              "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"blue\" | \"red\" | \"gold\"",
+              "value": [
+                {
+                  "value": "\"blue\""
+                },
+                {
+                  "value": "\"red\""
+                },
+                {
+                  "value": "\"gold\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolIconProps",
+              "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolIconProps",
+              "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolIcon/v1/LolIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"baron\" | \"bot\" | \"dragon\" | \"elder\" | \"herald\" | \"inhib\" | \"jungle\" | \"mid\" | \"support\" | \"top\" | \"tower\"",
+            "name": "enum",
+            "value": [
+              "baron",
+              "bot",
+              "dragon",
+              "elder",
+              "herald",
+              "inhib",
+              "jungle",
+              "mid",
+              "support",
+              "top",
+              "tower"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"baron\" | \"bot\" | \"dragon\" | \"elder\" | \"herald\" | \"inhib\" | \"jungle\" | \"mid\" | \"support\" | \"top\" | \"tower\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "14"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"blue\" | \"red\" | \"gold\"",
+            "name": "enum",
+            "value": [
+              "blue",
+              "red",
+              "gold"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"blue\" | \"red\" | \"gold\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

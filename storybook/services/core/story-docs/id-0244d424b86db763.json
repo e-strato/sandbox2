@@ -1,0 +1,100 @@
+{
+  "components": {
+    "ядро-атомы-карточка-виджета-widget-v2": {
+      "id": "ядро-атомы-карточка-виджета-widget-v2",
+      "name": "Widget",
+      "path": "./src/atoms/Widget/v2/Widget.stories.tsx",
+      "import": "import { EmptyState } from '@/atoms/EmptyState';\nimport { HeroesTable } from '@/common/DataTable/v5/examples';\nimport { HeroTotals } from '@/engine/hero/HeroTotals';\nimport { Segment } from '@/atoms/Segment';\nimport { SeriesFacts } from '@/engine/match/SeriesFacts';\nimport { SideWidget } from '@/engine/common/SideWidget';\nimport { Widget } from './Widget';",
+      "stories": {
+        "ядро-атомы-карточка-виджета-widget-v2--main-table": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--main-table",
+          "name": "Main · table",
+          "snippet": "const MainTable = () => <HeroesTable />;",
+          "template": [
+            "const MainTable = () => <HeroesTable />;"
+          ],
+          "description": "Главная колонка с таблицей и кнопками в шапке — «Статистика героев» турнира"
+        },
+        "ядро-атомы-карточка-виджета-widget-v2--main-segment": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--main-segment",
+          "name": "Main · segment in header",
+          "snippet": "const MainSegment = (a) => <Widget {...a} title=\"Матчи\" actions={<Segment size=\"sm\" aria-label=\"Стадия\" value=\"g\" options={STAGE} />}><div style={{ padding: 'var(--space-32) var(--pad-block)' }}><EmptyState title=\"Матчей пока нет\" /></div></Widget>;",
+          "template": [
+            "const MainSegment = (a) => <Widget {...a} title=\"Матчи\" actions={<Segment size=\"sm\" aria-label=\"Стадия\" value=\"g\" options={STAGE} />}><div style={{ padding: 'var(--space-32) var(--pad-block)' }}><EmptyState title=\"Матчей пока нет\" /></div></Widget>;"
+          ],
+          "description": "Переключатель в шапке — справа"
+        },
+        "ядро-атомы-карточка-виджета-widget-v2--main-empty": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--main-empty",
+          "name": "Main · empty",
+          "snippet": "const MainEmpty = () => (\n  <Widget title=\"Плей-офф\">\n    <div style={{ padding: 'var(--space-32) var(--pad-block)' }}><EmptyState title=\"Сетка ещё не опубликована\" hint=\"Появится после группового этапа\" /></div>\n  </Widget>\n);",
+          "template": [
+            "const MainEmpty = () => (\n  <Widget",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Плей-офф\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={{ padding: 'var(--space-32) var(--pad-block)' }}><EmptyState title=\"Сетка ещё не опубликована\" hint=\"Появится после группового этапа\" /></div>",
+              "space": "\n    "
+            },
+            "\n  </Widget>\n);"
+          ],
+          "description": "Данных ещё нет — «Плей-офф» до публикации сетки"
+        },
+        "ядро-атомы-карточка-виджета-widget-v2--side": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--side",
+          "name": "Side",
+          "snippet": "const Side = () => <HeroTotals h={hero('earth_spirit')} />;",
+          "template": [
+            "const Side = () => <HeroTotals h={hero('earth_spirit')} />;"
+          ],
+          "description": "Правая колонка — «На TI 2026» страницы героя"
+        },
+        "ядро-атомы-карточка-виджета-widget-v2--side-buttons": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--side-buttons",
+          "name": "Side · with buttons",
+          "snippet": "const SideButtons = () => <Fold start />;",
+          "template": [
+            "const SideButtons = () => <Fold start />;"
+          ],
+          "description": "Страница матча: SideWidget — тот же Side с кнопками «свернуть» и «на всю колонку»"
+        },
+        "ядро-атомы-карточка-виджета-widget-v2--side-folded": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--side-folded",
+          "name": "Side · folded",
+          "snippet": "const SideFolded = () => <Fold start={false} />;",
+          "template": [
+            "const SideFolded = () => <Fold start={false} />;"
+          ]
+        },
+        "ядро-атомы-карточка-виджета-widget-v2--side-colors": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--side-colors",
+          "name": "Side · icon colors",
+          "snippet": "const SideColors = () => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 'var(--layout-widget-gap)' }}>\n  {TONES.map(([t, i, c]) => <Widget key={t} kind=\"side\" title={t} icon={i} tone={c}><div style={{ height: 40 }} /></Widget>)}</div>;",
+          "template": [
+            "const SideColors = () => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 'var(--layout-widget-gap)' }}>\n  {TONES.map(([t, i, c]) => <Widget key={t} kind=\"side\" title={t} icon={i} tone={c}><div style={{ height: 40 }} /></Widget>)}</div>;"
+          ],
+          "description": "Цвет иконки — по смыслу виджета"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

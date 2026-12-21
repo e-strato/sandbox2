@@ -30,6 +30,25 @@
               }
             ]
           },
+          "pic": {
+            "name": "pic",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Свой портрет вместо героя Доты — чемпион LoL (21.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftSlotProps",
+              "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/DraftSlot/v1/DraftSlot.tsx"
+              }
+            ]
+          },
           "ban": {
             "name": "ban",
             "required": false,
@@ -143,6 +162,20 @@
           "table": {
             "type": {
               "summary": "string | null"
+            }
+          }
+        },
+        "pic": {
+          "name": "pic",
+          "description": "Свой портрет вместо героя Доты — чемпион LoL (21.12)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
             }
           }
         },

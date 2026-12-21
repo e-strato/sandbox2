@@ -449,6 +449,172 @@
             " />\n);"
           ],
           "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--drag-left": {
+          "id": "engine-common-feedback-v1-feedback--drag-left",
+          "name": "Dragged to the left",
+          "snippet": "const DragLeft = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const DragLeft = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--drag-center": {
+          "id": "engine-common-feedback-v1-feedback--drag-center",
+          "name": "Dragged to the center",
+          "snippet": "const DragCenter = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const DragCenter = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--drag-little": {
+          "id": "engine-common-feedback-v1-feedback--drag-little",
+          "name": "Dragged a little: goes back",
+          "snippet": "const DragLittle = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const DragLittle = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "До центра — половина ширины: 20 % пути — вернулась, 30 % — ушла к центру",
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--drag-quarter": {
+          "id": "engine-common-feedback-v1-feedback--drag-quarter",
+          "name": "Dragged over a quarter: goes to the next place",
+          "snippet": "const DragQuarter = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const DragQuarter = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
+        },
+        "engine-common-feedback-v1-feedback--drag-then-press": {
+          "id": "engine-common-feedback-v1-feedback--drag-then-press",
+          "name": "After a drag, press and Enter still open the form",
+          "snippet": "const DragThenPress = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+          "template": [
+            "const DragThenPress = () => (\n  <Feedback",
+            {
+              "kind": "attr",
+              "arg": "onSend",
+              "text": " onSend={fn(async () => {})}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shoot",
+              "text": " shoot={async () => shot}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSend",
+                "shoot"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `shot` could not be resolved statically."
         }
       }
     }

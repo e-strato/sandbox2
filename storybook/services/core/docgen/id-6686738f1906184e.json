@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-турнир-format-groups-v1": {
+      "id": "движок-турнир-format-groups-v1",
+      "path": "./src/engine/tournament/FormatGroups/v1/FormatGroups.stories.tsx",
+      "name": "FormatGroups",
+      "description": "Групповой этап любого формата v1: GSL, Swiss, Round Robin, Group Battle, места с дорогой дальше.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormatGroups",
+        "exportName": "FormatGroups",
+        "filePath": "src/engine/tournament/FormatGroups/v1/FormatGroups.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "FormatTour"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatGroupsProps",
+              "fileName": "src/engine/tournament/FormatGroups/v1/FormatGroups.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatGroups/v1/FormatGroups.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "FormatTour"
+          },
+          "table": {
+            "type": {
+              "summary": "FormatTour"
+            }
+          }
+        }
+      }
+    }
+  }
+}

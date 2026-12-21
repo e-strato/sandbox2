@@ -1,0 +1,143 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-все-герои-champboard-v1": {
+      "id": "движок-расписание-карточка-матча-все-герои-champboard-v1",
+      "name": "ChampBoard",
+      "path": "./src/engine/schedule/LiveCard/ChampBoard/v1/ChampBoard.stories.tsx",
+      "import": "import { ChampBoard } from './ChampBoard';\nimport { lolExample } from '@/data/fixtures/lol-match';",
+      "stories": {
+        "движок-расписание-карточка-матча-все-герои-champboard-v1--game-two": {
+          "id": "движок-расписание-карточка-матча-все-герои-champboard-v1--game-two",
+          "name": "Game 2 · 10 unavailable",
+          "snippet": "const GameTwo = () => (\n  <ChampBoard\n    names={['G2 Esports', 'Fnatic']}\n    game={lolExample('live').games[1]}\n  />\n);",
+          "template": [
+            "const GameTwo = () => (\n  <ChampBoard",
+            {
+              "kind": "attr",
+              "arg": "names",
+              "text": "\n    names={['G2 Esports', 'Fnatic']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={lolExample('live').games[1]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "names",
+                "game"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Игра 2: 10 чемпионов первой игры — под замком"
+        },
+        "движок-расписание-карточка-матча-все-герои-champboard-v1--game-three": {
+          "id": "движок-расписание-карточка-матча-все-герои-champboard-v1--game-three",
+          "name": "Game 3 · 20 unavailable",
+          "snippet": "const GameThree = () => (\n  <ChampBoard\n    names={['G2 Esports', 'Fnatic']}\n    game={lolExample('draft3').games[2]}\n  />\n);",
+          "template": [
+            "const GameThree = () => (\n  <ChampBoard",
+            {
+              "kind": "attr",
+              "arg": "names",
+              "text": "\n    names={['G2 Esports', 'Fnatic']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={lolExample('draft3').games[2]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "names",
+                "game"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-расписание-карточка-матча-все-герои-champboard-v1--game-one": {
+          "id": "движок-расписание-карточка-матча-все-герои-champboard-v1--game-one",
+          "name": "Game 1 · nothing used yet",
+          "snippet": "const GameOne = () => (\n  <ChampBoard names={['G2 Esports', 'Fnatic']} game={{ ...G2, used: [] }} />\n);",
+          "template": [
+            "const GameOne = () => (\n  <ChampBoard",
+            {
+              "kind": "attr",
+              "arg": "names",
+              "text": " names={['G2 Esports', 'Fnatic']}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={{ ...G2, used: [] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "names",
+                "game"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...G2`, `G2` could not be resolved statically."
+        },
+        "движок-расписание-карточка-матча-все-герои-champboard-v1--hint": {
+          "id": "движок-расписание-карточка-матча-все-герои-champboard-v1--hint",
+          "name": "Hint · why unavailable",
+          "snippet": "const Hint = () => (\n  <ChampBoard\n    names={['G2 Esports', 'Fnatic']}\n    game={lolExample('live').games[1]}\n  />\n);",
+          "template": [
+            "const Hint = () => (\n  <ChampBoard",
+            {
+              "kind": "attr",
+              "arg": "names",
+              "text": "\n    names={['G2 Esports', 'Fnatic']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={lolExample('live').games[1]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "names",
+                "game"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,85 @@
+{
+  "components": {
+    "движок-cs2-veto-csveto-v1": {
+      "id": "движок-cs2-veto-csveto-v1",
+      "path": "./src/engine/cs2/CsVeto/v1/CsVeto.stories.tsx",
+      "name": "CsVeto",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CsVeto",
+        "exportName": "CsVeto",
+        "filePath": "src/engine/cs2/CsVeto/v1/CsVeto.tsx",
+        "props": {
+          "veto": {
+            "name": "veto",
+            "required": true,
+            "type": {
+              "name": "CsVeto"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsVetoProps",
+              "fileName": "src/engine/cs2/CsVeto/v1/CsVeto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsVeto/v1/CsVeto.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<CsTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsVetoProps",
+              "fileName": "src/engine/cs2/CsVeto/v1/CsVeto.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsVeto/v1/CsVeto.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "veto": {
+          "name": "veto",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsVeto"
+          },
+          "table": {
+            "type": {
+              "summary": "CsVeto"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<CsTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<CsTeamRef>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

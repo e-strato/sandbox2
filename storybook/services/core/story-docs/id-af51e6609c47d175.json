@@ -1,0 +1,163 @@
+{
+  "components": {
+    "движок-lol-champion-champicon-v1": {
+      "id": "движок-lol-champion-champicon-v1",
+      "name": "ChampIcon",
+      "path": "./src/engine/lol/ChampIcon/v1/ChampIcon.stories.tsx",
+      "import": "import { ChampIcon } from './ChampIcon';",
+      "stories": {
+        "движок-lol-champion-champicon-v1--default": {
+          "id": "движок-lol-champion-champicon-v1--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ChampIcon champ=\"KSante\" size={40} />;",
+          "template": [
+            "const Default = () => <ChampIcon",
+            {
+              "kind": "attr",
+              "arg": "champ",
+              "text": " champ=\"KSante\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "champ",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-lol-champion-champicon-v1--ban": {
+          "id": "движок-lol-champion-champicon-v1--ban",
+          "name": "Ban",
+          "snippet": "const Ban = () => <ChampIcon champ=\"KSante\" size={40} ban />;",
+          "template": [
+            "const Ban = () => <ChampIcon",
+            {
+              "kind": "attr",
+              "arg": "champ",
+              "text": " champ=\"KSante\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ban",
+              "text": " ban",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "champ",
+                "size",
+                "ban"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-lol-champion-champicon-v1--dead": {
+          "id": "движок-lol-champion-champicon-v1--dead",
+          "name": "Dead",
+          "snippet": "const Dead = () => <ChampIcon champ=\"KSante\" size={40} dead={24} />;",
+          "template": [
+            "const Dead = () => <ChampIcon",
+            {
+              "kind": "attr",
+              "arg": "champ",
+              "text": " champ=\"KSante\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dead",
+              "text": " dead={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "champ",
+                "size",
+                "dead"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-lol-champion-champicon-v1--unknown": {
+          "id": "движок-lol-champion-champicon-v1--unknown",
+          "name": "Unknown",
+          "snippet": "const Unknown = () => <ChampIcon champ={null} size={40} />;",
+          "template": [
+            "const Unknown = () => <ChampIcon",
+            {
+              "kind": "attr",
+              "arg": "champ",
+              "text": " champ={null}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "champ",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-lol-champion-champicon-v1--all": {
+          "id": "движок-lol-champion-champicon-v1--all",
+          "name": "All",
+          "snippet": "const All = () => <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>{CHAMPS.map((c) => <ChampIcon key={c} champ={c} size={32} />)}</div>;",
+          "template": [
+            "const All = () => <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>{CHAMPS.map((c) => <ChampIcon key={c} champ={c} size={32} />)}</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

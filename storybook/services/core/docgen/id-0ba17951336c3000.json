@@ -1,0 +1,154 @@
+{
+  "components": {
+    "движок-cs2-icons-csicon-v1": {
+      "id": "движок-cs2-icons-csicon-v1",
+      "path": "./src/engine/cs2/CsIcon/v1/CsIcon.stories.tsx",
+      "name": "CsIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CsIcon",
+        "exportName": "CsIcon",
+        "filePath": "src/engine/cs2/CsIcon/v1/CsIcon.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"blind\" | \"bomb\" | \"defuse\" | \"elim\" | \"hs\" | \"noscope\" | \"plant\" | \"smoke\" | \"time\" | \"wall\"",
+              "value": [
+                {
+                  "value": "\"blind\""
+                },
+                {
+                  "value": "\"bomb\""
+                },
+                {
+                  "value": "\"defuse\""
+                },
+                {
+                  "value": "\"elim\""
+                },
+                {
+                  "value": "\"hs\""
+                },
+                {
+                  "value": "\"noscope\""
+                },
+                {
+                  "value": "\"plant\""
+                },
+                {
+                  "value": "\"smoke\""
+                },
+                {
+                  "value": "\"time\""
+                },
+                {
+                  "value": "\"wall\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsIcon/v1/CsIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "14"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsIcon/v1/CsIcon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsIcon/v1/CsIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"blind\" | \"bomb\" | \"defuse\" | \"elim\" | \"hs\" | \"noscope\" | \"plant\" | \"smoke\" | \"time\" | \"wall\"",
+            "name": "enum",
+            "value": [
+              "blind",
+              "bomb",
+              "defuse",
+              "elim",
+              "hs",
+              "noscope",
+              "plant",
+              "smoke",
+              "time",
+              "wall"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"blind\" | \"bomb\" | \"defuse\" | \"elim\" | \"hs\" | \"noscope\" | \"plant\" | \"smoke\" | \"time\" | \"wall\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "14"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

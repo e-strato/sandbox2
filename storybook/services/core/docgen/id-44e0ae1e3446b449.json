@@ -1,0 +1,53 @@
+{
+  "components": {
+    "движок-турнир-tournament-teams-v2": {
+      "id": "движок-турнир-tournament-teams-v2",
+      "path": "./src/engine/tournament/TourTeams/v2/TourTeams.stories.tsx",
+      "name": "TourTeams",
+      "description": "Участники турнира сводкой v2: последний этап, серии, форма, статус — по сериям турнира.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TourTeams",
+        "exportName": "TourTeams",
+        "filePath": "src/engine/tournament/TourTeams/v2/TourTeams.tsx",
+        "props": {
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "FormatTour"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourTeamsProps",
+              "fileName": "src/engine/tournament/TourTeams/v2/TourTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/TourTeams/v2/TourTeams.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "FormatTour"
+          },
+          "table": {
+            "type": {
+              "summary": "FormatTour"
+            }
+          }
+        }
+      }
+    }
+  }
+}

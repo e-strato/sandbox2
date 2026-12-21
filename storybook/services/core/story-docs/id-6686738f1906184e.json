@@ -1,0 +1,238 @@
+{
+  "components": {
+    "движок-турнир-format-groups-v1": {
+      "id": "движок-турнир-format-groups-v1",
+      "name": "FormatGroups",
+      "path": "./src/engine/tournament/FormatGroups/v1/FormatGroups.stories.tsx",
+      "import": "import { FormatGroups } from './FormatGroups';\nimport { SeriesLinkProvider } from '@/tournament/formats/series-link';\nimport { formatTour } from '@/tournament/formats/tours';",
+      "stories": {
+        "движок-турнир-format-groups-v1--gsl": {
+          "id": "движок-турнир-format-groups-v1--gsl",
+          "name": "GSL и стыки · BLAST Slam IX",
+          "snippet": "const Gsl = () => <FormatGroups tour={formatTour('slam9')} />;",
+          "template": [
+            "const Gsl = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('slam9')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-format-groups-v1--swiss-decider": {
+          "id": "движок-турнир-format-groups-v1--swiss-decider",
+          "name": "Swiss с решающей серией · TI 2026",
+          "snippet": "const SwissDecider = () => <FormatGroups tour={formatTour('ti-final')} />;",
+          "template": [
+            "const SwissDecider = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('ti-final')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-format-groups-v1--swiss-live": {
+          "id": "движок-турнир-format-groups-v1--swiss-live",
+          "name": "Swiss идёт, плей-ин колонкой · Worlds",
+          "snippet": "const SwissLive = () => <FormatGroups tour={formatTour('worlds')} />;",
+          "template": [
+            "const SwissLive = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('worlds')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-format-groups-v1--swiss-stages": {
+          "id": "движок-турнир-format-groups-v1--swiss-stages",
+          "name": "Три Swiss подряд · Austin Major",
+          "snippet": "const SwissStages = () => <FormatGroups tour={formatTour('cs-austin')} />;",
+          "template": [
+            "const SwissStages = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('cs-austin')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-format-groups-v1--round-robin": {
+          "id": "движок-турнир-format-groups-v1--round-robin",
+          "name": "Round Robin, два круга",
+          "snippet": "const RoundRobin = () => <FormatGroups tour={formatTour('rr-cup')} />;",
+          "template": [
+            "const RoundRobin = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('rr-cup')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-format-groups-v1--battle": {
+          "id": "движок-турнир-format-groups-v1--battle",
+          "name": "Group Battle · LCK Cup",
+          "snippet": "const Battle = () => <FormatGroups tour={formatTour('lck-cup')} />;",
+          "template": [
+            "const Battle = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('lck-cup')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-format-groups-v1--battle-live": {
+          "id": "движок-турнир-format-groups-v1--battle-live",
+          "name": "Group Battle · идёт",
+          "snippet": "const BattleLive = () => (\n  <FormatGroups tour={formatTour('lck-cup', { groups: 'live' })} />\n);",
+          "template": [
+            "const BattleLive = () => (\n  <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('lck-cup', { groups: 'live' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-турнир-format-groups-v1--hybrid": {
+          "id": "движок-турнир-format-groups-v1--hybrid",
+          "name": "Hybrid · места и последний шанс",
+          "snippet": "const Hybrid = () => <FormatGroups tour={formatTour('slam7')} />;",
+          "template": [
+            "const Hybrid = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('slam7')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-турнир-format-groups-v1--battle-phone": {
+          "id": "движок-турнир-format-groups-v1--battle-phone",
+          "name": "Телефон · Group Battle",
+          "snippet": "const BattlePhone = () => <FormatGroups tour={formatTour('lck-cup')} />;",
+          "template": [
+            "const BattlePhone = () => <FormatGroups",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour={formatTour('lck-cup')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

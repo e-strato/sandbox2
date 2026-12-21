@@ -8,14 +8,14 @@
       "stories": {
         "ядро-атомы-лого-команды-teamlogo-v2--spirit": {
           "id": "ядро-атомы-лого-команды-teamlogo-v2--spirit",
-          "name": "Spirit",
-          "snippet": "const Spirit = () => <TeamLogo team=\"Team Spirit\" size={32} />;",
+          "name": "Default",
+          "snippet": "const Spirit = () => <TeamLogo team=\"GoatScout\" size={32} />;",
           "template": [
             "const Spirit = () => <TeamLogo",
             {
               "kind": "attr",
               "arg": "team",
-              "text": " team=\"Team Spirit\"",
+              "text": " team=\"GoatScout\"",
               "space": " "
             },
             {
@@ -40,14 +40,14 @@
         },
         "ядро-атомы-лого-команды-teamlogo-v2--мелкое": {
           "id": "ядро-атомы-лого-команды-teamlogo-v2--мелкое",
-          "name": "Мелкое",
-          "snippet": "const Мелкое = () => <TeamLogo team=\"PARIVISION\" size={16} />;",
+          "name": "Small",
+          "snippet": "const Мелкое = () => <TeamLogo team=\"GoatScout\" size={16} />;",
           "template": [
             "const Мелкое = () => <TeamLogo",
             {
               "kind": "attr",
               "arg": "team",
-              "text": " team=\"PARIVISION\"",
+              "text": " team=\"GoatScout\"",
               "space": " "
             },
             {
@@ -72,7 +72,7 @@
         },
         "ядро-атомы-лого-команды-teamlogo-v2--нетлого": {
           "id": "ядро-атомы-лого-команды-teamlogo-v2--нетлого",
-          "name": "Нет в базе",
+          "name": "No logo",
           "snippet": "const НетЛого = () => <TeamLogo team=\"XYZ\" size={24} />;",
           "template": [
             "const НетЛого = () => <TeamLogo",

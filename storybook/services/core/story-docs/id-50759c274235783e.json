@@ -1,0 +1,352 @@
+{
+  "components": {
+    "движок-cs2-round-graph-roundgraph-v1": {
+      "id": "движок-cs2-round-graph-roundgraph-v1",
+      "name": "RoundGraph",
+      "path": "./src/engine/cs2/RoundGraph/v1/RoundGraph.stories.tsx",
+      "import": "import { RoundGraph } from './RoundGraph';\nimport { teamsOf } from '@/engine/cs2/model';",
+      "stories": {
+        "движок-cs2-round-graph-roundgraph-v1--live": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => <RoundGraph map={map('live')} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Live = () => <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('live')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--pistol-round": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--pistol-round",
+          "name": "Pistol Round",
+          "snippet": "const PistolRound = () => (\n  <RoundGraph map={map('pistol')} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const PistolRound = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('pistol')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--overtime": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--overtime",
+          "name": "Overtime",
+          "snippet": "const Overtime = () => <RoundGraph map={map('ot')} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Overtime = () => <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('ot')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--kills": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--kills",
+          "name": "Kills",
+          "snippet": "const Kills = () => (\n  <RoundGraph map={map('fin21', 1)} teams={teamsOf(L.series)} view=\"kills\" />\n);",
+          "template": [
+            "const Kills = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('fin21', 1)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": " view=\"kills\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "view"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--player-kills": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--player-kills",
+          "name": "Player Kills",
+          "snippet": "const PlayerKills = () => (\n  <RoundGraph\n    map={map('fin21', 1)}\n    teams={teamsOf(L.series)}\n    view=\"kills\"\n    focus=\"cs-Twistzz\"\n  />\n);",
+          "template": [
+            "const PlayerKills = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={map('fin21', 1)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": "\n    view=\"kills\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "focus",
+              "text": "\n    focus=\"cs-Twistzz\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "view",
+                "focus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--paused": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--paused",
+          "name": "Paused",
+          "snippet": "const Paused = () => (\n  <RoundGraph map={map('live')} teams={teamsOf(L.series)} still />\n);",
+          "template": [
+            "const Paused = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('live')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "still",
+              "text": " still",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "still"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--halftime": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--halftime",
+          "name": "Halftime",
+          "snippet": "const Halftime = () => (\n  <RoundGraph map={map('half')} teams={teamsOf(L.series)} still waiting />\n);",
+          "template": [
+            "const Halftime = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('half')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "still",
+              "text": " still",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "waiting",
+              "text": " waiting",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "still",
+                "waiting"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--finished": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <RoundGraph map={map('fin21')} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const Finished = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('fin21')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--phone": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <RoundGraph map={map('fin21')} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Phone = () => <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('fin21')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

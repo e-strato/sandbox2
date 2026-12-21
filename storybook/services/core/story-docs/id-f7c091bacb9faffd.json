@@ -83,7 +83,7 @@
         "ядро-атомы-подсказка-tooltip-v1--сверху": {
           "id": "ядро-атомы-подсказка-tooltip-v1--сверху",
           "name": "Сверху",
-          "snippet": "const Сверху = () => (\n  <Tooltip content=\"Сбросить сортировку\" open side=\"top\">\n    <Button variant=\"tonal\" size=\"s\"><Icon name=\"reset\" />Сбросить</Button>\n  </Tooltip>\n);",
+          "snippet": "const Сверху = () => (\n  <Tooltip content=\"Сбросить сортировку\" open side=\"top\">\n    <Button variant=\"tonal\" size=\"s\"><Icon name=\"refresh\" />Сбросить</Button>\n  </Tooltip>\n);",
           "template": [
             "const Сверху = () => (\n  <Tooltip",
             {
@@ -121,7 +121,7 @@
             {
               "kind": "text",
               "arg": "children",
-              "text": "\n    <Button variant=\"tonal\" size=\"s\"><Icon name=\"reset\" />Сбросить</Button>",
+              "text": "\n    <Button variant=\"tonal\" size=\"s\"><Icon name=\"refresh\" />Сбросить</Button>",
               "space": "\n    "
             },
             "\n  </Tooltip>\n);"
@@ -130,7 +130,7 @@
         "ядро-атомы-подсказка-tooltip-v1--уиконки": {
           "id": "ядро-атомы-подсказка-tooltip-v1--уиконки",
           "name": "У кнопки-иконки",
-          "snippet": "const УИконки = () => (\n  <Tooltip content=\"Поделиться\" open side=\"bottom\" align=\"end\">\n    <Button variant=\"ghost\" size=\"xs\" aria-label=\"Поделиться\" icon=\"share\" />\n  </Tooltip>\n);",
+          "snippet": "const УИконки = () => (\n  <Tooltip content=\"Поделиться\" open side=\"bottom\" align=\"end\">\n    <Button variant=\"ghost\" size=\"xs\" aria-label=\"Поделиться\" icon=\"ios-share\" />\n  </Tooltip>\n);",
           "template": [
             "const УИконки = () => (\n  <Tooltip",
             {
@@ -175,7 +175,7 @@
             {
               "kind": "text",
               "arg": "children",
-              "text": "\n    <Button variant=\"ghost\" size=\"xs\" aria-label=\"Поделиться\" icon=\"share\" />",
+              "text": "\n    <Button variant=\"ghost\" size=\"xs\" aria-label=\"Поделиться\" icon=\"ios-share\" />",
               "space": "\n    "
             },
             "\n  </Tooltip>\n);"

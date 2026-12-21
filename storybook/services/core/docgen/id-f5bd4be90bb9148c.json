@@ -107,6 +107,25 @@
               }
             ]
           },
+          "inWidget": {
+            "name": "inWidget",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Стоит в SideWidget: без своей рамки, полей и высоты, первая вкладка — «Активные» («Прогнозы» уже в шапке) (21.12)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v10/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v10/EnginePredictions.tsx"
+              }
+            ]
+          },
           "onRetry": {
             "name": "onRetry",
             "required": false,
@@ -136,6 +155,25 @@
             "defaultValue": {
               "value": "2"
             },
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v10/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v10/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "questions": {
+            "name": "questions",
+            "required": false,
+            "type": {
+              "name": "{ list: Ask[]; done: (Ask & Mine)[]; }"
+            },
+            "description": "Свои вопросы страницы (CS2, LoL): list — открытые, done — решённые. Список сменился (открыли другую карту) — очередь обновится, ответы останутся. Нет — пример Dota 2",
+            "defaultValue": null,
             "parent": {
               "name": "EnginePredictionsProps",
               "fileName": "src/engine/match/Predictions/v10/EnginePredictions.tsx"
@@ -213,6 +251,19 @@
             }
           }
         },
+        "inWidget": {
+          "name": "inWidget",
+          "description": "Стоит в SideWidget: без своей рамки, полей и высоты, первая вкладка — «Активные» («Прогнозы» уже в шапке) (21.12)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
         "onRetry": {
           "name": "onRetry",
           "description": "",
@@ -240,6 +291,20 @@
             },
             "defaultValue": {
               "summary": "2"
+            }
+          }
+        },
+        "questions": {
+          "name": "questions",
+          "description": "Свои вопросы страницы (CS2, LoL): list — открытые, done — решённые. Список сменился (открыли другую карту) — очередь обновится, ответы останутся. Нет — пример Dota 2",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ list: Ask[]; done: (Ask & Mine)[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ list: Ask[]; done: (Ask & Mine)[]; }"
             }
           }
         }
