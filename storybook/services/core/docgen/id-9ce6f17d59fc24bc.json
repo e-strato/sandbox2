@@ -36,7 +36,7 @@
             "type": {
               "name": "boolean"
             },
-            "description": "По центру всей высоты родителя",
+            "description": "Всю высоту родителя без своих полей (по центру — всегда, 21.12)",
             "defaultValue": null,
             "parent": {
               "name": "StatusErrorProps",
@@ -55,7 +55,7 @@
             "type": {
               "name": "boolean"
             },
-            "description": "В строку (шапки)",
+            "description": "В строку (шапки) — только старый сайт в архиве",
             "defaultValue": null,
             "parent": {
               "name": "StatusErrorProps",
@@ -106,7 +106,7 @@
         },
         "fill": {
           "name": "fill",
-          "description": "По центру всей высоты родителя",
+          "description": "Всю высоту родителя без своих полей (по центру — всегда, 21.12)",
           "type": {
             "required": false,
             "name": "boolean"
@@ -119,7 +119,7 @@
         },
         "inline": {
           "name": "inline",
-          "description": "В строку (шапки)",
+          "description": "В строку (шапки) — только старый сайт в архиве",
           "type": {
             "required": false,
             "name": "boolean"

@@ -22,50 +22,6 @@
         "$ref": "../services/core/story-docs/id-306844f92d673cc6.json#/components/ядро-атомы-аватар-avatar-v3"
       }
     },
-    "ядро-атомы-возможные-позиции-poscandidates-v1": {
-      "id": "ядро-атомы-возможные-позиции-poscandidates-v1",
-      "name": "PosCandidates",
-      "description": "Возможные позиции героя — значки ролей в ряд на подложке: самая вероятная — цветом, остальные приглушённо; позиция ясна (≥ 90 %) — один значок.\nПодсказка — проценты по позициям. Драфт движка, под пиком (лаба match-draft v19, 09.12).",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-3068114b62726b74.json#/components/ядро-атомы-возможные-позиции-poscandidates-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-3068114b62726b74.json#/components/ядро-атомы-возможные-позиции-poscandidates-v1"
-      }
-    },
-    "ядро-атомы-всплывашка-popover-v1": {
-      "id": "ядро-атомы-всплывашка-popover-v1",
-      "name": "Popover",
-      "description": "Всплывашка по клику (Radix Popover; вид — меню «Мои игры» news/PageHead .page-head__pop).\nКлавиатура: Enter/Space открывает, фокус уходит внутрь, Esc и клик мимо закрывают и возвращают фокус; aria-expanded / aria-controls — от Radix.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-9502074316477492.json#/components/ядро-атомы-всплывашка-popover-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-9502074316477492.json#/components/ядро-атомы-всплывашка-popover-v1"
-      }
-    },
-    "ядро-атомы-вспышка-flash-v1": {
-      "id": "ядро-атомы-вспышка-flash-v1",
-      "name": "Flash",
-      "description": "Вспышка — ячейка вспыхивает цветом и гаснет (дирижёр 09.12, лаба «Матч Доты — мёртвые игроки» v8: одна вспышка на золото, убийства и гибель).\nСтавится первым ребёнком ячейки с position: relative и заливает её целиком. Новая вспышка — новый key (номер из useFlash).",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-0ead383116db0afe.json#/components/ядро-атомы-вспышка-flash-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-0ead383116db0afe.json#/components/ядро-атомы-вспышка-flash-v1"
-      }
-    },
-    "ядро-атомы-выбор-аватара-avatarpicker-v1": {
-      "id": "ядро-атомы-выбор-аватара-avatarpicker-v1",
-      "name": "AvatarPicker",
-      "description": "Выбор аватара из готовых (лаба account-menu v11, 14.12): сетка 6 в ряд, выбранный — рамкой бренда. Набор — двенадцать персонажей (SiteHeader v8 avatars). Ширина — как в окне: 320",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-03b3c4366614ddf7.json#/components/ядро-атомы-выбор-аватара-avatarpicker-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-03b3c4366614ddf7.json#/components/ядро-атомы-выбор-аватара-avatarpicker-v1"
-      }
-    },
     "ядро-атомы-заглушка-загрузки-skeleton-v1": {
       "id": "ядро-атомы-заглушка-загрузки-skeleton-v1",
       "name": "Skeleton",
@@ -97,17 +53,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-ec8c0f105d1245ff.json#/components/ядро-атомы-иконка-героя-heroicon-v1"
-      }
-    },
-    "ядро-атомы-карточка-виджета-widget-v2": {
-      "id": "ядро-атомы-карточка-виджета-widget-v2",
-      "name": "Widget",
-      "description": "Два вида, как на сайте. **Main** — главная колонка: таблица от края до края. **Side** — правая колонка: иконка, поле 12.\n У обоих шапка 48, заголовок 14, без черты. Виджет правой колонки с кнопками «свернуть» и «на всю колонку» — SideWidget (Engine / Common), он собран на Side.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-0244d424b86db763.json#/components/ядро-атомы-карточка-виджета-widget-v2"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-0244d424b86db763.json#/components/ядро-атомы-карточка-виджета-widget-v2"
       }
     },
     "ядро-атомы-кнопка-button-v4": {
@@ -165,28 +110,6 @@
         "$ref": "../services/core/story-docs/id-5bf786db7fa5ad90.json#/components/ядро-атомы-нет-данных-emptystate-v1"
       }
     },
-    "ядро-атомы-окно-dialog-v1": {
-      "id": "ядро-атомы-окно-dialog-v1",
-      "name": "Dialog",
-      "description": "Окно по центру (лаба account-menu v11, 14.12) на Radix Dialog: фокус внутри, Esc и клик мимо закрывают, страница под окном не прокручивается",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-5fc4228b4ad792b4.json#/components/ядро-атомы-окно-dialog-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-5fc4228b4ad792b4.json#/components/ядро-атомы-окно-dialog-v1"
-      }
-    },
-    "ядро-атомы-перевес-строкой-advantagebar-v1": {
-      "id": "ядро-атомы-перевес-строкой-advantagebar-v1",
-      "name": "AdvantageBar",
-      "description": "Перевес строкой: две доли цветами сторон (Radiant слева, Dire справа), граница — со скосом, проценты внутри; доля меняется плавно.\nДрафт движка — перевес по драфту (лаба match-draft v19, 09.12).",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-db92e1744be52191.json#/components/ядро-атомы-перевес-строкой-advantagebar-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-db92e1744be52191.json#/components/ядро-атомы-перевес-строкой-advantagebar-v1"
-      }
-    },
     "ядро-атомы-переключатель-switch-v1": {
       "id": "ядро-атомы-переключатель-switch-v1",
       "name": "Switch",
@@ -209,17 +132,6 @@
         "$ref": "../services/core/story-docs/id-3fdc9c03da5abefe.json#/components/ядро-атомы-плашка-события-eventchip-v1"
       }
     },
-    "ядро-атомы-плашка-статуса-statusplate-v1": {
-      "id": "ядро-атомы-плашка-статуса-statusplate-v1",
-      "name": "StatusPlate",
-      "description": "Большая плашка статуса поверх области — «✓ Герои выбраны» на месте списка героев (драфт движка, лаба match-draft v19, 09.12).\nЗанимает родителя целиком (родитель — position: relative), проявляется и гаснет плавно.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-939f9cecdc4e2445.json#/components/ядро-атомы-плашка-статуса-statusplate-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-939f9cecdc4e2445.json#/components/ядро-атомы-плашка-статуса-statusplate-v1"
-      }
-    },
     "ядро-атомы-плитки-времени-timetiles-v1": {
       "id": "ядро-атомы-плитки-времени-timetiles-v1",
       "name": "TimeTiles",
@@ -229,17 +141,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-1e6934429574f863.json#/components/ядро-атомы-плитки-времени-timetiles-v1"
-      }
-    },
-    "ядро-атомы-подсказка-«i»-infotip-v1": {
-      "id": "ядро-атомы-подсказка-«i»-infotip-v1",
-      "name": "InfoTip",
-      "description": "«i» с подсказкой — в `actions` шапки виджета (Widget / TableWidget) или в конце заголовка, обёрнутого в `.info-tip-header`",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-b3515098f5d6b083.json#/components/ядро-атомы-подсказка-«i»-infotip-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-b3515098f5d6b083.json#/components/ядро-атомы-подсказка-«i»-infotip-v1"
       }
     },
     "ядро-атомы-подсказка-tooltip-v1": {
@@ -253,28 +154,6 @@
         "$ref": "../services/core/story-docs/id-f7c091bacb9faffd.json#/components/ядро-атомы-подсказка-tooltip-v1"
       }
     },
-    "ядро-атомы-позиция-position-v1": {
-      "id": "ядро-атомы-позиция-position-v1",
-      "name": "Position",
-      "description": "Позиция игрока 1–5 — плашка в углу иконки героя (лаба gs-match-2/_dr3.js + w-bottom/_wb.css: wb-r3).",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-86a056e60d2e6293.json#/components/ядро-атомы-позиция-position-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-86a056e60d2e6293.json#/components/ядро-атомы-позиция-position-v1"
-      }
-    },
-    "ядро-атомы-поле-поиска-searchfield-v1": {
-      "id": "ядро-атомы-поле-поиска-searchfield-v1",
-      "name": "SearchField",
-      "description": "Поиск в шапке: выглядит полем, по клику открывает поиск.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-d456300272b855b9.json#/components/ядро-атомы-поле-поиска-searchfield-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-d456300272b855b9.json#/components/ядро-атомы-поле-поиска-searchfield-v1"
-      }
-    },
     "ядро-атомы-сегмент-segment-v3": {
       "id": "ядро-атомы-сегмент-segment-v3",
       "name": "Живой",
@@ -284,39 +163,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-f2948476c6d17efd.json#/components/ядро-атомы-сегмент-segment-v3"
-      }
-    },
-    "ядро-атомы-состояние-виджета-widgetstatus-v1": {
-      "id": "ядро-атомы-состояние-виджета-widgetstatus-v1",
-      "name": "StatusError",
-      "description": "Ошибка загрузки: «Не удалось загрузить» (атом EmptyState) + «Повторить» (Button secondary sm)",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-9ce6f17d59fc24bc.json#/components/ядро-атомы-состояние-виджета-widgetstatus-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-9ce6f17d59fc24bc.json#/components/ядро-атомы-состояние-виджета-widgetstatus-v1"
-      }
-    },
-    "ядро-атомы-список-меню-menulist-v3": {
-      "id": "ядро-атомы-список-меню-menulist-v3",
-      "name": "MenuRow",
-      "description": "Список меню v2 (лаба account-menu v17 → v18, 15.12): группы — черта во всю ширину между ними, отступы от плашки строки 8; строка — ссылка ›, значение ›, переключатель, выбор ✓, действие, недоступна, число.\n Ширина — как у меню аватара шапки сайта: 216",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-6c624ebfdb510f3e.json#/components/ядро-атомы-список-меню-menulist-v3"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-6c624ebfdb510f3e.json#/components/ядро-атомы-список-меню-menulist-v3"
-      }
-    },
-    "ядро-атомы-сторона-карты-sidetag-v1": {
-      "id": "ядро-атомы-сторона-карты-sidetag-v1",
-      "name": "SideTag",
-      "description": "Сторона карты плашкой — «Radiant» зелёным, «Dire» красным, подложка цветом стороны (драфт движка, лаба match-draft v19, 09.12).\nПодсказка — что за сторона.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-a8ad513dd8cedbb6.json#/components/ядро-атомы-сторона-карты-sidetag-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-a8ad513dd8cedbb6.json#/components/ядро-атомы-сторона-карты-sidetag-v1"
       }
     },
     "ядро-атомы-счёт-серии-scorebadge-v1": {
@@ -374,16 +220,6 @@
         "$ref": "../services/core/story-docs/id-7ae4c406a95f9631.json#/components/ядро-атомы-фото-игрока-playerphoto-v2"
       }
     },
-    "ядро-атомы-хлебные-крошки-breadcrumbs-v2": {
-      "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2",
-      "name": "Breadcrumbs",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-127f3b4d13f56d4c.json#/components/ядро-атомы-хлебные-крошки-breadcrumbs-v2"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-127f3b4d13f56d4c.json#/components/ядро-атомы-хлебные-крошки-breadcrumbs-v2"
-      }
-    },
     "ядро-атомы-kda-kda-v1": {
       "id": "ядро-атомы-kda-kda-v1",
       "name": "Kda",
@@ -393,6 +229,93 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-e89bbf32a4999971.json#/components/ядро-атомы-kda-kda-v1"
+      }
+    },
+    "ядро-атомы-всплывашка-popover-v1": {
+      "id": "ядро-атомы-всплывашка-popover-v1",
+      "name": "Popover",
+      "description": "Всплывашка по клику (Radix Popover; вид — меню «Мои игры» news/PageHead .page-head__pop).\nКлавиатура: Enter/Space открывает, фокус уходит внутрь, Esc и клик мимо закрывают и возвращают фокус; aria-expanded / aria-controls — от Radix.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-9502074316477492.json#/components/ядро-атомы-всплывашка-popover-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-9502074316477492.json#/components/ядро-атомы-всплывашка-popover-v1"
+      }
+    },
+    "ядро-атомы-выбор-аватара-avatarpicker-v1": {
+      "id": "ядро-атомы-выбор-аватара-avatarpicker-v1",
+      "name": "AvatarPicker",
+      "description": "Выбор аватара из готовых (лаба account-menu v11, 14.12): сетка 6 в ряд, выбранный — рамкой бренда. Набор — двенадцать персонажей (SiteHeader v8 avatars). Ширина — как в окне: 320",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-03b3c4366614ddf7.json#/components/ядро-атомы-выбор-аватара-avatarpicker-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-03b3c4366614ddf7.json#/components/ядро-атомы-выбор-аватара-avatarpicker-v1"
+      }
+    },
+    "ядро-атомы-карточка-виджета-widget-v2": {
+      "id": "ядро-атомы-карточка-виджета-widget-v2",
+      "name": "Widget",
+      "description": "Два вида, как на сайте. **Main** — главная колонка: таблица от края до края. **Side** — правая колонка: иконка, поле 12.\n У обоих шапка 48, заголовок 14, без черты. Виджет правой колонки с кнопками «свернуть» и «на всю колонку» — SideWidget (Engine / Common), он собран на Side.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-0244d424b86db763.json#/components/ядро-атомы-карточка-виджета-widget-v2"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-0244d424b86db763.json#/components/ядро-атомы-карточка-виджета-widget-v2"
+      }
+    },
+    "ядро-атомы-окно-dialog-v1": {
+      "id": "ядро-атомы-окно-dialog-v1",
+      "name": "Dialog",
+      "description": "Окно по центру (лаба account-menu v11, 14.12) на Radix Dialog: фокус внутри, Esc и клик мимо закрывают, страница под окном не прокручивается",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-5fc4228b4ad792b4.json#/components/ядро-атомы-окно-dialog-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-5fc4228b4ad792b4.json#/components/ядро-атомы-окно-dialog-v1"
+      }
+    },
+    "ядро-атомы-поле-поиска-searchfield-v1": {
+      "id": "ядро-атомы-поле-поиска-searchfield-v1",
+      "name": "SearchField",
+      "description": "Поиск в шапке: выглядит полем, по клику открывает поиск.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-d456300272b855b9.json#/components/ядро-атомы-поле-поиска-searchfield-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-d456300272b855b9.json#/components/ядро-атомы-поле-поиска-searchfield-v1"
+      }
+    },
+    "ядро-атомы-состояние-виджета-widgetstatus-v1": {
+      "id": "ядро-атомы-состояние-виджета-widgetstatus-v1",
+      "name": "StatusError",
+      "description": "Ошибка загрузки: «Не удалось загрузить» (атом EmptyState) + «Повторить» (Button secondary sm)",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-9ce6f17d59fc24bc.json#/components/ядро-атомы-состояние-виджета-widgetstatus-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-9ce6f17d59fc24bc.json#/components/ядро-атомы-состояние-виджета-widgetstatus-v1"
+      }
+    },
+    "ядро-атомы-список-меню-menulist-v3": {
+      "id": "ядро-атомы-список-меню-menulist-v3",
+      "name": "MenuRow",
+      "description": "Список меню v2 (лаба account-menu v17 → v18, 15.12): группы — черта во всю ширину между ними, отступы от плашки строки 8; строка — ссылка ›, значение ›, переключатель, выбор ✓, действие, недоступна, число.\n Ширина — как у меню аватара шапки сайта: 216",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-6c624ebfdb510f3e.json#/components/ядро-атомы-список-меню-menulist-v3"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-6c624ebfdb510f3e.json#/components/ядро-атомы-список-меню-menulist-v3"
+      }
+    },
+    "ядро-атомы-хлебные-крошки-breadcrumbs-v2": {
+      "id": "ядро-атомы-хлебные-крошки-breadcrumbs-v2",
+      "name": "Breadcrumbs",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-127f3b4d13f56d4c.json#/components/ядро-атомы-хлебные-крошки-breadcrumbs-v2"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-127f3b4d13f56d4c.json#/components/ядро-атомы-хлебные-крошки-breadcrumbs-v2"
       }
     },
     "ядро-таблица-заголовок-headcell-v2": {
@@ -547,6 +470,28 @@
         "$ref": "../services/core/story-docs/id-ab0795419ab47d80.json#/components/ядро-особые-ячейка-героя-драфта-drafthero-v1"
       }
     },
+    "ядро-атомы-позиция-position-v1": {
+      "id": "ядро-атомы-позиция-position-v1",
+      "name": "Position",
+      "description": "**Техническая деталь: отдельно на страницу не ставим.** Плашка с цифрой в правом нижнем углу иконки героя.\n\n - **Что показывает:** позицию игрока 1–5 или сколько секунд до возрождения.\n - **Кто её ставит:** `HeroIcon` (Dota 2) и `ChampIcon` (LoL) — сами, внутри себя.\n - **Что брать на странице:** `<HeroIcon pos={1} />`, а не `Position`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-86a056e60d2e6293.json#/components/ядро-атомы-позиция-position-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-86a056e60d2e6293.json#/components/ядро-атомы-позиция-position-v1"
+      }
+    },
+    "ядро-атомы-вспышка-flash-v1": {
+      "id": "ядро-атомы-вспышка-flash-v1",
+      "name": "Flash",
+      "description": "**Техническая деталь: отдельно на страницу не ставим.** Короткая вспышка цветом поверх ячейки: число сменилось — ячейка моргнула и погасла.\n\n - **Что показывает:** золото — перевес перешёл к другой команде, зелёный — счёт вырос, красный — игрок погиб.\n - **Кто её ставит:** `MapTeams` (Dota 2), `CsTeams` и `RoundGraph` (CS2), `LolTeams` (LoL) — внутри своих ячеек.\n - **Что брать на странице:** эти блоки целиком. Новая ячейка с живым числом — `Flash` первым внутри неё, `useFlash` считает, когда моргнуть.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-0ead383116db0afe.json#/components/ядро-атомы-вспышка-flash-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-0ead383116db0afe.json#/components/ядро-атомы-вспышка-flash-v1"
+      }
+    },
     "движок-общие-обложка-pagecover-v3": {
       "id": "движок-общие-обложка-pagecover-v3",
       "name": "PageCover",
@@ -676,15 +621,70 @@
         "$ref": "../services/core/story-docs/id-6d9d32be67aa15c3.json#/components/движок-общие-side-widget-sidewidget-v1"
       }
     },
-    "движок-матч-драфт-mapdraft-v3": {
-      "id": "движок-матч-драфт-mapdraft-v3",
+    "ядро-атомы-возможные-позиции-poscandidates-v1": {
+      "id": "ядро-атомы-возможные-позиции-poscandidates-v1",
+      "name": "PosCandidates",
+      "description": "Возможные позиции героя — значки ролей в ряд на подложке: самая вероятная — цветом, остальные приглушённо; позиция ясна (≥ 90 %) — один значок.\nПодсказка — проценты по позициям. Драфт движка, под пиком (лаба match-draft v19, 09.12).",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3068114b62726b74.json#/components/ядро-атомы-возможные-позиции-poscandidates-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3068114b62726b74.json#/components/ядро-атомы-возможные-позиции-poscandidates-v1"
+      }
+    },
+    "ядро-атомы-перевес-строкой-advantagebar-v1": {
+      "id": "ядро-атомы-перевес-строкой-advantagebar-v1",
+      "name": "AdvantageBar",
+      "description": "Перевес строкой: две доли цветами сторон (Radiant слева, Dire справа), граница — со скосом, проценты внутри; доля меняется плавно.\nДрафт движка — перевес по драфту (лаба match-draft v19, 09.12).",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-db92e1744be52191.json#/components/ядро-атомы-перевес-строкой-advantagebar-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-db92e1744be52191.json#/components/ядро-атомы-перевес-строкой-advantagebar-v1"
+      }
+    },
+    "движок-матч-драфт-плашка-статуса-statusplate-v2": {
+      "id": "движок-матч-драфт-плашка-статуса-statusplate-v2",
+      "name": "StatusPlate",
+      "description": "Плашка статуса поверх области v2 (357, 21.12): спокойная, в цвет соседних блоков — без зелёного, рамки и галочки; по сторонам от текста — слоты.\nЗанимает родителя целиком (родитель — position: relative). Место мало (уже 640) — слоты над и под текстом.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-f1d3345d6d1baeca.json#/components/движок-матч-драфт-плашка-статуса-statusplate-v2"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-f1d3345d6d1baeca.json#/components/движок-матч-драфт-плашка-статуса-statusplate-v2"
+      }
+    },
+    "ядро-атомы-сторона-карты-sidetag-v1": {
+      "id": "ядро-атомы-сторона-карты-sidetag-v1",
+      "name": "SideTag",
+      "description": "Сторона карты плашкой — «Radiant» зелёным, «Dire» красным, подложка цветом стороны (драфт движка, лаба match-draft v19, 09.12).\nПодсказка — что за сторона.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-a8ad513dd8cedbb6.json#/components/ядро-атомы-сторона-карты-sidetag-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-a8ad513dd8cedbb6.json#/components/ядро-атомы-сторона-карты-sidetag-v1"
+      }
+    },
+    "движок-матч-драфт-heroespicked-v1": {
+      "id": "движок-матч-драфт-heroespicked-v1",
+      "name": "HeroesPicked",
+      "description": "Плашка конца драфта. Перелёт из списка и к игрокам — на странице матча: MapTab v2, «Драфт готов»",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-548a5f0bd2016f0c.json#/components/движок-матч-драфт-heroespicked-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-548a5f0bd2016f0c.json#/components/движок-матч-драфт-heroespicked-v1"
+      }
+    },
+    "движок-матч-драфт-mapdraft-v4": {
+      "id": "движок-матч-драфт-mapdraft-v4",
       "name": "MapDraft",
       "description": "Драфт карты движка v2 — лаба match-draft v19 (09.12): v1 + конец драфта по фазам. На странице — во вкладке карты движка (engine/match/MapTab), она раскрывает график.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-347e0db6982eaf3d.json#/components/движок-матч-драфт-mapdraft-v3"
+        "$ref": "../services/core/docgen/id-377e126f912ea438.json#/components/движок-матч-драфт-mapdraft-v4"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-347e0db6982eaf3d.json#/components/движок-матч-драфт-mapdraft-v3"
+        "$ref": "../services/core/story-docs/id-377e126f912ea438.json#/components/движок-матч-драфт-mapdraft-v4"
       }
     },
     "движок-матч-карта-график-mapgraph-v4": {
@@ -698,14 +698,14 @@
         "$ref": "../services/core/story-docs/id-b9c0507661ce7923.json#/components/движок-матч-карта-график-mapgraph-v4"
       }
     },
-    "движок-матч-карта-команды-mapteams-v5": {
-      "id": "движок-матч-карта-команды-mapteams-v5",
+    "движок-матч-карта-команды-mapteams-v6": {
+      "id": "движок-матч-карта-команды-mapteams-v6",
       "name": "MapTeams",
       "docgen": {
-        "$ref": "../services/core/docgen/id-245171ae66aff819.json#/components/движок-матч-карта-команды-mapteams-v5"
+        "$ref": "../services/core/docgen/id-2351701b63aff360.json#/components/движок-матч-карта-команды-mapteams-v6"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-245171ae66aff819.json#/components/движок-матч-карта-команды-mapteams-v5"
+        "$ref": "../services/core/story-docs/id-2351701b63aff360.json#/components/движок-матч-карта-команды-mapteams-v6"
       }
     },
     "движок-матч-карта-лог-событий-eventlog-v4": {
@@ -729,15 +729,15 @@
         "$ref": "../services/core/story-docs/id-9cc3ae6858408429.json#/components/движок-матч-карта-разбор-razbor-v1"
       }
     },
-    "движок-матч-карта-maptab-v1": {
-      "id": "движок-матч-карта-maptab-v1",
+    "движок-матч-карта-maptab-v2": {
+      "id": "движок-матч-карта-maptab-v2",
       "name": "MapTab",
       "description": "Вкладка карты движка v1 (09.12, лаба match-draft v19): драфт движка v2 — сверху строка игроков, драфт под ней; драфт готов — график раскрывается внутри блока",
       "docgen": {
-        "$ref": "../services/core/docgen/id-d8bb18ae22915899.json#/components/движок-матч-карта-maptab-v1"
+        "$ref": "../services/core/docgen/id-d7bb171b1f9153e0.json#/components/движок-матч-карта-maptab-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-d8bb18ae22915899.json#/components/движок-матч-карта-maptab-v1"
+        "$ref": "../services/core/story-docs/id-d7bb171b1f9153e0.json#/components/движок-матч-карта-maptab-v2"
       }
     },
     "движок-матч-о-серии-seriesstats-v4": {
@@ -1063,15 +1063,15 @@
         "$ref": "../services/core/story-docs/id-8846cfb9f3842faa.json#/components/движок-расписание-карточка-матча-eventfeed-v2"
       }
     },
-    "движок-расписание-карточка-матча-livecard-v7": {
-      "id": "движок-расписание-карточка-матча-livecard-v7",
+    "движок-расписание-карточка-матча-livecard-v8": {
+      "id": "движок-расписание-карточка-матча-livecard-v8",
       "name": "Demo",
-      "description": "Карточка матча в списке «Матчи» (v3, на модели данных)",
+      "description": "Карточка матча в списке «Матчи». v8 (343, лаба goat-cards v32): пауза — меткой, график виден; состояния справа — на одной сетке и крупнее; значок игры у «Bo3»; CS2 — вето и фото следующей карты",
       "docgen": {
-        "$ref": "../services/core/docgen/id-705411420ceef0ab.json#/components/движок-расписание-карточка-матча-livecard-v7"
+        "$ref": "../services/core/docgen/id-735415fb09eeebf2.json#/components/движок-расписание-карточка-матча-livecard-v8"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-705411420ceef0ab.json#/components/движок-расписание-карточка-матча-livecard-v7"
+        "$ref": "../services/core/story-docs/id-735415fb09eeebf2.json#/components/движок-расписание-карточка-матча-livecard-v8"
       }
     },
     "движок-расписание-карточка-матча-minigraph-v3": {
@@ -1880,6 +1880,17 @@
         "$ref": "../services/core/story-docs/id-4570a09eed2ef75b.json#/components/архив-движок-команда-шапка-teamheader-v1"
       }
     },
+    "ядро-атомы-плашка-статуса-statusplate-v1": {
+      "id": "ядро-атомы-плашка-статуса-statusplate-v1",
+      "name": "StatusPlate",
+      "description": "Большая плашка статуса поверх области — «✓ Герои выбраны» на месте списка героев (драфт движка, лаба match-draft v19, 09.12).\nЗанимает родителя целиком (родитель — position: relative), проявляется и гаснет плавно.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-939f9cecdc4e2445.json#/components/ядро-атомы-плашка-статуса-statusplate-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-939f9cecdc4e2445.json#/components/ядро-атомы-плашка-статуса-statusplate-v1"
+      }
+    },
     "архив-движок-матч-драфт-mapdraft-v1": {
       "id": "архив-движок-матч-драфт-mapdraft-v1",
       "name": "MapDraft",
@@ -1900,6 +1911,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-e325d19d7588cc92.json#/components/архив-движок-матч-драфт-mapdraft-v2"
+      }
+    },
+    "архив-движок-матч-драфт-mapdraft-v3": {
+      "id": "архив-движок-матч-драфт-mapdraft-v3",
+      "name": "MapDraft",
+      "description": "Драфт карты движка v2 — лаба match-draft v19 (09.12): v1 + конец драфта по фазам. На странице — во вкладке карты движка (engine/match/MapTab), она раскрывает график.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-e225d00a7688ce25.json#/components/архив-движок-матч-драфт-mapdraft-v3"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-e225d00a7688ce25.json#/components/архив-движок-матч-драфт-mapdraft-v3"
       }
     },
     "архив-движок-матч-карта-график-mapgraph-v1": {
@@ -1973,6 +1995,27 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-e992f535b28415ee.json#/components/архив-движок-матч-карта-команды-mapteams-v4"
+      }
+    },
+    "архив-движок-матч-карта-команды-mapteams-v5": {
+      "id": "архив-движок-матч-карта-команды-mapteams-v5",
+      "name": "MapTeams",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-e892f3a2b3841781.json#/components/архив-движок-матч-карта-команды-mapteams-v5"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-e892f3a2b3841781.json#/components/архив-движок-матч-карта-команды-mapteams-v5"
+      }
+    },
+    "архив-движок-матч-карта-maptab-v1": {
+      "id": "архив-движок-матч-карта-maptab-v1",
+      "name": "MapTab",
+      "description": "Вкладка карты движка v1 (09.12, лаба match-draft v19): драфт движка v2 — сверху строка игроков, драфт под ней; драфт готов — график раскрывается внутри блока",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-da97cbf2ed19e3f1.json#/components/архив-движок-матч-карта-maptab-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-da97cbf2ed19e3f1.json#/components/архив-движок-матч-карта-maptab-v1"
       }
     },
     "архив-движок-матч-медиа-matchmedia-v1": {
@@ -2546,6 +2589,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-b27b9a4957246ca0.json#/components/архив-движок-расписание-карточка-матча-livecard-v6"
+      }
+    },
+    "архив-движок-расписание-карточка-матча-livecard-v7": {
+      "id": "архив-движок-расписание-карточка-матча-livecard-v7",
+      "name": "Demo",
+      "description": "Карточка матча в списке «Матчи» (v3, на модели данных)",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-b17b98b658246e33.json#/components/архив-движок-расписание-карточка-матча-livecard-v7"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-b17b98b658246e33.json#/components/архив-движок-расписание-карточка-матча-livecard-v7"
       }
     },
     "архив-движок-расписание-карточка-матча-matchcard-v2": {
@@ -3949,6 +4003,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-3e8e117b60a83b14.json#/components/архив-ядро-атомы-подложка-виджета-widgetdock-v1"
+      }
+    },
+    "архив-ядро-атомы-подсказка-«i»-infotip-v1": {
+      "id": "архив-ядро-атомы-подсказка-«i»-infotip-v1",
+      "name": "InfoTip",
+      "description": "«i» с подсказкой — в `actions` шапки виджета (Widget / TableWidget) или в конце заголовка, обёрнутого в `.info-tip-header`",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-d8cf2e348ef8466b.json#/components/архив-ядро-атомы-подсказка-«i»-infotip-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-d8cf2e348ef8466b.json#/components/архив-ядро-атомы-подсказка-«i»-infotip-v1"
       }
     },
     "архив-ядро-атомы-сегмент-segment-v1": {

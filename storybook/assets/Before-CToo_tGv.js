@@ -1,1 +1,0 @@
-import{j as s}from"./iframe-D0k8PQqK.js";import{S as e}from"./stats-a31H-Y8V.js";function l({title:r=e.title,sub:t=e.sub}){return s.jsx("section",{className:"st-before",children:s.jsxs("div",{className:"st-before__hd",children:[s.jsx("b",{children:r}),s.jsx("small",{children:t})]})})}export{l as B};

@@ -1,0 +1,110 @@
+{
+  "components": {
+    "движок-матч-драфт-плашка-статуса-statusplate-v2": {
+      "id": "движок-матч-драфт-плашка-статуса-statusplate-v2",
+      "name": "StatusPlate",
+      "path": "./src/atoms/StatusPlate/v2/StatusPlate.stories.tsx",
+      "import": "import { StatusPlate } from './StatusPlate';\nimport { TeamLogo } from '@/atoms/TeamLogo';",
+      "stories": {
+        "движок-матч-драфт-плашка-статуса-statusplate-v2--text": {
+          "id": "движок-матч-драфт-плашка-статуса-statusplate-v2--text",
+          "name": "Text",
+          "snippet": "const Text = () => <StatusPlate>Heroes picked</StatusPlate>;",
+          "template": [
+            "const Text = () => <StatusPlate",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Heroes picked"
+            },
+            "</StatusPlate>;"
+          ]
+        },
+        "движок-матч-драфт-плашка-статуса-statusplate-v2--slots": {
+          "id": "движок-матч-драфт-плашка-статуса-statusplate-v2--slots",
+          "name": "Slots · team logos",
+          "snippet": "const Slots = () => (\n  <StatusPlate\n    start={<TeamLogo team=\"betboom-team\" size={32} />}\n    end={<TeamLogo team=\"team-liquid\" size={32} />}\n  >\n    Heroes picked\n  </StatusPlate>\n);",
+          "template": [
+            "const Slots = () => (\n  <StatusPlate",
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": "\n    start={<TeamLogo team=\"betboom-team\" size={32} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": "\n    end={<TeamLogo team=\"team-liquid\" size={32} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "start",
+                "end",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Heroes picked",
+              "space": "\n    "
+            },
+            "\n  </StatusPlate>\n);"
+          ]
+        },
+        "движок-матч-драфт-плашка-статуса-statusplate-v2--hidden": {
+          "id": "движок-матч-драфт-плашка-статуса-statusplate-v2--hidden",
+          "name": "Hidden",
+          "snippet": "const Hidden = () => <StatusPlate on={false}>Heroes picked</StatusPlate>;",
+          "template": [
+            "const Hidden = () => <StatusPlate",
+            {
+              "kind": "attr",
+              "arg": "on",
+              "text": " on={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "on",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Heroes picked"
+            },
+            "</StatusPlate>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

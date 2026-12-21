@@ -1,0 +1,169 @@
+{
+  "components": {
+    "движок-матч-драфт-heroespicked-v1": {
+      "id": "движок-матч-драфт-heroespicked-v1",
+      "path": "./src/engine/match/HeroesPicked/v1/HeroesPicked.stories.tsx",
+      "name": "HeroesPicked",
+      "description": "Плашка конца драфта. Перелёт из списка и к игрокам — на странице матча: MapTab v2, «Драфт готов»",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroesPicked",
+        "exportName": "HeroesPicked",
+        "filePath": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx",
+        "props": {
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "[PickedTeam, PickedTeam]"
+            },
+            "description": "Radiant и Dire; Dire — зеркально, как у игроков",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroesPickedProps",
+              "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+              }
+            ]
+          },
+          "phase": {
+            "name": "phase",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"hidden\" | \"shown\" | \"gone\"",
+              "value": [
+                {
+                  "value": "\"hidden\""
+                },
+                {
+                  "value": "\"shown\""
+                },
+                {
+                  "value": "\"gone\""
+                }
+              ]
+            },
+            "description": "hidden — драфт идёт · shown — герои слетелись к надписи · gone — улетели к своим игрокам (только когда известно, кто на ком)",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroesPickedProps",
+              "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+              }
+            ]
+          },
+          "from": {
+            "name": "from",
+            "required": true,
+            "type": {
+              "name": "(hero: number) => Element | null"
+            },
+            "description": "Где герой стоит в списке и у игрока — откуда и куда лететь",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroesPickedProps",
+              "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+              }
+            ]
+          },
+          "to": {
+            "name": "to",
+            "required": true,
+            "type": {
+              "name": "(hero: number) => Element | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroesPickedProps",
+              "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/HeroesPicked/v1/HeroesPicked.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "teams": {
+          "name": "teams",
+          "description": "Radiant и Dire; Dire — зеркально, как у игроков",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "[PickedTeam, PickedTeam]"
+          },
+          "table": {
+            "type": {
+              "summary": "[PickedTeam, PickedTeam]"
+            }
+          }
+        },
+        "phase": {
+          "name": "phase",
+          "description": "hidden — драфт идёт · shown — герои слетелись к надписи · gone — улетели к своим игрокам (только когда известно, кто на ком)",
+          "type": {
+            "required": true,
+            "raw": "\"hidden\" | \"shown\" | \"gone\"",
+            "name": "enum",
+            "value": [
+              "hidden",
+              "shown",
+              "gone"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hidden\" | \"shown\" | \"gone\""
+            }
+          }
+        },
+        "from": {
+          "name": "from",
+          "description": "Где герой стоит в списке и у игрока — откуда и куда лететь",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(hero: number) => Element | null"
+          },
+          "table": {
+            "type": {
+              "summary": "(hero: number) => Element | null"
+            }
+          }
+        },
+        "to": {
+          "name": "to",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(hero: number) => Element | null"
+          },
+          "table": {
+            "type": {
+              "summary": "(hero: number) => Element | null"
+            }
+          }
+        }
+      }
+    }
+  }
+}

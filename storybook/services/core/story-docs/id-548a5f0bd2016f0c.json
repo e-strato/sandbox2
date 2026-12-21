@@ -1,0 +1,201 @@
+{
+  "components": {
+    "движок-матч-драфт-heroespicked-v1": {
+      "id": "движок-матч-драфт-heroespicked-v1",
+      "name": "HeroesPicked",
+      "path": "./src/engine/match/HeroesPicked/v1/HeroesPicked.stories.tsx",
+      "import": "import { HeroesPicked } from './HeroesPicked';",
+      "stories": {
+        "движок-матч-драфт-heroespicked-v1--picked": {
+          "id": "движок-матч-драфт-heroespicked-v1--picked",
+          "name": "Picked",
+          "snippet": "const Picked = () => (\n  <HeroesPicked\n    teams={teams(true)}\n    phase=\"shown\"\n    from={() => null}\n    to={() => null}\n  />\n);",
+          "template": [
+            "const Picked = () => (\n  <HeroesPicked",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teams(true)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phase",
+              "text": "\n    phase=\"shown\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "from",
+              "text": "\n    from={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "to",
+              "text": "\n    to={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "phase",
+                "from",
+                "to"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `teams` could not be resolved statically."
+        },
+        "движок-матч-драфт-heroespicked-v1--unassigned": {
+          "id": "движок-матч-драфт-heroespicked-v1--unassigned",
+          "name": "Players not assigned yet · no positions",
+          "snippet": "const Unassigned = () => (\n  <HeroesPicked\n    teams={teams(false)}\n    phase=\"shown\"\n    from={() => null}\n    to={() => null}\n  />\n);",
+          "template": [
+            "const Unassigned = () => (\n  <HeroesPicked",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teams(false)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phase",
+              "text": "\n    phase=\"shown\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "from",
+              "text": "\n    from={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "to",
+              "text": "\n    to={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "phase",
+                "from",
+                "to"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `teams` could not be resolved statically."
+        },
+        "движок-матч-драфт-heroespicked-v1--gone": {
+          "id": "движок-матч-драфт-heroespicked-v1--gone",
+          "name": "Heroes flew to players",
+          "snippet": "const Gone = () => (\n  <HeroesPicked\n    teams={teams(true)}\n    phase=\"gone\"\n    from={() => null}\n    to={() => null}\n  />\n);",
+          "template": [
+            "const Gone = () => (\n  <HeroesPicked",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teams(true)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phase",
+              "text": "\n    phase=\"gone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "from",
+              "text": "\n    from={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "to",
+              "text": "\n    to={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "phase",
+                "from",
+                "to"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `teams` could not be resolved statically."
+        },
+        "движок-матч-драфт-heroespicked-v1--phone": {
+          "id": "движок-матч-драфт-heroespicked-v1--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <HeroesPicked\n    teams={teams(true)}\n    phase=\"shown\"\n    from={() => null}\n    to={() => null}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <HeroesPicked",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teams(true)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phase",
+              "text": "\n    phase=\"shown\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "from",
+              "text": "\n    from={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "to",
+              "text": "\n    to={() => null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "phase",
+                "from",
+                "to"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `teams` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

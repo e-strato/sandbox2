@@ -1,0 +1,156 @@
+{
+  "components": {
+    "движок-матч-драфт-плашка-статуса-statusplate-v2": {
+      "id": "движок-матч-драфт-плашка-статуса-statusplate-v2",
+      "path": "./src/atoms/StatusPlate/v2/StatusPlate.stories.tsx",
+      "name": "StatusPlate",
+      "description": "Плашка статуса поверх области v2 (357, 21.12): спокойная, в цвет соседних блоков — без зелёного, рамки и галочки; по сторонам от текста — слоты.\nЗанимает родителя целиком (родитель — position: relative). Место мало (уже 640) — слоты над и под текстом.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatusPlate",
+        "exportName": "StatusPlate",
+        "filePath": "src/atoms/StatusPlate/v2/StatusPlate.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Текст плашки",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusPlateProps",
+              "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+              }
+            ]
+          },
+          "start": {
+            "name": "start",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Слева и справа от текста — команда, герои…",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusPlateProps",
+              "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+              }
+            ]
+          },
+          "end": {
+            "name": "end",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusPlateProps",
+              "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+              }
+            ]
+          },
+          "on": {
+            "name": "on",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Видна ли: проявляется и гаснет плавно, место под неё не меняется",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "StatusPlateProps",
+              "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/StatusPlate/v2/StatusPlate.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Текст плашки",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "start": {
+          "name": "start",
+          "description": "Слева и справа от текста — команда, герои…",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "end": {
+          "name": "end",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "on": {
+          "name": "on",
+          "description": "Видна ли: проявляется и гаснет плавно, место под неё не меняется",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

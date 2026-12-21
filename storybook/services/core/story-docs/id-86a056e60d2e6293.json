@@ -4,56 +4,30 @@
       "id": "ядро-атомы-позиция-position-v1",
       "name": "Position",
       "path": "./src/atoms/Position/v1/Position.stories.tsx",
-      "import": "import { Position } from './Position';",
+      "import": "import { HeroIcon } from '@/atoms/HeroIcon';\nimport { Position } from './Position';",
       "stories": {
         "ядро-атомы-позиция-position-v1--керри": {
           "id": "ядро-атомы-позиция-position-v1--керри",
-          "name": "Керри",
-          "snippet": "const Керри = () => <Position pos={1} />;",
+          "name": "Player position",
+          "snippet": "const Керри = () => <HeroIcon hero=\"sven\" pos={1} />;",
           "template": [
-            "const Керри = () => <Position",
-            {
-              "kind": "attr",
-              "arg": "pos",
-              "text": " pos={1}",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "pos"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
+            "const Керри = () => <HeroIcon hero=\"sven\" pos={1} />;"
+          ]
+        },
+        "ядро-атомы-позиция-position-v1--respawn": {
+          "id": "ядро-атомы-позиция-position-v1--respawn",
+          "name": "Respawn timer",
+          "snippet": "const Respawn = () => <HeroIcon hero=\"sven\" skull pos={24} posTone=\"bad\" posNum />;",
+          "template": [
+            "const Respawn = () => <HeroIcon hero=\"sven\" skull pos={24} posTone=\"bad\" posNum />;"
           ]
         },
         "ядро-атомы-позиция-position-v1--пусто": {
           "id": "ядро-атомы-позиция-position-v1--пусто",
-          "name": "Без позиции",
-          "snippet": "const Пусто = () => <Position pos={null} />;",
+          "name": "No position",
+          "snippet": "const Пусто = () => <HeroIcon hero=\"sven\" pos={null} />;",
           "template": [
-            "const Пусто = () => <Position",
-            {
-              "kind": "attr",
-              "arg": "pos",
-              "text": " pos={null}",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "pos"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
+            "const Пусто = () => <HeroIcon hero=\"sven\" pos={null} />;"
           ]
         }
       }

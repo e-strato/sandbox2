@@ -4,7 +4,7 @@
       "id": "ядро-атомы-позиция-position-v1",
       "path": "./src/atoms/Position/v1/Position.stories.tsx",
       "name": "Position",
-      "description": "Позиция игрока 1–5 — плашка в углу иконки героя (лаба gs-match-2/_dr3.js + w-bottom/_wb.css: wb-r3).",
+      "description": "**Техническая деталь: отдельно на страницу не ставим.** Плашка с цифрой в правом нижнем углу иконки героя.\n\n - **Что показывает:** позицию игрока 1–5 или сколько секунд до возрождения.\n - **Кто её ставит:** `HeroIcon` (Dota 2) и `ChampIcon` (LoL) — сами, внутри себя.\n - **Что брать на странице:** `<HeroIcon pos={1} />`, а не `Position`.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "Position",

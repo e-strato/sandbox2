@@ -23,56 +23,6 @@
             " />;"
           ]
         },
-        "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкапоцентру": {
-          "id": "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкапоцентру",
-          "name": "Ошибка по центру",
-          "snippet": "const ОшибкаПоЦентру = () => <StatusError fill />;",
-          "template": [
-            "const ОшибкаПоЦентру = () => <StatusError",
-            {
-              "kind": "attr",
-              "arg": "fill",
-              "text": " fill",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "fill"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
-          ]
-        },
-        "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкавстроку": {
-          "id": "ядро-атомы-состояние-виджета-widgetstatus-v1--ошибкавстроку",
-          "name": "Ошибка в строку",
-          "snippet": "const ОшибкаВСтроку = () => <StatusError inline />;",
-          "template": [
-            "const ОшибкаВСтроку = () => <StatusError",
-            {
-              "kind": "attr",
-              "arg": "inline",
-              "text": " inline",
-              "space": " "
-            },
-            {
-              "kind": "attrs",
-              "spread": true,
-              "except": [
-                "inline"
-              ],
-              "separator": " ",
-              "text": "",
-              "space": " "
-            },
-            " />;"
-          ]
-        },
         "ядро-атомы-состояние-виджета-widgetstatus-v1--загрузка": {
           "id": "ядро-атомы-состояние-виджета-widgetstatus-v1--загрузка",
           "name": "Загрузка",
