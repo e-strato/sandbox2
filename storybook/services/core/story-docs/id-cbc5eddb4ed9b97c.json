@@ -1,0 +1,408 @@
+{
+  "components": {
+    "движок-турнир-format-bracket-v3": {
+      "id": "движок-турнир-format-bracket-v3",
+      "name": "FormatBracket",
+      "path": "./src/engine/tournament/FormatBracket/v3/FormatBracket.stories.tsx",
+      "import": "import { FormatBracket } from './FormatBracket';\nimport { SeriesLinkProvider } from '@/tournament/formats/series-link';",
+      "stories": {
+        "движок-турнир-format-bracket-v3--single": {
+          "id": "движок-турнир-format-bracket-v3--single",
+          "name": "Single Elimination · матч за 3-е место",
+          "snippet": "const Single = () => <FormatBracket sheet={of('slam9')} full />;",
+          "template": [
+            "const Single = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('slam9')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "full",
+              "text": " full",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet",
+                "full"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--double": {
+          "id": "движок-турнир-format-bracket-v3--double",
+          "name": "Double Elimination",
+          "snippet": "const Double = () => <FormatBracket sheet={of('ti-final')} full />;",
+          "template": [
+            "const Double = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('ti-final')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "full",
+              "text": " full",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet",
+                "full"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--lower-start": {
+          "id": "движок-турнир-format-bracket-v3--lower-start",
+          "name": "Старт с нижней сетки · идёт",
+          "snippet": "const LowerStart = () => <FormatBracket sheet={of('low-start')} />;",
+          "template": [
+            "const LowerStart = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('low-start')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--gsl": {
+          "id": "движок-турнир-format-bracket-v3--gsl",
+          "name": "GSL-группа",
+          "snippet": "const Gsl = () => <FormatBracket sheet={gsl()} />;",
+          "template": [
+            "const Gsl = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={gsl()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `gsl` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--gauntlet": {
+          "id": "движок-турнир-format-bracket-v3--gauntlet",
+          "name": "Gauntlet",
+          "snippet": "const Gauntlet = () => <FormatBracket sheet={of('lpl-finals')} stack />;",
+          "template": [
+            "const Gauntlet = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('lpl-finals')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stack",
+              "text": " stack",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet",
+                "stack"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--waiting": {
+          "id": "движок-турнир-format-bracket-v3--waiting",
+          "name": "Ждём жеребьёвку",
+          "snippet": "const Waiting = () => <FormatBracket sheet={of('slam9', { play: 'wait' })} />;",
+          "template": [
+            "const Waiting = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('slam9', { play: 'wait' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--choosing": {
+          "id": "движок-турнир-format-bracket-v3--choosing",
+          "name": "Выбирают соперника",
+          "snippet": "const Choosing = () => (\n  <FormatBracket sheet={of('ti-final', { play: 'choose' })} />\n);",
+          "template": [
+            "const Choosing = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('ti-final', { play: 'choose' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--confirming": {
+          "id": "движок-турнир-format-bracket-v3--confirming",
+          "name": "Итог проверяют",
+          "snippet": "const Confirming = () => (\n  <FormatBracket sheet={of('slam9', { play: 'confirm' })} />\n);",
+          "template": [
+            "const Confirming = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('slam9', { play: 'confirm' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--postponed": {
+          "id": "движок-турнир-format-bracket-v3--postponed",
+          "name": "Перенос",
+          "snippet": "const Postponed = () => (\n  <FormatBracket sheet={of('slam9', { play: 'postponed' })} />\n);",
+          "template": [
+            "const Postponed = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('slam9', { play: 'postponed' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--cancelled": {
+          "id": "движок-турнир-format-bracket-v3--cancelled",
+          "name": "Отмена",
+          "snippet": "const Cancelled = () => (\n  <FormatBracket sheet={of('slam9', { play: 'cancelled' })} />\n);",
+          "template": [
+            "const Cancelled = () => (\n  <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('slam9', { play: 'cancelled' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--forfeit": {
+          "id": "движок-турнир-format-bracket-v3--forfeit",
+          "name": "Техническая победа",
+          "snippet": "const Forfeit = () => <FormatBracket sheet={of('slam9', { play: 'ff' })} />;",
+          "template": [
+            "const Forfeit = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('slam9', { play: 'ff' })}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--phone": {
+          "id": "движок-турнир-format-bracket-v3--phone",
+          "name": "Телефон · раунды переключателем",
+          "snippet": "const Phone = () => <FormatBracket sheet={of('ti-final')} />;",
+          "template": [
+            "const Phone = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "sheet",
+              "text": " sheet={of('ti-final')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "sheet"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--skeleton": {
+          "id": "движок-турнир-format-bracket-v3--skeleton",
+          "name": "Каркас · посев известен",
+          "snippet": "const Skeleton = () => <FormatBracket full />;",
+          "template": [
+            "const Skeleton = () => <FormatBracket",
+            {
+              "kind": "attr",
+              "arg": "full",
+              "text": " full",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "full"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...blank('slam9')` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--skeleton-double": {
+          "id": "движок-турнир-format-bracket-v3--skeleton-double",
+          "name": "Каркас · две сетки, посев после Swiss",
+          "snippet": "const SkeletonDouble = () => <FormatBracket />;",
+          "template": [
+            "const SkeletonDouble = () => <FormatBracket",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: blank('ti-final')` could not be resolved statically."
+        },
+        "движок-турнир-format-bracket-v3--skeleton-phone": {
+          "id": "движок-турнир-format-bracket-v3--skeleton-phone",
+          "name": "Каркас · телефон",
+          "snippet": "const SkeletonPhone = () => <FormatBracket />;",
+          "template": [
+            "const SkeletonPhone = () => <FormatBracket",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: blank('slam9')` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,1 +1,0 @@
-import{j as s}from"./iframe-YqKBWp4O.js";import{E as r}from"./EmptyState-bxWRJZIs.js";function n({title:t,hint:i,action:m}){return s.jsxs("section",{className:"match-missing",children:[s.jsx(r,{size:"lg",title:t,hint:i}),m]})}export{n as M};

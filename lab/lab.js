@@ -33,14 +33,16 @@
   // ——— реестр лаб — тот же файл, что читает песочница
   const ts = PUB ? '' : await fetch('api/registry', { cache: 'no-store' }).then((r) => r.text()).catch(() => null)
   if (!PUB && !ts) return (document.body.innerHTML = '<p style="padding:32px">Не открылся реестр лаб — песочница не отвечает?</p>')
-  const LABS = PUB ? PUB.labs : new Function('return ' + ts.slice(ts.indexOf('[', ts.indexOf('=', ts.indexOf('export const РАЗБОРЫ')))))()
+  const parse = (t) => new Function('return ' + t.slice(t.indexOf('[', t.indexOf('=', t.indexOf('export const РАЗБОРЫ')))))()
+  const LABS = PUB ? PUB.labs : parse(ts)
   const ORDER = PUB ? Object.fromEntries(PUB.groups.map(([g], i) => [g, i])) : { 'на выбор': 0, 'открыт': 1, 'бэклог': 2, 'решён': 3 }
-  const SORTED = [...LABS].sort((a, b) => ORDER[a.статус] - ORDER[b.статус])
+  const sorted = () => [...LABS].sort((a, b) => ORDER[a.статус] - ORDER[b.статус]), SORTED = sorted()
   const fromHash = () => LABS.find((x) => x.id === decodeURIComponent(location.hash.slice(5))) || null
 
   // ——— состояние
   const S = { lab: null, ver: null, dev: 'desk', key: null, cm: false, draw: true, sync: ld('sync', true), showOld: false, comments: [], rejected: [], archived: [] }
   let main = null, pending = null, thumbs = [], loadId = 0
+  let feed = []; const dots = new Set()   // «Обновилось»: строки { lab, file, kind: new | re | lab } и жёлтые точки '<лаба>/<файл>'
   const all = () => [...S.lab.варианты.map((v) => ({ ...v, src: v.src || FILES + `${S.lab.id}/${v.файл}` })), ...S.archived]
   const live = () => all().filter((v) => !v.old && !S.rejected.includes(v.файл))
   const olds = () => [...all().filter((v) => !v.old && S.rejected.includes(v.файл)), ...S.archived]
@@ -93,7 +95,7 @@
   function mountMain() {
     if (S.cm && $$('#tool [aria-pressed=true]')[0]?.dataset.t === 'freeze') setTool('draw')
     const v = ver(); cv.innerHTML = ''; main = null; if (!v) return
-    const fr = main = frame(v.src, S.dev); cv.append(fr.holder); fr.fit(...inner(cv))
+    const fr = main = frame(v.src, S.dev); cv.append(fr.holder); fr.fit(...inner(cv)); seenVer(S.lab.id, v.файл)
     fr.f.addEventListener('load', () => { if (main !== fr) return; if (PUB && v.axes) shim(fr, v); wire(fr) })
   }
   // у страниц продукта своего window.LAB нет — состояния (?state=…) из blocks.ts даём осями: смена — перезагрузка кадра с новым параметром
@@ -356,6 +358,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
 <div class="ix-f"><span class="ix-ic${ok ? ' ok' : ''}">${I(ok ? 'check' : 'animated_images')}</span><div><b>${esc(x.название)}</b><span>${ok && x.выбор ? 'Решено: ' + esc(x.выбор.что || x.выбор.файл) : many(n)}</span></div></div></button>` }).join('') || '<p class="mu">Ничего не нашлось</p>'}</div>`
     // одна вкладка (Стенд: только «На выбор») — переключатель не нужен (дирижёр 17.12)
     if ($('#index .seg')) segSlider($('#index .seg'))
+    marks()
     $$('.ix-c').forEach((b) => (b.onclick = () => EMBED ? parent.postMessage({ laba2: 'open', id: b.dataset.id }, '*') : loadLab(LABS.find((x) => x.id === b.dataset.id))))
     $$('#index .seg button').forEach((b) => (b.onclick = () => { ixSeg = b.dataset.g; sv('ix', ixSeg); index() }))
     const inp = $('.ix-q input'); inp.oninput = () => { ixQ = inp.value; const p = inp.selectionStart; index(); const n = $('.ix-q input'); n.focus(); n.setSelectionRange(p, p) }
@@ -396,7 +399,8 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
       fr.f.addEventListener('load', () => { if (S.sync) apply(LAB(fr), snap(LAB(main))); setTimeout(() => fr.holder.classList.add('ready'), 1500) })
       thumbs.push(fr); b.onclick = () => setVer(v.файл)
     }
-    live().forEach((v) => add(v))
+    film.add = add
+    live().forEach((v) => add(v)); marks()
     if (S.showOld && olds().length) { el.insertAdjacentHTML('beforeend', '<div class="fsep">Старые варианты</div>'); olds().forEach((v) => add(v, true)) }
   }
   function syncThumbs() { if (!S.sync || !main) return; const sn = snap(LAB(main)); thumbs.forEach((t) => { try { apply(LAB(t), sn) } catch (e) {} }) }
@@ -588,6 +592,95 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   $('#sync').onclick = () => { S.sync = !S.sync; sv('sync', S.sync); syncThumbs(); ui() }
   $('#old').onclick = () => { S.showOld = !S.showOld; film(); ui() }
   $('#zip').onclick = () => toast('«Снять варианты · ZIP» — пока в песочнице')
+
+  // ——— «Обновилось» внизу левой колонки (дирижёр 22.12, лаба lab-updates v3): агент собрал новое — говорим что, сами ничего не перезагружаем.
+  // Раз в 3 с сверяем реестр и отпечатки файлов; строка — одна на лабу, висит, пока не открыли. Завершённые лабы не следим.
+  // На Стенде (PUB) и в одноразовой вкладке комментариев (ONCE) выключено.
+  function seenVer(id, file) { if (feed.some((f) => f.lab === id && f.file === file)) { feed = feed.filter((f) => f.lab !== id || f.file !== file); feedDraw() } if (dots.delete(id + '/' + file)) marks() }
+  function marks() {
+    const labs = new Set([...dots].map((k) => k.slice(0, k.indexOf('/'))))
+    $$('.fv').forEach((c) => c.classList.toggle('upd', !!S.lab && dots.has(S.lab.id + '/' + c.dataset.v)))
+    $('#back').classList.toggle('upd', [...labs].some((id) => id !== S.lab?.id))
+    $$('.ix-c').forEach((c) => c.classList.toggle('upd', labs.has(c.dataset.id)))
+    $$('#index .seg button').forEach((b) => b.classList.toggle('upd', LABS.some((l) => labs.has(l.id) && l.статус === b.dataset.g)))
+  }
+  function feedDraw() {
+    const el = $('#feed'); el.hidden = !feed.length
+    el.innerHTML = '<div class="h"><span>Обновилось</span><button type="button" class="lnk">Скрыть всё</button></div>' + feed.map((f, i) => {
+      const l = LABS.find((x) => x.id === f.lab), v = l?.варианты.find((x) => x.файл === f.file), here = f.lab === S.lab?.id, on = here && f.file === S.ver
+      const what = on ? 'На экране · Обновить' : here ? (f.kind === 'new' ? 'Эта лаба · Новая версия' : 'Эта лаба · Пересобрана') : (f.kind === 'lab' ? 'Новая лаба · ' : 'Другая лаба · ') + (v?.имя || '')
+      const name = here ? v?.имя : l?.название
+      const isIn = !f.shown; f.shown = true
+      return `<button type="button" class="r${isIn ? ' in' : ''}" data-i="${i}" title="${esc(name)} — ${esc(what)}"><i></i><span><b>${esc(name)}</b><em>${esc(what)}</em></span>${I(on ? 'refresh' : 'chevron_right')}</button>` }).join('')
+    $('.lnk', el).onclick = () => { feed = []; feedDraw() }
+    $$('.r', el).forEach((b) => (b.onclick = () => openUpd(feed[+b.dataset.i])))
+  }
+  function openUpd(f) {
+    if (f.lab !== S.lab?.id) {
+      if (EMBED) { feed = feed.filter((x) => x !== f); dots.delete(f.lab + '/' + f.file); feedDraw(); marks(); return parent.postMessage({ laba2: 'open', id: f.lab }, '*') }
+      loadLab(LABS.find((x) => x.id === f.lab)); if (all().some((v) => v.файл === f.file)) setVer(f.file)
+      return
+    }
+    // миниатюра этой версии — тоже свежая
+    const th = thumbs.find((t) => t.src === FILES + `${f.lab}/${f.file}`); if (th?.f.src) th.f.src = th.src
+    if (f.file !== S.ver) return setVer(f.file)
+    // та же версия: перечитываем на месте, настройки и прокрутка остаются
+    const sn = snap(LAB(main)); let y = 0; try { y = main.f.contentWindow.scrollY } catch (e) {}
+    mountMain(); ui()
+    const fr = main; fr.f.addEventListener('load', () => { apply(LAB(fr), sn); ui(); setTimeout(() => { try { fr.f.contentWindow.scrollTo(0, y) } catch (e) {} }, 300) }, { once: true })
+  }
+  function report(lab, file, kind) {
+    const was = feed.find((f) => f.lab === lab)
+    if (was && kind === 're' && was.kind !== 're') return   // новую ещё не открыл, а её пересобрали — строка уже есть
+    if (was) dots.delete(lab + '/' + was.file)
+    feed = [{ lab, file, kind }, ...feed.filter((f) => f.lab !== lab)]; dots.add(lab + '/' + file)
+  }
+  // реестр поменялся: новые и снятые версии, статусы, названия — на месте, без перерисовки того, что на экране
+  function takeRegistry(next) {
+    const cur = S.lab, gone = cur && ver()
+    LABS.splice(0, LABS.length, ...next); SORTED.splice(0, SORTED.length, ...sorted())
+    feed = feed.filter((f) => LABS.some((l) => l.id === f.lab && l.варианты.some((v) => v.файл === f.file)))
+    ;[...dots].forEach((k) => { if (!LABS.some((l) => l.варианты.some((v) => l.id + '/' + v.файл === k))) dots.delete(k) })
+    if (!cur) { if (document.activeElement?.type !== 'search') index(); return }
+    const now = LABS.find((l) => l.id === cur.id); if (!now) return
+    S.lab = now
+    if (gone && !gone.old && !now.варианты.some((v) => v.файл === gone.файл)) S.archived.unshift({ ...gone, old: true })   // сняли ту, что на экране, — остаётся до переключения
+    const want = live().map((v) => v.файл), have = $$('.fv:not(.old)').map((b) => b.dataset.v)
+    $$('.fv:not(.old)').forEach((b) => { if (!want.includes(b.dataset.v) && b.dataset.v !== S.ver) { const t = thumbs.find((x) => x.th === $('.th', b)); if (t) { t.ro.disconnect(); seen.unobserve(t.th); thumbs = thumbs.filter((x) => x !== t) } b.remove() } })
+    live().filter((v) => !have.includes(v.файл)).forEach((v) => {
+      film.add(v); const b = $('#film').lastElementChild, after = want.slice(want.indexOf(v.файл) + 1).map((f) => $$('.fv').find((x) => x.dataset.v === f)).find(Boolean)
+      if (after) after.before(b); else { const sep = $('#film .fsep'); if (sep) sep.before(b) }
+    })
+    $('#title').textContent = now.название; ui()
+  }
+  if (!PUB && !ONCE) {
+    let regText = ts, state = null, prev = '', busy = false
+    const poll = async () => {
+      if (busy || document.hidden) return
+      busy = true
+      try {
+        const get = (u) => fetch(u, { cache: 'no-store' }).then((r) => { if (!r.ok) throw 0; return r })
+        const reg = await get('api/registry').then((r) => r.text()), next = parse(reg), watch = next.filter((l) => l.статус !== 'решён')
+        const now = await get('api/state?ids=' + encodeURIComponent(watch.map((l) => l.id).join(','))).then((r) => r.json())
+        const sig = reg + JSON.stringify(now)
+        if (!state) { state = now; prev = sig; return }
+        if (sig !== prev) { prev = sig; return }   // ещё пишут — ждём, пока два раза подряд одинаково
+        const before = new Map(LABS.map((l) => [l.id, l])), old = state; state = now
+        if (reg !== regText) { regText = reg; takeRegistry(next) }
+        for (const l of watch) {
+          const was = before.get(l.id), ready = l.варианты.filter((v) => now[l.id + '/' + v.файл])
+          if (was && was.статус === 'решён') continue   // только вернули в работу — отпечатков до этого не было
+          const key = (v) => l.id + '/' + v.файл, fresh = ready.filter((v) => !old[key(v)] || (was && !was.варианты.some((x) => x.файл === v.файл)))
+          if (fresh.length) { report(l.id, fresh[0].файл, was && was.варианты.length ? 'new' : 'lab'); continue }
+          const re = ready.filter((v) => old[key(v)] !== now[key(v)])
+          if (re.length) report(l.id, (re.find((v) => l.id === S.lab?.id && v.файл === S.ver) || re[0]).файл, 're')
+        }
+        feedDraw(); marks()
+      } catch (e) { /* сервер перезапускается или реестр дописывают — в следующий раз */ } finally { busy = false }
+    }
+    poll(); setInterval(poll, 3000); document.addEventListener('visibilitychange', poll)
+    new MutationObserver(() => { if (feed.length) feedDraw() }).observe($('#vname'), { childList: true })   // сменили лабу или вариант — подписи «Эта / Другая лаба» заново
+  }
 
   loadLab(fromHash())
   // пришли из песочницы по «Комментировать»: тот же вариант и устройство — и сразу режим комментариев

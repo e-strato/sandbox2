@@ -1,0 +1,1 @@
+import{j as i}from"./Segment-BsP7-7iD.js";import"./surface-D7fqwr_f.js";function o({tier:t,fill:r=!0,size:e="md"}){return i.jsxs("span",{className:["tier-tag",`tier-tag--${t}`,r&&"tier-tag--fill",e==="sm"&&"tier-tag--sm"].filter(Boolean).join(" "),children:["Tier ",t]})}export{o as T};

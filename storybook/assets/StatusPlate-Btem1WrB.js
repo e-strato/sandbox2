@@ -1,0 +1,1 @@
+import{j as t}from"./iframe-gKzhBdFx.js";function l({children:s,start:a,end:e,on:r=!0}){return t.jsxs("div",{className:"status-plate2"+(r?" is-on":""),role:"status","aria-live":"polite",children:[a,t.jsx("b",{className:"status-plate2__text",children:s}),e]})}export{l as S};

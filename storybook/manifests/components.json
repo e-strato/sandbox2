@@ -889,17 +889,6 @@
         "$ref": "../services/core/story-docs/id-742d3549c18a4d3c.json#/components/движок-турнир-обложка-tourcover-v1"
       }
     },
-    "движок-турнир-сетка-плей-офф-bracket-v5": {
-      "id": "движок-турнир-сетка-плей-офф-bracket-v5",
-      "name": "Bracket",
-      "description": "Сетка плей-офф v2 — буквы матчей и «откуда упала» (лаба bracket v9, дирижёр 18.11). Double elimination на 8 команд, из единой базы (голосовое 16.11, 26-12). Universe Ep. 7 — сыгран целиком, TI 2026 — идёт: полуфинал ВС в эфире, дальше пар ещё нет.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-f79fcfa63f0662ed.json#/components/движок-турнир-сетка-плей-офф-bracket-v5"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-f79fcfa63f0662ed.json#/components/движок-турнир-сетка-плей-офф-bracket-v5"
-      }
-    },
     "движок-турнир-статистика-героев-herostats-v4": {
       "id": "движок-турнир-статистика-героев-herostats-v4",
       "name": "HeroStats",
@@ -944,15 +933,15 @@
         "$ref": "../services/core/story-docs/id-ee88c55972c52b72.json#/components/движок-турнир-участники-roster-v5"
       }
     },
-    "движок-турнир-format-bracket-v2": {
-      "id": "движок-турнир-format-bracket-v2",
+    "движок-турнир-format-bracket-v3": {
+      "id": "движок-турнир-format-bracket-v3",
       "name": "FormatBracket",
-      "description": "Сетка любого формата v2: куда ведёт победа и поражение, посев, состояния матча; наведение на команду подсвечивает её путь. Данные — турниры по форматам.",
+      "description": "Сетка любого формата v3: под парой — куда уходит проигравший (красная линия), победитель — только если его путь не видно линией; каркас — пока команд нет. Посев, состояния матча; наведение на команду подсвечивает её путь. Данные — турниры по форматам.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-cac5ec484fd9bb0f.json#/components/движок-турнир-format-bracket-v2"
+        "$ref": "../services/core/docgen/id-cbc5eddb4ed9b97c.json#/components/движок-турнир-format-bracket-v3"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-cac5ec484fd9bb0f.json#/components/движок-турнир-format-bracket-v2"
+        "$ref": "../services/core/story-docs/id-cbc5eddb4ed9b97c.json#/components/движок-турнир-format-bracket-v3"
       }
     },
     "движок-турнир-format-groups-v1": {
@@ -1258,15 +1247,15 @@
         "$ref": "../services/core/story-docs/id-45d6b4f8e5de3209.json#/components/движок-страницы-match-lol-v4"
       }
     },
-    "движок-страницы-tournament-v12": {
-      "id": "движок-страницы-tournament-v12",
+    "движок-страницы-tournament-v13": {
+      "id": "движок-страницы-tournament-v13",
       "name": "TournamentPage",
-      "description": "Страница турнира v12 целиком: турниры базы (Ep. 7, TI) и турниры по форматам — Dota 2, LoL, CS2. Группы и плей-офф — двумя настройками. Окно — 1440.",
+      "description": "Страница турнира v13 целиком: турниры базы (Ep. 7, TI) и турниры по форматам — Dota 2, LoL, CS2. Группы и плей-офф — двумя настройками. Окно — 1440.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-a335bc6780807b7e.json#/components/движок-страницы-tournament-v12"
+        "$ref": "../services/core/docgen/id-a235bad481807d11.json#/components/движок-страницы-tournament-v13"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-a335bc6780807b7e.json#/components/движок-страницы-tournament-v12"
+        "$ref": "../services/core/story-docs/id-a235bad481807d11.json#/components/движок-страницы-tournament-v13"
       }
     },
     "движок-герой-в-мете-турнира-herometa-v1": {
@@ -3113,6 +3102,17 @@
         "$ref": "../services/core/story-docs/id-5aba0c2e41316303.json#/components/архив-движок-страницы-tournament-v11"
       }
     },
+    "архив-движок-страницы-tournament-v12": {
+      "id": "архив-движок-страницы-tournament-v12",
+      "name": "TournamentPage",
+      "description": "Страница турнира v12 целиком: турниры базы (Ep. 7, TI) и турниры по форматам — Dota 2, LoL, CS2. Группы и плей-офф — двумя настройками. Окно — 1440.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-59ba0a9b42316496.json#/components/архив-движок-страницы-tournament-v12"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-59ba0a9b42316496.json#/components/архив-движок-страницы-tournament-v12"
+      }
+    },
     "архив-движок-турнир-бегущая-строка-ticker-v1": {
       "id": "архив-движок-турнир-бегущая-строка-ticker-v1",
       "name": "Ticker",
@@ -3177,6 +3177,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-9775f3fd13b5c0e2.json#/components/архив-движок-турнир-сетка-плей-офф-bracket-v4"
+      }
+    },
+    "архив-движок-турнир-сетка-плей-офф-bracket-v5": {
+      "id": "архив-движок-турнир-сетка-плей-офф-bracket-v5",
+      "name": "Bracket",
+      "description": "Сетка плей-офф v2 — буквы матчей и «откуда упала» (лаба bracket v9, дирижёр 18.11). Double elimination на 8 команд, из единой базы (голосовое 16.11, 26-12). Universe Ep. 7 — сыгран целиком, TI 2026 — идёт: полуфинал ВС в эфире, дальше пар ещё нет.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-9675f26a14b5c275.json#/components/архив-движок-турнир-сетка-плей-офф-bracket-v5"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-9675f26a14b5c275.json#/components/архив-движок-турнир-сетка-плей-офф-bracket-v5"
       }
     },
     "архив-движок-турнир-статистика-героев-herostats-v2": {
@@ -3264,6 +3275,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-6c4ea08d8d1139da.json#/components/архив-движок-турнир-format-bracket-v1"
+      }
+    },
+    "архив-движок-турнир-format-bracket-v2": {
+      "id": "архив-движок-турнир-format-bracket-v2",
+      "name": "FormatBracket",
+      "description": "Сетка любого формата v2: куда ведёт победа и поражение, посев, состояния матча; наведение на команду подсвечивает её путь. Данные — турниры по форматам.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-694e9bd48c113847.json#/components/архив-движок-турнир-format-bracket-v2"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-694e9bd48c113847.json#/components/архив-движок-турнир-format-bracket-v2"
       }
     },
     "архив-движок-турнир-tournament-stages-v1": {

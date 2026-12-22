@@ -1,0 +1,215 @@
+{
+  "components": {
+    "движок-турнир-format-bracket-v3": {
+      "id": "движок-турнир-format-bracket-v3",
+      "path": "./src/engine/tournament/FormatBracket/v3/FormatBracket.stories.tsx",
+      "name": "FormatBracket",
+      "description": "Сетка любого формата v3: под парой — куда уходит проигравший (красная линия), победитель — только если его путь не видно линией; каркас — пока команд нет. Посев, состояния матча; наведение на команду подсвечивает её путь. Данные — турниры по форматам.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormatBracket",
+        "exportName": "FormatBracket",
+        "filePath": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx",
+        "props": {
+          "sheet": {
+            "name": "sheet",
+            "required": true,
+            "type": {
+              "name": "Sheet"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+              }
+            ]
+          },
+          "stack": {
+            "name": "stack",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+              }
+            ]
+          },
+          "banner": {
+            "name": "banner",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+              }
+            ]
+          },
+          "full": {
+            "name": "full",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "кнопка «На весь экран»",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+              }
+            ]
+          },
+          "blank": {
+            "name": "blank",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+              }
+            ]
+          },
+          "matchHref": {
+            "name": "matchHref",
+            "required": false,
+            "type": {
+              "name": "(id: string) => string | undefined"
+            },
+            "description": "пара ведёт на страницу матча, а не в окно серии; нет адреса — пара не ссылка",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatBracketProps",
+              "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournament/FormatBracket/v3/FormatBracket.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "sheet": {
+          "name": "sheet",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Sheet"
+          },
+          "table": {
+            "type": {
+              "summary": "Sheet"
+            }
+          }
+        },
+        "stack": {
+          "name": "stack",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "banner": {
+          "name": "banner",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "full": {
+          "name": "full",
+          "description": "кнопка «На весь экран»",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "blank": {
+          "name": "blank",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "matchHref": {
+          "name": "matchHref",
+          "description": "пара ведёт на страницу матча, а не в окно серии; нет адреса — пара не ссылка",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => string | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -156,3 +156,17 @@ body.embed.pub .pn.dock{display:none!important}
 /* превью снимка выделенной области — в окне комментария и в заметке (дирижёр 16.12: «как в Сандбокс два») */
 .comp .pv{display:block;width:100%;max-height:180px;object-fit:contain;border-radius:8px;margin-bottom:8px;background:var(--fill)}.comp .pv[hidden]{display:none}
 .note .shot{display:block;width:100%;max-height:120px;object-fit:contain;border-radius:6px;margin-top:6px;background:var(--fill)}
+
+/* «Обновилось» — уведомления о новых сборках (lab.js, лаба lab-updates v3) */
+:root{--upd:#f5c542}@keyframes updIn{from{opacity:0;translate:0 -8px}}
+/* жёлтая точка — у версии, у «Все лабы», у вкладки и карточки лабы */
+.fv.upd .nm::before,.back.upd::after,.ix-c.upd .ix-f b::before,#index .seg button.upd::after{content:'';display:inline-block;width:8px;height:8px;border-radius:4px;background:var(--upd);vertical-align:1px}
+.fv.upd .nm{color:var(--t)}.fv.upd .nm::before,.ix-c.upd .ix-f b::before{margin-right:6px}.back.upd::after{margin-left:6px}
+/* v3 — лента внизу левой колонки: и эта лаба, и другие */
+.pn.left{display:flex;flex-direction:column}.pn.left>*{flex:none}
+.feed{position:sticky;bottom:0;margin-top:auto;padding:10px;background:var(--panel);border-top:.5px solid var(--line)}.feed[hidden]{display:none}
+.feed .h{display:flex;justify-content:space-between;padding:0 6px 6px;font-weight:600}.feed .h .lnk{color:var(--m);font-weight:400}.feed .h .lnk:hover{color:var(--t)}
+.feed .r{display:flex;align-items:center;gap:8px;width:100%;padding:8px 6px;border:0;border-radius:8px;background:none;color:var(--t);text-align:left;cursor:pointer}.feed .r:hover{background:var(--fill)}.feed .r.in{animation:updIn .4s var(--ease),updGlow 2s}
+.feed .r i{flex:none;width:8px;height:8px;border-radius:4px;background:var(--upd)}.feed .r>span:not(.ms){flex:1;min-width:0}.feed .r b,.feed .r em{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.feed .r b{font-weight:600}.feed .r em{font-style:normal;color:var(--m)}.feed .r .ms{font-size:18px;color:var(--m)}
+@keyframes updGlow{0%,60%{background:rgba(245,197,66,.16)}}
+body.once #feed{display:none}
