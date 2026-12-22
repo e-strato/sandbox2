@@ -1,1 +1,0 @@
-import{j as i}from"./iframe-DYj0NB3x.js";import{t as a}from"./index-CkViOKLj.js";function s({side:t,className:r}){return i.jsx("span",{className:["side-tag","side-tag--"+t,r].filter(Boolean).join(" "),title:a("match:razbor.sideTip."+t),children:a("match:draft."+t)})}export{s as S};

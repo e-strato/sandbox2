@@ -1063,15 +1063,15 @@
         "$ref": "../services/core/story-docs/id-8846cfb9f3842faa.json#/components/движок-расписание-карточка-матча-eventfeed-v2"
       }
     },
-    "движок-расписание-карточка-матча-livecard-v8": {
-      "id": "движок-расписание-карточка-матча-livecard-v8",
+    "движок-расписание-карточка-матча-livecard-v9": {
+      "id": "движок-расписание-карточка-матча-livecard-v9",
       "name": "Demo",
-      "description": "Карточка матча в списке «Матчи». v8 (343, лаба goat-cards v32): пауза — меткой, график виден; состояния справа — на одной сетке и крупнее; значок игры у «Bo3»; CS2 — вето и фото следующей карты",
+      "description": "Карточка матча в списке «Матчи». v9 (358, лаба goat-cards v32): CS2 — график раундов с закупом и причиной, живые, закуп, оружие, лента раундов, итог карты. v8 (343, лаба goat-cards v32): пауза — меткой, график виден; состояния справа — на одной сетке и крупнее; значок игры у «Bo3»; CS2 — вето и фото следующей карты",
       "docgen": {
-        "$ref": "../services/core/docgen/id-735415fb09eeebf2.json#/components/движок-расписание-карточка-матча-livecard-v8"
+        "$ref": "../services/core/docgen/id-725414680aeeed85.json#/components/движок-расписание-карточка-матча-livecard-v9"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-735415fb09eeebf2.json#/components/движок-расписание-карточка-матча-livecard-v8"
+        "$ref": "../services/core/story-docs/id-725414680aeeed85.json#/components/движок-расписание-карточка-матча-livecard-v9"
       }
     },
     "движок-расписание-карточка-матча-minigraph-v3": {
@@ -2600,6 +2600,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-b17b98b658246e33.json#/components/архив-движок-расписание-карточка-матча-livecard-v7"
+      }
+    },
+    "архив-движок-расписание-карточка-матча-livecard-v8": {
+      "id": "архив-движок-расписание-карточка-матча-livecard-v8",
+      "name": "Demo",
+      "description": "Карточка матча в списке «Матчи». v8 (343, лаба goat-cards v32): пауза — меткой, график виден; состояния справа — на одной сетке и крупнее; значок игры у «Bo3»; CS2 — вето и фото следующей карты",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-bc7baa07652482aa.json#/components/архив-движок-расписание-карточка-матча-livecard-v8"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-bc7baa07652482aa.json#/components/архив-движок-расписание-карточка-матча-livecard-v8"
       }
     },
     "архив-движок-расписание-карточка-матча-matchcard-v2": {
