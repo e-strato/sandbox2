@@ -1,0 +1,162 @@
+{
+  "components": {
+    "движок-общие-gameswitch-v1": {
+      "id": "движок-общие-gameswitch-v1",
+      "path": "./src/engine/common/GameSwitch/v1/GameSwitch.stories.tsx",
+      "name": "Demo",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GameSwitch",
+        "exportName": "GameSwitch",
+        "filePath": "src/engine/common/GameSwitch/v1/GameSwitch.tsx",
+        "props": {
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"cs2\" | \"dota2\" | \"lol\"",
+              "value": [
+                {
+                  "value": "\"cs2\""
+                },
+                {
+                  "value": "\"dota2\""
+                },
+                {
+                  "value": "\"lol\""
+                }
+              ],
+              "declared": "G"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GameSwitchProps",
+              "fileName": "src/engine/common/GameSwitch/v1/GameSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/GameSwitch/v1/GameSwitch.tsx"
+              }
+            ]
+          },
+          "onGame": {
+            "name": "onGame",
+            "required": true,
+            "type": {
+              "name": "(g: G) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GameSwitchProps",
+              "fileName": "src/engine/common/GameSwitch/v1/GameSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/GameSwitch/v1/GameSwitch.tsx"
+              }
+            ]
+          },
+          "games": {
+            "name": "games",
+            "required": true,
+            "type": {
+              "name": "readonly G[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"cs2\" | \"dota2\" | \"lol\"",
+                "value": [
+                  {
+                    "value": "\"cs2\""
+                  },
+                  {
+                    "value": "\"dota2\""
+                  },
+                  {
+                    "value": "\"lol\""
+                  }
+                ],
+                "declared": "G"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GameSwitchProps",
+              "fileName": "src/engine/common/GameSwitch/v1/GameSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/GameSwitch/v1/GameSwitch.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "G extends ListGame"
+      },
+      "argTypes": {
+        "game": {
+          "name": "game",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"cs2\" | \"dota2\" | \"lol\"",
+            "name": "enum",
+            "value": [
+              "cs2",
+              "dota2",
+              "lol"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"cs2\" | \"dota2\" | \"lol\""
+            }
+          }
+        },
+        "onGame": {
+          "name": "onGame",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(g: G) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(g: G) => void"
+            }
+          }
+        },
+        "games": {
+          "name": "games",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly G[]",
+            "name": "array",
+            "value": {
+              "raw": "\"cs2\" | \"dota2\" | \"lol\"",
+              "name": "enum",
+              "value": [
+                "cs2",
+                "dota2",
+                "lol"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly G[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

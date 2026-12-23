@@ -217,6 +217,25 @@
               }
             ]
           },
+          "heads": {
+            "name": "heads",
+            "required": false,
+            "type": {
+              "name": "AvatarHeads"
+            },
+            "description": "v14: головы персонажей вместо набора v8 — аватар без фона и рамки, в меню «Визуальные эффекты»",
+            "defaultValue": null,
+            "parent": {
+              "name": "SiteHeaderProps",
+              "fileName": "src/engine/common/SiteHeader/v10/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v10/Menu.tsx"
+              }
+            ]
+          },
           "onProfile": {
             "name": "onProfile",
             "required": false,
@@ -411,6 +430,20 @@
           "table": {
             "type": {
               "summary": "() => void"
+            }
+          }
+        },
+        "heads": {
+          "name": "heads",
+          "description": "v14: головы персонажей вместо набора v8 — аватар без фона и рамки, в меню «Визуальные эффекты»",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AvatarHeads"
+          },
+          "table": {
+            "type": {
+              "summary": "AvatarHeads"
             }
           }
         },

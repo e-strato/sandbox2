@@ -1,0 +1,265 @@
+{
+  "components": {
+    "движок-lol-gold-graph-goldgraph-v2": {
+      "id": "движок-lol-gold-graph-goldgraph-v2",
+      "name": "GoldGraph",
+      "path": "./src/engine/lol/GoldGraph/v2/GoldGraph.stories.tsx",
+      "import": "import { GoldGraph } from './GoldGraph';\nimport { teamsOf } from '@/engine/lol/model';\nimport { lolExample } from '@/data/fixtures/lol-match';",
+      "stories": {
+        "движок-lol-gold-graph-goldgraph-v2--live": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--live",
+          "name": "Live",
+          "snippet": "const Live = () => <GoldGraph game={L.games[1]} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Live = () => <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={L.games[1]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--moment": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--moment",
+          "name": "Moment",
+          "snippet": "const Moment = () => (\n  <GoldGraph game={L.games[1]} teams={teamsOf(L.series)} at={900} />\n);",
+          "template": [
+            "const Moment = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={L.games[1]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "at",
+              "text": " at={900}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "at"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--paused": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--paused",
+          "name": "Paused",
+          "snippet": "const Paused = () => (\n  <GoldGraph game={lolExample('pause').games[1]} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const Paused = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={lolExample('pause').games[1]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--offline": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--offline",
+          "name": "Offline",
+          "snippet": "const Offline = () => (\n  <GoldGraph\n    game={L.games[1]}\n    teams={teamsOf(L.series)}\n    link={{ kind: 'nodata', age: 300 }}\n  />\n);",
+          "template": [
+            "const Offline = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={L.games[1]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": "\n    link={{ kind: 'nodata', age: 300 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "link"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--delayed": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--delayed",
+          "name": "Delayed",
+          "snippet": "const Delayed = () => (\n  <GoldGraph\n    game={L.games[1]}\n    teams={teamsOf(L.series)}\n    link={{ kind: 'delay', age: 40 }}\n  />\n);",
+          "template": [
+            "const Delayed = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={L.games[1]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": "\n    link={{ kind: 'delay', age: 40 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "link"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--finished": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <GoldGraph game={F.games[2]} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const Finished = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={F.games[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `F`, `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--no-gold": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--no-gold",
+          "name": "No Gold",
+          "snippet": "const NoGold = () => (\n  <GoldGraph game={{ ...L.games[1], points: null }} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const NoGold = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={{ ...L.games[1], points: null }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...L.games[1]`, `L` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

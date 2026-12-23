@@ -1,0 +1,439 @@
+{
+  "components": {
+    "движок-страницы-match-lol-v5": {
+      "id": "движок-страницы-match-lol-v5",
+      "name": "MatchLolPage",
+      "path": "./src/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx",
+      "import": "import { MatchLolPage } from './MatchLolPage';\nimport { lolExample } from '@/data/fixtures/lol-match';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-страницы-match-lol-v5--live": {
+          "id": "движок-страницы-match-lol-v5--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Live = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...at('live')` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v5--draft-window": {
+          "id": "движок-страницы-match-lol-v5--draft-window",
+          "name": "Draft Window",
+          "snippet": "const DraftWindow = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const DraftWindow = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«Драфт» справа свёрнут: раскрыли, «Открыть полностью» — окно",
+          "warning": "Incomplete snippet: `...at('live')` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v5--about-tournament": {
+          "id": "движок-страницы-match-lol-v5--about-tournament",
+          "name": "About Tournament",
+          "snippet": "const AboutTournament = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const AboutTournament = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«О турнире» в шапке",
+          "warning": "Incomplete snippet: `...at('live')` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v5--paused": {
+          "id": "движок-страницы-match-lol-v5--paused",
+          "name": "Paused",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (18:25)\n> 18 | export const Paused: S = at('pause')\n     |                          ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--offline": {
+          "id": "движок-страницы-match-lol-v5--offline",
+          "name": "Offline",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (19:26)\n> 19 | export const Offline: S = at('offline')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--awaiting": {
+          "id": "движок-страницы-match-lol-v5--awaiting",
+          "name": "Awaiting",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (20:27)\n> 20 | export const Awaiting: S = at('await')\n     |                            ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--between-games": {
+          "id": "движок-страницы-match-lol-v5--between-games",
+          "name": "Between Games",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (21:31)\n> 21 | export const BetweenGames: S = at('between')\n     |                                ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--finished": {
+          "id": "движок-страницы-match-lol-v5--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Finished = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Серия сыграна — открыта последняя игра, прогнозов нет",
+          "warning": "Incomplete snippet: `...at('fin21')` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v5--finished-in-two": {
+          "id": "движок-страницы-match-lol-v5--finished-in-two",
+          "name": "Finished In Two",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (24:32)\n> 24 | export const FinishedInTwo: S = at('fin20')\n     |                                 ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--overview": {
+          "id": "движок-страницы-match-lol-v5--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    mapId=\"overview\"\n  />\n);",
+          "template": [
+            "const Overview = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mapId",
+              "text": "\n    mapId=\"overview\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange",
+                "mapId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-match-lol-v5--before-match": {
+          "id": "движок-страницы-match-lol-v5--before-match",
+          "name": "Before Match",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (26:30)\n> 26 | export const BeforeMatch: S = at('pre')\n     |                               ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--start-delay": {
+          "id": "движок-страницы-match-lol-v5--start-delay",
+          "name": "Start Delay",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (27:29)\n> 27 | export const StartDelay: S = at('delay')\n     |                              ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--postponed": {
+          "id": "движок-страницы-match-lol-v5--postponed",
+          "name": "Postponed",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (28:28)\n> 28 | export const Postponed: S = at('postponed')\n     |                             ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--cancelled": {
+          "id": "движок-страницы-match-lol-v5--cancelled",
+          "name": "Cancelled",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (29:28)\n> 29 | export const Cancelled: S = at('cancel')\n     |                             ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--first-draft": {
+          "id": "движок-страницы-match-lol-v5--first-draft",
+          "name": "First Draft",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (30:29)\n> 30 | export const FirstDraft: S = at('draft1')\n     |                              ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--second-draft": {
+          "id": "движок-страницы-match-lol-v5--second-draft",
+          "name": "Second Draft",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (31:30)\n> 31 | export const SecondDraft: S = at('draft')\n     |                               ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--loading": {
+          "id": "движок-страницы-match-lol-v5--loading",
+          "name": "Loading",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (32:26)\n> 32 | export const Loading: S = at('loading')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--third-draft": {
+          "id": "движок-страницы-match-lol-v5--third-draft",
+          "name": "Third Draft",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (33:29)\n> 33 | export const ThirdDraft: S = at('draft3')\n     |                              ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--waiting-start": {
+          "id": "движок-страницы-match-lol-v5--waiting-start",
+          "name": "Waiting Start",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (34:31)\n> 34 | export const WaitingStart: S = at('waiting')\n     |                                ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--replacement": {
+          "id": "движок-страницы-match-lol-v5--replacement",
+          "name": "Replacement",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (35:30)\n> 35 | export const Replacement: S = at('subMatch')\n     |                               ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--stand-in": {
+          "id": "движок-страницы-match-lol-v5--stand-in",
+          "name": "Stand In",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (36:26)\n> 36 | export const StandIn: S = at('subTour')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--forfeit": {
+          "id": "движок-страницы-match-lol-v5--forfeit",
+          "name": "Forfeit",
+          "snippet": "const Forfeit = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Forfeit = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Техпоражение и отмена — без прогнозов и правой колонки",
+          "warning": "Incomplete snippet: `...at('forfeit')` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v5--delayed": {
+          "id": "движок-страницы-match-lol-v5--delayed",
+          "name": "Delayed",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx: (39:26)\n> 39 | export const Delayed: S = at('stale')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-lol-v5--phone": {
+          "id": "движок-страницы-match-lol-v5--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...at('live')` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

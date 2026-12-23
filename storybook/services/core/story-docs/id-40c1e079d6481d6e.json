@@ -1,0 +1,55 @@
+{
+  "components": {
+    "движок-общие-tournament-filter-v2": {
+      "id": "движок-общие-tournament-filter-v2",
+      "name": "Demo",
+      "path": "./src/engine/common/TourFilter/v2/TourFilter.stories.tsx",
+      "import": "import { GamesFilter } from '@/engine/common/GamesFilter';\nimport { Segment } from '@/atoms/Segment';\nimport { TourFilter } from './TourFilter';",
+      "stories": {
+        "движок-общие-tournament-filter-v2--all": {
+          "id": "движок-общие-tournament-filter-v2--all",
+          "name": "All",
+          "snippet": "const All = () => <Demo />;",
+          "template": [
+            "const All = () => <Demo",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-tournament-filter-v2--picked": {
+          "id": "движок-общие-tournament-filter-v2--picked",
+          "name": "Series picked",
+          "snippet": "const Picked = () => <Demo start={['PGL', 'p10']} />;",
+          "template": [
+            "const Picked = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": " start={['PGL', 'p10']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "start"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

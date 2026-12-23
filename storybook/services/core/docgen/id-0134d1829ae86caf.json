@@ -1,0 +1,85 @@
+{
+  "components": {
+    "архив-движок-lol-teams-lolteams-v1": {
+      "id": "архив-движок-lol-teams-lolteams-v1",
+      "path": "./src/engine/lol/LolTeams/v1/LolTeams.stories.tsx",
+      "name": "LolTeams",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LolTeams",
+        "exportName": "LolTeams",
+        "filePath": "src/engine/lol/LolTeams/v1/LolTeams.tsx",
+        "props": {
+          "series": {
+            "name": "series",
+            "required": true,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolTeamsProps",
+              "fileName": "src/engine/lol/LolTeams/v1/LolTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolTeams/v1/LolTeams.tsx"
+              }
+            ]
+          },
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "LolGame"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolTeamsProps",
+              "fileName": "src/engine/lol/LolTeams/v1/LolTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolTeams/v1/LolTeams.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "series": {
+          "name": "series",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        },
+        "game": {
+          "name": "game",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LolGame"
+          },
+          "table": {
+            "type": {
+              "summary": "LolGame"
+            }
+          }
+        }
+      }
+    }
+  }
+}

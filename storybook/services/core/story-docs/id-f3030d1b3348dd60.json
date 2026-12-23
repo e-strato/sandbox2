@@ -1,0 +1,468 @@
+{
+  "components": {
+    "движок-страницы-match-cs2-v88": {
+      "id": "движок-страницы-match-cs2-v88",
+      "name": "MatchCsPage",
+      "path": "./src/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx",
+      "import": "import { MatchCsPage } from './MatchCsPage';\nimport { csExample } from '@/data/fixtures/cs2-match';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-страницы-match-cs2-v88--live": {
+          "id": "движок-страницы-match-cs2-v88--live",
+          "name": "Live",
+          "snippet": "const Live = function Live(a) { return <MatchCsPage {...a} match={useCsExample('live')} /> };",
+          "template": [
+            "const Live = function Live(a) { return <MatchCsPage {...a} match={useCsExample('live')} /> };"
+          ]
+        },
+        "движок-страницы-match-cs2-v88--about-tournament": {
+          "id": "движок-страницы-match-cs2-v88--about-tournament",
+          "name": "About Tournament",
+          "snippet": "const AboutTournament = () => (\n  <MatchCsPage\n    match={csExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const AboutTournament = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={csExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«О турнире» в шапке",
+          "warning": "Incomplete snippet: `...at('live')` could not be resolved statically."
+        },
+        "движок-страницы-match-cs2-v88--prediction-kept": {
+          "id": "движок-страницы-match-cs2-v88--prediction-kept",
+          "name": "Prediction Kept",
+          "snippet": "const PredictionKept = () => (\n  <MatchCsPage\n    match={csExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const PredictionKept = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={csExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Ответ в прогнозах остаётся, когда открыли другую карту"
+        },
+        "движок-страницы-match-cs2-v88--quick-switch": {
+          "id": "движок-страницы-match-cs2-v88--quick-switch",
+          "name": "Quick Switch",
+          "snippet": "const QuickSwitch = () => (\n  <MatchCsPage\n    match={csExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    mapId=\"cs-map-2\"\n  />\n);",
+          "template": [
+            "const QuickSwitch = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={csExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mapId",
+              "text": "\n    mapId=\"cs-map-2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange",
+                "mapId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Ответили и сразу открыли другую карту — вопрос о ней на месте (ревью 21.12)"
+        },
+        "движок-страницы-match-cs2-v88--pistol-round": {
+          "id": "движок-страницы-match-cs2-v88--pistol-round",
+          "name": "Pistol Round",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (25:30)\n> 25 | export const PistolRound: S = at('pistol')\n     |                               ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--halftime": {
+          "id": "движок-страницы-match-cs2-v88--halftime",
+          "name": "Halftime",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (26:27)\n> 26 | export const Halftime: S = at('half')\n     |                            ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--tactical-pause": {
+          "id": "движок-страницы-match-cs2-v88--tactical-pause",
+          "name": "Tactical Pause",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (27:32)\n> 27 | export const TacticalPause: S = at('tactical')\n     |                                 ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--overtime": {
+          "id": "движок-страницы-match-cs2-v88--overtime",
+          "name": "Overtime",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (28:27)\n> 28 | export const Overtime: S = at('ot')\n     |                            ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--offline": {
+          "id": "движок-страницы-match-cs2-v88--offline",
+          "name": "Offline",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (29:26)\n> 29 | export const Offline: S = at('offline')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--between-maps": {
+          "id": "движок-страницы-match-cs2-v88--between-maps",
+          "name": "Between Maps",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (30:30)\n> 30 | export const BetweenMaps: S = at('between')\n     |                               ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--finished": {
+          "id": "движок-страницы-match-cs2-v88--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <MatchCsPage\n    match={csExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Finished = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={csExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...at('fin21')` could not be resolved statically."
+        },
+        "движок-страницы-match-cs2-v88--finished-in-two": {
+          "id": "движок-страницы-match-cs2-v88--finished-in-two",
+          "name": "Finished In Two",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (32:32)\n> 32 | export const FinishedInTwo: S = at('fin20')\n     |                                 ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--overview": {
+          "id": "движок-страницы-match-cs2-v88--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <MatchCsPage\n    match={csExample('fin21')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    mapId=\"overview\"\n  />\n);",
+          "template": [
+            "const Overview = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={csExample('fin21')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mapId",
+              "text": "\n    mapId=\"overview\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange",
+                "mapId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-match-cs2-v88--before-match": {
+          "id": "движок-страницы-match-cs2-v88--before-match",
+          "name": "Before Match",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (34:30)\n> 34 | export const BeforeMatch: S = at('pre')\n     |                               ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--start-delay": {
+          "id": "движок-страницы-match-cs2-v88--start-delay",
+          "name": "Start Delay",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (35:29)\n> 35 | export const StartDelay: S = at('delay')\n     |                              ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--postponed": {
+          "id": "движок-страницы-match-cs2-v88--postponed",
+          "name": "Postponed",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (36:28)\n> 36 | export const Postponed: S = at('postponed')\n     |                             ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--cancelled": {
+          "id": "движок-страницы-match-cs2-v88--cancelled",
+          "name": "Cancelled",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (37:28)\n> 37 | export const Cancelled: S = at('cancel')\n     |                             ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--veto-bo-3": {
+          "id": "движок-страницы-match-cs2-v88--veto-bo-3",
+          "name": "Veto Bo 3",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (38:26)\n> 38 | export const VetoBo3: S = at('veto')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--veto-bo-1": {
+          "id": "движок-страницы-match-cs2-v88--veto-bo-1",
+          "name": "Veto Bo 1",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (39:26)\n> 39 | export const VetoBo1: S = at('veto1')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--veto-bo-5": {
+          "id": "движок-страницы-match-cs2-v88--veto-bo-5",
+          "name": "Veto Bo 5",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (40:26)\n> 40 | export const VetoBo5: S = at('veto5')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--maps-selected": {
+          "id": "движок-страницы-match-cs2-v88--maps-selected",
+          "name": "Maps Selected",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (41:31)\n> 41 | export const MapsSelected: S = at('intro')\n     |                                ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--waiting-start": {
+          "id": "движок-страницы-match-cs2-v88--waiting-start",
+          "name": "Waiting Start",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (42:31)\n> 42 | export const WaitingStart: S = at('waiting')\n     |                                ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--replacement": {
+          "id": "движок-страницы-match-cs2-v88--replacement",
+          "name": "Replacement",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (43:30)\n> 43 | export const Replacement: S = at('subMatch')\n     |                               ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--stand-in": {
+          "id": "движок-страницы-match-cs2-v88--stand-in",
+          "name": "Stand In",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (44:26)\n> 44 | export const StandIn: S = at('subTour')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--forfeit": {
+          "id": "движок-страницы-match-cs2-v88--forfeit",
+          "name": "Forfeit",
+          "snippet": "const Forfeit = () => (\n  <MatchCsPage\n    match={csExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Forfeit = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={csExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Техпоражение и отмена — без прогнозов и правой колонки",
+          "warning": "Incomplete snippet: `...at('forfeit')` could not be resolved statically."
+        },
+        "движок-страницы-match-cs2-v88--delayed": {
+          "id": "движок-страницы-match-cs2-v88--delayed",
+          "name": "Delayed",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v88/MatchCsPage.stories.tsx: (47:26)\n> 47 | export const Delayed: S = at('stale')\n     |                           ^"
+          }
+        },
+        "движок-страницы-match-cs2-v88--phone": {
+          "id": "движок-страницы-match-cs2-v88--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <MatchCsPage\n    match={csExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={csExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...at('live')` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

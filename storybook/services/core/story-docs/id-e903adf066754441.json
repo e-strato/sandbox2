@@ -1,0 +1,37 @@
+{
+  "components": {
+    "ядро-components-searchinput-v1": {
+      "id": "ядро-components-searchinput-v1",
+      "name": "SearchInput",
+      "path": "./src/atoms/SearchInput/v1/SearchInput.stories.tsx",
+      "import": "import { SearchInput } from './SearchInput';",
+      "stories": {
+        "ядро-components-searchinput-v1--empty": {
+          "id": "ядро-components-searchinput-v1--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <Demo />;",
+          "template": [
+            "const Empty = () => <Demo />;"
+          ]
+        },
+        "ядро-components-searchinput-v1--filled": {
+          "id": "ядро-components-searchinput-v1--filled",
+          "name": "Filled",
+          "snippet": "const Filled = () => <Demo start=\"Lina\" />;",
+          "template": [
+            "const Filled = () => <Demo start=\"Lina\" />;"
+          ]
+        },
+        "ядро-components-searchinput-v1--typing": {
+          "id": "ядро-components-searchinput-v1--typing",
+          "name": "Typing",
+          "snippet": "const Typing = () => <Demo />;",
+          "template": [
+            "const Typing = () => <Demo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

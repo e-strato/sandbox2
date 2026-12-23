@@ -1,0 +1,1 @@
+import{j as a}from"./iframe-D7zn2t5F.js";import{a as i}from"./Icon-D6o9Nhbv.js";function u({value:s,onChange:t,placeholder:e,className:r}){return a.jsxs("label",{className:"search-input"+(r?" "+r:""),children:[a.jsx(i,{name:"search",size:16}),a.jsx("input",{type:"search",value:s,onChange:n=>t(n.target.value),placeholder:e,"aria-label":e})]})}export{u as S};

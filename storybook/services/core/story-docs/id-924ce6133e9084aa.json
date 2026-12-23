@@ -1,0 +1,250 @@
+{
+  "components": {
+    "движок-матч-карта-команды-mapnums-v1": {
+      "id": "движок-матч-карта-команды-mapnums-v1",
+      "name": "MapNums",
+      "path": "./src/engine/match/MapNums/v1/MapNums.stories.tsx",
+      "import": "import { MapNums } from './MapNums';",
+      "stories": {
+        "движок-матч-карта-команды-mapnums-v1--dota-2": {
+          "id": "движок-матч-карта-команды-mapnums-v1--dota-2",
+          "name": "Dota 2",
+          "snippet": "const Dota2 = () => (\n  <MapNums game=\"dota2\" gold={[72400, 81000]} kills={[8, 17]} />\n);",
+          "template": [
+            "const Dota2 = () => (\n  <MapNums",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"dota2\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": " gold={[72400, 81000]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kills",
+              "text": " kills={[8, 17]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "gold",
+                "kills"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-карта-команды-mapnums-v1--cs-2": {
+          "id": "движок-матч-карта-команды-mapnums-v1--cs-2",
+          "name": "Cs 2",
+          "snippet": "const Cs2 = () => <MapNums game=\"cs2\" gold={[22900, 16100]} kills={[65, 45]} />;",
+          "template": [
+            "const Cs2 = () => <MapNums",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"cs2\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": " gold={[22900, 16100]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kills",
+              "text": " kills={[65, 45]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "gold",
+                "kills"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapnums-v1--lol": {
+          "id": "движок-матч-карта-команды-mapnums-v1--lol",
+          "name": "Lol",
+          "snippet": "const Lol = () => <MapNums game=\"lol\" gold={[43200, 41800]} kills={[8, 11]} />;",
+          "template": [
+            "const Lol = () => <MapNums",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"lol\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": " gold={[43200, 41800]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kills",
+              "text": " kills={[8, 11]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "gold",
+                "kills"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapnums-v1--even": {
+          "id": "движок-матч-карта-команды-mapnums-v1--even",
+          "name": "Even",
+          "snippet": "const Even = () => (\n  <MapNums game=\"dota2\" gold={[50000, 50020]} kills={[9, 9]} />\n);",
+          "template": [
+            "const Even = () => (\n  <MapNums",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"dota2\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": " gold={[50000, 50020]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kills",
+              "text": " kills={[9, 9]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "gold",
+                "kills"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Поровну — чисел у золота нет"
+        },
+        "движок-матч-карта-команды-mapnums-v1--unknown": {
+          "id": "движок-матч-карта-команды-mapnums-v1--unknown",
+          "name": "Unknown",
+          "snippet": "const Unknown = () => (\n  <MapNums game=\"dota2\" gold={[null, null]} kills={[null, null]} />\n);",
+          "template": [
+            "const Unknown = () => (\n  <MapNums",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"dota2\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": " gold={[null, null]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kills",
+              "text": " kills={[null, null]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "gold",
+                "kills"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Источник не дал — прочерки, а не нули"
+        },
+        "движок-матч-карта-команды-mapnums-v1--half-known": {
+          "id": "движок-матч-карта-команды-mapnums-v1--half-known",
+          "name": "Half Known",
+          "snippet": "const HalfKnown = () => (\n  <MapNums game=\"dota2\" gold={[43200, null]} kills={[null, 5]} />\n);",
+          "template": [
+            "const HalfKnown = () => (\n  <MapNums",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game=\"dota2\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gold",
+              "text": " gold={[43200, null]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kills",
+              "text": " kills={[null, 5]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "gold",
+                "kills"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Известны убийства одной команды — никто не ведёт"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

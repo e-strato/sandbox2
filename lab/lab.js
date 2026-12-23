@@ -35,8 +35,15 @@
   if (!PUB && !ts) return (document.body.innerHTML = '<p style="padding:32px">Не открылся реестр лаб — песочница не отвечает?</p>')
   const parse = (t) => new Function('return ' + t.slice(t.indexOf('[', t.indexOf('=', t.indexOf('export const РАЗБОРЫ')))))()
   const LABS = PUB ? PUB.labs : parse(ts)
-  const ORDER = PUB ? Object.fromEntries(PUB.groups.map(([g], i) => [g, i])) : { 'на выбор': 0, 'открыт': 1, 'бэклог': 2, 'решён': 3 }
-  const sorted = () => [...LABS].sort((a, b) => ORDER[a.статус] - ORDER[b.статус]), SORTED = sorted()
+  const ORDER = PUB ? Object.fromEntries(PUB.groups.map(([g], i) => [g, i])) : { 'на выбор': 0, 'открыт': 1, 'ждёт сверки': 2, 'бэклог': 3, 'решён': 4 }
+  // порядок (дирижёр 23.12): «Завершены» — по времени закрытия, последняя первой; остальные вкладки — по букве агента в начале названия: (A), (B)…, дальше Codex и прочие.
+  // Стенд для начальника (PUB) — как в его списке
+  let closedAt = PUB ? {} : await fetch('api/closed', { cache: 'no-store' }).then((r) => r.json()).catch(() => ({}))
+  const letter = (l) => { const m = /^\((?:Claude-)?([A-ZА-Я])\)/.exec(l.название); return m ? 'ABCE'['АВСЕ'.indexOf(m[1])] || m[1] : '~' + (/^\(([^)]*)\)/.exec(l.название)?.[1] || '~') }
+  const byRule = (a, b) => PUB || a.статус !== b.статус ? 0 : a.статус === 'решён' ? (closedAt[b.id] || '').localeCompare(closedAt[a.id] || '') : letter(a) < letter(b) ? -1 : letter(a) > letter(b) ? 1 : 0
+  // номера задач лабы (дирижёр 23.12: «в лабе помечать задачу») — из поля «пункты»: «задача 409», «задачи 398, 404», «385-23»; на Стенде для начальника не показываем
+  const nums = (l) => { if (PUB) return ''; const t = l.пункты || '', N = new Set(); for (const m of t.matchAll(/(?:задач[а-я]*|^)\s*(\d{3}(?:-\d{1,2})?(?:(?:,\s*|\s+и\s+)\d{3}(?:-\d{1,2})?(?!\d))*)(?!\d)/gi)) for (const x of m[1].matchAll(/(\d{3})(?:-\d{1,2})?/g)) N.add(x[1]); for (const m of t.matchAll(/(?<![\w–-])([1-9]\d\d)-\d{1,2}(?![\d-])/g)) N.add(m[1]); return [...N].join(', ') }
+  const sorted = () => [...LABS].sort((a, b) => ORDER[a.статус] - ORDER[b.статус] || byRule(a, b)), SORTED = sorted()
   const fromHash = () => LABS.find((x) => x.id === decodeURIComponent(location.hash.slice(5))) || null
 
   // ——— состояние
@@ -348,13 +355,13 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   function index() {
     S.lab = null; B.classList.add('index'); mode(false); cv.innerHTML = ''; main = null; dropThumbs(); composer(null)
     if (location.hash) history.replaceState(null, '', location.pathname)
-    const q = ixQ.trim().toLowerCase(), L = SORTED.filter((x) => x.статус === ixSeg && (!q || (x.название + ' ' + x.задача).toLowerCase().includes(q)))
-    const G = PUB ? PUB.groups : [['на выбор', 'Стенд'], ['открыт', 'Открыты'], ['бэклог', 'Бэклог'], ['решён', 'Завершены']]
+    const q = ixQ.trim().toLowerCase(), L = SORTED.filter((x) => x.статус === ixSeg && (!q || (nums(x) + ' ' + x.название + ' ' + x.задача).toLowerCase().includes(q)))
+    const G = PUB ? PUB.groups : [['на выбор', 'Стенд'], ['открыт', 'Открыты'], ['ждёт сверки', 'Ждут сверки'], ['бэклог', 'Бэклог'], ['решён', 'Завершены']]
     $('#index').innerHTML = `<header class="ix-h"><h1>${PUB ? esc(PUB.title) : 'Лаборатория'}</h1>${G.length > 1 ? `<div class="seg">${G.map(([g, t]) => `<button type="button" data-g="${g}" aria-pressed="${g === ixSeg}">${t}<span>${LABS.filter((x) => x.статус === g).length}</span></button>`).join('')}<i></i></div>` : ''}
 <label class="ix-q">${I('search')}<input type="search" placeholder="Поиск по лабам" value="${esc(ixQ)}"></label></header>
 <div class="ix-grid">${L.map((x) => { const ok = x.статус === 'решён', n = x.варианты.length
       return `<button type="button" class="ix-c" data-id="${esc(x.id)}"><div class="ix-cv"><div class="ix-pg" style="background:radial-gradient(70% 90% at 15% 10%,hsl(${tone(x.id)} 70% 45% / .35),transparent 70%),#17171b">
-<div class="ix-t">${esc(x.название)}</div><div><div class="ix-cn">${many(n)}</div><div class="ix-ch">${x.варианты.slice(0, 4).map((v) => `<span>${esc(v.имя)}</span>`).join('')}</div></div></div>${x.лента ? `<span class="ix-rib">${esc(x.лента)}</span>` : ''}</div>
+<div class="ix-t">${esc(x.название)}</div><div class="ix-b"><span class="ix-cn">${many(n)}</span>${nums(x) ? `<span class="ix-n" title="Номер задачи">${nums(x)}</span>` : ''}</div></div>${x.лента ? `<span class="ix-rib${{ 'Принято': ' is-ok', 'Заблокирована': ' is-wait' }[x.лента] || ''}">${esc(x.лента)}</span>` : ''}</div>
 <div class="ix-f"><span class="ix-ic${ok ? ' ok' : ''}">${I(ok ? 'check' : 'animated_images')}</span><div><b>${esc(x.название)}</b><span>${ok && x.выбор ? 'Решено: ' + esc(x.выбор.что || x.выбор.файл) : many(n)}</span></div></div></button>` }).join('') || '<p class="mu">Ничего не нашлось</p>'}</div>`
     // одна вкладка (Стенд: только «На выбор») — переключатель не нужен (дирижёр 17.12)
     if ($('#index .seg')) segSlider($('#index .seg'))
@@ -439,7 +446,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   function ui() {
     if (!S.lab) return
     const k = open(), v = ver(), lab = S.lab
-    $('#tags').innerHTML = `${lab.лента ? `<span class="tag rib">${I('flag')}${esc(lab.лента)}</span>` : ''}<span class="tag">${esc(PUB ? (PUB.groups.find(([g]) => g === lab.статус) || [, lab.статус])[1] : lab.статус)}</span>`
+    $('#tags').innerHTML = `${nums(lab) ? `<span class="tag">Задача ${nums(lab)}</span>` : ''}${lab.лента ? `<span class="tag rib${{ 'Принято': ' is-ok', 'Заблокирована': ' is-wait' }[lab.лента] || ''}">${I('flag')}${esc(lab.лента)}</span>` : ''}<span class="tag">${esc(PUB ? (PUB.groups.find(([g]) => g === lab.статус) || [, lab.статус])[1] : lab.статус)}</span>`
     clamp($('#task'), lab.задача || '')
     $('#vname').innerHTML = v ? esc(v.имя) + (chosen(v) ? `<span class="tag pick">${I('check')}Выбран</span>` : '') + (v.old ? '<span class="tag">снят</span>' : '') : 'Нет вариантов'
     clamp($('#vnote'), v ? v.заметка || '' : '')
@@ -666,7 +673,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
         if (!state) { state = now; prev = sig; return }
         if (sig !== prev) { prev = sig; return }   // ещё пишут — ждём, пока два раза подряд одинаково
         const before = new Map(LABS.map((l) => [l.id, l])), old = state; state = now
-        if (reg !== regText) { regText = reg; takeRegistry(next) }
+        if (reg !== regText) { regText = reg; closedAt = await get('api/closed').then((r) => r.json()).catch(() => closedAt); takeRegistry(next) }
         for (const l of watch) {
           const was = before.get(l.id), ready = l.варианты.filter((v) => now[l.id + '/' + v.файл])
           if (was && was.статус === 'решён') continue   // только вернули в работу — отпечатков до этого не было

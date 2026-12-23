@@ -327,7 +327,7 @@
             "type": {
               "name": "number"
             },
-            "description": "Игрок: позиция 1–5 — какая голова персонажа без фото",
+            "description": "Игрок: позиция 1–5 — с Avatar v4 на вид не влияет",
             "defaultValue": null,
             "parent": {
               "name": "EntityTagProps",
@@ -575,7 +575,7 @@
         },
         "pos": {
           "name": "pos",
-          "description": "Игрок: позиция 1–5 — какая голова персонажа без фото",
+          "description": "Игрок: позиция 1–5 — с Avatar v4 на вид не влияет",
           "type": {
             "required": false,
             "name": "number"

@@ -1,0 +1,149 @@
+{
+  "components": {
+    "ядро-components-searchinput-v1": {
+      "id": "ядро-components-searchinput-v1",
+      "path": "./src/atoms/SearchInput/v1/SearchInput.stories.tsx",
+      "name": "SearchInput",
+      "description": "Поле поиска в шапке виджета: печатаешь — список фильтруется на месте. Поиск по сайту, который открывается по клику, — SearchField.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SearchInput",
+        "exportName": "SearchInput",
+        "filePath": "src/atoms/SearchInput/v1/SearchInput.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchInputProps",
+              "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(v: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchInputProps",
+              "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchInputProps",
+              "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchInputProps",
+              "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SearchInput/v1/SearchInput.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(v: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: string) => void"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

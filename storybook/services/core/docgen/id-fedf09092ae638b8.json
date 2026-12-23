@@ -1,0 +1,206 @@
+{
+  "components": {
+    "движок-страницы-errorpage-v1": {
+      "id": "движок-страницы-errorpage-v1",
+      "path": "./src/engine/pages/Error/v1/ErrorPage.stories.tsx",
+      "name": "ErrorPage",
+      "description": "Страница ошибки: восемь случаев, у каждого своя сценка (411, лаба error-pages v8)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ErrorPage",
+        "exportName": "ErrorPage",
+        "filePath": "src/engine/pages/Error/v1/ErrorPage.tsx",
+        "props": {
+          "kind": {
+            "name": "kind",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"crash\" | \"hero\" | \"match\" | \"page\" | \"player\" | \"team\" | \"tour\" | \"work\"",
+              "value": [
+                {
+                  "value": "\"crash\""
+                },
+                {
+                  "value": "\"hero\""
+                },
+                {
+                  "value": "\"match\""
+                },
+                {
+                  "value": "\"page\""
+                },
+                {
+                  "value": "\"player\""
+                },
+                {
+                  "value": "\"team\""
+                },
+                {
+                  "value": "\"tour\""
+                },
+                {
+                  "value": "\"work\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorPageProps",
+              "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Куда ведёт кнопка: матчи, турниры, команды… У crash и work кнопка «Обновить», адрес не нужен",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorPageProps",
+              "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+              }
+            ]
+          },
+          "onReload": {
+            "name": "onReload",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Нажали «Обновить»; по умолчанию — перезагрузка страницы",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorPageProps",
+              "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "ErrorPageProps",
+              "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Error/v1/ErrorPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "kind": {
+          "name": "kind",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"crash\" | \"hero\" | \"match\" | \"page\" | \"player\" | \"team\" | \"tour\" | \"work\"",
+            "name": "enum",
+            "value": [
+              "crash",
+              "hero",
+              "match",
+              "page",
+              "player",
+              "team",
+              "tour",
+              "work"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"crash\" | \"hero\" | \"match\" | \"page\" | \"player\" | \"team\" | \"tour\" | \"work\""
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "Куда ведёт кнопка: матчи, турниры, команды… У crash и work кнопка «Обновить», адрес не нужен",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onReload": {
+          "name": "onReload",
+          "description": "Нажали «Обновить»; по умолчанию — перезагрузка страницы",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

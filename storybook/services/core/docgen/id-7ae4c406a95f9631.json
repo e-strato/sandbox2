@@ -97,7 +97,7 @@
             "type": {
               "name": "number"
             },
-            "description": "позиция 1–5 без номера — какая голова персонажа у игрока без фото; нет — по pos",
+            "description": "позиция 1–5 без номера — с Avatar v4 на вид не влияет",
             "defaultValue": null,
             "parent": {
               "name": "PlayerPhotoProps",
@@ -248,7 +248,7 @@
         },
         "role": {
           "name": "role",
-          "description": "позиция 1–5 без номера — какая голова персонажа у игрока без фото; нет — по pos",
+          "description": "позиция 1–5 без номера — с Avatar v4 на вид не влияет",
           "type": {
             "required": false,
             "name": "number"

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "ядро-components-выбор-аватара-avatarpicker-v2": {
+      "id": "ядро-components-выбор-аватара-avatarpicker-v2",
+      "name": "AvatarPicker",
+      "path": "./src/atoms/AvatarPicker/v2/AvatarPicker.stories.tsx",
+      "import": "import { AvatarPicker } from './AvatarPicker';",
+      "stories": {
+        "ядро-components-выбор-аватара-avatarpicker-v2--набор": {
+          "id": "ядро-components-выбор-аватара-avatarpicker-v2--набор",
+          "name": "Characters",
+          "snippet": "const Набор = () => <Demo />;",
+          "template": [
+            "const Набор = () => <Demo />;"
+          ]
+        },
+        "ядро-components-выбор-аватара-avatarpicker-v2--picked": {
+          "id": "ядро-components-выбор-аватара-avatarpicker-v2--picked",
+          "name": "Another one picked",
+          "snippet": "const Picked = () => <Demo />;",
+          "template": [
+            "const Picked = () => <Demo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

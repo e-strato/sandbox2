@@ -1,0 +1,306 @@
+{
+  "components": {
+    "движок-турниры-month-tours-monthtours-v1": {
+      "id": "движок-турниры-month-tours-monthtours-v1",
+      "name": "MonthTours",
+      "path": "./src/engine/tournaments/MonthTours/v1/MonthTours.stories.tsx",
+      "import": "import { MonthTours } from './MonthTours';",
+      "stories": {
+        "движок-турниры-month-tours-monthtours-v1--month": {
+          "id": "движок-турниры-month-tours-monthtours-v1--month",
+          "name": "Live, soon, results",
+          "snippet": "const Month = () => (\n  <MonthTours\n    now=\"2026-08-21\"\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}\n  />\n);",
+          "template": [
+            "const Month = () => (\n  <MonthTours",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now=\"2026-08-21\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "rows",
+                "tourHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        },
+        "движок-турниры-month-tours-monthtours-v1--tier-1": {
+          "id": "движок-турниры-month-tours-monthtours-v1--tier-1",
+          "name": "Tier 1 only",
+          "snippet": "const Tier1 = () => (\n  <MonthTours\n    now=\"2026-08-21\"\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}\n  />\n);",
+          "template": [
+            "const Tier1 = () => (\n  <MonthTours",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now=\"2026-08-21\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "rows",
+                "tourHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        },
+        "движок-турниры-month-tours-monthtours-v1--no-tier-1": {
+          "id": "движок-турниры-month-tours-monthtours-v1--no-tier-1",
+          "name": "No Tier 1 this month",
+          "snippet": "const NoTier1 = () => (\n  <MonthTours\n    now=\"2026-12-01\"\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}\n  />\n);",
+          "template": [
+            "const NoTier1 = () => (\n  <MonthTours",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now=\"2026-12-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "rows",
+                "tourHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        },
+        "движок-турниры-month-tours-monthtours-v1--no-tours": {
+          "id": "движок-турниры-month-tours-monthtours-v1--no-tours",
+          "name": "No tournaments",
+          "snippet": "const NoTours = () => (\n  <MonthTours\n    now=\"2027-02-10\"\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}\n  />\n);",
+          "template": [
+            "const NoTours = () => (\n  <MonthTours",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now=\"2027-02-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "rows",
+                "tourHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        },
+        "движок-турниры-month-tours-monthtours-v1--loading": {
+          "id": "движок-турниры-month-tours-monthtours-v1--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <MonthTours\n    now=\"2026-08-21\"\n    rows={null}\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}\n  />\n);",
+          "template": [
+            "const Loading = () => (\n  <MonthTours",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now=\"2026-08-21\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "rows",
+                "tourHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-турниры-month-tours-monthtours-v1--folded": {
+          "id": "движок-турниры-month-tours-monthtours-v1--folded",
+          "name": "Phone, folded",
+          "snippet": "const Folded = () => (\n  <MonthTours\n    now=\"2026-08-21\"\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}\n    fold\n  />\n);",
+          "template": [
+            "const Folded = () => (\n  <MonthTours",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now=\"2026-08-21\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fold",
+              "text": "\n    fold",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "rows",
+                "tourHref",
+                "fold"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        },
+        "движок-турниры-month-tours-monthtours-v1--unfolded": {
+          "id": "движок-турниры-month-tours-monthtours-v1--unfolded",
+          "name": "Phone, unfolded",
+          "snippet": "const Unfolded = () => (\n  <MonthTours\n    now=\"2026-08-21\"\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}\n    fold\n  />\n);",
+          "template": [
+            "const Unfolded = () => (\n  <MonthTours",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now=\"2026-08-21\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      tour('dota2', 'The International 2026', '2026-08-13', '2026-08-23', 1), tour('lol', 'LCK Summer 2026', '2026-08-12', '2026-08-31', 2), tour('cs2', 'CS2 Challenger Cup 7', '2026-08-20', '2026-08-21', 3),\n      tour('lol', 'LEC Summer 2026 Finals', '2026-08-29', '2026-09-07', 1), tour('cs2', 'CS2 Open Qualifier 12', '2026-08-22', '2026-08-26', 4),\n      tour('dota2', 'EPL Masters 1', '2026-07-26', '2026-08-12', 2), tour('dota2', 'IESF World Esports Championship 2026', '2026-12-15', '2027-01-08', 2)]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x) => (x.tier === 1 ? '#' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fold",
+              "text": "\n    fold",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "rows",
+                "tourHref",
+                "fold"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `tour` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

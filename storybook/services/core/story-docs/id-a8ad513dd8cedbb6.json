@@ -55,6 +55,39 @@
             },
             " />;"
           ]
+        },
+        "ядро-атомы-сторона-карты-sidetag-v1--своёназвание": {
+          "id": "ядро-атомы-сторона-карты-sidetag-v1--своёназвание",
+          "name": "Своё название",
+          "snippet": "const СвоёНазвание = () => <SideTag side=\"radiant\" label=\"Blue\" />;",
+          "template": [
+            "const СвоёНазвание = () => <SideTag",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"radiant\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Blue\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Своё название стороны — LoL"
         }
       }
     }

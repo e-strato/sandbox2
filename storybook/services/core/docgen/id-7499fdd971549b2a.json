@@ -1,0 +1,118 @@
+{
+  "components": {
+    "движок-cs2-teams-csteams-v2": {
+      "id": "движок-cs2-teams-csteams-v2",
+      "path": "./src/engine/cs2/CsTeams/v2/CsTeams.stories.tsx",
+      "name": "CsTeams",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CsTeams",
+        "exportName": "CsTeams",
+        "filePath": "src/engine/cs2/CsTeams/v2/CsTeams.tsx",
+        "props": {
+          "map": {
+            "name": "map",
+            "required": true,
+            "type": {
+              "name": "CsMap"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsTeamsProps",
+              "fileName": "src/engine/cs2/CsTeams/v2/CsTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsTeams/v2/CsTeams.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<CsTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsTeamsProps",
+              "fileName": "src/engine/cs2/CsTeams/v2/CsTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsTeams/v2/CsTeams.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "(id: string | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsTeamsProps",
+              "fileName": "src/engine/cs2/CsTeams/v2/CsTeams.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsTeams/v2/CsTeams.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "map": {
+          "name": "map",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsMap"
+          },
+          "table": {
+            "type": {
+              "summary": "CsMap"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<CsTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<CsTeamRef>"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string | null) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "components": {
+    "движок-lol-draft-loldraft-v2": {
+      "id": "движок-lol-draft-loldraft-v2",
+      "name": "LolDraft",
+      "path": "./src/engine/lol/LolDraft/v2/LolDraft.stories.tsx",
+      "import": "import { LolDraft } from './LolDraft';\nimport { teamsOf } from '@/engine/lol/model';\nimport { lolExample } from '@/data/fixtures/lol-match';",
+      "stories": {
+        "движок-lol-draft-loldraft-v2--first-pick": {
+          "id": "движок-lol-draft-loldraft-v2--first-pick",
+          "name": "First Pick",
+          "snippet": "const FirstPick = () => (\n  <LolDraft teams={teamsOf(lolExample('draft').series)} />\n);",
+          "template": [
+            "const FirstPick = () => (\n  <LolDraft",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(lolExample('draft').series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...at('draft')` could not be resolved statically."
+        },
+        "движок-lol-draft-loldraft-v2--banning": {
+          "id": "движок-lol-draft-loldraft-v2--banning",
+          "name": "Banning",
+          "snippet": "const Banning = () => <LolDraft teams={teamsOf(lolExample('draft').series)} />;",
+          "template": [
+            "const Banning = () => <LolDraft",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(lolExample('draft').series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...at('draft')`, `args: at('draft1')` could not be resolved statically."
+        },
+        "движок-lol-draft-loldraft-v2--third": {
+          "id": "движок-lol-draft-loldraft-v2--third",
+          "name": "Third",
+          "snippet": "const Third = () => <LolDraft teams={teamsOf(lolExample('draft').series)} />;",
+          "template": [
+            "const Third = () => <LolDraft",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(lolExample('draft').series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...at('draft')`, `args: at('draft3')` could not be resolved statically."
+        },
+        "движок-lol-draft-loldraft-v2--loading": {
+          "id": "движок-lol-draft-loldraft-v2--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <LolDraft teams={teamsOf(lolExample('draft').series)} />;",
+          "template": [
+            "const Loading = () => <LolDraft",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(lolExample('draft').series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Все 20 ходов сделаны",
+          "warning": "Incomplete snippet: `...at('draft')`, `args: at('loading')` could not be resolved statically."
+        },
+        "движок-lol-draft-loldraft-v2--no-timer": {
+          "id": "движок-lol-draft-loldraft-v2--no-timer",
+          "name": "No Timer",
+          "snippet": "const NoTimer = () => (\n  <LolDraft\n    teams={teamsOf(lolExample('draft').series)}\n    game={{ ...lolExample('draft').games[1], draft: { ...lolExample('draft').games[1].draft, next: { team: 1, act: 'pick', step: 7, left: null } } }}\n  />\n);",
+          "template": [
+            "const NoTimer = () => (\n  <LolDraft",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(lolExample('draft').series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={{ ...lolExample('draft').games[1], draft: { ...lolExample('draft').games[1].draft, next: { team: 1, act: 'pick', step: 7, left: null } } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "game"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...at('draft')`, `...lolExample('draft').games[1]` could not be resolved statically."
+        },
+        "движок-lol-draft-loldraft-v2--first-pick-unknown": {
+          "id": "движок-lol-draft-loldraft-v2--first-pick-unknown",
+          "name": "First Pick Unknown",
+          "snippet": "const FirstPickUnknown = () => (\n  <LolDraft\n    teams={teamsOf(lolExample('draft').series)}\n    game={{ ...lolExample('draft3').games.at(-1)!, firstPick: null }}\n  />\n);",
+          "template": [
+            "const FirstPickUnknown = () => (\n  <LolDraft",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(lolExample('draft').series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={{ ...lolExample('draft3').games.at(-1)!, firstPick: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "game"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Кто ходит первым, источник не сказал: выводим по текущему ходу",
+          "warning": "Incomplete snippet: `...at('draft')`, `...lolExample('draft3').games.at(-1)!` could not be resolved statically."
+        },
+        "движок-lol-draft-loldraft-v2--order-unknown": {
+          "id": "движок-lol-draft-loldraft-v2--order-unknown",
+          "name": "Order Unknown",
+          "snippet": "const OrderUnknown = () => (\n  <LolDraft\n    teams={teamsOf(lolExample('draft').series)}\n    game={{ ...lolExample('loading').games.at(-1)!, firstPick: null }}\n  />\n);",
+          "template": [
+            "const OrderUnknown = () => (\n  <LolDraft",
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(lolExample('draft').series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={{ ...lolExample('loading').games.at(-1)!, firstPick: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "teams",
+                "game"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "…и хода уже нет — порядок неизвестен: без номеров ходов и «±%»",
+          "warning": "Incomplete snippet: `...at('draft')`, `...lolExample('loading').games.at(-1)!` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -29,7 +29,7 @@
           "template": [
             "const NoPhoto = (a) => <Demo {...a} />;"
           ],
-          "description": "Настоящего фото нет — голова персонажа, не аватарка Steam"
+          "description": "Настоящего фото нет — «Эмблема», не аватарка Steam"
         }
       }
     }

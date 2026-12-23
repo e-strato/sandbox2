@@ -52,7 +52,7 @@
             "name": "title",
             "required": true,
             "type": {
-              "name": "string"
+              "name": "ReactNode"
             },
             "description": "",
             "defaultValue": null,
@@ -88,12 +88,31 @@
           },
           "about": {
             "name": "about",
-            "required": true,
+            "required": false,
             "type": {
               "name": "{ k: string; v: string; }[]",
               "element": {
                 "name": "{ k: string; v: string; }"
               }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListPageProps",
+              "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/ListPage/v1/ListPage.tsx"
+              }
+            ]
+          },
+          "right": {
+            "name": "right",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
             },
             "description": "",
             "defaultValue": null,
@@ -226,11 +245,12 @@
           "description": "",
           "type": {
             "required": true,
-            "name": "string"
+            "name": "other",
+            "value": "ReactNode"
           },
           "table": {
             "type": {
-              "summary": "string"
+              "summary": "ReactNode"
             }
           }
         },
@@ -251,7 +271,7 @@
           "name": "about",
           "description": "",
           "type": {
-            "required": true,
+            "required": false,
             "raw": "{ k: string; v: string; }[]",
             "name": "array",
             "value": {
@@ -262,6 +282,20 @@
           "table": {
             "type": {
               "summary": "{ k: string; v: string; }[]"
+            }
+          }
+        },
+        "right": {
+          "name": "right",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
             }
           }
         },

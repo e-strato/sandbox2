@@ -1,0 +1,1 @@
+:root{--lol-blue: var(--c-side-lol-blue);--lol-red: color-mix(in srgb, var(--c-side-lol-red) 85%, var(--c-text))}.lol-side.is-blue{color:var(--lol-blue)}.lol-side.is-red{color:var(--lol-red)}

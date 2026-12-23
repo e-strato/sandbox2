@@ -1,0 +1,119 @@
+{
+  "components": {
+    "движок-lol-side-draft-lolsidedraft-v2": {
+      "id": "движок-lol-side-draft-lolsidedraft-v2",
+      "path": "./src/engine/lol/LolSideDraft/v2/LolSideDraft.stories.tsx",
+      "name": "LolSideDraft",
+      "description": "Как «Драфт» Доты: все чемпионы сеткой, подписи, кнопка окна. Своё — замок у недоступных из прошлых игр (Fearless)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LolSideDraft",
+        "exportName": "LolSideDraft",
+        "filePath": "src/engine/lol/LolSideDraft/v2/LolSideDraft.tsx",
+        "props": {
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "LolGame"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolSideDraftProps",
+              "fileName": "src/engine/lol/LolSideDraft/v2/LolSideDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSideDraft/v2/LolSideDraft.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<LolTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolSideDraftProps",
+              "fileName": "src/engine/lol/LolSideDraft/v2/LolSideDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSideDraft/v2/LolSideDraft.tsx"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolSideDraftProps",
+              "fileName": "src/engine/lol/LolSideDraft/v2/LolSideDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSideDraft/v2/LolSideDraft.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "game": {
+          "name": "game",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LolGame"
+          },
+          "table": {
+            "type": {
+              "summary": "LolGame"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<LolTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<LolTeamRef>"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

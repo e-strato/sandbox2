@@ -1,0 +1,389 @@
+{
+  "components": {
+    "архив-ядро-атомы-аватар-avatar-v5": {
+      "id": "архив-ядро-атомы-аватар-avatar-v5",
+      "name": "Avatar",
+      "path": "./src/atoms/Avatar/v5/Avatar.stories.tsx",
+      "import": "import { Avatar } from './Avatar';\nimport { AVATARS } from '@/engine/common/SiteHeader';",
+      "stories": {
+        "архив-ядро-атомы-аватар-avatar-v5--команда": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--команда",
+          "name": "Команда",
+          "snippet": "const Команда = () => <Avatar kind=\"team\" id=\"Team Spirit\" size={32} />;",
+          "template": [
+            "const Команда = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"team\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"Team Spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--турнир": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--турнир",
+          "name": "Турнир",
+          "snippet": "const Турнир = () => <Avatar kind=\"tour\" id=\"ti-2026\" size={32} />;",
+          "template": [
+            "const Турнир = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"tour\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"ti-2026\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--игрок": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--игрок",
+          "name": "Игрок",
+          "snippet": "const Игрок = () => <Avatar kind=\"player\" id=\"saksa\" size={40} />;",
+          "template": [
+            "const Игрок = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"player\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"saksa\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--герой": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--герой",
+          "name": "Герой",
+          "snippet": "const Герой = () => <Avatar kind=\"hero\" id=\"snapfire\" size={32} />;",
+          "template": [
+            "const Герой = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"hero\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"snapfire\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--пользователь": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--пользователь",
+          "name": "Пользователь",
+          "snippet": "const Пользователь = () => <Avatar src={img('gs-match/img/heroes/snapfire.png')} />;",
+          "template": [
+            "const Пользователь = () => <Avatar src={img('gs-match/img/heroes/snapfire.png')} />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--пользовательбуква": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--пользовательбуква",
+          "name": "Пользователь · буква",
+          "snippet": "const ПользовательБуква = () => <Avatar letter=\"G\" />;",
+          "template": [
+            "const ПользовательБуква = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "letter",
+              "text": " letter=\"G\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "letter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--неткоманды": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--неткоманды",
+          "name": "Team without logo",
+          "snippet": "const НетКоманды = () => <Avatar kind=\"team\" id=\"XYZ\" size={24} />;",
+          "template": [
+            "const НетКоманды = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"team\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"XYZ\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--неттурнира": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--неттурнира",
+          "name": "Нет в базе · турнир (буквы)",
+          "snippet": "const НетТурнира = () => <Avatar kind=\"tour\" id=\"Mad Dogs League\" size={24} />;",
+          "template": [
+            "const НетТурнира = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"tour\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"Mad Dogs League\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={24}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--нетигрока": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--нетигрока",
+          "name": "Игрок без фото",
+          "snippet": "const НетИгрока = () => <Avatar kind=\"player\" id=\"nobody\" size={28} />;",
+          "template": [
+            "const НетИгрока = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"player\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"nobody\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={28}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "kind",
+                "id",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--no-photo-sizes": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--no-photo-sizes",
+          "name": "Player without photo · sizes",
+          "snippet": "const NoPhotoSizes = () => <div style={{ display: 'flex', gap: 'var(--space-12)', alignItems: 'center' }}>{[16, 20, 28, 40, 64].map((s) => <Avatar key={s} kind=\"player\" id=\"\" size={s} />)}</div>;",
+          "template": [
+            "const NoPhotoSizes = () => <div style={{ display: 'flex', gap: 'var(--space-12)', alignItems: 'center' }}>{[16, 20, 28, 40, 64].map((s) => <Avatar key={s} kind=\"player\" id=\"\" size={s} />)}</div>;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--no-logo-sizes": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--no-logo-sizes",
+          "name": "Team without logo · sizes",
+          "snippet": "const NoLogoSizes = () => <div style={{ display: 'flex', gap: 'var(--space-12)', alignItems: 'center' }}>{[14, 16, 24, 40, 64].map((s) => <Avatar key={s} kind=\"team\" id=\"salamit\" size={s} />)}</div>;",
+          "template": [
+            "const NoLogoSizes = () => <div style={{ display: 'flex', gap: 'var(--space-12)', alignItems: 'center' }}>{[14, 16, 24, 40, 64].map((s) => <Avatar key={s} kind=\"team\" id=\"salamit\" size={s} />)}</div>;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--user-head": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--user-head",
+          "name": "User · character head (bare)",
+          "snippet": "const UserHead = () => <Avatar src={AVATARS[0]} size={32} bare alt=\"\" />;",
+          "template": [
+            "const UserHead = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={AVATARS[0]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "bare",
+              "text": " bare",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": " alt=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "bare",
+                "alt"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "архив-ядро-атомы-аватар-avatar-v5--все": {
+          "id": "архив-ядро-атомы-аватар-avatar-v5--все",
+          "name": "Все виды рядом",
+          "snippet": "const Все = () => (\n  <div style={{ display: 'flex', gap: 'var(--space-12)', alignItems: 'center' }}>\n    <Avatar kind=\"team\" id=\"Team Spirit\" size={32} /><Avatar kind=\"tour\" id=\"ti-2026\" size={32} /><Avatar kind=\"player\" id=\"saksa\" size={32} />\n    <Avatar kind=\"hero\" id=\"snapfire\" size={32} /><Avatar letter=\"G\" /><Avatar kind=\"team\" id=\"XYZ\" size={32} /><Avatar kind=\"player\" id=\"nobody\" size={32} />\n  </div>\n);",
+          "template": [
+            "const Все = () => (\n  <div style={{ display: 'flex', gap: 'var(--space-12)', alignItems: 'center' }}>\n    <Avatar kind=\"team\" id=\"Team Spirit\" size={32} /><Avatar kind=\"tour\" id=\"ti-2026\" size={32} /><Avatar kind=\"player\" id=\"saksa\" size={32} />\n    <Avatar kind=\"hero\" id=\"snapfire\" size={32} /><Avatar letter=\"G\" /><Avatar kind=\"team\" id=\"XYZ\" size={32} /><Avatar kind=\"player\" id=\"nobody\" size={32} />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,106 @@
+{
+  "components": {
+    "движок-страницы-герои-v2": {
+      "id": "движок-страницы-герои-v2",
+      "name": "HeroesListPage",
+      "path": "./src/engine/pages/HeroesList/v2/HeroesListPage.stories.tsx",
+      "import": "import { HeroesListPage } from './HeroesListPage';",
+      "stories": {
+        "движок-страницы-герои-v2--dota": {
+          "id": "движок-страницы-герои-v2--dota",
+          "name": "Dota 2",
+          "snippet": "const Dota = () => (\n  <HeroesListPage entityHref={(kind, id) => `#${kind}-${id}`} />\n);",
+          "template": [
+            "const Dota = () => (\n  <HeroesListPage",
+            {
+              "kind": "attr",
+              "arg": "entityHref",
+              "text": " entityHref={(kind, id) => `#${kind}-${id}`}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "entityHref"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-страницы-герои-v2--lol": {
+          "id": "движок-страницы-герои-v2--lol",
+          "name": "LoL",
+          "snippet": "const Lol = () => <HeroesListPage />;",
+          "template": [
+            "const Lol = () => <HeroesListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-герои-v2--table": {
+          "id": "движок-страницы-герои-v2--table",
+          "name": "Table",
+          "snippet": "const Table = () => <HeroesListPage />;",
+          "template": [
+            "const Table = () => <HeroesListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-герои-v2--search": {
+          "id": "движок-страницы-герои-v2--search",
+          "name": "Search",
+          "snippet": "const Search = () => <HeroesListPage />;",
+          "template": [
+            "const Search = () => <HeroesListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-герои-v2--phone": {
+          "id": "движок-страницы-герои-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <HeroesListPage />;",
+          "template": [
+            "const Phone = () => <HeroesListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

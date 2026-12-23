@@ -1,0 +1,277 @@
+{
+  "components": {
+    "движок-страницы-errorpage-v1": {
+      "id": "движок-страницы-errorpage-v1",
+      "name": "ErrorPage",
+      "path": "./src/engine/pages/Error/v1/ErrorPage.stories.tsx",
+      "import": "import { ErrorPage } from './ErrorPage';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-страницы-errorpage-v1--page-not-found": {
+          "id": "движок-страницы-errorpage-v1--page-not-found",
+          "name": "Page not found",
+          "snippet": "const PageNotFound = () => <ErrorPage href=\"#\" kind=\"page\" />;",
+          "template": [
+            "const PageNotFound = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"page\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-errorpage-v1--match-not-found": {
+          "id": "движок-страницы-errorpage-v1--match-not-found",
+          "name": "Match not found",
+          "snippet": "const MatchNotFound = () => <ErrorPage href=\"#\" kind=\"match\" />;",
+          "template": [
+            "const MatchNotFound = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"match\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-errorpage-v1--tournament-not-found": {
+          "id": "движок-страницы-errorpage-v1--tournament-not-found",
+          "name": "Tournament not found",
+          "snippet": "const TournamentNotFound = () => <ErrorPage href=\"#\" kind=\"tour\" />;",
+          "template": [
+            "const TournamentNotFound = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"tour\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-errorpage-v1--team-not-found": {
+          "id": "движок-страницы-errorpage-v1--team-not-found",
+          "name": "Team not found",
+          "snippet": "const TeamNotFound = () => <ErrorPage href=\"#\" kind=\"team\" />;",
+          "template": [
+            "const TeamNotFound = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"team\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-errorpage-v1--player-not-found": {
+          "id": "движок-страницы-errorpage-v1--player-not-found",
+          "name": "Player not found",
+          "snippet": "const PlayerNotFound = () => <ErrorPage href=\"#\" kind=\"player\" />;",
+          "template": [
+            "const PlayerNotFound = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"player\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-errorpage-v1--hero-not-found": {
+          "id": "движок-страницы-errorpage-v1--hero-not-found",
+          "name": "Hero not found",
+          "snippet": "const HeroNotFound = () => <ErrorPage href=\"#\" kind=\"hero\" />;",
+          "template": [
+            "const HeroNotFound = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"hero\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-errorpage-v1--crash": {
+          "id": "движок-страницы-errorpage-v1--crash",
+          "name": "Crash",
+          "snippet": "const Crash = () => <ErrorPage href=\"#\" kind=\"crash\" onReload={fn()} />;",
+          "template": [
+            "const Crash = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"crash\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReload",
+              "text": " onReload={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind",
+                "onReload"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Страница упала — «Обновить»"
+        },
+        "движок-страницы-errorpage-v1--maintenance": {
+          "id": "движок-страницы-errorpage-v1--maintenance",
+          "name": "Maintenance",
+          "snippet": "const Maintenance = () => <ErrorPage href=\"#\" kind=\"work\" />;",
+          "template": [
+            "const Maintenance = () => <ErrorPage",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"work\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "kind"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -39,6 +39,25 @@
               }
             ]
           },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Своё название стороны (LoL: Blue / Red); цвета — через --c-radiant / --c-dire у родителя",
+            "defaultValue": null,
+            "parent": {
+              "name": "SideTagProps",
+              "fileName": "src/atoms/SideTag/v1/SideTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/SideTag/v1/SideTag.tsx"
+              }
+            ]
+          },
           "className": {
             "name": "className",
             "required": false,
@@ -76,6 +95,19 @@
           "table": {
             "type": {
               "summary": "\"radiant\" | \"dire\""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Своё название стороны (LoL: Blue / Red); цвета — через --c-radiant / --c-dire у родителя",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
             }
           }
         },

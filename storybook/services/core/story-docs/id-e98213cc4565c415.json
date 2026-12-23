@@ -1,0 +1,30 @@
+{
+  "components": {
+    "архив-движок-страницы-герои-v1": {
+      "id": "архив-движок-страницы-герои-v1",
+      "name": "HeroesListPage",
+      "path": "./src/engine/pages/HeroesList/v1/HeroesListPage.stories.tsx",
+      "import": "import { HeroesListPage } from './HeroesListPage';",
+      "stories": {
+        "архив-движок-страницы-герои-v1--герои": {
+          "id": "архив-движок-страницы-герои-v1--герои",
+          "name": "Герои",
+          "snippet": "const Герои = () => <HeroesListPage />;",
+          "template": [
+            "const Герои = () => <HeroesListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

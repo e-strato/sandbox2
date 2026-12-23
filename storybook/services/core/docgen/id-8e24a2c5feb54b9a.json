@@ -1,0 +1,85 @@
+{
+  "components": {
+    "архив-движок-lol-side-draft-lolsidedraft-v1": {
+      "id": "архив-движок-lol-side-draft-lolsidedraft-v1",
+      "path": "./src/engine/lol/LolSideDraft/v1/LolSideDraft.stories.tsx",
+      "name": "LolSideDraft",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LolSideDraft",
+        "exportName": "LolSideDraft",
+        "filePath": "src/engine/lol/LolSideDraft/v1/LolSideDraft.tsx",
+        "props": {
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "LolGame"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolSideDraftProps",
+              "fileName": "src/engine/lol/LolSideDraft/v1/LolSideDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSideDraft/v1/LolSideDraft.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<LolTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolSideDraftProps",
+              "fileName": "src/engine/lol/LolSideDraft/v1/LolSideDraft.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSideDraft/v1/LolSideDraft.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "game": {
+          "name": "game",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LolGame"
+          },
+          "table": {
+            "type": {
+              "summary": "LolGame"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<LolTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<LolTeamRef>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

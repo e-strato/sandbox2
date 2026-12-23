@@ -1,0 +1,248 @@
+{
+  "components": {
+    "движок-матч-карта-команды-mapnums-v1": {
+      "id": "движок-матч-карта-команды-mapnums-v1",
+      "path": "./src/engine/match/MapNums/v1/MapNums.stories.tsx",
+      "name": "MapNums",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MapNums",
+        "exportName": "MapNums",
+        "filePath": "src/engine/match/MapNums/v1/MapNums.tsx",
+        "props": {
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"dota2\" | \"cs2\" | \"lol\"",
+              "value": [
+                {
+                  "value": "\"dota2\""
+                },
+                {
+                  "value": "\"cs2\""
+                },
+                {
+                  "value": "\"lol\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNumsProps",
+              "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+              }
+            ]
+          },
+          "gold": {
+            "name": "gold",
+            "required": true,
+            "type": {
+              "name": "Pair"
+            },
+            "description": "золото команд целиком: левая, правая; перевес считаем здесь. null — неизвестно",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNumsProps",
+              "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+              }
+            ]
+          },
+          "kills": {
+            "name": "kills",
+            "required": true,
+            "type": {
+              "name": "Pair"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapNumsProps",
+              "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+              }
+            ]
+          },
+          "nowGold": {
+            "name": "nowGold",
+            "required": false,
+            "type": {
+              "name": "Pair"
+            },
+            "description": "значения «сейчас» — вспышки от них, пока курсор на прошлом моменте",
+            "defaultValue": {
+              "value": "gold"
+            },
+            "parent": {
+              "name": "MapNumsProps",
+              "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+              }
+            ]
+          },
+          "nowKills": {
+            "name": "nowKills",
+            "required": false,
+            "type": {
+              "name": "Pair"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "kills"
+            },
+            "parent": {
+              "name": "MapNumsProps",
+              "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+              }
+            ]
+          },
+          "beat": {
+            "name": "beat",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "карта идёт — вспышки включены",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MapNumsProps",
+              "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapNums/v1/MapNums.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "game": {
+          "name": "game",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"dota2\" | \"cs2\" | \"lol\"",
+            "name": "enum",
+            "value": [
+              "dota2",
+              "cs2",
+              "lol"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dota2\" | \"cs2\" | \"lol\""
+            }
+          }
+        },
+        "gold": {
+          "name": "gold",
+          "description": "золото команд целиком: левая, правая; перевес считаем здесь. null — неизвестно",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Pair"
+          },
+          "table": {
+            "type": {
+              "summary": "Pair"
+            }
+          }
+        },
+        "kills": {
+          "name": "kills",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Pair"
+          },
+          "table": {
+            "type": {
+              "summary": "Pair"
+            }
+          }
+        },
+        "nowGold": {
+          "name": "nowGold",
+          "description": "значения «сейчас» — вспышки от них, пока курсор на прошлом моменте",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Pair"
+          },
+          "table": {
+            "type": {
+              "summary": "Pair"
+            },
+            "defaultValue": {
+              "summary": "gold"
+            }
+          }
+        },
+        "nowKills": {
+          "name": "nowKills",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Pair"
+          },
+          "table": {
+            "type": {
+              "summary": "Pair"
+            },
+            "defaultValue": {
+              "summary": "kills"
+            }
+          }
+        },
+        "beat": {
+          "name": "beat",
+          "description": "карта идёт — вспышки включены",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

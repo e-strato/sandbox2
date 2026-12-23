@@ -1,0 +1,63 @@
+{
+  "components": {
+    "движок-общие-gameswitch-v1": {
+      "id": "движок-общие-gameswitch-v1",
+      "name": "Demo",
+      "path": "./src/engine/common/GameSwitch/v1/GameSwitch.stories.tsx",
+      "import": "import { GameSwitch } from './GameSwitch';",
+      "stories": {
+        "движок-общие-gameswitch-v1--three": {
+          "id": "движок-общие-gameswitch-v1--three",
+          "name": "Three",
+          "snippet": "const Three = () => <GameSwitch games={['dota2', 'cs2', 'lol']} />;",
+          "template": [
+            "const Three = () => <GameSwitch",
+            {
+              "kind": "attr",
+              "arg": "games",
+              "text": " games={['dota2', 'cs2', 'lol']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "games"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-gameswitch-v1--two": {
+          "id": "движок-общие-gameswitch-v1--two",
+          "name": "Two",
+          "snippet": "const Two = () => <GameSwitch games={['dota2', 'lol']} />;",
+          "template": [
+            "const Two = () => <GameSwitch",
+            {
+              "kind": "attr",
+              "arg": "games",
+              "text": " games={['dota2', 'lol']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "games"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

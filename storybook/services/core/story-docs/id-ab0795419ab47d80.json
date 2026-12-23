@@ -66,6 +66,15 @@
             },
             " />\n);"
           ]
+        },
+        "ядро-особые-ячейка-героя-драфта-drafthero-v1--чемпион": {
+          "id": "ядро-особые-ячейка-героя-драфта-drafthero-v1--чемпион",
+          "name": "Чемпион LoL и замок",
+          "snippet": "const Чемпион = (a) => <div style={{ display: 'flex', gap: 8 }}>\n  <DraftHero {...a} hero=\"Azir\" title=\"Azir\" src={champSrc('Azir')} state=\"pick\" side=\"radiant\" /><DraftHero {...a} hero=\"Vi\" title=\"Vi\" src={champSrc('Vi')} state=\"wait\" locked /></div>;",
+          "template": [
+            "const Чемпион = (a) => <div style={{ display: 'flex', gap: 8 }}>\n  <DraftHero {...a} hero=\"Azir\" title=\"Azir\" src={champSrc('Azir')} state=\"pick\" side=\"radiant\" /><DraftHero {...a} hero=\"Vi\" title=\"Vi\" src={champSrc('Vi')} state=\"wait\" locked /></div>;"
+          ],
+          "description": "Чемпион LoL — своей картинкой; недоступен — под замком"
         }
       }
     }

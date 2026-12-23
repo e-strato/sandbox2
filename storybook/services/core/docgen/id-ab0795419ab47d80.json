@@ -129,6 +129,44 @@
               }
             ]
           },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Готовая картинка — герой не из базы Доты (чемпион LoL)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          },
+          "locked": {
+            "name": "locked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Недоступен: замок поверх (Fearless в LoL)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftHeroProps",
+              "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/common/DraftHero/v1/DraftHero.tsx"
+              }
+            ]
+          },
           "title": {
             "name": "title",
             "required": false,
@@ -228,6 +266,32 @@
             },
             "defaultValue": {
               "summary": "24"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "Готовая картинка — герой не из базы Доты (чемпион LoL)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "locked": {
+          "name": "locked",
+          "description": "Недоступен: замок поверх (Fearless в LoL)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         },

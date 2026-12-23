@@ -1,0 +1,99 @@
+{
+  "components": {
+    "движок-страницы-команды-v3": {
+      "id": "движок-страницы-команды-v3",
+      "name": "TeamsListPage",
+      "path": "./src/engine/pages/TeamsList/v3/TeamsListPage.stories.tsx",
+      "import": "import { TeamsListPage } from './TeamsListPage';",
+      "stories": {
+        "движок-страницы-команды-v3--dota": {
+          "id": "движок-страницы-команды-v3--dota",
+          "name": "Dota 2",
+          "snippet": "const Dota = () => <TeamsListPage />;",
+          "template": [
+            "const Dota = () => <TeamsListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-команды-v3--cs-2": {
+          "id": "движок-страницы-команды-v3--cs-2",
+          "name": "CS2",
+          "snippet": "const Cs2 = () => <TeamsListPage />;",
+          "template": [
+            "const Cs2 = () => <TeamsListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-команды-v3--lol": {
+          "id": "движок-страницы-команды-v3--lol",
+          "name": "LoL",
+          "snippet": "const Lol = () => <TeamsListPage />;",
+          "template": [
+            "const Lol = () => <TeamsListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-команды-v3--next-season": {
+          "id": "движок-страницы-команды-v3--next-season",
+          "name": "Next Season",
+          "snippet": "const NextSeason = () => <TeamsListPage />;",
+          "template": [
+            "const NextSeason = () => <TeamsListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "2027 ещё не начался — вместо таблицы пустое состояние; год можно вернуть"
+        },
+        "движок-страницы-команды-v3--phone": {
+          "id": "движок-страницы-команды-v3--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <TeamsListPage />;",
+          "template": [
+            "const Phone = () => <TeamsListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

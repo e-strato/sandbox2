@@ -22,6 +22,14 @@
             "const B = () => <PlayerCover p={player('pub')} />;"
           ]
         },
+        "движок-игрок-обложка-playercover-v1--no-photo": {
+          "id": "движок-игрок-обложка-playercover-v1--no-photo",
+          "name": "Player without photo",
+          "snippet": "const NoPhoto = () => <PlayerCover p={{ ...player('pro'), photo: undefined }} />;",
+          "template": [
+            "const NoPhoto = () => <PlayerCover p={{ ...player('pro'), photo: undefined }} />;"
+          ]
+        },
         "движок-игрок-обложка-playercover-v1--телефон": {
           "id": "движок-игрок-обложка-playercover-v1--телефон",
           "name": "Телефон · Профи",

@@ -1,0 +1,343 @@
+{
+  "components": {
+    "движок-общие-шапка-сайта-siteheader-v15": {
+      "id": "движок-общие-шапка-сайта-siteheader-v15",
+      "name": "SiteHeader",
+      "path": "./src/engine/common/SiteHeader/v15/SiteHeader.stories.tsx",
+      "import": "import { SiteHeader } from './SiteHeader';",
+      "stories": {
+        "движок-общие-шапка-сайта-siteheader-v15--вошёл": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--вошёл",
+          "name": "Вошёл",
+          "snippet": "const Вошёл = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const Вошёл = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--менюоткрыто": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--менюоткрыто",
+          "name": "Меню открыто",
+          "snippet": "const МенюОткрыто = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const МенюОткрыто = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--гость": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--гость",
+          "name": "Гость",
+          "snippet": "const Гость = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const Гость = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--гостьменю": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--гостьменю",
+          "name": "Гость · меню",
+          "snippet": "const ГостьМеню = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const ГостьМеню = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--безстроки": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--безстроки",
+          "name": "Без строки матчей",
+          "snippet": "const БезСтроки = () => (\n  <SiteHeader active=\"matches\" viewer=\"in\" ticker={false} />\n);",
+          "template": [
+            "const БезСтроки = () => (\n  <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ticker",
+              "text": " ticker={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer",
+                "ticker"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--effects-off": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--effects-off",
+          "name": "Menu · visual effects off",
+          "snippet": "const EffectsOff = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const EffectsOff = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--avatar-dialog": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--avatar-dialog",
+          "name": "Avatar dialog",
+          "snippet": "const AvatarDialog = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const AvatarDialog = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--teams": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--teams",
+          "name": "Team ranking",
+          "snippet": "const Teams = () => <SiteHeader active=\"teams\" viewer=\"in\" />;",
+          "template": [
+            "const Teams = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"teams\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Меню от 800: «Матчей» и поиска нет, названия полные; логотип на «Матчах» отмечен, на других страницах приглушён"
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--tournaments": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--tournaments",
+          "name": "Tournament calendar",
+          "snippet": "const Tournaments = () => <SiteHeader active=\"tournaments\" viewer=\"in\" />;",
+          "template": [
+            "const Tournaments = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"tournaments\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Возврат 23.12: в меню — «Календарь турниров», как в крошке страницы"
+        },
+        "движок-общие-шапка-сайта-siteheader-v15--tablet": {
+          "id": "движок-общие-шапка-сайта-siteheader-v15--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <SiteHeader active=\"tournaments\" viewer=\"in\" />;",
+          "template": [
+            "const Tablet = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"tournaments\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Планшет 834: названия в одну строку, вместо слова GOATSCOUT — только голова козла"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

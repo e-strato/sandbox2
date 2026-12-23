@@ -1,0 +1,141 @@
+{
+  "components": {
+    "архив-движок-страницы-список-турниров-v16": {
+      "id": "архив-движок-страницы-список-турниров-v16",
+      "name": "ToursPage",
+      "path": "./src/engine/pages/Tournaments/v16/ToursPage.stories.tsx",
+      "import": "import { ToursPage } from './ToursPage';\nimport { tourPage } from '@/tournament/pages';",
+      "stories": {
+        "архив-движок-страницы-список-турниров-v16--календарь": {
+          "id": "архив-движок-страницы-список-турниров-v16--календарь",
+          "name": "Календарь · все игры",
+          "snippet": "const Календарь = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const Календарь = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-движок-страницы-список-турниров-v16--month-year": {
+          "id": "архив-движок-страницы-список-турниров-v16--month-year",
+          "name": "Month and year open on the current month",
+          "snippet": "const MonthYear = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const MonthYear = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-движок-страницы-список-турниров-v16--однаигра": {
+          "id": "архив-движок-страницы-список-турниров-v16--однаигра",
+          "name": "Одна игра · Dota 2",
+          "snippet": "const ОднаИгра = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const ОднаИгра = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "архив-движок-страницы-список-турниров-v16--другиеигры": {
+          "id": "архив-движок-страницы-список-турниров-v16--другиеигры",
+          "name": "CS2 и LoL",
+          "snippet": "const ДругиеИгры = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const ДругиеИгры = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

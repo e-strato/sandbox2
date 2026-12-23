@@ -4,7 +4,7 @@
       "id": "движок-общие-side-widget-sidewidget-v1",
       "name": "SideWidget",
       "path": "./src/engine/common/SideWidget/v1/SideWidget.stories.tsx",
-      "import": "import { SideWidget } from './SideWidget';\nimport { fn } from 'storybook/test';",
+      "import": "import { Segment } from '@/atoms/Segment';\nimport { SideWidget } from './SideWidget';\nimport { fn } from 'storybook/test';",
       "stories": {
         "движок-общие-side-widget-sidewidget-v1--no-buttons": {
           "id": "движок-общие-side-widget-sidewidget-v1--no-buttons",
@@ -44,6 +44,14 @@
           "snippet": "const FullScreen = (a) => <Demo {...a} />;",
           "template": [
             "const FullScreen = (a) => <Demo {...a} />;"
+          ]
+        },
+        "движок-общие-side-widget-sidewidget-v1--actions": {
+          "id": "движок-общие-side-widget-sidewidget-v1--actions",
+          "name": "Switch in header",
+          "snippet": "const Actions = (a) => <Demo {...a} />;",
+          "template": [
+            "const Actions = (a) => <Demo {...a} />;"
           ]
         }
       }

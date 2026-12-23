@@ -4,7 +4,7 @@
       "id": "движок-общие-список-listpage-v1",
       "name": "ListPage",
       "path": "./src/engine/common/ListPage/v1/ListPage.stories.tsx",
-      "import": "import { EmptyState } from '@/atoms/EmptyState';\nimport { ListPage, Top } from './ListPage';",
+      "import": "import { EmptyState } from '@/atoms/EmptyState';\nimport { ListPage, Top } from './ListPage';\nimport { Segment } from '@/atoms/Segment';",
       "stories": {
         "движок-общие-список-listpage-v1--колонка": {
           "id": "движок-общие-список-listpage-v1--колонка",
@@ -28,6 +28,14 @@
           "snippet": "const Телефон = () => <ListPage section=\"teams\" title=\"Команды Dota 2\" crumb=\"Команды\" about={about} aside={aside}>{body}</ListPage>;",
           "template": [
             "const Телефон = () => <ListPage section=\"teams\" title=\"Команды Dota 2\" crumb=\"Команды\" about={about} aside={aside}>{body}</ListPage>;"
+          ]
+        },
+        "движок-общие-список-listpage-v1--switcher": {
+          "id": "движок-общие-список-listpage-v1--switcher",
+          "name": "Switcher on the right, no About",
+          "snippet": "const Switcher = () => <ListPage section=\"heroes\" title=\"Мета\" crumb=\"Герои\" aside={aside} right={<Segment size=\"tabs\" aria-label=\"Игра\" value=\"a\" options={[{ value: 'a', label: 'Dota 2' }, { value: 'b', label: 'LoL' }]} />}>{body}</ListPage>;",
+          "template": [
+            "const Switcher = () => <ListPage section=\"heroes\" title=\"Мета\" crumb=\"Герои\" aside={aside} right={<Segment size=\"tabs\" aria-label=\"Игра\" value=\"a\" options={[{ value: 'a', label: 'Dota 2' }, { value: 'b', label: 'LoL' }]} />}>{body}</ListPage>;"
           ]
         }
       }

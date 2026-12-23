@@ -514,6 +514,25 @@
               }
             ]
           },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Переключатель в шапке, перед кнопками; у свёрнутого не виден",
+            "defaultValue": null,
+            "parent": {
+              "name": "SideWidgetProps",
+              "fileName": "src/engine/common/SideWidget/v1/SideWidget.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SideWidget/v1/SideWidget.tsx"
+              }
+            ]
+          },
           "dot": {
             "name": "dot",
             "required": false,
@@ -813,6 +832,20 @@
           "table": {
             "type": {
               "summary": "{ kind: \"column\" | \"window\"; on?: boolean | undefined; onClick: () => void; }"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "Переключатель в шапке, перед кнопками; у свёрнутого не виден",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
             }
           }
         },

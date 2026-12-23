@@ -1,0 +1,199 @@
+{
+  "components": {
+    "движок-общие-tournament-picker-v1": {
+      "id": "движок-общие-tournament-picker-v1",
+      "name": "Demo",
+      "path": "./src/engine/common/TourPicker/v1/TourPicker.stories.tsx",
+      "import": "import { TourPicker } from './TourPicker';",
+      "stories": {
+        "движок-общие-tournament-picker-v1--fits": {
+          "id": "движок-общие-tournament-picker-v1--fits",
+          "name": "Fits",
+          "snippet": "const Fits = () => <Demo n={6} />;",
+          "template": [
+            "const Fits = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={6}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Влезают — делят место поровну: ни стрелок, ни лупы"
+        },
+        "движок-общие-tournament-picker-v1--overflow": {
+          "id": "движок-общие-tournament-picker-v1--overflow",
+          "name": "Overflow",
+          "snippet": "const Overflow = () => <Demo n={20} />;",
+          "template": [
+            "const Overflow = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-tournament-picker-v1--arrows": {
+          "id": "движок-общие-tournament-picker-v1--arrows",
+          "name": "Arrows",
+          "snippet": "const Arrows = () => <Demo n={20} />;",
+          "template": [
+            "const Arrows = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Стрелка двигает на три турнира; у конца пропадает"
+        },
+        "движок-общие-tournament-picker-v1--selected": {
+          "id": "движок-общие-tournament-picker-v1--selected",
+          "name": "Selected",
+          "snippet": "const Selected = () => <Demo n={20} start=\"LCK Summer 2026\" />;",
+          "template": [
+            "const Selected = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": " start=\"LCK Summer 2026\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "n",
+                "start"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Выбранный докручен в видимое место"
+        },
+        "движок-общие-tournament-picker-v1--dialog-open": {
+          "id": "движок-общие-tournament-picker-v1--dialog-open",
+          "name": "Dialog",
+          "snippet": "const DialogOpen = () => <Demo n={20} />;",
+          "template": [
+            "const DialogOpen = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-tournament-picker-v1--search-and-pick": {
+          "id": "движок-общие-tournament-picker-v1--search-and-pick",
+          "name": "Search And Pick",
+          "snippet": "const SearchAndPick = () => <Demo n={20} />;",
+          "template": [
+            "const SearchAndPick = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Поиск → выбор: окно закрылось, турнир выбран в ряду"
+        },
+        "движок-общие-tournament-picker-v1--nothing-found": {
+          "id": "движок-общие-tournament-picker-v1--nothing-found",
+          "name": "Nothing Found",
+          "snippet": "const NothingFound = () => <Demo n={20} />;",
+          "template": [
+            "const NothingFound = () => <Demo",
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

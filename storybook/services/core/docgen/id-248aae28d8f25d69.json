@@ -1,0 +1,157 @@
+{
+  "components": {
+    "движок-турниры-month-tours-monthtours-v1": {
+      "id": "движок-турниры-month-tours-monthtours-v1",
+      "path": "./src/engine/tournaments/MonthTours/v1/MonthTours.stories.tsx",
+      "name": "MonthTours",
+      "description": "Турниры текущего месяца v1 (23.12, лаба month-tours v12; задача 391, созвон 22.12) — справа от календаря вместо «Трансферов».\nРазделы — как вкладки «Матчей»: Live · Скоро · Итоги (словарь — i18n/README.md, «Термины»). Порядок — по времени: Live — кто раньше закончится, Скоро — кто раньше начнётся,\nИтоги — недавние сверху. Справа — срок. В шапке — «Все / Tier 1». Месяц всегда текущий, за календарём не следует (дирижёр 23.12).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MonthTours",
+        "exportName": "MonthTours",
+        "filePath": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx",
+        "props": {
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Сегодня «2026-08-21» — список за этот месяц",
+            "defaultValue": null,
+            "parent": {
+              "name": "MonthToursProps",
+              "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "Tour[] | null",
+              "element": {
+                "name": "Tour"
+              }
+            },
+            "description": "Турниры выбранных игр за все месяцы; null — ещё грузятся",
+            "defaultValue": null,
+            "parent": {
+              "name": "MonthToursProps",
+              "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+              }
+            ]
+          },
+          "tourHref": {
+            "name": "tourHref",
+            "required": false,
+            "type": {
+              "name": "(t: Tour) => string | undefined"
+            },
+            "description": "Страница турнира; нет — строка без ссылки",
+            "defaultValue": null,
+            "parent": {
+              "name": "MonthToursProps",
+              "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+              }
+            ]
+          },
+          "fold": {
+            "name": "fold",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Сворачивается и сначала свёрнут: в шапке — месяц и сколько турниров (телефон и планшет)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MonthToursProps",
+              "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/tournaments/MonthTours/v1/MonthTours.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "now": {
+          "name": "now",
+          "description": "Сегодня «2026-08-21» — список за этот месяц",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Турниры выбранных игр за все месяцы; null — ещё грузятся",
+          "type": {
+            "required": true,
+            "raw": "Tour[] | null",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Tour"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Tour[] | null"
+            }
+          }
+        },
+        "tourHref": {
+          "name": "tourHref",
+          "description": "Страница турнира; нет — строка без ссылки",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(t: Tour) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(t: Tour) => string | undefined"
+            }
+          }
+        },
+        "fold": {
+          "name": "fold",
+          "description": "Сворачивается и сначала свёрнут: в шапке — месяц и сколько турниров (телефон и планшет)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

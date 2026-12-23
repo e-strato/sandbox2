@@ -6,28 +6,28 @@
       "path": "./src/engine/match/MatchMissing/v1/MatchMissing.stories.tsx",
       "import": "import { Button } from '@/atoms/Button';\nimport { MatchMissing } from './MatchMissing';",
       "stories": {
-        "движок-матч-matchmissing-v1--missing-map": {
-          "id": "движок-матч-matchmissing-v1--missing-map",
-          "name": "Missing Map",
-          "snippet": "const MissingMap = () => (\n  <MatchMissing\n    title=\"Карта недоступна\"\n    hint=\"В этой серии нет карты map-9\"\n    action={<Button variant=\"secondary\" size=\"s\">К серии</Button>}\n  />\n);",
+        "движок-матч-matchmissing-v1--not-found": {
+          "id": "движок-матч-matchmissing-v1--not-found",
+          "name": "Not Found",
+          "snippet": "const NotFound = () => (\n  <MatchMissing\n    title=\"Матч не найден\"\n    hint=\"Серии no-such-series нет в расписании\"\n    action={<Button variant=\"secondary\" size=\"s\">К матчам</Button>}\n  />\n);",
           "template": [
-            "const MissingMap = () => (\n  <MatchMissing",
+            "const NotFound = () => (\n  <MatchMissing",
             {
               "kind": "attr",
               "arg": "title",
-              "text": "\n    title=\"Карта недоступна\"",
+              "text": "\n    title=\"Матч не найден\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "hint",
-              "text": "\n    hint=\"В этой серии нет карты map-9\"",
+              "text": "\n    hint=\"Серии no-such-series нет в расписании\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "action",
-              "text": "\n    action={<Button variant=\"secondary\" size=\"s\">К серии</Button>}",
+              "text": "\n    action={<Button variant=\"secondary\" size=\"s\">К матчам</Button>}",
               "space": "\n    "
             },
             {
@@ -48,13 +48,13 @@
         "движок-матч-matchmissing-v1--no-action": {
           "id": "движок-матч-matchmissing-v1--no-action",
           "name": "No Action",
-          "snippet": "const NoAction = () => (\n  <MatchMissing title=\"Карта недоступна\" hint={undefined} action={null} />\n);",
+          "snippet": "const NoAction = () => (\n  <MatchMissing title=\"Матч не найден\" hint={undefined} action={null} />\n);",
           "template": [
             "const NoAction = () => (\n  <MatchMissing",
             {
               "kind": "attr",
               "arg": "title",
-              "text": " title=\"Карта недоступна\"",
+              "text": " title=\"Матч не найден\"",
               "space": " "
             },
             {
