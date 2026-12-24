@@ -1,0 +1,53 @@
+{
+  "components": {
+    "архив-движок-матч-match-mvp-matchmvp-v1": {
+      "id": "архив-движок-матч-match-mvp-matchmvp-v1",
+      "path": "./src/engine/match/MatchMvp/v1/MatchMvp.stories.tsx",
+      "name": "MatchMvp",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchMvp",
+        "exportName": "MatchMvp",
+        "filePath": "src/engine/match/MatchMvp/v1/MatchMvp.tsx",
+        "props": {
+          "team": {
+            "name": "team",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "winner()"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchMvp/v1/MatchMvp.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "team": {
+          "name": "team",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "winner()"
+            }
+          }
+        }
+      }
+    }
+  }
+}

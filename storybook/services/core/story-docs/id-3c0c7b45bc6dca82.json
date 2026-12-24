@@ -64,6 +64,33 @@
             "\n  />\n);"
           ],
           "warning": "Incomplete snippet: `pc` could not be resolved statically."
+        },
+        "движок-общие-сравнение-двух-сторон-statcompare-v1--unknown": {
+          "id": "движок-общие-сравнение-двух-сторон-statcompare-v1--unknown",
+          "name": "Unknown",
+          "snippet": "const Unknown = () => (\n  <StatCompare rows={[{ label: 'Убийства', a: 27, b: null }, { label: 'Победы', a: 63, b: 58, format: pc }, { label: 'Смерти', a: null, b: null, low: true }]} />\n);",
+          "template": [
+            "const Unknown = () => (\n  <StatCompare",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={[{ label: 'Убийства', a: 27, b: null }, { label: 'Победы', a: 63, b: 58, format: pc }, { label: 'Смерти', a: null, b: null, low: true }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Одна сторона неизвестна — прочерк, лучшего нет (436)",
+          "warning": "Incomplete snippet: `pc` could not be resolved statically."
         }
       }
     }

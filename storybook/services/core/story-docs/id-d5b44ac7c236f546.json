@@ -42,6 +42,33 @@
           ],
           "description": "До матча вето ещё нет — прочерки, периода «Серия» нет",
           "warning": "Incomplete snippet: `args: of('fin21')`, `args: of('pre')` could not be resolved statically."
+        },
+        "движок-cs2-overview-csseriesstats-v1--unknown-fifth": {
+          "id": "движок-cs2-overview-csseriesstats-v1--unknown-fifth",
+          "name": "Unknown Fifth",
+          "snippet": "const UnknownFifth = () => (\n  <CsSeriesStats info={{ ...F.info, players: { series: four(F.info.players.series), tour: four(F.info.players.tour), month3: four(F.info.players.month3) } }} />\n);",
+          "template": [
+            "const UnknownFifth = () => (\n  <CsSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "info",
+              "text": " info={{ ...F.info, players: { series: four(F.info.players.series), tour: four(F.info.players.tour), month3: four(F.info.players.month3) } }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "info"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "436: у соперника известны четверо — нажатие на пятого показывает прочерки, страница не падает",
+          "warning": "Incomplete snippet: `args: of('fin21')`, `...F.info`, `F`, `four` could not be resolved statically."
         }
       }
     }

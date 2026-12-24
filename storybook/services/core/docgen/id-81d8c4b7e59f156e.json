@@ -1,0 +1,267 @@
+{
+  "components": {
+    "архив-движок-страницы-match-lol-v5": {
+      "id": "архив-движок-страницы-match-lol-v5",
+      "path": "./src/engine/pages/MatchLol/v5/MatchLolPage.stories.tsx",
+      "name": "MatchLolPage",
+      "description": "Страница матча LoL v5: этапы серии. ‼️ Данные — пример (fixtures/lol-match)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchLolPage",
+        "exportName": "MatchLolPage",
+        "filePath": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx",
+        "props": {
+          "match": {
+            "name": "match",
+            "required": true,
+            "type": {
+              "name": "LolMatch"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchLolPageProps",
+              "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+              }
+            ]
+          },
+          "mapId": {
+            "name": "mapId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "игра из адреса — ID (lolGameId) или 'overview'; нет — текущая",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchLolPageProps",
+              "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+              }
+            ]
+          },
+          "onMapChange": {
+            "name": "onMapChange",
+            "required": false,
+            "type": {
+              "name": "(seriesId: string, mapId: string | undefined) => void"
+            },
+            "description": "открыли вкладку: ID игры или 'overview' — для адреса",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchLolPageProps",
+              "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+              }
+            ]
+          },
+          "matchesHref": {
+            "name": "matchesHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchLolPageProps",
+              "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchLolPageProps",
+              "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "MatchLolPageProps",
+              "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchLolPageProps",
+              "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchLol/v5/MatchLolPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "match": {
+          "name": "match",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LolMatch"
+          },
+          "table": {
+            "type": {
+              "summary": "LolMatch"
+            }
+          }
+        },
+        "mapId": {
+          "name": "mapId",
+          "description": "игра из адреса — ID (lolGameId) или 'overview'; нет — текущая",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onMapChange": {
+          "name": "onMapChange",
+          "description": "открыли вкладку: ID игры или 'overview' — для адреса",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(seriesId: string, mapId: string | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(seriesId: string, mapId: string | undefined) => void"
+            }
+          }
+        },
+        "matchesHref": {
+          "name": "matchesHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

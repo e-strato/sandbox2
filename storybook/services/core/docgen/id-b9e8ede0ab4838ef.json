@@ -1,0 +1,57 @@
+{
+  "components": {
+    "движок-матч-pageskeleton-v1": {
+      "id": "движок-матч-pageskeleton-v1",
+      "path": "./src/engine/match/PageSkeleton/v1/PageSkeleton.stories.tsx",
+      "name": "PageSkeleton",
+      "description": "Загрузка страницы матча: блоки там же, где встанут готовые. Раскладка колонок — у страницы, поэтому история в её обёртке",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PageSkeleton",
+        "exportName": "PageSkeleton",
+        "filePath": "src/engine/match/PageSkeleton/v1/PageSkeleton.tsx",
+        "props": {
+          "map": {
+            "name": "map",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PageSkeletonProps",
+              "fileName": "src/engine/match/PageSkeleton/v1/PageSkeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/PageSkeleton/v1/PageSkeleton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "map": {
+          "name": "map",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

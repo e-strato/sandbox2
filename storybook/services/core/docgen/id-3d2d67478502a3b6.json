@@ -1,0 +1,411 @@
+{
+  "components": {
+    "движок-матч-прогнозы-enginepredictions-v11": {
+      "id": "движок-матч-прогнозы-enginepredictions-v11",
+      "path": "./src/engine/match/Predictions/v11/EnginePredictions.stories.tsx",
+      "name": "EnginePredictions",
+      "description": "Прогнозы: блок 320 × 360 в любом состоянии (лаба pred-block v15). ‼️ Вопросы, доли и итоги — пример",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EnginePredictions",
+        "exportName": "EnginePredictions",
+        "filePath": "src/engine/match/Predictions/v11/EnginePredictions.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "between": {
+            "name": "between",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Перерыв между картами: открыт только вопрос о серии",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "questions": {
+            "name": "questions",
+            "required": false,
+            "type": {
+              "name": "{ list: Ask[]; done: Row[]; }"
+            },
+            "description": "Свои вопросы страницы (CS2, LoL): list — открытые, done — решённые. Сменились — очередь обновится, ответы останутся. Нет — пример Dota 2",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "stream": {
+            "name": "stream",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Новые прогнозы приходят сами (пример: через 15 с после того, как кончились)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "offline": {
+            "name": "offline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Данные матча не приходят — приём на паузе",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "at": {
+            "name": "at",
+            "required": false,
+            "type": {
+              "name": "PredictionsAt"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ready\" | \"loading\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ready'"
+            },
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
+          "init": {
+            "name": "init",
+            "required": false,
+            "type": {
+              "name": "{ screen?: \"q\" | \"mine\" | undefined; pick?: number | undefined; hold?: \"unsaved\" | \"late\" | undefined; info?: boolean | undefined; fresh?: boolean | undefined; }"
+            },
+            "description": "С чего начать — для историй: экран, выбранный ответ, что случилось с ответом, карточка перевёрнута, пришёл новый",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "between": {
+          "name": "between",
+          "description": "Перерыв между картами: открыт только вопрос о серии",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "questions": {
+          "name": "questions",
+          "description": "Свои вопросы страницы (CS2, LoL): list — открытые, done — решённые. Сменились — очередь обновится, ответы останутся. Нет — пример Dota 2",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ list: Ask[]; done: Row[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ list: Ask[]; done: Row[]; }"
+            }
+          }
+        },
+        "stream": {
+          "name": "stream",
+          "description": "Новые прогнозы приходят сами (пример: через 15 с после того, как кончились)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            }
+          }
+        },
+        "offline": {
+          "name": "offline",
+          "description": "Данные матча не приходят — приём на паузе",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "at": {
+          "name": "at",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PredictionsAt"
+          },
+          "table": {
+            "type": {
+              "summary": "PredictionsAt"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ready\" | \"loading\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "ready",
+              "loading",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ready\" | \"loading\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'ready'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "init": {
+          "name": "init",
+          "description": "С чего начать — для историй: экран, выбранный ответ, что случилось с ответом, карточка перевёрнута, пришёл новый",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ screen?: \"q\" | \"mine\" | undefined; pick?: number | undefined; hold?: \"unsaved\" | \"late\" | undefined; info?: boolean | undefined; fresh?: boolean | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ screen?: \"q\" | \"mine\" | undefined; pick?: number | undefined; hold?: \"unsaved\" | \"late\" | undefined; info?: boolean | undefined; fresh?: boolean | undefined; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

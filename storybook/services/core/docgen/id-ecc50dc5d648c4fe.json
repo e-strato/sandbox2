@@ -69,8 +69,11 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"s\" | \"m\" | \"l\" | \"xl\"",
+              "raw": "\"xs\" | \"s\" | \"m\" | \"l\" | \"xl\"",
               "value": [
+                {
+                  "value": "\"xs\""
+                },
                 {
                   "value": "\"s\""
                 },
@@ -302,13 +305,32 @@
               }
             ]
           },
+          "noTitle": {
+            "name": "noTitle",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Без подсказки браузера с именем: тег стоит внутри своей подсказки (карточка матча, 416)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityTagProps",
+              "fileName": "src/atoms/EntityTag/v3/EntityTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/EntityTag/v3/EntityTag.tsx"
+              }
+            ]
+          },
           "dot": {
             "name": "dot",
             "required": false,
             "type": {
-              "name": "{ ok: boolean; title?: string | undefined; }"
+              "name": "{ ok: boolean; doubt?: boolean | undefined; title?: string | undefined; }"
             },
-            "description": "Точка статуса вместо картинки: ok — зелёная (игрок подтверждён на серию), wait — серая; title — подсказка (карточка матча, созвон 09.12, 239)",
+            "description": "Точка статуса вместо картинки: ok — зелёная (игрок подтверждён на серию), doubt — жёлтая (под вопросом, 24.12), иначе серая; title — подсказка (карточка матча, созвон 09.12, 239)",
             "defaultValue": null,
             "parent": {
               "name": "EntityTagProps",
@@ -401,9 +423,10 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "\"s\" | \"m\" | \"l\" | \"xl\"",
+            "raw": "\"xs\" | \"s\" | \"m\" | \"l\" | \"xl\"",
             "name": "enum",
             "value": [
+              "xs",
               "s",
               "m",
               "l",
@@ -412,7 +435,7 @@
           },
           "table": {
             "type": {
-              "summary": "\"s\" | \"m\" | \"l\" | \"xl\""
+              "summary": "\"xs\" | \"s\" | \"m\" | \"l\" | \"xl\""
             },
             "defaultValue": {
               "summary": "'m'"
@@ -559,17 +582,30 @@
             }
           }
         },
-        "dot": {
-          "name": "dot",
-          "description": "Точка статуса вместо картинки: ok — зелёная (игрок подтверждён на серию), wait — серая; title — подсказка (карточка матча, созвон 09.12, 239)",
+        "noTitle": {
+          "name": "noTitle",
+          "description": "Без подсказки браузера с именем: тег стоит внутри своей подсказки (карточка матча, 416)",
           "type": {
             "required": false,
-            "name": "other",
-            "value": "{ ok: boolean; title?: string | undefined; }"
+            "name": "boolean"
           },
           "table": {
             "type": {
-              "summary": "{ ok: boolean; title?: string | undefined; }"
+              "summary": "boolean"
+            }
+          }
+        },
+        "dot": {
+          "name": "dot",
+          "description": "Точка статуса вместо картинки: ok — зелёная (игрок подтверждён на серию), doubt — жёлтая (под вопросом, 24.12), иначе серая; title — подсказка (карточка матча, созвон 09.12, 239)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ ok: boolean; doubt?: boolean | undefined; title?: string | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ ok: boolean; doubt?: boolean | undefined; title?: string | undefined; }"
             }
           }
         },

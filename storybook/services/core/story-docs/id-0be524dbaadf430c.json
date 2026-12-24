@@ -1,0 +1,122 @@
+{
+  "components": {
+    "движок-расписание-карточка-матча-minigraph-v5": {
+      "id": "движок-расписание-карточка-матча-minigraph-v5",
+      "name": "Demo",
+      "path": "./src/engine/schedule/LiveCard/MiniGraph/v5/MiniGraph.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { MiniGraph } from './MiniGraph';",
+      "stories": {
+        "движок-расписание-карточка-матча-minigraph-v5--сменаперевеса": {
+          "id": "движок-расписание-карточка-матча-minigraph-v5--сменаперевеса",
+          "name": "Смена перевеса",
+          "snippet": "const СменаПеревеса = () => <MiniGraph fixture=\"lead_flip\" />;",
+          "template": [
+            "const СменаПеревеса = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"lead_flip\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-minigraph-v5--сособытиями": {
+          "id": "движок-расписание-карточка-матча-minigraph-v5--сособытиями",
+          "name": "Башни, бараки, Рошан",
+          "snippet": "const СоСобытиями = () => <MiniGraph fixture=\"event_feed\" />;",
+          "template": [
+            "const СоСобытиями = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"event_feed\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-minigraph-v5--неровныйшаг": {
+          "id": "движок-расписание-карточка-матча-minigraph-v5--неровныйшаг",
+          "name": "Точки с неровным шагом (0, 60, 61 с)",
+          "snippet": "const НеровныйШаг = () => <MiniGraph fixture=\"partial_stats\" />;",
+          "template": [
+            "const НеровныйШаг = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"partial_stats\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-minigraph-v5--new-point": {
+          "id": "движок-расписание-карточка-матча-minigraph-v5--new-point",
+          "name": "New point: line and dot together",
+          "snippet": "const NewPoint = () => <NewPointDemo />;",
+          "template": [
+            "const NewPoint = () => <NewPointDemo />;"
+          ]
+        },
+        "движок-расписание-карточка-матча-minigraph-v5--hover": {
+          "id": "движок-расписание-карточка-матча-minigraph-v5--hover",
+          "name": "Hover: lead and minute",
+          "snippet": "const Hover = () => <MiniGraph fixture=\"lead_flip\" />;",
+          "template": [
+            "const Hover = () => <MiniGraph",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"lead_flip\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Наведение: перевес и минута у курсора; ушли с графика — исчезли"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

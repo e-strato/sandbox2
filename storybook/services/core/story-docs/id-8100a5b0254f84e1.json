@@ -132,6 +132,39 @@
             " />;"
           ],
           "description": "Нажали на строку игрока — в середине сравнение пары на этой позиции"
+        },
+        "движок-матч-о-серии-seriesstats-v5--no-roster": {
+          "id": "движок-матч-о-серии-seriesstats-v5--no-roster",
+          "name": "No Roster",
+          "snippet": "const NoRoster = () => <SeriesStats state=\"pre0\" roster={{ known: false }} />;",
+          "template": [
+            "const NoRoster = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "roster",
+              "text": " roster={{ known: false }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "roster"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "436: состав во входе ещё не пришёл — игроков из базы не выдумываем"
         }
       }
     }

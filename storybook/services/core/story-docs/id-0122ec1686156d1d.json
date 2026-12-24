@@ -1,0 +1,38 @@
+{
+  "components": {
+    "архив-движок-матч-match-mvp-matchmvp-v1": {
+      "id": "архив-движок-матч-match-mvp-matchmvp-v1",
+      "name": "MatchMvp",
+      "path": "./src/engine/match/MatchMvp/v1/MatchMvp.stories.tsx",
+      "import": "import { MatchMvp, MvpTilt } from './MatchMvp';\nimport { SideWidget } from '@/engine/common/SideWidget';",
+      "stories": {
+        "архив-движок-матч-match-mvp-matchmvp-v1--marat-photo": {
+          "id": "архив-движок-матч-match-mvp-matchmvp-v1--marat-photo",
+          "name": "New photo",
+          "snippet": "const MaratPhoto = (a) => <Demo {...a} />;",
+          "template": [
+            "const MaratPhoto = (a) => <Demo {...a} />;"
+          ]
+        },
+        "архив-движок-матч-match-mvp-matchmvp-v1--own-photo": {
+          "id": "архив-движок-матч-match-mvp-matchmvp-v1--own-photo",
+          "name": "Photo from our base",
+          "snippet": "const OwnPhoto = (a) => <Demo {...a} />;",
+          "template": [
+            "const OwnPhoto = (a) => <Demo {...a} />;"
+          ]
+        },
+        "архив-движок-матч-match-mvp-matchmvp-v1--no-photo": {
+          "id": "архив-движок-матч-match-mvp-matchmvp-v1--no-photo",
+          "name": "No photo",
+          "snippet": "const NoPhoto = (a) => <Demo {...a} />;",
+          "template": [
+            "const NoPhoto = (a) => <Demo {...a} />;"
+          ],
+          "description": "Настоящего фото нет — «Эмблема», не аватарка Steam"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

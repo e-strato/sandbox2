@@ -1,1 +1,0 @@
-import{c as f}from"./index-CzWuI6mA.js";import{j as i}from"./iframe-D7zn2t5F.js";function l(r){let{top:s=0,left:t=0,transform:e,className:o,children:a,innerRef:n,...m}=r;return i.jsx("g",{ref:n,className:f("visx-group",o),transform:e||`translate(${t}, ${s})`,...m,children:a})}export{l as G};

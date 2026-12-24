@@ -373,6 +373,27 @@
                 "fileName": "src/engine/match/MapTab/v2/MapTab.tsx"
               }
             ]
+          },
+          "openShift": {
+            "name": "openShift",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "На сколько px страница сдвинет вкладку вниз, пока раскрывается график (строка кнопок графика)",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "MapTabProps",
+              "fileName": "src/engine/match/MapTab/v2/MapTab.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTab/v2/MapTab.tsx"
+              }
+            ]
           }
         }
       },
@@ -621,6 +642,22 @@
           "table": {
             "type": {
               "summary": "(ph: DraftPhase) => void"
+            }
+          }
+        },
+        "openShift": {
+          "name": "openShift",
+          "description": "На сколько px страница сдвинет вкладку вниз, пока раскрывается график (строка кнопок графика)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
             }
           }
         }

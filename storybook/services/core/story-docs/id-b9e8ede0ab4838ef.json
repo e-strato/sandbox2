@@ -1,0 +1,55 @@
+{
+  "components": {
+    "движок-матч-pageskeleton-v1": {
+      "id": "движок-матч-pageskeleton-v1",
+      "name": "PageSkeleton",
+      "path": "./src/engine/match/PageSkeleton/v1/PageSkeleton.stories.tsx",
+      "import": "import { PageSkeleton } from './PageSkeleton';",
+      "stories": {
+        "движок-матч-pageskeleton-v1--overview": {
+          "id": "движок-матч-pageskeleton-v1--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => <PageSkeleton />;",
+          "template": [
+            "const Overview = () => <PageSkeleton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-pageskeleton-v1--map-open": {
+          "id": "движок-матч-pageskeleton-v1--map-open",
+          "name": "Map Open",
+          "snippet": "const MapOpen = () => <PageSkeleton map />;",
+          "template": [
+            "const MapOpen = () => <PageSkeleton",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

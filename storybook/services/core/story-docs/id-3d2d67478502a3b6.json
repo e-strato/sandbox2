@@ -1,0 +1,878 @@
+{
+  "components": {
+    "движок-матч-прогнозы-enginepredictions-v11": {
+      "id": "движок-матч-прогнозы-enginepredictions-v11",
+      "name": "EnginePredictions",
+      "path": "./src/engine/match/Predictions/v11/EnginePredictions.stories.tsx",
+      "import": "import { EnginePredictions } from './EnginePredictions';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-матч-прогнозы-enginepredictions-v11--live": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <EnginePredictions state=\"live\" stream={false} onRetry={fn()} />\n);",
+          "template": [
+            "const Live = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Ответили — секунду видно выбор, потом следующий вопрос; высота не меняется"
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--before-match": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--before-match",
+          "name": "Before Match",
+          "snippet": "const BeforeMatch = () => (\n  <EnginePredictions state=\"pre0\" stream={false} onRetry={fn()} />\n);",
+          "template": [
+            "const BeforeMatch = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--between-maps": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--between-maps",
+          "name": "Between Maps",
+          "snippet": "const BetweenMaps = () => (\n  <EnginePredictions state=\"live\" stream={false} onRetry={fn()} between />\n);",
+          "template": [
+            "const BetweenMaps = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "between",
+              "text": " between",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "between"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--rule": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--rule",
+          "name": "Rule",
+          "snippet": "const Rule = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    init={{ info: true }}\n  />\n);",
+          "template": [
+            "const Rule = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ info: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "«Как решается» — на обороте; крестик возвращает вопрос"
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--three-answers": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--three-answers",
+          "name": "Three Answers",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/match/Predictions/v11/EnginePredictions.stories.tsx: (38:31)\n> 38 | export const ThreeAnswers: S = one(ask('3', ['Who takes the third Roshan?'], [{ label: 'PARIVISION', team: 'parivision', pct: 40 }, { label: 'Team Spirit', team: 'team-spirit', pct: 45 }, { label: 'Nobody', pct: 15 }]))\n     |                                ^"
+          }
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--player-answers": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--player-answers",
+          "name": "Player Answers",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/match/Predictions/v11/EnginePredictions.stories.tsx: (39:32)\n> 39 | export const PlayerAnswers: S = one(ask('p', ['Who gets more kills?'], [{ label: 'Satanic', player: 'Satanic', pct: 52 }, { label: 'Larl', player: 'Larl', pct: 41 }, { label: 'Equal', pct: 7 }]))\n     |                                 ^"
+          }
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--four-answers": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--four-answers",
+          "name": "Four Answers",
+          "snippet": "const FourAnswers = () => (\n  <EnginePredictions state=\"live\" stream={false} onRetry={fn()} />\n);",
+          "template": [
+            "const FourAnswers = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Самый тесный случай: вопрос в три строки и четыре ответа — всё помещается",
+          "warning": "Incomplete snippet: `...one(ask('4', ['How many kills will both teams have in total by the end of the current map?'], [{ label: 'Under 40', pct: 18 }, { label: '40 – 49', pct: 34 }, { label: '50 – 59', pct: 30 }, { label: '60 or more', pct: 18 }]))` could not be resolved statically."
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--no-votes-yet": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--no-votes-yet",
+          "name": "No Votes Yet",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/match/Predictions/v11/EnginePredictions.stories.tsx: (43:29)\n> 43 | export const NoVotesYet: S = one(ask('n', ['Will the map last longer than 45:00?'], yes(50), { novotes: true }))\n     |                              ^"
+          }
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--picked": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--picked",
+          "name": "Picked",
+          "snippet": "const Picked = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    init={{ pick: 0 }}\n  />\n);",
+          "template": [
+            "const Picked = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ pick: 0 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--not-sent": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--not-sent",
+          "name": "Not Sent",
+          "snippet": "const NotSent = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    init={{ pick: 0, hold: 'unsaved' }}\n  />\n);",
+          "template": [
+            "const NotSent = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ pick: 0, hold: 'unsaved' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Не отправился — выбор остаётся, «Повторить» отправляет снова"
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--answers-closed": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--answers-closed",
+          "name": "Answers Closed",
+          "snippet": "const AnswersClosed = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    init={{ hold: 'late' }}\n  />\n);",
+          "template": [
+            "const AnswersClosed = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ hold: 'late' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--no-connection": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--no-connection",
+          "name": "No Connection",
+          "snippet": "const NoConnection = () => (\n  <EnginePredictions state=\"live\" stream={false} onRetry={fn()} offline />\n);",
+          "template": [
+            "const NoConnection = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "offline",
+              "text": " offline",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "offline"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--guest": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--guest",
+          "name": "Guest",
+          "snippet": "const Guest = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    viewer=\"guest\"\n  />\n);",
+          "template": [
+            "const Guest = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": "\n    viewer=\"guest\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "viewer"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--past-map": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--past-map",
+          "name": "Past Map",
+          "snippet": "const PastMap = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    questions={{ list: [ask('m3', ['Who will win Map 3?'], yes(50), { map: 3 })], done }}\n    at={{ past: 2, now: 'Map 3', onNow: fn() }}\n  />\n);",
+          "template": [
+            "const PastMap = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "questions",
+              "text": "\n    questions={{ list: [ask('m3', ['Who will win Map 3?'], yes(50), { map: 3 })], done }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "at",
+              "text": "\n    at={{ past: 2, now: 'Map 3', onNow: fn() }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "questions",
+                "at"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Открыта сыгранная карта, идёт другая: только ответы по ней, ответить нельзя (432)",
+          "warning": "Incomplete snippet: `ask`, `yes`, `done` could not be resolved statically."
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--past-map-no-answers": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--past-map-no-answers",
+          "name": "Past Map No Answers",
+          "snippet": "const PastMapNoAnswers = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    questions={{ list: [], done: [] }}\n    at={{ past: 1, now: 'Map 3', onNow: fn() }}\n  />\n);",
+          "template": [
+            "const PastMapNoAnswers = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "questions",
+              "text": "\n    questions={{ list: [], done: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "at",
+              "text": "\n    at={{ past: 1, now: 'Map 3', onNow: fn() }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "questions",
+                "at"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--skipped": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--skipped",
+          "name": "Skipped",
+          "snippet": "const Skipped = () => (\n  <EnginePredictions state=\"live\" stream={false} onRetry={fn()} />\n);",
+          "template": [
+            "const Skipped = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": " stream={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Пропустил — в «Моих ответах» с кнопкой «Ответить», она возвращает вопрос",
+          "warning": "Incomplete snippet: `...one(ask('s', ['Who will win Map 3?'], yes(50)))` could not be resolved statically."
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--skipped-then-closed": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--skipped-then-closed",
+          "name": "Skipped Then Closed",
+          "snippet": "const SkippedThenClosed = function Closing(a) { const [closed, close] = useState(false)\n  return <><EnginePredictions {...a} questions={{ list: closed ? [] : [ask('c', ['Who will win Map 3?'], yes(50))], done: [] }} /><button type=\"button\" onClick={() => close(true)}>Close the question</button></> };",
+          "template": [
+            "const SkippedThenClosed = function Closing(a) { const [closed, close] = useState(false)\n  return <><EnginePredictions {...a} questions={{ list: closed ? [] : [ask('c', ['Who will win Map 3?'], yes(50))], done: [] }} /><button type=\"button\" onClick={() => close(true)}>Close the question</button></> };"
+          ],
+          "description": "Пропустил, а вопрос закрылся: «Без ответа», вернуться к нему нельзя (ревью 24.12)"
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--my-answers": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--my-answers",
+          "name": "My Answers",
+          "snippet": "const MyAnswers = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    questions={{ list: [], done }}\n  />\n);",
+          "template": [
+            "const MyAnswers = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "questions",
+              "text": "\n    questions={{ list: [], done }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "questions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `done` could not be resolved statically."
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--new-prediction": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--new-prediction",
+          "name": "New Prediction",
+          "snippet": "const NewPrediction = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    questions={{ list: [ask('f', ['Who will win Map 3?'], yes(50))], done }}\n    init={{ screen: 'mine', fresh: true }}\n  />\n);",
+          "template": [
+            "const NewPrediction = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "questions",
+              "text": "\n    questions={{ list: [ask('f', ['Who will win Map 3?'], yes(50))], done }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "init",
+              "text": "\n    init={{ screen: 'mine', fresh: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "questions",
+                "init"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `ask`, `yes`, `done` could not be resolved statically."
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--no-answers": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--no-answers",
+          "name": "No Answers",
+          "snippet": "const NoAnswers = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    questions={{ list: [], done: [] }}\n  />\n);",
+          "template": [
+            "const NoAnswers = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "questions",
+              "text": "\n    questions={{ list: [], done: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "questions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--loading-state": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--loading-state",
+          "name": "Loading",
+          "snippet": "const LoadingState = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    status=\"loading\"\n  />\n);",
+          "template": [
+            "const LoadingState = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"loading\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-прогнозы-enginepredictions-v11--load-error": {
+          "id": "движок-матч-прогнозы-enginepredictions-v11--load-error",
+          "name": "Load error",
+          "snippet": "const LoadError = () => (\n  <EnginePredictions\n    state=\"live\"\n    stream={false}\n    onRetry={fn()}\n    status=\"error\"\n  />\n);",
+          "template": [
+            "const LoadError = () => (\n  <EnginePredictions",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stream",
+              "text": "\n    stream={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": "\n    onRetry={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stream",
+                "onRetry",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

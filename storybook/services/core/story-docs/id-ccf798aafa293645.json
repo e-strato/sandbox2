@@ -272,7 +272,7 @@
         },
         "движок-общие-шапка-сайта-siteheader-v15--tournaments": {
           "id": "движок-общие-шапка-сайта-siteheader-v15--tournaments",
-          "name": "Tournament calendar",
+          "name": "Tournaments",
           "snippet": "const Tournaments = () => <SiteHeader active=\"tournaments\" viewer=\"in\" />;",
           "template": [
             "const Tournaments = () => <SiteHeader",
@@ -301,7 +301,7 @@
             },
             " />;"
           ],
-          "description": "Возврат 23.12: в меню — «Календарь турниров», как в крошке страницы"
+          "description": "В меню — «Турниры», как в крошке страницы (24.12, 423)"
         },
         "движок-общие-шапка-сайта-siteheader-v15--tablet": {
           "id": "движок-общие-шапка-сайта-siteheader-v15--tablet",

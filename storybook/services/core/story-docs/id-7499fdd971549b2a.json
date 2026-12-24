@@ -4,7 +4,7 @@
       "id": "движок-cs2-teams-csteams-v2",
       "name": "CsTeams",
       "path": "./src/engine/cs2/CsTeams/v2/CsTeams.stories.tsx",
-      "import": "import { CsTeams } from './CsTeams';\nimport { teamsOf } from '@/engine/cs2/model';\nimport { fn } from 'storybook/test';\nimport { csExample } from '@/data/fixtures/cs2-match';",
+      "import": "import { CsTeams } from './CsTeams';\nimport { PlayerGame } from '@/atoms/Avatar';\nimport { teamsOf } from '@/engine/cs2/model';\nimport { fn } from 'storybook/test';\nimport { csExample } from '@/data/fixtures/cs2-match';",
       "stories": {
         "движок-cs2-teams-csteams-v2--live": {
           "id": "движок-cs2-teams-csteams-v2--live",
@@ -85,6 +85,88 @@
             "\n  />\n);"
           ],
           "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-teams-csteams-v2--unknown-player": {
+          "id": "движок-cs2-teams-csteams-v2--unknown-player",
+          "name": "Unknown Player",
+          "snippet": "const UnknownPlayer = () => (\n  <CsTeams map={without('cs-910')} teams={teamsOf(L.series)} onFocus={fn()} />\n);",
+          "template": [
+            "const UnknownPlayer = () => (\n  <CsTeams",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={without('cs-910')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFocus",
+              "text": " onFocus={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "onFocus"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "436: игрок неизвестен — его убийства остаются у его команды, место в ряду тоже",
+          "warning": "Incomplete snippet: `without`, `L` could not be resolved statically."
+        },
+        "движок-cs2-teams-csteams-v2--unknown-in-both-teams": {
+          "id": "движок-cs2-teams-csteams-v2--unknown-in-both-teams",
+          "name": "Unknown In Both Teams",
+          "snippet": "const UnknownInBothTeams = () => (\n  <CsTeams\n    map={without('cs-910', 'cs-Neityu')}\n    teams={teamsOf(L.series)}\n    onFocus={fn()}\n  />\n);",
+          "template": [
+            "const UnknownInBothTeams = () => (\n  <CsTeams",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={without('cs-910', 'cs-Neityu')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFocus",
+              "text": "\n    onFocus={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "onFocus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Неизвестны и убийца, и жертва — чьё убийство, не понять: прочерк",
+          "warning": "Incomplete snippet: `without`, `L` could not be resolved statically."
         }
       }
     }

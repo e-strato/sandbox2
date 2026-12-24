@@ -1,0 +1,267 @@
+{
+  "components": {
+    "движок-страницы-match-cs2-v89": {
+      "id": "движок-страницы-match-cs2-v89",
+      "path": "./src/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx",
+      "name": "MatchCsPage",
+      "description": "Страница матча CS2 v89: этапы серии. ‼️ Данные — пример (fixtures/cs2-match)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MatchCsPage",
+        "exportName": "MatchCsPage",
+        "filePath": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx",
+        "props": {
+          "match": {
+            "name": "match",
+            "required": true,
+            "type": {
+              "name": "CsMatch"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCsPageProps",
+              "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+              }
+            ]
+          },
+          "mapId": {
+            "name": "mapId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "карта из адреса — ID (csMapId) или 'overview'; нет — текущая",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCsPageProps",
+              "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+              }
+            ]
+          },
+          "onMapChange": {
+            "name": "onMapChange",
+            "required": false,
+            "type": {
+              "name": "(seriesId: string, mapId: string | undefined) => void"
+            },
+            "description": "открыли вкладку: ID карты или 'overview' — для адреса",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCsPageProps",
+              "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+              }
+            ]
+          },
+          "matchesHref": {
+            "name": "matchesHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCsPageProps",
+              "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCsPageProps",
+              "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "MatchCsPageProps",
+              "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchCsPageProps",
+              "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/MatchCs/v89/MatchCsPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "match": {
+          "name": "match",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsMatch"
+          },
+          "table": {
+            "type": {
+              "summary": "CsMatch"
+            }
+          }
+        },
+        "mapId": {
+          "name": "mapId",
+          "description": "карта из адреса — ID (csMapId) или 'overview'; нет — текущая",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onMapChange": {
+          "name": "onMapChange",
+          "description": "открыли вкладку: ID карты или 'overview' — для адреса",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(seriesId: string, mapId: string | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(seriesId: string, mapId: string | undefined) => void"
+            }
+          }
+        },
+        "matchesHref": {
+          "name": "matchesHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

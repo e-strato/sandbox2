@@ -1,1 +1,0 @@
-import{c as a}from"./index-CzWuI6mA.js";import{j as o}from"./iframe-D7zn2t5F.js";function i(r){let{className:s,innerRef:e,...t}=r;return o.jsx("rect",{ref:e,className:a("visx-bar",s),...t})}export{i as B};

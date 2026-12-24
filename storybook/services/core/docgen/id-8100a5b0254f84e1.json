@@ -50,6 +50,25 @@
                 "fileName": "src/engine/match/SeriesStats/v5/SeriesStats.tsx"
               }
             ]
+          },
+          "roster": {
+            "name": "roster",
+            "required": false,
+            "type": {
+              "name": "Known<RosterSlot[]> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesStatsProps",
+              "fileName": "src/engine/match/SeriesStats/v5/SeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStats/v5/SeriesStats.tsx"
+              }
+            ]
           }
         }
       },
@@ -73,6 +92,20 @@
           "table": {
             "type": {
               "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "roster": {
+          "name": "roster",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Known<RosterSlot[]> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Known<RosterSlot[]> | undefined"
             }
           }
         }

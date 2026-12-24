@@ -1,0 +1,121 @@
+{
+  "components": {
+    "движок-матч-карта-nomapdata-v1": {
+      "id": "движок-матч-карта-nomapdata-v1",
+      "path": "./src/engine/match/NoMapData/v1/NoMapData.stories.tsx",
+      "name": "NoMapData",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NoMapData",
+        "exportName": "NoMapData",
+        "filePath": "src/engine/match/NoMapData/v1/NoMapData.tsx",
+        "props": {
+          "s": {
+            "name": "s",
+            "required": true,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoMapDataProps",
+              "fileName": "src/engine/match/NoMapData/v1/NoMapData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMapData/v1/NoMapData.tsx"
+              }
+            ]
+          },
+          "n": {
+            "name": "n",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoMapDataProps",
+              "fileName": "src/engine/match/NoMapData/v1/NoMapData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMapData/v1/NoMapData.tsx"
+              }
+            ]
+          },
+          "draft": {
+            "name": "draft",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NoMapDataProps",
+              "fileName": "src/engine/match/NoMapData/v1/NoMapData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMapData/v1/NoMapData.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "s": {
+          "name": "s",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        },
+        "n": {
+          "name": "n",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "draft": {
+          "name": "draft",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

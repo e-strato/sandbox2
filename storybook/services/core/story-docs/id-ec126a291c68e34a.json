@@ -1,0 +1,240 @@
+{
+  "components": {
+    "движок-cs2-map-csmap-v2": {
+      "id": "движок-cs2-map-csmap-v2",
+      "name": "CsMap",
+      "path": "./src/engine/cs2/CsMap/v2/CsMap.stories.tsx",
+      "import": "import { CsMap } from './CsMap';\nimport { teamsOf } from '@/engine/cs2/model';\nimport { csExample } from '@/data/fixtures/cs2-match';",
+      "stories": {
+        "движок-cs2-map-csmap-v2--live": {
+          "id": "движок-cs2-map-csmap-v2--live",
+          "name": "Live",
+          "snippet": "const Live = () => <CsMap map={L.maps[2]} teams={teamsOf(L.series)} />;",
+          "template": [
+            "const Live = () => <CsMap",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={L.maps[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-map-csmap-v2--map-finished": {
+          "id": "движок-cs2-map-csmap-v2--map-finished",
+          "name": "Map Finished",
+          "snippet": "const MapFinished = () => (\n  <CsMap map={csExample('fin21').maps[2]} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const MapFinished = () => (\n  <CsMap",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={csExample('fin21').maps[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Сыгранная карта: кнопки событий у графика нет — они в «Хронике» (421)",
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-map-csmap-v2--tactical-pause": {
+          "id": "движок-cs2-map-csmap-v2--tactical-pause",
+          "name": "Tactical Pause",
+          "snippet": "const TacticalPause = () => (\n  <CsMap\n    map={L.maps[2]}\n    teams={teamsOf(L.series)}\n    hold={{ kind: 'tactical', team: 0 }}\n  />\n);",
+          "template": [
+            "const TacticalPause = () => (\n  <CsMap",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={L.maps[2]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": "\n    hold={{ kind: 'tactical', team: 0 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "hold"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-map-csmap-v2--technical-pause": {
+          "id": "движок-cs2-map-csmap-v2--technical-pause",
+          "name": "Technical Pause",
+          "snippet": "const TechnicalPause = () => (\n  <CsMap\n    map={L.maps[2]}\n    teams={teamsOf(L.series)}\n    hold={{ kind: 'technical' }}\n  />\n);",
+          "template": [
+            "const TechnicalPause = () => (\n  <CsMap",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={L.maps[2]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": "\n    hold={{ kind: 'technical' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "hold"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-map-csmap-v2--halftime": {
+          "id": "движок-cs2-map-csmap-v2--halftime",
+          "name": "Halftime",
+          "snippet": "const Halftime = () => (\n  <CsMap\n    map={csExample('half').maps[2]}\n    teams={teamsOf(L.series)}\n    hold={{ kind: 'half' }}\n  />\n);",
+          "template": [
+            "const Halftime = () => (\n  <CsMap",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={csExample('half').maps[2]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": "\n    hold={{ kind: 'half' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "hold"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-map-csmap-v2--kills": {
+          "id": "движок-cs2-map-csmap-v2--kills",
+          "name": "Kills",
+          "snippet": "const Kills = () => (\n  <CsMap\n    map={csExample('fin21').maps[0]}\n    teams={teamsOf(L.series)}\n    defaultView=\"kills\"\n  />\n);",
+          "template": [
+            "const Kills = () => (\n  <CsMap",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={csExample('fin21').maps[0]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultView",
+              "text": "\n    defaultView=\"kills\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "defaultView"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

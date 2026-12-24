@@ -12,14 +12,14 @@
         "$ref": "../services/core/story-docs/id-b98499fe9ff5aeb9.json#/components/ядро-иконки-icon-v1"
       }
     },
-    "ядро-атомы-аватар-avatar-v6": {
-      "id": "ядро-атомы-аватар-avatar-v6",
+    "ядро-атомы-аватар-avatar-v7": {
+      "id": "ядро-атомы-аватар-avatar-v7",
       "name": "Avatar",
       "docgen": {
-        "$ref": "../services/core/docgen/id-336849b2326744a5.json#/components/ядро-атомы-аватар-avatar-v6"
+        "$ref": "../services/core/docgen/id-34684b4531674312.json#/components/ядро-атомы-аватар-avatar-v7"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-336849b2326744a5.json#/components/ядро-атомы-аватар-avatar-v6"
+        "$ref": "../services/core/story-docs/id-34684b4531674312.json#/components/ядро-атомы-аватар-avatar-v7"
       }
     },
     "ядро-атомы-заглушка-загрузки-skeleton-v1": {
@@ -557,14 +557,14 @@
         "$ref": "../services/core/story-docs/id-fb5048d9b1c2cb36.json#/components/движок-общие-трансферы-transfers-v5"
       }
     },
-    "движок-общие-футер-сайта-sitefooter-v4": {
-      "id": "движок-общие-футер-сайта-sitefooter-v4",
+    "движок-общие-футер-сайта-sitefooter-v5": {
+      "id": "движок-общие-футер-сайта-sitefooter-v5",
       "name": "SiteFooter",
       "docgen": {
-        "$ref": "../services/core/docgen/id-16f7c661ad7fc948.json#/components/движок-общие-футер-сайта-sitefooter-v4"
+        "$ref": "../services/core/docgen/id-15f7c4ceae7fcadb.json#/components/движок-общие-футер-сайта-sitefooter-v5"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-16f7c661ad7fc948.json#/components/движок-общие-футер-сайта-sitefooter-v4"
+        "$ref": "../services/core/story-docs/id-15f7c4ceae7fcadb.json#/components/движок-общие-футер-сайта-sitefooter-v5"
       }
     },
     "движок-общие-шапка-сайта-siteheader-v15": {
@@ -750,15 +750,15 @@
         "$ref": "../services/core/story-docs/id-22516e8864aff4f3.json#/components/движок-матч-карта-команды-mapteams-v7"
       }
     },
-    "движок-матч-карта-лог-событий-eventlog-v4": {
-      "id": "движок-матч-карта-лог-событий-eventlog-v4",
+    "движок-матч-карта-лог-событий-eventlog-v5": {
+      "id": "движок-матч-карта-лог-событий-eventlog-v5",
       "name": "EventLog",
-      "description": "Лог событий карты слева от графика — время, значок, что случилось; наведение — момент на графике. Как на странице матча движка (Live, 1440).",
+      "description": "Журнал событий Dota 2: время, значок, что случилось; нажатие — момент на графике. Живёт в «Хронике»",
       "docgen": {
-        "$ref": "../services/core/docgen/id-cc09b046f7ae4c41.json#/components/движок-матч-карта-лог-событий-eventlog-v4"
+        "$ref": "../services/core/docgen/id-cd09b1d9f6ae4aae.json#/components/движок-матч-карта-лог-событий-eventlog-v5"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-cc09b046f7ae4c41.json#/components/движок-матч-карта-лог-событий-eventlog-v4"
+        "$ref": "../services/core/story-docs/id-cd09b1d9f6ae4aae.json#/components/движок-матч-карта-лог-событий-eventlog-v5"
       }
     },
     "движок-матч-карта-разбор-razbor-v1": {
@@ -782,6 +782,16 @@
         "$ref": "../services/core/story-docs/id-d7bb171b1f9153e0.json#/components/движок-матч-карта-maptab-v2"
       }
     },
+    "движок-матч-карта-nomapdata-v1": {
+      "id": "движок-матч-карта-nomapdata-v1",
+      "name": "NoMapData",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-2d386e6a59324c13.json#/components/движок-матч-карта-nomapdata-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-2d386e6a59324c13.json#/components/движок-матч-карта-nomapdata-v1"
+      }
+    },
     "движок-матч-о-серии-seriesstats-v5": {
       "id": "движок-матч-о-серии-seriesstats-v5",
       "name": "SeriesStats",
@@ -803,15 +813,15 @@
         "$ref": "../services/core/story-docs/id-cd6af2dde35a890e.json#/components/движок-матч-обложка-matchcover-v5"
       }
     },
-    "движок-матч-прогнозы-v10": {
-      "id": "движок-матч-прогнозы-v10",
+    "движок-матч-прогнозы-enginepredictions-v11": {
+      "id": "движок-матч-прогнозы-enginepredictions-v11",
       "name": "EnginePredictions",
-      "description": "Прогнозы движка v10 — лаба predictions-one v27 (дирижёр 20.11). Ответьте на оба — виджет сам перейдёт на «Мои ответы»; новый придёт через 15 с.",
+      "description": "Прогнозы: блок 320 × 360 в любом состоянии (лаба pred-block v15). ‼️ Вопросы, доли и итоги — пример",
       "docgen": {
-        "$ref": "../services/core/docgen/id-f5bd4be90bb9148c.json#/components/движок-матч-прогнозы-v10"
+        "$ref": "../services/core/docgen/id-3d2d67478502a3b6.json#/components/движок-матч-прогнозы-enginepredictions-v11"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-f5bd4be90bb9148c.json#/components/движок-матч-прогнозы-v10"
+        "$ref": "../services/core/story-docs/id-3d2d67478502a3b6.json#/components/движок-матч-прогнозы-enginepredictions-v11"
       }
     },
     "движок-матч-map-time-v1": {
@@ -825,14 +835,14 @@
         "$ref": "../services/core/story-docs/id-853ef978f8804e4b.json#/components/движок-матч-map-time-v1"
       }
     },
-    "движок-матч-match-mvp-matchmvp-v1": {
-      "id": "движок-матч-match-mvp-matchmvp-v1",
+    "движок-матч-match-mvp-matchmvp-v2": {
+      "id": "движок-матч-match-mvp-matchmvp-v2",
       "name": "MatchMvp",
       "docgen": {
-        "$ref": "../services/core/docgen/id-c29ccb5a4eaab7f5.json#/components/движок-матч-match-mvp-matchmvp-v1"
+        "$ref": "../services/core/docgen/id-c19cc9c74baab33c.json#/components/движок-матч-match-mvp-matchmvp-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-c29ccb5a4eaab7f5.json#/components/движок-матч-match-mvp-matchmvp-v1"
+        "$ref": "../services/core/story-docs/id-c19cc9c74baab33c.json#/components/движок-матч-match-mvp-matchmvp-v2"
       }
     },
     "движок-матч-match-score-v1": {
@@ -846,15 +856,25 @@
         "$ref": "../services/core/story-docs/id-5f820cc626703dd7.json#/components/движок-матч-match-score-v1"
       }
     },
-    "движок-матч-match-side-matchside-v1": {
-      "id": "движок-матч-match-side-matchside-v1",
+    "движок-матч-match-side-chronicle-v1": {
+      "id": "движок-матч-match-side-chronicle-v1",
+      "name": "Chronicle",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-725b06a5e26549b6.json#/components/движок-матч-match-side-chronicle-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-725b06a5e26549b6.json#/components/движок-матч-match-side-chronicle-v1"
+      }
+    },
+    "движок-матч-match-side-matchside-v2": {
+      "id": "движок-матч-match-side-matchside-v2",
       "name": "MatchSide",
       "description": "Колонка матча Dota 2",
       "docgen": {
-        "$ref": "../services/core/docgen/id-80acaa9440176a43.json#/components/движок-матч-match-side-matchside-v1"
+        "$ref": "../services/core/docgen/id-83acaf4d41176bd6.json#/components/движок-матч-match-side-matchside-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-80acaa9440176a43.json#/components/движок-матч-match-side-matchside-v1"
+        "$ref": "../services/core/story-docs/id-83acaf4d41176bd6.json#/components/движок-матч-match-side-matchside-v2"
       }
     },
     "движок-матч-matchabout-v1": {
@@ -877,6 +897,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-5c42e1956eaaae96.json#/components/движок-матч-matchmissing-v1"
+      }
+    },
+    "движок-матч-pageskeleton-v1": {
+      "id": "движок-матч-pageskeleton-v1",
+      "name": "PageSkeleton",
+      "description": "Загрузка страницы матча: блоки там же, где встанут готовые. Раскладка колонок — у страницы, поэтому история в её обёртке",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-b9e8ede0ab4838ef.json#/components/движок-матч-pageskeleton-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-b9e8ede0ab4838ef.json#/components/движок-матч-pageskeleton-v1"
       }
     },
     "движок-матч-phonehead-v1": {
@@ -1095,35 +1126,25 @@
         "$ref": "../services/core/story-docs/id-452fc3178856395c.json#/components/движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1"
       }
     },
-    "движок-расписание-карточка-матча-eventfeed-v2": {
-      "id": "движок-расписание-карточка-матча-eventfeed-v2",
-      "name": "Demo",
+    "движок-расписание-карточка-матча-livecard-v12": {
+      "id": "движок-расписание-карточка-матча-livecard-v12",
+      "name": "LiveCard",
+      "description": "Карточка матча v12: три игры, все состояния. Описание по props — у LiveCardProps",
       "docgen": {
-        "$ref": "../services/core/docgen/id-8846cfb9f3842faa.json#/components/движок-расписание-карточка-матча-eventfeed-v2"
+        "$ref": "../services/core/docgen/id-444868c6fd33d7fd.json#/components/движок-расписание-карточка-матча-livecard-v12"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-8846cfb9f3842faa.json#/components/движок-расписание-карточка-матча-eventfeed-v2"
+        "$ref": "../services/core/story-docs/id-444868c6fd33d7fd.json#/components/движок-расписание-карточка-матча-livecard-v12"
       }
     },
-    "движок-расписание-карточка-матча-livecard-v10": {
-      "id": "движок-расписание-карточка-матча-livecard-v10",
-      "name": "Demo",
-      "description": "Карточка матча в списке «Матчи». v9 (358, лаба goat-cards v32): CS2 — график раундов с закупом и причиной, живые, закуп, оружие, лента раундов, итог карты. v8 (343, лаба goat-cards v32): пауза — меткой, график виден; состояния справа — на одной сетке и крупнее; значок игры у «Bo3»; CS2 — вето и фото следующей карты",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-424865a0fb33d4d7.json#/components/движок-расписание-карточка-матча-livecard-v10"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-424865a0fb33d4d7.json#/components/движок-расписание-карточка-матча-livecard-v10"
-      }
-    },
-    "движок-расписание-карточка-матча-minigraph-v4": {
-      "id": "движок-расписание-карточка-матча-minigraph-v4",
+    "движок-расписание-карточка-матча-minigraph-v5": {
+      "id": "движок-расписание-карточка-матча-minigraph-v5",
       "name": "Demo",
       "docgen": {
-        "$ref": "../services/core/docgen/id-0ae52348abdf449f.json#/components/движок-расписание-карточка-матча-minigraph-v4"
+        "$ref": "../services/core/docgen/id-0be524dbaadf430c.json#/components/движок-расписание-карточка-матча-minigraph-v5"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-0ae52348abdf449f.json#/components/движок-расписание-карточка-матча-minigraph-v4"
+        "$ref": "../services/core/story-docs/id-0be524dbaadf430c.json#/components/движок-расписание-карточка-матча-minigraph-v5"
       }
     },
     "движок-расписание-карточки-турниров-tourcards-v1": {
@@ -1224,15 +1245,15 @@
         "$ref": "../services/core/story-docs/id-1495552e31840ca3.json#/components/движок-страницы-команды-v3"
       }
     },
-    "движок-страницы-матч-v43": {
-      "id": "движок-страницы-матч-v43",
+    "движок-страницы-матч-v44": {
+      "id": "движок-страницы-матч-v44",
       "name": "MatchPage",
-      "description": "v43: правая колонка — MatchSide. С v42: серия и карта — только по настоящему ID (GoatScout PR №2). Данные — вход «Матчей»: пакет GoatScout и наши матчи в том же формате",
+      "description": "v44: события — в «Хронике» справа, прогнозы v11. С v43: правая колонка — MatchSide. С v42: серия и карта — только по настоящему ID (GoatScout PR №2). Данные — вход «Матчей»: пакет GoatScout и наши матчи в том же формате",
       "docgen": {
-        "$ref": "../services/core/docgen/id-01029a053bcff244.json#/components/движок-страницы-матч-v43"
+        "$ref": "../services/core/docgen/id-fa028f003acff0b1.json#/components/движок-страницы-матч-v44"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-01029a053bcff244.json#/components/движок-страницы-матч-v43"
+        "$ref": "../services/core/story-docs/id-fa028f003acff0b1.json#/components/движок-страницы-матч-v44"
       }
     },
     "движок-страницы-профиль-v1-·-концепт": {
@@ -1246,14 +1267,14 @@
         "$ref": "../services/core/story-docs/id-5d6443e0ed03426d.json#/components/движок-страницы-профиль-v1-·-концепт"
       }
     },
-    "движок-страницы-расписание-v17": {
-      "id": "движок-страницы-расписание-v17",
+    "движок-страницы-расписание-v18": {
+      "id": "движок-страницы-расписание-v18",
       "name": "Demo",
       "docgen": {
-        "$ref": "../services/core/docgen/id-6c6da854b2562d89.json#/components/движок-страницы-расписание-v17"
+        "$ref": "../services/core/docgen/id-636d9a29bb563bb4.json#/components/движок-страницы-расписание-v18"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-6c6da854b2562d89.json#/components/движок-страницы-расписание-v17"
+        "$ref": "../services/core/story-docs/id-636d9a29bb563bb4.json#/components/движок-страницы-расписание-v18"
       }
     },
     "движок-страницы-список-турниров-v17": {
@@ -1289,26 +1310,26 @@
         "$ref": "../services/core/story-docs/id-fedf09092ae638b8.json#/components/движок-страницы-errorpage-v1"
       }
     },
-    "движок-страницы-match-cs2-v88": {
-      "id": "движок-страницы-match-cs2-v88",
+    "движок-страницы-match-cs2-v89": {
+      "id": "движок-страницы-match-cs2-v89",
       "name": "MatchCsPage",
-      "description": "Страница матча CS2 v88: этапы серии. ‼️ Данные — пример (fixtures/cs2-match)",
+      "description": "Страница матча CS2 v89: этапы серии. ‼️ Данные — пример (fixtures/cs2-match)",
       "docgen": {
-        "$ref": "../services/core/docgen/id-f3030d1b3348dd60.json#/components/движок-страницы-match-cs2-v88"
+        "$ref": "../services/core/docgen/id-f2030b883448def3.json#/components/движок-страницы-match-cs2-v89"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-f3030d1b3348dd60.json#/components/движок-страницы-match-cs2-v88"
+        "$ref": "../services/core/story-docs/id-f2030b883448def3.json#/components/движок-страницы-match-cs2-v89"
       }
     },
-    "движок-страницы-match-lol-v5": {
-      "id": "движок-страницы-match-lol-v5",
+    "движок-страницы-match-lol-v6": {
+      "id": "движок-страницы-match-lol-v6",
       "name": "MatchLolPage",
-      "description": "Страница матча LoL v5: этапы серии. ‼️ Данные — пример (fixtures/lol-match)",
+      "description": "Страница матча LoL v6: этапы серии. ‼️ Данные — пример (fixtures/lol-match)",
       "docgen": {
-        "$ref": "../services/core/docgen/id-46d6b68be4de3076.json#/components/движок-страницы-match-lol-v5"
+        "$ref": "../services/core/docgen/id-47d6b81ee3de2ee3.json#/components/движок-страницы-match-lol-v6"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-46d6b68be4de3076.json#/components/движок-страницы-match-lol-v5"
+        "$ref": "../services/core/story-docs/id-47d6b81ee3de2ee3.json#/components/движок-страницы-match-lol-v6"
       }
     },
     "движок-страницы-tournament-v13": {
@@ -1683,24 +1704,24 @@
         "$ref": "../services/core/story-docs/id-0ba17951336c3000.json#/components/движок-cs2-icons-csicon-v1"
       }
     },
-    "движок-cs2-map-events-roundevents-v1": {
-      "id": "движок-cs2-map-events-roundevents-v1",
+    "движок-cs2-map-events-roundevents-v2": {
+      "id": "движок-cs2-map-events-roundevents-v2",
       "name": "RoundEvents",
       "docgen": {
-        "$ref": "../services/core/docgen/id-bfa4256b53cc36e6.json#/components/движок-cs2-map-events-roundevents-v1"
+        "$ref": "../services/core/docgen/id-c0a426fe52cc3553.json#/components/движок-cs2-map-events-roundevents-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-bfa4256b53cc36e6.json#/components/движок-cs2-map-events-roundevents-v1"
+        "$ref": "../services/core/story-docs/id-c0a426fe52cc3553.json#/components/движок-cs2-map-events-roundevents-v2"
       }
     },
-    "движок-cs2-map-csmap-v1": {
-      "id": "движок-cs2-map-csmap-v1",
+    "движок-cs2-map-csmap-v2": {
+      "id": "движок-cs2-map-csmap-v2",
       "name": "CsMap",
       "docgen": {
-        "$ref": "../services/core/docgen/id-e91265701b68e1b7.json#/components/движок-cs2-map-csmap-v1"
+        "$ref": "../services/core/docgen/id-ec126a291c68e34a.json#/components/движок-cs2-map-csmap-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-e91265701b68e1b7.json#/components/движок-cs2-map-csmap-v1"
+        "$ref": "../services/core/story-docs/id-ec126a291c68e34a.json#/components/движок-cs2-map-csmap-v2"
       }
     },
     "движок-cs2-maps-csmaplist-v1": {
@@ -1774,24 +1795,24 @@
         "$ref": "../services/core/story-docs/id-f8668e95fab7ca74.json#/components/движок-lol-draft-loldraft-v2"
       }
     },
-    "движок-lol-events-lolevents-v1": {
-      "id": "движок-lol-events-lolevents-v1",
+    "движок-lol-events-lolevents-v2": {
+      "id": "движок-lol-events-lolevents-v2",
       "name": "LolEvents",
       "docgen": {
-        "$ref": "../services/core/docgen/id-6313abb26f9c31b3.json#/components/движок-lol-events-lolevents-v1"
+        "$ref": "../services/core/docgen/id-6213aa1f709c3346.json#/components/движок-lol-events-lolevents-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-6313abb26f9c31b3.json#/components/движок-lol-events-lolevents-v1"
+        "$ref": "../services/core/story-docs/id-6213aa1f709c3346.json#/components/движок-lol-events-lolevents-v2"
       }
     },
-    "движок-lol-game-lolmap-v2": {
-      "id": "движок-lol-game-lolmap-v2",
+    "движок-lol-game-lolmap-v3": {
+      "id": "движок-lol-game-lolmap-v3",
       "name": "LolMap",
       "docgen": {
-        "$ref": "../services/core/docgen/id-84ee22271cbe9ef8.json#/components/движок-lol-game-lolmap-v2"
+        "$ref": "../services/core/docgen/id-83ee20941dbea08b.json#/components/движок-lol-game-lolmap-v3"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-84ee22271cbe9ef8.json#/components/движок-lol-game-lolmap-v2"
+        "$ref": "../services/core/story-docs/id-83ee20941dbea08b.json#/components/движок-lol-game-lolmap-v3"
       }
     },
     "движок-lol-gold-graph-goldgraph-v2": {
@@ -2082,6 +2103,17 @@
         "$ref": "../services/core/story-docs/id-e792f20fb08412c8.json#/components/архив-движок-матч-карта-команды-mapteams-v6"
       }
     },
+    "архив-движок-матч-карта-лог-событий-eventlog-v4": {
+      "id": "архив-движок-матч-карта-лог-событий-eventlog-v4",
+      "name": "EventLog",
+      "description": "Лог событий карты слева от графика — время, значок, что случилось; наведение — момент на графике. Как на странице матча движка (Live, 1440).",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3d7701129d307779.json#/components/архив-движок-матч-карта-лог-событий-eventlog-v4"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3d7701129d307779.json#/components/архив-движок-матч-карта-лог-событий-eventlog-v4"
+      }
+    },
     "архив-движок-матч-карта-maptab-v1": {
       "id": "архив-движок-матч-карта-maptab-v1",
       "name": "MapTab",
@@ -2188,6 +2220,17 @@
         "$ref": "../services/core/story-docs/id-dc1c3d36217210a9.json#/components/архив-движок-матч-обложка-matchcover-v4"
       }
     },
+    "архив-движок-матч-прогнозы-v10": {
+      "id": "архив-движок-матч-прогнозы-v10",
+      "name": "EnginePredictions",
+      "description": "Прогнозы движка v10 — лаба predictions-one v27 (дирижёр 20.11). Ответьте на оба — виджет сам перейдёт на «Мои ответы»; новый придёт через 15 с.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-bb0162c5fd2a7df4.json#/components/архив-движок-матч-прогнозы-v10"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-bb0162c5fd2a7df4.json#/components/архив-движок-матч-прогнозы-v10"
+      }
+    },
     "архив-движок-матч-статистика-на-турнире-tournament-v2": {
       "id": "архив-движок-матч-статистика-на-турнире-tournament-v2",
       "name": "Tournament",
@@ -2230,6 +2273,27 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-d78806f6f244b901.json#/components/архив-движок-матч-шапка-матча-header-v4"
+      }
+    },
+    "архив-движок-матч-match-mvp-matchmvp-v1": {
+      "id": "архив-движок-матч-match-mvp-matchmvp-v1",
+      "name": "MatchMvp",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-0122ec1686156d1d.json#/components/архив-движок-матч-match-mvp-matchmvp-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-0122ec1686156d1d.json#/components/архив-движок-матч-match-mvp-matchmvp-v1"
+      }
+    },
+    "архив-движок-матч-match-side-matchside-v1": {
+      "id": "архив-движок-матч-match-side-matchside-v1",
+      "name": "MatchSide",
+      "description": "Колонка матча Dota 2",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-a598fa5049e43ccb.json#/components/архив-движок-матч-match-side-matchside-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-a598fa5049e43ccb.json#/components/архив-движок-матч-match-side-matchside-v1"
       }
     },
     "архив-движок-матч-mvp-матча-mvp-v3": {
@@ -2370,6 +2434,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-e842064039695ca5.json#/components/архив-движок-общие-футер-сайта-sitefooter-v3"
+      }
+    },
+    "архив-движок-общие-футер-сайта-sitefooter-v4": {
+      "id": "архив-движок-общие-футер-сайта-sitefooter-v4",
+      "name": "SiteFooter",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-ef421145326951a0.json#/components/архив-движок-общие-футер-сайта-sitefooter-v4"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-ef421145326951a0.json#/components/архив-движок-общие-футер-сайта-sitefooter-v4"
       }
     },
     "архив-движок-общие-шапка-сайта-siteheader-v1": {
@@ -2697,6 +2771,16 @@
         "$ref": "../services/core/story-docs/id-4787df8275e6c5c9.json#/components/архив-движок-расписание-карточка-матча-мини-график-minigraph-v2"
       }
     },
+    "архив-движок-расписание-карточка-матча-eventfeed-v2": {
+      "id": "архив-движок-расписание-карточка-матча-eventfeed-v2",
+      "name": "Demo",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-85028385003f2bd2.json#/components/архив-движок-расписание-карточка-матча-eventfeed-v2"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-85028385003f2bd2.json#/components/архив-движок-расписание-карточка-матча-eventfeed-v2"
+      }
+    },
     "архив-движок-расписание-карточка-матча-livecard-v1": {
       "id": "архив-движок-расписание-карточка-матча-livecard-v1",
       "name": "Demo",
@@ -2706,6 +2790,28 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-b37b9bdc5e2477a5.json#/components/архив-движок-расписание-карточка-матча-livecard-v1"
+      }
+    },
+    "архив-движок-расписание-карточка-матча-livecard-v10": {
+      "id": "архив-движок-расписание-карточка-матча-livecard-v10",
+      "name": "Demo",
+      "description": "Карточка матча в списке «Матчи». v9 (358, лаба goat-cards v32): CS2 — график раундов с закупом и причиной, живые, закуп, оружие, лента раундов, итог карты. v8 (343, лаба goat-cards v32): пауза — меткой, график виден; состояния справа — на одной сетке и крупнее; значок игры у «Bo3»; CS2 — вето и фото следующей карты",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-77967484c8683f8f.json#/components/архив-движок-расписание-карточка-матча-livecard-v10"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-77967484c8683f8f.json#/components/архив-движок-расписание-карточка-матча-livecard-v10"
+      }
+    },
+    "архив-движок-расписание-карточка-матча-livecard-v11": {
+      "id": "архив-движок-расписание-карточка-матча-livecard-v11",
+      "name": "LiveCard",
+      "description": "Карточка матча v11: три игры, все состояния. Описание по props — у LiveCardProps",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-78967617c7683dfc.json#/components/архив-движок-расписание-карточка-матча-livecard-v11"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-78967617c7683dfc.json#/components/архив-движок-расписание-карточка-матча-livecard-v11"
       }
     },
     "архив-движок-расписание-карточка-матча-livecard-v2": {
@@ -2815,6 +2921,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-85cc7b59a78fec6e.json#/components/архив-движок-расписание-карточка-матча-minigraph-v3"
+      }
+    },
+    "архив-движок-расписание-карточка-матча-minigraph-v4": {
+      "id": "архив-движок-расписание-карточка-матча-minigraph-v4",
+      "name": "Demo",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-86cc7cecaa8ff127.json#/components/архив-движок-расписание-карточка-матча-minigraph-v4"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-86cc7cecaa8ff127.json#/components/архив-движок-расписание-карточка-матча-minigraph-v4"
       }
     },
     "архив-движок-расписание-панель-schedulebar-v2": {
@@ -3059,6 +3175,17 @@
         "$ref": "../services/core/story-docs/id-782e550e061d6f9f.json#/components/архив-движок-страницы-матч-v42"
       }
     },
+    "архив-движок-страницы-матч-v43": {
+      "id": "архив-движок-страницы-матч-v43",
+      "name": "MatchPage",
+      "description": "v43: правая колонка — MatchSide. С v42: серия и карта — только по настоящему ID (GoatScout PR №2). Данные — вход «Матчей»: пакет GoatScout и наши матчи в том же формате",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-792e56a1051d6e0c.json#/components/архив-движок-страницы-матч-v43"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-792e56a1051d6e0c.json#/components/архив-движок-страницы-матч-v43"
+      }
+    },
     "архив-движок-страницы-расписание-v10": {
       "id": "архив-движок-страницы-расписание-v10",
       "name": "Demo",
@@ -3127,6 +3254,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-a13a850b0ed1fcee.json#/components/архив-движок-страницы-расписание-v16"
+      }
+    },
+    "архив-движок-страницы-расписание-v17": {
+      "id": "архив-движок-страницы-расписание-v17",
+      "name": "Demo",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-a03a83780fd1fe81.json#/components/архив-движок-страницы-расписание-v17"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-a03a83780fd1fe81.json#/components/архив-движок-страницы-расписание-v17"
       }
     },
     "архив-движок-страницы-расписание-v5": {
@@ -3360,6 +3497,17 @@
         "$ref": "../services/core/story-docs/id-e19ebf0eb29c8c05.json#/components/архив-движок-страницы-match-cs2-v87"
       }
     },
+    "архив-движок-страницы-match-cs2-v88": {
+      "id": "архив-движок-страницы-match-cs2-v88",
+      "name": "MatchCsPage",
+      "description": "Страница матча CS2 v88: этапы серии. ‼️ Данные — пример (fixtures/cs2-match)",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-dc9eb72fb39c8d98.json#/components/архив-движок-страницы-match-cs2-v88"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-dc9eb72fb39c8d98.json#/components/архив-движок-страницы-match-cs2-v88"
+      }
+    },
     "архив-движок-страницы-match-lol-v4": {
       "id": "архив-движок-страницы-match-lol-v4",
       "name": "MatchLolPage",
@@ -3369,6 +3517,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-80d8c324e69f1701.json#/components/архив-движок-страницы-match-lol-v4"
+      }
+    },
+    "архив-движок-страницы-match-lol-v5": {
+      "id": "архив-движок-страницы-match-lol-v5",
+      "name": "MatchLolPage",
+      "description": "Страница матча LoL v5: этапы серии. ‼️ Данные — пример (fixtures/lol-match)",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-81d8c4b7e59f156e.json#/components/архив-движок-страницы-match-lol-v5"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-81d8c4b7e59f156e.json#/components/архив-движок-страницы-match-lol-v5"
       }
     },
     "архив-движок-страницы-tournament-v10": {
@@ -3662,6 +3821,26 @@
         "$ref": "../services/core/story-docs/id-175b43b5f0e98fd0.json#/components/архив-движок-турниры-таблица-tourstable-v2"
       }
     },
+    "архив-движок-cs2-map-events-roundevents-v1": {
+      "id": "архив-движок-cs2-map-events-roundevents-v1",
+      "name": "RoundEvents",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-74562a7776112c5e.json#/components/архив-движок-cs2-map-events-roundevents-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-74562a7776112c5e.json#/components/архив-движок-cs2-map-events-roundevents-v1"
+      }
+    },
+    "архив-движок-cs2-map-csmap-v1": {
+      "id": "архив-движок-cs2-map-csmap-v1",
+      "name": "CsMap",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3ab9a1b4ae319f1f.json#/components/архив-движок-cs2-map-csmap-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3ab9a1b4ae319f1f.json#/components/архив-движок-cs2-map-csmap-v1"
+      }
+    },
     "архив-движок-cs2-teams-csteams-v1": {
       "id": "архив-движок-cs2-teams-csteams-v1",
       "name": "CsTeams",
@@ -3682,6 +3861,16 @@
         "$ref": "../services/core/story-docs/id-e9c477d817583a65.json#/components/архив-движок-lol-draft-loldraft-v1"
       }
     },
+    "архив-движок-lol-events-lolevents-v1": {
+      "id": "архив-движок-lol-events-lolevents-v1",
+      "name": "LolEvents",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-6615e8ae138ad46b.json#/components/архив-движок-lol-events-lolevents-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-6615e8ae138ad46b.json#/components/архив-движок-lol-events-lolevents-v1"
+      }
+    },
     "архив-движок-lol-game-lolmap-v1": {
       "id": "архив-движок-lol-game-lolmap-v1",
       "name": "LolMap",
@@ -3690,6 +3879,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-324e70cef02465b9.json#/components/архив-движок-lol-game-lolmap-v1"
+      }
+    },
+    "архив-движок-lol-game-lolmap-v2": {
+      "id": "архив-движок-lol-game-lolmap-v2",
+      "name": "LolMap",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-314e6f3bed246100.json#/components/архив-движок-lol-game-lolmap-v2"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-314e6f3bed246100.json#/components/архив-движок-lol-game-lolmap-v2"
       }
     },
     "архив-движок-lol-gold-graph-goldgraph-v1": {
@@ -4276,6 +4475,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-b5ac7a8ba75eaeb4.json#/components/архив-ядро-атомы-аватар-avatar-v5"
+      }
+    },
+    "архив-ядро-атомы-аватар-avatar-v6": {
+      "id": "архив-ядро-атомы-аватар-avatar-v6",
+      "name": "Avatar",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-b6ac7c1eaa5eb36d.json#/components/архив-ядро-атомы-аватар-avatar-v6"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-b6ac7c1eaa5eb36d.json#/components/архив-ядро-атомы-аватар-avatar-v6"
       }
     },
     "архив-ядро-атомы-баллы-points-v2": {

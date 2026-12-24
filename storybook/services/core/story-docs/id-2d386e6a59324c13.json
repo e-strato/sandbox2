@@ -1,0 +1,119 @@
+{
+  "components": {
+    "движок-матч-карта-nomapdata-v1": {
+      "id": "движок-матч-карта-nomapdata-v1",
+      "name": "NoMapData",
+      "path": "./src/engine/match/NoMapData/v1/NoMapData.stories.tsx",
+      "import": "import { NoMapData } from './NoMapData';",
+      "stories": {
+        "движок-матч-карта-nomapdata-v1--won": {
+          "id": "движок-матч-карта-nomapdata-v1--won",
+          "name": "Won",
+          "snippet": "const Won = () => (\n  <NoMapData\n    s={{ ...base, maps: [{ id: 'm1', number: 1, winner: team ? { known: true, value: team } : { known: false }, duration: { known: true, value: 2310 } }] }}\n    n={1}\n  />\n);",
+          "template": [
+            "const Won = () => (\n  <NoMapData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={{ ...base, maps: [{ id: 'm1', number: 1, winner: team ? { known: true, value: team } : { known: false }, duration: { known: true, value: 2310 } }] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": "\n    n={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "n"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...base`, `base`, `team` could not be resolved statically."
+        },
+        "движок-матч-карта-nomapdata-v1--nothing": {
+          "id": "движок-матч-карта-nomapdata-v1--nothing",
+          "name": "Nothing",
+          "snippet": "const Nothing = () => (\n  <NoMapData\n    s={{ ...base, maps: [{ id: 'm1', number: 1, winner: team ? { known: true, value: team } : { known: false }, duration: { known: true, value: 2310 } }] }}\n    n={2}\n  />\n);",
+          "template": [
+            "const Nothing = () => (\n  <NoMapData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={{ ...base, maps: [{ id: 'm1', number: 1, winner: team ? { known: true, value: team } : { known: false }, duration: { known: true, value: 2310 } }] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": "\n    n={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "n"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...base`, `base`, `team` could not be resolved statically."
+        },
+        "движок-матч-карта-nomapdata-v1--draft-without-moves": {
+          "id": "движок-матч-карта-nomapdata-v1--draft-without-moves",
+          "name": "Draft Without Moves",
+          "snippet": "const DraftWithoutMoves = () => (\n  <NoMapData\n    s={{ ...base, maps: [{ id: 'm1', number: 1, winner: team ? { known: true, value: team } : { known: false }, duration: { known: true, value: 2310 } }] }}\n    n={2}\n    draft\n  />\n);",
+          "template": [
+            "const DraftWithoutMoves = () => (\n  <NoMapData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={{ ...base, maps: [{ id: 'm1', number: 1, winner: team ? { known: true, value: team } : { known: false }, duration: { known: true, value: 2310 } }] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": "\n    n={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "draft",
+              "text": "\n    draft",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "n",
+                "draft"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...base`, `base`, `team` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

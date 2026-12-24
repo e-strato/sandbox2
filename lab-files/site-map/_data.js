@@ -2132,7 +2132,7 @@ window.SITEMAP = [
  },
  {
   "id": "players",
-  "name": "Players",
+  "name": "Player ranking",
   "sub": "список",
   "file": "players-list-engine",
   "ver": "v2",
@@ -2165,7 +2165,7 @@ window.SITEMAP = [
  },
  {
   "id": "teams",
-  "name": "Teams",
+  "name": "Team ranking",
   "sub": "список",
   "file": "teams-list-engine",
   "ver": "v2",
@@ -2198,7 +2198,7 @@ window.SITEMAP = [
  },
  {
   "id": "heroes",
-  "name": "Heroes",
+  "name": "Hero meta",
   "sub": "список",
   "file": "heroes-list-engine",
   "ver": "v1",

@@ -1,0 +1,177 @@
+{
+  "components": {
+    "движок-матч-карта-лог-событий-eventlog-v5": {
+      "id": "движок-матч-карта-лог-событий-eventlog-v5",
+      "name": "EventLog",
+      "path": "./src/engine/match/EventLog/v5/EventLog.stories.tsx",
+      "import": "import { EventLog } from './EventLog';\nimport { MAP_OF_STATE } from '@/match/data/gold';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-матч-карта-лог-событий-eventlog-v5--live": {
+          "id": "движок-матч-карта-лог-событий-eventlog-v5--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <EventLog\n    map={MAP_OF_STATE.live.map}\n    now={MAP_OF_STATE.live.t}\n    onMoment={fn()}\n  />\n);",
+          "template": [
+            "const Live = () => (\n  <EventLog",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={MAP_OF_STATE.live.map}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={MAP_OF_STATE.live.t}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMoment",
+              "text": "\n    onMoment={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "now",
+                "onMoment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Золота в строках нет; нажали время — момент ушёл на график"
+        },
+        "движок-матч-карта-лог-событий-eventlog-v5--moment": {
+          "id": "движок-матч-карта-лог-событий-eventlog-v5--moment",
+          "name": "Moment",
+          "snippet": "const Moment = () => (\n  <EventLog\n    map={MAP_OF_STATE.live.map}\n    now={MAP_OF_STATE.live.t}\n    onMoment={fn()}\n    moment={900}\n  />\n);",
+          "template": [
+            "const Moment = () => (\n  <EventLog",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={MAP_OF_STATE.live.map}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={MAP_OF_STATE.live.t}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMoment",
+              "text": "\n    onMoment={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "moment",
+              "text": "\n    moment={900}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "now",
+                "onMoment",
+                "moment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-карта-лог-событий-eventlog-v5--after-map": {
+          "id": "движок-матч-карта-лог-событий-eventlog-v5--after-map",
+          "name": "After Map",
+          "snippet": "const AfterMap = () => (\n  <EventLog\n    map={MAP_OF_STATE.post.map}\n    now={MAP_OF_STATE.post.t}\n    onMoment={fn()}\n  />\n);",
+          "template": [
+            "const AfterMap = () => (\n  <EventLog",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={MAP_OF_STATE.post.map}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={MAP_OF_STATE.post.t}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMoment",
+              "text": "\n    onMoment={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "now",
+                "onMoment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-карта-лог-событий-eventlog-v5--empty": {
+          "id": "движок-матч-карта-лог-событий-eventlog-v5--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <EventLog map={MAP_OF_STATE.live.map} now={0} onMoment={fn()} />\n);",
+          "template": [
+            "const Empty = () => (\n  <EventLog",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={MAP_OF_STATE.live.map}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": " now={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMoment",
+              "text": " onMoment={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "now",
+                "onMoment"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

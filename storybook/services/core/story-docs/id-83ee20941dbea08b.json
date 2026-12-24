@@ -1,0 +1,148 @@
+{
+  "components": {
+    "движок-lol-game-lolmap-v3": {
+      "id": "движок-lol-game-lolmap-v3",
+      "name": "LolMap",
+      "path": "./src/engine/lol/LolMap/v3/LolMap.stories.tsx",
+      "import": "import { LolMap } from './LolMap';",
+      "stories": {
+        "движок-lol-game-lolmap-v3--live": {
+          "id": "движок-lol-game-lolmap-v3--live",
+          "name": "Live",
+          "snippet": "const Live = () => <LolMap />;",
+          "template": [
+            "const Live = () => <LolMap",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: at('live')` could not be resolved statically."
+        },
+        "движок-lol-game-lolmap-v3--game-finished": {
+          "id": "движок-lol-game-lolmap-v3--game-finished",
+          "name": "Game Finished",
+          "snippet": "const GameFinished = () => <LolMap />;",
+          "template": [
+            "const GameFinished = () => <LolMap",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Кнопки событий у графика нет — они в «Хронике» (421)",
+          "warning": "Incomplete snippet: `args: at('live')`, `args: at('fin21')` could not be resolved statically."
+        },
+        "движок-lol-game-lolmap-v3--paused": {
+          "id": "движок-lol-game-lolmap-v3--paused",
+          "name": "Paused",
+          "snippet": "const Paused = () => <LolMap />;",
+          "template": [
+            "const Paused = () => <LolMap",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: at('live')`, `args: at('pause')` could not be resolved statically."
+        },
+        "движок-lol-game-lolmap-v3--awaiting": {
+          "id": "движок-lol-game-lolmap-v3--awaiting",
+          "name": "Awaiting",
+          "snippet": "const Awaiting = () => <LolMap />;",
+          "template": [
+            "const Awaiting = () => <LolMap",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: at('live')`, `args: at('await')` could not be resolved statically."
+        },
+        "движок-lol-game-lolmap-v3--draft": {
+          "id": "движок-lol-game-lolmap-v3--draft",
+          "name": "Draft",
+          "snippet": "const Draft = () => <LolMap />;",
+          "template": [
+            "const Draft = () => <LolMap",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: at('live')`, `args: at('draft')` could not be resolved statically."
+        },
+        "движок-lol-game-lolmap-v3--loading": {
+          "id": "движок-lol-game-lolmap-v3--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <LolMap />;",
+          "template": [
+            "const Loading = () => <LolMap",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `args: at('live')`, `args: at('loading')` could not be resolved statically."
+        },
+        "движок-lol-game-lolmap-v3--draft-paused": {
+          "id": "движок-lol-game-lolmap-v3--draft-paused",
+          "name": "Draft Paused",
+          "snippet": "const DraftPaused = () => (\n  <LolMap game={{ ...at('draft').game, pause: 'technical' }} />\n);",
+          "template": [
+            "const DraftPaused = () => (\n  <LolMap",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={{ ...at('draft').game, pause: 'technical' }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `args: at('live')`, `...at('draft')`, `...at('draft').game`, `at` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

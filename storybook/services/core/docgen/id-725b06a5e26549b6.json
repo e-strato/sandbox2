@@ -1,0 +1,157 @@
+{
+  "components": {
+    "движок-матч-match-side-chronicle-v1": {
+      "id": "движок-матч-match-side-chronicle-v1",
+      "path": "./src/engine/match/Chronicle/v1/Chronicle.stories.tsx",
+      "name": "Chronicle",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Chronicle",
+        "exportName": "Chronicle",
+        "filePath": "src/engine/match/Chronicle/v1/Chronicle.tsx",
+        "props": {
+          "log": {
+            "name": "log",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChronicleProps",
+              "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+              }
+            ]
+          },
+          "logKey": {
+            "name": "logKey",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChronicleProps",
+              "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+              }
+            ]
+          },
+          "facts": {
+            "name": "facts",
+            "required": true,
+            "type": {
+              "name": "Fact[]",
+              "element": {
+                "name": "Fact"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChronicleProps",
+              "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+              }
+            ]
+          },
+          "fresh": {
+            "name": "fresh",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChronicleProps",
+              "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Chronicle/v1/Chronicle.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "log": {
+          "name": "log",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "logKey": {
+          "name": "logKey",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "facts": {
+          "name": "facts",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Fact[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Fact"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Fact[]"
+            }
+          }
+        },
+        "fresh": {
+          "name": "fresh",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

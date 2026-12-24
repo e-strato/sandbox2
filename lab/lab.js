@@ -219,6 +219,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
     if (!main || !main.layer) return
     let d; try { d = main.f.contentDocument } catch (e) { return }
     const L = main.layer
+    L.style.height = '0px'   // слой сам входит в scrollHeight: без сброса короткая страница остаётся длинной
     L.style.height = d.documentElement.scrollHeight + 'px'
     L.querySelectorAll('.l2-r:not(.pend)').forEach((x) => x.remove()); main.fix.innerHTML = ''
     d.body.classList.toggle('l2-on', S.cm && S.draw)   // «Листать» — страница живая: кадры внутри варианта листаются и нажимаются

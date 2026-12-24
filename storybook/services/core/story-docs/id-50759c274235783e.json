@@ -344,6 +344,40 @@
             " />;"
           ],
           "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--unknown-players": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--unknown-players",
+          "name": "Unknown Players",
+          "snippet": "const UnknownPlayers = () => (\n  <RoundGraph\n    map={{ ...map('fin21'), players: map('fin21').players.filter((p) => p.id !== 'cs-910' && p.id !== 'cs-Neityu') }}\n    teams={teamsOf(L.series)}\n  />\n);",
+          "template": [
+            "const UnknownPlayers = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={{ ...map('fin21'), players: map('fin21').players.filter((p) => p.id !== 'cs-910' && p.id !== 'cs-Neityu') }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "436: в раунде убил и погиб неизвестный — столбика нет, а не чужие убийства",
+          "warning": "Incomplete snippet: `...map('fin21')`, `map`, `L` could not be resolved statically."
         }
       }
     }

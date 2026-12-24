@@ -1,0 +1,83 @@
+{
+  "components": {
+    "движок-матч-match-side-chronicle-v1": {
+      "id": "движок-матч-match-side-chronicle-v1",
+      "name": "Chronicle",
+      "path": "./src/engine/match/Chronicle/v1/Chronicle.stories.tsx",
+      "import": "import { Chronicle, MapLogs, SERIES_LOG } from './Chronicle';\nimport { EventLog, LogError, LogLoading, LogNone } from '@/engine/match/EventLog';\nimport { SideWidget } from '@/engine/common/SideWidget';\nimport { fn } from 'storybook/test';\nimport { t } from '@/i18n';",
+      "stories": {
+        "движок-матч-match-side-chronicle-v1--facts": {
+          "id": "движок-матч-match-side-chronicle-v1--facts",
+          "name": "Facts",
+          "snippet": "const Facts = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const Facts = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "warning": "Incomplete snippet: `live` could not be resolved statically."
+        },
+        "движок-матч-match-side-chronicle-v1--events": {
+          "id": "движок-матч-match-side-chronicle-v1--events",
+          "name": "Events",
+          "snippet": "const Events = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const Events = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "warning": "Incomplete snippet: `live` could not be resolved statically."
+        },
+        "движок-матч-match-side-chronicle-v1--whole-series": {
+          "id": "движок-матч-match-side-chronicle-v1--whole-series",
+          "name": "Whole Series",
+          "snippet": "const WholeSeries = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const WholeSeries = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "description": "Имя карты держится сверху, следующая выталкивает его",
+          "warning": "Incomplete snippet: `one`, `post` could not be resolved statically."
+        },
+        "движок-матч-match-side-chronicle-v1--no-events": {
+          "id": "движок-матч-match-side-chronicle-v1--no-events",
+          "name": "No Events",
+          "snippet": "const NoEvents = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const NoEvents = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ]
+        },
+        "движок-матч-match-side-chronicle-v1--log-loading-state": {
+          "id": "движок-матч-match-side-chronicle-v1--log-loading-state",
+          "name": "Log loading",
+          "snippet": "const LogLoadingState = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const LogLoadingState = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ]
+        },
+        "движок-матч-match-side-chronicle-v1--log-load-error": {
+          "id": "движок-матч-match-side-chronicle-v1--log-load-error",
+          "name": "Log load error",
+          "snippet": "const LogLoadError = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const LogLoadError = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ]
+        },
+        "движок-матч-match-side-chronicle-v1--one-map-no-events": {
+          "id": "движок-матч-match-side-chronicle-v1--one-map-no-events",
+          "name": "One Map No Events",
+          "snippet": "const OneMapNoEvents = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const OneMapNoEvents = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ]
+        },
+        "движок-матч-match-side-chronicle-v1--no-facts": {
+          "id": "движок-матч-match-side-chronicle-v1--no-facts",
+          "name": "No Facts",
+          "snippet": "const NoFacts = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const NoFacts = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "description": "Фактов нет — сразу события, без переключателя",
+          "warning": "Incomplete snippet: `live` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

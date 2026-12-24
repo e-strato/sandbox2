@@ -1,0 +1,93 @@
+{
+  "components": {
+    "архив-движок-lol-events-lolevents-v1": {
+      "id": "архив-движок-lol-events-lolevents-v1",
+      "name": "LolEvents",
+      "path": "./src/engine/lol/LolEvents/v1/LolEvents.stories.tsx",
+      "import": "import { LolEvents } from './LolEvents';\nimport { teamsOf } from '@/engine/lol/model';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "архив-движок-lol-events-lolevents-v1--live": {
+          "id": "архив-движок-lol-events-lolevents-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <LolEvents game={L.games[1]} teams={teamsOf(L.series)} onAt={fn()} />\n);",
+          "template": [
+            "const Live = () => (\n  <LolEvents",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={L.games[1]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAt",
+              "text": " onAt={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "onAt"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "архив-движок-lol-events-lolevents-v1--empty": {
+          "id": "архив-движок-lol-events-lolevents-v1--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <LolEvents\n    game={{ ...L.games[1], events: [] }}\n    teams={teamsOf(L.series)}\n    onAt={fn()}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <LolEvents",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={{ ...L.games[1], events: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAt",
+              "text": "\n    onAt={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "onAt"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...L.games[1]`, `L` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
