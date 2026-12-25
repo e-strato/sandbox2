@@ -136,6 +136,71 @@
           ],
           "description": "436: у одного игрока статистики нет — прочерки, страница не падает",
           "warning": "Incomplete snippet: `...F`, `F`, `I` could not be resolved statically."
+        },
+        "движок-lol-overview-lolseriesstats-v1--substitute": {
+          "id": "движок-lol-overview-lolseriesstats-v1--substitute",
+          "name": "Substitute",
+          "snippet": "const Substitute = () => (\n  <LolSeriesStats match={lolExample('subMatch')} onGame={fn()} />\n);",
+          "template": [
+            "const Substitute = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('subMatch')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "445: новый игрок стоит в списке вместо прежнего, со значком; его цифр нет — прочерки"
+        },
+        "движок-lol-overview-lolseriesstats-v1--stand-in": {
+          "id": "движок-lol-overview-lolseriesstats-v1--stand-in",
+          "name": "Stand In",
+          "snippet": "const StandIn = () => (\n  <LolSeriesStats match={lolExample('subTour')} onGame={fn()} />\n);",
+          "template": [
+            "const StandIn = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('subTour')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
         }
       }
     }

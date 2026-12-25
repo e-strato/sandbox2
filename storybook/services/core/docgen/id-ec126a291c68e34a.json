@@ -107,7 +107,7 @@
             },
             "description": "",
             "defaultValue": {
-              "value": "'diff'"
+              "value": "'kills'"
             },
             "parent": {
               "name": "CsMapProps",
@@ -196,7 +196,7 @@
               "summary": "\"diff\" | \"kills\""
             },
             "defaultValue": {
-              "summary": "'diff'"
+              "summary": "'kills'"
             }
           }
         }

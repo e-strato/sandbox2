@@ -1,0 +1,1 @@
+import{D as s}from"./db-Dse3CVJf.js";const e=t=>{const a=Math.abs(Math.trunc(t));return(t<=-1?"−":"")+Math.floor(a/60)+":"+String(a%60).padStart(2,"0")},n=t=>(Math.abs(t)/1e3).toFixed(1)+"k",r=t=>(t>=0?"+":"−")+n(t),m=t=>t>=1e3?(t/1e3).toFixed(1)+"k":String(Math.round(t)),c=t=>s().team(t)?.name??String(t);export{n as a,r as b,m as k,e as m,c as t};

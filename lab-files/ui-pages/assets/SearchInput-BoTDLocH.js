@@ -1,1 +1,0 @@
-import{j as a,I as i}from"./Button-Dm3oNpLF.js";function c({value:n,onChange:r,placeholder:e,className:s}){return a.jsxs("label",{className:"search-input"+(s?" "+s:""),children:[a.jsx(i,{name:"search",size:16}),a.jsx("input",{type:"search",value:n,onChange:t=>r(t.target.value),placeholder:e,"aria-label":e})]})}export{c as S};

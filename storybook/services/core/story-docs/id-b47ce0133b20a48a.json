@@ -71,7 +71,7 @@
             },
             " />\n);"
           ],
-          "description": "Последних матчей во входе нет — точек нет",
+          "description": "Последних матчей во входе нет — пять серых точек у команды",
           "warning": "Incomplete snippet: `...L.series`, `L` could not be resolved statically."
         },
         "движок-lol-teams-lolteams-v2--draft": {
@@ -105,6 +105,7 @@
             },
             " />;"
           ],
+          "description": "445: в драфте K/D/A ещё нет, место под строку стоит — высота ряда та же, что на карте",
           "warning": "Incomplete snippet: `D` could not be resolved statically."
         },
         "движок-lol-teams-lolteams-v2--finished": {

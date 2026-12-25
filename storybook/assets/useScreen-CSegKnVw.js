@@ -1,0 +1,1 @@
+import{r}from"./iframe-C2xkhkZW.js";const n=matchMedia("(max-width: 743px)"),a=matchMedia("(max-width: 1199px)"),s=e=>r.useSyncExternalStore(t=>(e.addEventListener("change",t),()=>e.removeEventListener("change",t)),()=>e.matches),c=()=>s(n),h=()=>s(a),i=()=>a.matches;export{c as a,i,h as u};

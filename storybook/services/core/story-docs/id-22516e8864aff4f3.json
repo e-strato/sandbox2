@@ -341,6 +341,56 @@
             },
             " />;"
           ]
+        },
+        "движок-матч-карта-команды-mapteams-v7--no-players": {
+          "id": "движок-матч-карта-команды-mapteams-v7--no-players",
+          "name": "No players",
+          "snippet": "const NoPlayers = () => <MapTeams state=\"live\" />;",
+          "template": [
+            "const NoPlayers = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-карта-команды-mapteams-v7--three-of-five": {
+          "id": "движок-матч-карта-команды-mapteams-v7--three-of-five",
+          "name": "Three of five players known",
+          "snippet": "const ThreeOfFive = () => <MapTeams state=\"live\" />;",
+          "template": [
+            "const ThreeOfFive = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
         }
       }
     }

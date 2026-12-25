@@ -83,6 +83,53 @@
             },
             " />\n);"
           ]
+        },
+        "движок-матч-matchmissing-v1--full-page": {
+          "id": "движок-матч-matchmissing-v1--full-page",
+          "name": "Full Page",
+          "snippet": "const FullPage = () => (\n  <MatchMissing\n    title=\"Не удалось загрузить матч\"\n    hint={undefined}\n    action={<Button variant=\"secondary\" size=\"s\">Повторить</Button>}\n    fill\n  />\n);",
+          "template": [
+            "const FullPage = () => (\n  <MatchMissing",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Не удалось загрузить матч\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\" size=\"s\">Повторить</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "hint",
+                "action",
+                "fill"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "445: вместо всей страницы — блок до низа окна, слова по центру"
         }
       }
     }

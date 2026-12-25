@@ -145,6 +145,87 @@
           ],
           "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
         },
+        "движок-cs2-round-graph-roundgraph-v1--kills-hover": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--kills-hover",
+          "name": "Kills Hover",
+          "snippet": "const KillsHover = () => (\n  <RoundGraph map={map('fin21', 1)} teams={teamsOf(L.series)} view=\"kills\" />\n);",
+          "template": [
+            "const KillsHover = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('fin21', 1)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": " view=\"kills\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "view"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "440: наведён раунд — колонка подсвечена, обе команды цветом",
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
+        "движок-cs2-round-graph-roundgraph-v1--live-kills": {
+          "id": "движок-cs2-round-graph-roundgraph-v1--live-kills",
+          "name": "Live Kills",
+          "snippet": "const LiveKills = () => (\n  <RoundGraph map={map('live')} teams={teamsOf(L.series)} view=\"kills\" />\n);",
+          "template": [
+            "const LiveKills = () => (\n  <RoundGraph",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={map('live')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": " view=\"kills\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "view"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `map`, `L` could not be resolved statically."
+        },
         "движок-cs2-round-graph-roundgraph-v1--player-kills": {
           "id": "движок-cs2-round-graph-roundgraph-v1--player-kills",
           "name": "Player Kills",

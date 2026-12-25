@@ -1,0 +1,133 @@
+{
+  "components": {
+    "ядро-components-всплывашка-popover-v2": {
+      "id": "ядро-components-всплывашка-popover-v2",
+      "name": "Popover",
+      "path": "./src/atoms/Popover/v2/Popover.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { MenuGroup, MenuRow } from '@/atoms/MenuList';\nimport { Popover } from './Popover';",
+      "stories": {
+        "ядро-components-всплывашка-popover-v2--closed": {
+          "id": "ядро-components-всплывашка-popover-v2--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => (\n  <Popover\n    label=\"Games\"\n    trigger={<Button variant=\"outline\" size=\"s\" iconEnd=\"keyboard-arrow-down\">Dota 2</Button>}\n  >\n    <MenuGroup>{['Dota 2', 'Counter-Strike 2'].map((g) => <MenuRow key={g} label={g} onClick={() => {}} />)}</MenuGroup>\n  </Popover>\n);",
+          "template": [
+            "const Closed = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Games\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={<Button variant=\"outline\" size=\"s\" iconEnd=\"keyboard-arrow-down\">Dota 2</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "trigger",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <MenuGroup>{['Dota 2', 'Counter-Strike 2'].map((g) => <MenuRow key={g} label={g} onClick={() => {}} />)}</MenuGroup>",
+              "space": "\n    "
+            },
+            "\n  </Popover>\n);"
+          ]
+        },
+        "ядро-components-всплывашка-popover-v2--desktop": {
+          "id": "ядро-components-всплывашка-popover-v2--desktop",
+          "name": "Desktop",
+          "snippet": "const Desktop = () => (\n  <Popover\n    label=\"Games\"\n    trigger={<Button variant=\"outline\" size=\"s\" iconEnd=\"keyboard-arrow-down\">Dota 2</Button>}\n  >\n    <MenuGroup>{['Dota 2', 'Counter-Strike 2'].map((g) => <MenuRow key={g} label={g} onClick={() => {}} />)}</MenuGroup>\n  </Popover>\n);",
+          "template": [
+            "const Desktop = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Games\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={<Button variant=\"outline\" size=\"s\" iconEnd=\"keyboard-arrow-down\">Dota 2</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "trigger",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <MenuGroup>{['Dota 2', 'Counter-Strike 2'].map((g) => <MenuRow key={g} label={g} onClick={() => {}} />)}</MenuGroup>",
+              "space": "\n    "
+            },
+            "\n  </Popover>\n);"
+          ]
+        },
+        "ядро-components-всплывашка-popover-v2--phone": {
+          "id": "ядро-components-всплывашка-popover-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Popover\n    label=\"Games\"\n    trigger={<Button variant=\"outline\" size=\"s\" iconEnd=\"keyboard-arrow-down\">Dota 2</Button>}\n  >\n    <MenuGroup>{['Dota 2', 'Counter-Strike 2'].map((g) => <MenuRow key={g} label={g} onClick={() => {}} />)}</MenuGroup>\n  </Popover>\n);",
+          "template": [
+            "const Phone = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Games\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": "\n    trigger={<Button variant=\"outline\" size=\"s\" iconEnd=\"keyboard-arrow-down\">Dota 2</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "trigger",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <MenuGroup>{['Dota 2', 'Counter-Strike 2'].map((g) => <MenuRow key={g} label={g} onClick={() => {}} />)}</MenuGroup>",
+              "space": "\n    "
+            },
+            "\n  </Popover>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

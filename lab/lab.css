@@ -71,7 +71,7 @@ body.cm .hide,body.ui-off .col{transform:var(--out);opacity:0;pointer-events:non
 .fv:hover{transform:translateY(-2px)}.fv .th{height:132px;display:flex;justify-content:center}
 .fv .holder{border-radius:6px;box-shadow:0 0 0 .5px var(--line);background:var(--fill);animation:wait 1.6s ease-in-out infinite}
 .fv .holder.ready{animation:none;background:#0b0b0c}@keyframes wait{50%{background:#424242}}
-.fv iframe{pointer-events:none;opacity:0;transition:opacity .4s}.fv .holder.ready iframe{opacity:1}
+.fv iframe,.fv img{pointer-events:none;opacity:0;transition:opacity .4s}.fv .holder.ready iframe,.fv .holder.ready img{opacity:1}.fv img{display:block}
 .fv.on .holder{box-shadow:0 0 0 2px var(--blue)}
 .fv .nm{display:block;font-size:11px;margin-top:5px;color:var(--m);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fv.on .nm{color:var(--t);font-weight:600}
 .fv .badge{position:absolute;right:-5px;top:-5px;z-index:2}

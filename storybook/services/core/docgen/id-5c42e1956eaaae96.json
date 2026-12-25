@@ -55,6 +55,21 @@
                 "fileName": "src/engine/match/MatchMissing/v1/MatchMissing.tsx"
               }
             ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchMissing/v1/MatchMissing.tsx"
+              }
+            ]
           }
         }
       },
@@ -96,6 +111,19 @@
           "table": {
             "type": {
               "summary": "ReactNode"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         }

@@ -122,6 +122,46 @@
             },
             " />\n);"
           ]
+        },
+        "движок-матч-карта-maptab-v2--loading-map": {
+          "id": "движок-матч-карта-maptab-v2--loading-map",
+          "name": "Loading",
+          "snippet": "const LoadingMap = () => <MapTab state=\"live\" status=\"loading\" height={653} />;",
+          "template": [
+            "const LoadingMap = () => <MapTab",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={653}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "status",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "445: запись карты грузится — график, команды и герои на своих местах"
         }
       }
     }

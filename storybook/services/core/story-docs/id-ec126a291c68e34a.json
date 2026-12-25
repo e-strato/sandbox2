@@ -193,12 +193,12 @@
           ],
           "warning": "Incomplete snippet: `L` could not be resolved statically."
         },
-        "движок-cs2-map-csmap-v2--kills": {
-          "id": "движок-cs2-map-csmap-v2--kills",
-          "name": "Kills",
-          "snippet": "const Kills = () => (\n  <CsMap\n    map={csExample('fin21').maps[0]}\n    teams={teamsOf(L.series)}\n    defaultView=\"kills\"\n  />\n);",
+        "движок-cs2-map-csmap-v2--diff": {
+          "id": "движок-cs2-map-csmap-v2--diff",
+          "name": "Diff",
+          "snippet": "const Diff = () => (\n  <CsMap\n    map={csExample('fin21').maps[0]}\n    teams={teamsOf(L.series)}\n    defaultView=\"diff\"\n  />\n);",
           "template": [
-            "const Kills = () => (\n  <CsMap",
+            "const Diff = () => (\n  <CsMap",
             {
               "kind": "attr",
               "arg": "map",
@@ -214,7 +214,7 @@
             {
               "kind": "attr",
               "arg": "defaultView",
-              "text": "\n    defaultView=\"kills\"",
+              "text": "\n    defaultView=\"diff\"",
               "space": "\n    "
             },
             {
@@ -231,6 +231,40 @@
             },
             "\n  />\n);"
           ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-cs2-map-csmap-v2--kills": {
+          "id": "движок-cs2-map-csmap-v2--kills",
+          "name": "Kills",
+          "snippet": "const Kills = () => (\n  <CsMap map={csExample('fin21').maps[0]} teams={teamsOf(L.series)} />\n);",
+          "template": [
+            "const Kills = () => (\n  <CsMap",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={csExample('fin21').maps[0]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "440: сразу — «Убийства команд», кнопка первая; проигравшие раунд — серым",
           "warning": "Incomplete snippet: `L` could not be resolved statically."
         }
       }

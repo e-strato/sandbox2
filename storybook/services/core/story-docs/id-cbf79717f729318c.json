@@ -1,0 +1,468 @@
+{
+  "components": {
+    "движок-общие-шапка-сайта-siteheader-v16": {
+      "id": "движок-общие-шапка-сайта-siteheader-v16",
+      "name": "SiteHeader",
+      "path": "./src/engine/common/SiteHeader/v16/SiteHeader.stories.tsx",
+      "import": "import { SiteHeader } from './SiteHeader';",
+      "stories": {
+        "движок-общие-шапка-сайта-siteheader-v16--logged-in": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--logged-in",
+          "name": "Logged in",
+          "snippet": "const LoggedIn = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const LoggedIn = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--logged-in-menu": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--logged-in-menu",
+          "name": "Logged in · menu",
+          "snippet": "const LoggedInMenu = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const LoggedInMenu = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--guest": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--guest",
+          "name": "Guest",
+          "snippet": "const Guest = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const Guest = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--guest-menu": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--guest-menu",
+          "name": "Guest · menu",
+          "snippet": "const GuestMenu = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const GuestMenu = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--no-ticker": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--no-ticker",
+          "name": "No ticker",
+          "snippet": "const NoTicker = () => (\n  <SiteHeader active=\"matches\" viewer=\"in\" ticker={false} />\n);",
+          "template": [
+            "const NoTicker = () => (\n  <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ticker",
+              "text": " ticker={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer",
+                "ticker"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--teams": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--teams",
+          "name": "Team ranking",
+          "snippet": "const Teams = () => <SiteHeader active=\"teams\" viewer=\"in\" />;",
+          "template": [
+            "const Teams = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"teams\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const Phone = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-menu": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-menu",
+          "name": "Phone · menu",
+          "snippet": "const PhoneMenu = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const PhoneMenu = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-settings": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-settings",
+          "name": "Phone · settings",
+          "snippet": "const PhoneSettings = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const PhoneSettings = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-avatar": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-avatar",
+          "name": "Phone · avatar",
+          "snippet": "const PhoneAvatar = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const PhoneAvatar = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-guest": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-guest",
+          "name": "Phone · guest settings",
+          "snippet": "const PhoneGuest = () => <SiteHeader active=\"matches\" viewer=\"guest\" />;",
+          "template": [
+            "const PhoneGuest = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"guest\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--tablet": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const Tablet = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--tablet-menu": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--tablet-menu",
+          "name": "Tablet · menu",
+          "snippet": "const TabletMenu = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const TabletMenu = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--tablet-settings": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--tablet-settings",
+          "name": "Tablet · settings",
+          "snippet": "const TabletSettings = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const TabletSettings = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

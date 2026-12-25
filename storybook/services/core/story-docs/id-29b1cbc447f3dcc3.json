@@ -1,0 +1,53 @@
+{
+  "components": {
+    "ядро-components-шторка-sheet-v1": {
+      "id": "ядро-components-шторка-sheet-v1",
+      "name": "Sheet",
+      "path": "./src/atoms/Sheet/v1/Sheet.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { MenuGroup, MenuRow } from '@/atoms/MenuList';\nimport { Sheet } from './Sheet';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "ядро-components-шторка-sheet-v1--fit": {
+          "id": "ядро-components-шторка-sheet-v1--fit",
+          "name": "Fit",
+          "snippet": "const Fit = (a) => <Demo {...a} />;",
+          "template": [
+            "const Fit = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v1--fit-actions": {
+          "id": "ядро-components-шторка-sheet-v1--fit-actions",
+          "name": "Fit · actions",
+          "snippet": "const FitActions = (a) => <Demo {...a} />;",
+          "template": [
+            "const FitActions = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v1--full": {
+          "id": "ядро-components-шторка-sheet-v1--full",
+          "name": "Full",
+          "snippet": "const Full = (a) => <Demo {...a} />;",
+          "template": [
+            "const Full = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v1--full-tablet": {
+          "id": "ядро-components-шторка-sheet-v1--full-tablet",
+          "name": "Full · tablet",
+          "snippet": "const FullTablet = (a) => <Demo {...a} />;",
+          "template": [
+            "const FullTablet = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v1--open-and-close": {
+          "id": "ядро-components-шторка-sheet-v1--open-and-close",
+          "name": "Open and close",
+          "snippet": "const OpenAndClose = (a) => <Demo {...a} />;",
+          "template": [
+            "const OpenAndClose = (a) => <Demo {...a} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

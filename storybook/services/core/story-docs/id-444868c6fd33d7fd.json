@@ -470,12 +470,20 @@
             "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (123:22)\n> 123 | export const CsLive = st('CS2 · map', cs('live'), {}, has('.live-card-cs__score', 1))\n      |                       ^"
           }
         },
+        "движок-расписание-карточка-матча-livecard-v12--cs-rounds-only": {
+          "id": "движок-расписание-карточка-матча-livecard-v12--cs-rounds-only",
+          "name": "Cs Rounds Only",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (125:28)\n> 125 | export const CsRoundsOnly = st('CS2 · rounds without kills', edit(cs('live'), (s) => { const m = s.cs!.map\n      |                             ^"
+          }
+        },
         "движок-расписание-карточка-матча-livecard-v12--cs-four-players": {
           "id": "движок-расписание-карточка-матча-livecard-v12--cs-four-players",
           "name": "Cs Four Players",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (135:29)\n> 135 | export const CsFourPlayers = st('CS2 · one player unknown', csRound([], 'JBOEN'), {}, csNums(['—', '45'], 0))\n      |                              ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (140:29)\n> 140 | export const CsFourPlayers = st('CS2 · one player unknown', csRound([], 'JBOEN'), {}, csNums(['—', '45'], 0, 0))\n      |                              ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-three-five": {
@@ -483,7 +491,7 @@
           "name": "Cs Three Five",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (136:27)\n> 136 | export const CsThreeFive = st('CS2 · 3 vs 5 alive', csRound(TWO), {}, csNums(['63', '47'], 2))\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (141:27)\n> 141 | export const CsThreeFive = st('CS2 · 3 vs 5 alive', csRound(TWO), {}, csNums(['63', '47'], 2, 1))\n      |                            ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-three-four": {
@@ -491,7 +499,7 @@
           "name": "Cs Three Four",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (137:27)\n> 137 | export const CsThreeFour = st('CS2 · 3 vs 4 alive, same score', csRound([...TWO, ['Neityu', '910']]), {}, csNums(['64', '47'], 3))\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (142:27)\n> 142 | export const CsThreeFour = st('CS2 · 3 vs 4 alive, same score', csRound([...TWO, ['Neityu', '910']]), {}, csNums(['64', '47'], 3, 2))\n      |                            ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-pistol": {
@@ -499,7 +507,7 @@
           "name": "Cs Pistol",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (138:24)\n> 138 | export const CsPistol = st('CS2 · pistol round', cs('pistol'))\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (143:24)\n> 143 | export const CsPistol = st('CS2 · pistol round', cs('pistol'))\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-half": {
@@ -507,7 +515,7 @@
           "name": "Cs Half",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (139:22)\n> 139 | export const CsHalf = st('CS2 · halftime', cs('half'))\n      |                       ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (144:22)\n> 144 | export const CsHalf = st('CS2 · halftime', cs('half'))\n      |                       ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-overtime": {
@@ -515,7 +523,7 @@
           "name": "Cs Overtime",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (140:26)\n> 140 | export const CsOvertime = st('CS2 · overtime', cs('ot'))\n      |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (145:26)\n> 145 | export const CsOvertime = st('CS2 · overtime', cs('ot'))\n      |                           ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-tactical": {
@@ -523,7 +531,7 @@
           "name": "Cs Tactical",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (141:26)\n> 141 | export const CsTactical = st('CS2 · tactical timeout', cs('tactical'))\n      |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (146:26)\n> 146 | export const CsTactical = st('CS2 · tactical timeout', cs('tactical'))\n      |                           ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-technical": {
@@ -531,7 +539,15 @@
           "name": "Cs Technical",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (142:27)\n> 142 | export const CsTechnical = st('CS2 · technical pause', cs('technical'))\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (147:27)\n> 147 | export const CsTechnical = st('CS2 · technical pause', cs('technical'))\n      |                            ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v12--cs-part-events": {
+          "id": "движок-расписание-карточка-матча-livecard-v12--cs-part-events",
+          "name": "Cs Part Events",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (149:28)\n> 149 | export const CsPartEvents = st('CS2 · kills unknown in rounds 1–5', edit(cs('half'), (s) => ({ cs: { ...s.cs!, map: { ...s.cs!.map, rounds: s.cs!.map.rounds.map((r) => (r.n > 5 ? r : { ...r, events: [] })) } } })), {}, has('.live-card-cs__bar', 14))\n      |                             ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-no-rounds": {
@@ -539,7 +555,7 @@
           "name": "Cs No Rounds",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (143:26)\n> 143 | export const CsNoRounds = st('CS2 · no rounds', edit(cs('live'), () => ({ cs: null, live: null })), {}, has('.empty-state', 1))\n      |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (150:26)\n> 150 | export const CsNoRounds = st('CS2 · no rounds', edit(cs('live'), () => ({ cs: null, live: null })), {}, has('.empty-state', 1))\n      |                           ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-break": {
@@ -547,7 +563,7 @@
           "name": "Cs Break",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (144:23)\n> 144 | export const CsBreak = st('CS2 · break, next map', cs('between'), {}, has('.live-card-poster', 1))\n      |                        ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (151:23)\n> 151 | export const CsBreak = st('CS2 · break, next map', cs('between'), {}, has('.live-card-poster', 1))\n      |                        ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-break-unknown": {
@@ -555,7 +571,7 @@
           "name": "Cs Break Unknown",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (145:30)\n> 145 | export const CsBreakUnknown = st('CS2 · break, next map unknown', edit(cs('between'), () => ({ veto: null })), {}, has('.live-card-st', 1))\n      |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (152:30)\n> 152 | export const CsBreakUnknown = st('CS2 · break, next map unknown', edit(cs('between'), () => ({ veto: null })), {}, has('.live-card-st', 1))\n      |                               ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-finished": {
@@ -563,7 +579,7 @@
           "name": "Cs Finished",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (146:26)\n> 146 | export const CsFinished = st('CS2 · finished, rounds behind', cs('fin20'), {}, has('.end-card', 1))\n      |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (153:26)\n> 153 | export const CsFinished = st('CS2 · finished, rounds behind', cs('fin20'), {}, has('.end-card', 1))\n      |                           ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-hidden": {
@@ -571,7 +587,7 @@
           "name": "Cs Hidden",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (147:24)\n> 147 | export const CsHidden = st('CS2 · score hidden', cs('live'), { spoil: true }, has('.live-card-cs__bar.is-ct, .live-card-cs__bar.is-t, .live-card-cs__why, .live-card-cs__graph title, .is-less', 0))\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (154:24)\n> 154 | export const CsHidden = st('CS2 · score hidden', cs('live'), { spoil: true }, has('.live-card-cs__bar.is-ct, .live-card-cs__bar.is-t, .live-card-cs__why, .live-card-cs__graph title, .is-less', 0))\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--cs-hidden-finished": {
@@ -579,7 +595,7 @@
           "name": "Cs Hidden Finished",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (148:32)\n> 148 | export const CsHiddenFinished = st('CS2 · score hidden, finished', cs('fin20'), { spoil: true }, has('.end-card', 0))\n      |                                 ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (155:32)\n> 155 | export const CsHiddenFinished = st('CS2 · score hidden, finished', cs('fin20'), { spoil: true }, has('.end-card', 0))\n      |                                 ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-upcoming": {
@@ -587,7 +603,7 @@
           "name": "Lol Upcoming",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (151:27)\n> 151 | export const LolUpcoming = st('LoL · before', lol('pre'), { sec: 2 * HOUR })\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (158:27)\n> 158 | export const LolUpcoming = st('LoL · before', lol('pre'), { sec: 2 * HOUR })\n      |                            ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-no-roster": {
@@ -595,7 +611,7 @@
           "name": "Lol No Roster",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (152:27)\n> 152 | export const LolNoRoster = st('LoL · lineups unknown', edit(lol('pre'), () => ({ roster: NO })), { sec: 2 * HOUR }, has('img[src*=\"no-photo-lol\"]', 10))\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (159:27)\n> 159 | export const LolNoRoster = st('LoL · lineups unknown', edit(lol('pre'), () => ({ roster: NO })), { sec: 2 * HOUR }, has('img[src*=\"no-photo-lol\"]', 10))\n      |                            ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-substitution": {
@@ -603,7 +619,7 @@
           "name": "Lol Substitution",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (153:31)\n> 153 | export const LolSubstitution = st('LoL · substitution', lol('subMatch'), { sec: 2 * HOUR }, has('.live-card-st img[src*=\"no-photo-lol\"]', 2))\n      |                                ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (160:31)\n> 160 | export const LolSubstitution = st('LoL · substitution', lol('subMatch'), { sec: 2 * HOUR }, has('.live-card-st img[src*=\"no-photo-lol\"]', 2))\n      |                                ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-draft": {
@@ -611,7 +627,7 @@
           "name": "Lol Draft",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (154:24)\n> 154 | export const LolDraft = st('LoL · draft', lol('draft'), {}, has('.draft-slot', 20))\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (161:24)\n> 161 | export const LolDraft = st('LoL · draft', lol('draft'), {}, has('.draft-slot', 20))\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-loading": {
@@ -619,7 +635,7 @@
           "name": "Lol Loading",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (155:26)\n> 155 | export const LolLoading = st('LoL · champions picked', lol('loading'))\n      |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (162:26)\n> 162 | export const LolLoading = st('LoL · champions picked', lol('loading'))\n      |                           ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-live": {
@@ -627,7 +643,7 @@
           "name": "Lol Live",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (156:23)\n> 156 | export const LolLive = st('LoL · game', lol('live'), {}, has('.card-graph', 1))\n      |                        ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (163:23)\n> 163 | export const LolLive = st('LoL · game', lol('live'), {}, has('.card-graph', 1))\n      |                        ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-paused": {
@@ -635,7 +651,7 @@
           "name": "Lol Paused",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (157:25)\n> 157 | export const LolPaused = st('LoL · paused', lol('pause'))\n      |                          ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (164:25)\n> 164 | export const LolPaused = st('LoL · paused', lol('pause'))\n      |                          ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-await": {
@@ -643,7 +659,7 @@
           "name": "Lol Await",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (158:24)\n> 158 | export const LolAwait = st('LoL · waiting for result', lol('await'))\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (165:24)\n> 165 | export const LolAwait = st('LoL · waiting for result', lol('await'))\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-brief": {
@@ -651,7 +667,7 @@
           "name": "Lol Brief",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (159:24)\n> 159 | export const LolBrief = st('LoL · score only', edit(lol('live'), (s) => ({ live: s.live?.kind === 'lol' ? { ...s.live, detail: undefined } : s.live })))\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (166:24)\n> 166 | export const LolBrief = st('LoL · score only', edit(lol('live'), (s) => ({ live: s.live?.kind === 'lol' ? { ...s.live, detail: undefined } : s.live })))\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-break": {
@@ -659,7 +675,7 @@
           "name": "Lol Break",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (160:24)\n> 160 | export const LolBreak = st('LoL · break', lol('between'))\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (167:24)\n> 167 | export const LolBreak = st('LoL · break', lol('between'))\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-finished": {
@@ -667,7 +683,7 @@
           "name": "Lol Finished",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (161:27)\n> 161 | export const LolFinished = st('LoL · finished', lol('fin20'))\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (168:27)\n> 168 | export const LolFinished = st('LoL · finished', lol('fin20'))\n      |                            ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--lol-hidden": {
@@ -675,7 +691,7 @@
           "name": "Lol Hidden",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (162:25)\n> 162 | export const LolHidden = st('LoL · score hidden', lol('live'), { spoil: true })\n      |                          ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (169:25)\n> 169 | export const LolHidden = st('LoL · score hidden', lol('live'), { spoil: true })\n      |                          ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--width-1100": {
@@ -683,7 +699,7 @@
           "name": "Width 1100",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (166:25)\n> 166 | export const Width1100 = width(st('Width 1100', live), 1100)\n      |                          ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (173:25)\n> 173 | export const Width1100 = width(st('Width 1100', live), 1100)\n      |                          ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--width-800": {
@@ -691,7 +707,7 @@
           "name": "Width 800",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (167:24)\n> 167 | export const Width800 = width(st('Width 800', live), 800)\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (174:24)\n> 174 | export const Width800 = width(st('Width 800', live), 800)\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--width-366": {
@@ -699,7 +715,7 @@
           "name": "Width 366",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (168:24)\n> 168 | export const Width366 = width(st('Width 366', live), 366)\n      |                         ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (175:24)\n> 175 | export const Width366 = width(st('Width 366', live), 366)\n      |                         ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--pin-off": {
@@ -715,7 +731,7 @@
           "name": "Pin On",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (173:21)\n> 173 | export const PinOn = st('Pin · pinned', pre, { sec: 2 * HOUR, pinned: true, onPin: () => {} })\n      |                      ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (180:21)\n> 180 | export const PinOn = st('Pin · pinned', pre, { sec: 2 * HOUR, pinned: true, onPin: () => {} })\n      |                      ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--pin-press": {
@@ -731,7 +747,7 @@
           "name": "Into Last Hour",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (186:28)\n> 186 | export const IntoLastHour = move('Motion · last hour', { of: pre, sec: HOUR + 3 })\n      |                             ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (193:28)\n> 193 | export const IntoLastHour = move('Motion · last hour', { of: pre, sec: HOUR + 3 })\n      |                             ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--into-empty": {
@@ -739,7 +755,7 @@
           "name": "Into Empty",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (187:25)\n> 187 | export const IntoEmpty = move('Motion · empty corridor', { of: pre, sec: 15 * MIN + 3 })\n      |                          ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (194:25)\n> 194 | export const IntoEmpty = move('Motion · empty corridor', { of: pre, sec: 15 * MIN + 3 })\n      |                          ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--into-corridor": {
@@ -747,7 +763,7 @@
           "name": "Into Corridor",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (188:28)\n> 188 | export const IntoCorridor = move('Motion · corridor', { of: pre, sec: 5 * MIN + 3, clip: 3 })\n      |                             ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (195:28)\n> 195 | export const IntoCorridor = move('Motion · corridor', { of: pre, sec: 5 * MIN + 3, clip: 3 })\n      |                             ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--starts": {
@@ -755,7 +771,7 @@
           "name": "Starts",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (189:22)\n> 189 | export const Starts = move('Motion · match starts', { of: pre, sec: 2, clip: 3, steps: [[2, () => ({ ...live().s!, id: pre().s!.id })]] }, async ({ canvasElement }) => {\n      |                       ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (196:22)\n> 196 | export const Starts = move('Motion · match starts', { of: pre, sec: 2, clip: 3, steps: [[2, () => ({ ...live().s!, id: pre().s!.id })]] }, async ({ canvasElement }) => {\n      |                       ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--starts-draft": {
@@ -763,7 +779,7 @@
           "name": "Starts Draft",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (193:27)\n> 193 | export const StartsDraft = move('Motion · starts with draft', { of: pre, sec: 2, clip: 8, steps: [[2, () => ({ ...dota('draft')().s!, id: pre().s!.id })]] })\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (200:27)\n> 200 | export const StartsDraft = move('Motion · starts with draft', { of: pre, sec: 2, clip: 8, steps: [[2, () => ({ ...dota('draft')().s!, id: pre().s!.id })]] })\n      |                            ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--ends": {
@@ -771,7 +787,7 @@
           "name": "Ends",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (194:20)\n> 194 | export const Ends = move('Motion · match ends', { of: live, steps: [[2, () => overOf(live().s!, fin().s!)]] }, async ({ canvasElement }) => {\n      |                     ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (201:20)\n> 201 | export const Ends = move('Motion · match ends', { of: live, steps: [[2, () => overOf(live().s!, fin().s!)]] }, async ({ canvasElement }) => {\n      |                     ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--ends-no-graph": {
@@ -779,7 +795,7 @@
           "name": "Ends No Graph",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (198:27)\n> 198 | export const EndsNoGraph = move('Motion · match ends, no graph', { of: edit(live, () => ({ map: null })), steps: [[1, () => overOf(live().s!, fin().s!)]] }, async ({ canvasElement }) => {\n      |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v12/LiveCard.stories.tsx: (205:27)\n> 205 | export const EndsNoGraph = move('Motion · match ends, no graph', { of: edit(live, () => ({ map: null })), steps: [[1, () => overOf(live().s!, fin().s!)]] }, async ({ canvasElement }) => {\n      |                            ^"
           }
         },
         "движок-расписание-карточка-матча-livecard-v12--reveal-finished": {

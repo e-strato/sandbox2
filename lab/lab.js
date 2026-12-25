@@ -47,7 +47,7 @@
   const fromHash = () => LABS.find((x) => x.id === decodeURIComponent(location.hash.slice(5))) || null
 
   // ——— состояние
-  const S = { lab: null, ver: null, dev: 'desk', key: null, cm: false, draw: true, sync: ld('sync', true), showOld: false, comments: [], rejected: [], archived: [] }
+  const S = { lab: null, ver: null, dev: 'desk', key: null, cm: false, draw: true, sync: ld('live', false), showOld: false, comments: [], rejected: [], archived: [] }
   let main = null, pending = null, thumbs = [], loadId = 0
   let feed = []; const dots = new Set()   // «Обновилось»: строки { lab, file, kind: new | re | lab } и жёлтые точки '<лаба>/<файл>'
   const all = () => [...S.lab.варианты.map((v) => ({ ...v, src: v.src || FILES + `${S.lab.id}/${v.файл}` })), ...S.archived]
@@ -87,11 +87,24 @@
 
   // ——— кадр: holder (размер после масштаба) → box (натуральный размер, scale) → iframe
   const inner = (el) => { const c = getComputedStyle(el); return [el.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight), el.clientHeight - parseFloat(c.paddingTop) - parseFloat(c.paddingBottom)] }
+  // миниатюра — картинка (снимает сервер, thumbs.ts); живая страница — на Стенде, при «Экраны вместе» и если снять не вышло
+  const asPic = (src) => !PUB && !S.sync && src.startsWith(FILES)
   function frame(src, dev, thumb) {
-    const holder = document.createElement('div'), box = document.createElement('div'), f = document.createElement('iframe')
+    const pic = thumb && asPic(src), holder = document.createElement('div'), box = document.createElement('div'), f = document.createElement(pic ? 'img' : 'iframe')
+    if (pic) f.alt = ''
     holder.className = 'holder'; box.append(f); holder.append(box)
     if (!thumb) f.src = src
-    const fr = { holder, f, s: 1, dev, src }
+    const fr = { holder, f, s: 1, dev, src, pic }
+    fr.load = async () => {
+      fr.on = true; if (!fr.pic) return void (f.src = src)
+      const d = DEV[fr.dev], n = (fr.n = (fr.n || 0) + 1)
+      while (thumbs.includes(fr) && fr.n === n) {
+        const r = document.hidden ? { st: 'wait' } : await fetch('api/thumb?' + new URLSearchParams({ src: decodeURI(src.slice(FILES.length)), w: d.w, h: d.h })).then((r) => r.json()).catch(() => ({ st: 'wait' }))
+        if (r.st === 'ready') return void (f.src = `api/thumb/${r.key}.jpg`)
+        if (r.st === 'error') return film.live(fr)
+        await new Promise((ok) => setTimeout(ok, 1200))
+      }
+    }
     fr.size = (d) => { fr.dev = d; f.style.width = box.style.width = DEV[d].w + 'px'; f.style.height = box.style.height = DEV[d].h + 'px' }
     // компьютер — во всю ширину или высоту; телефон — в настоящем размере, меньше — только если не влезает
     fr.fit = (cw, ch) => { const d = DEV[fr.dev]; fr.s = fr.dev !== 'desk' && !thumb ? Math.min(1, ch / d.h, cw / d.w) : Math.min(cw / d.w, ch / d.h); box.style.transform = `scale(${fr.s})`; holder.style.width = d.w * fr.s + 'px'; holder.style.height = d.h * fr.s + 'px' }
@@ -122,7 +135,7 @@
   }
   function setVer(f, after) {
     if (f === S.ver) return after && after()
-    const sn = S.sync ? snap(LAB(main)) : null
+    const sn = snap(LAB(main))
     S.ver = f; cancel(); mountMain()
     if (main) main.f.addEventListener('load', () => { apply(LAB(main), sn); after && after(); ui() }, { once: true })
     ui()
@@ -393,7 +406,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   $('#back').onclick = () => index()
 
   // ——— версии справа: миниатюра грузится, только когда видна в колонке; пока дорисовывается — серая заглушка
-  const seen = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting && !e.target._fr.f.src) e.target._fr.f.src = e.target._fr.src }), { root: $('.right'), rootMargin: '200px' })
+  const seen = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting && !e.target._fr.on) e.target._fr.load() }), { root: $('.right'), rootMargin: '200px' })
   function dropThumbs() { thumbs.forEach((t) => { t.ro.disconnect(); seen.unobserve(t.th) }); thumbs = []; $('#film').innerHTML = '' }
   function film() {
     dropThumbs()
@@ -404,10 +417,11 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
       el.append(b)
       const th = $('.th', b), fr = frame(v.src, S.dev, true); th.append(fr.holder); th._fr = fr; fr.th = th
       fr.ro = new ResizeObserver(() => fr.fit(...inner(th))); fr.ro.observe(th); seen.observe(th)
-      fr.f.addEventListener('load', () => { if (S.sync) apply(LAB(fr), snap(LAB(main))); setTimeout(() => fr.holder.classList.add('ready'), 1500) })
+      fr.f.addEventListener('load', () => { if (S.sync) apply(LAB(fr), snap(LAB(main))); setTimeout(() => fr.holder.classList.add('ready'), fr.pic ? 0 : 1500) })
       thumbs.push(fr); b.onclick = () => setVer(v.файл)
     }
     film.add = add
+    film.live = (fr) => { const x = document.createElement('iframe'); x.style.cssText = fr.f.style.cssText; x.onload = () => setTimeout(() => fr.holder.classList.add('ready'), 1500); fr.f.replaceWith(x); fr.f = x; fr.pic = false; x.src = fr.src }
     live().forEach((v) => add(v)); marks()
     if (S.showOld && olds().length) { el.insertAdjacentHTML('beforeend', '<div class="fsep">Старые варианты</div>'); olds().forEach((v) => add(v, true)) }
   }
@@ -597,7 +611,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
   addEventListener('keydown', (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key === '\\') { e.preventDefault(); panels(!B.classList.contains('ui-off')) }
   })
-  $('#sync').onclick = () => { S.sync = !S.sync; sv('sync', S.sync); syncThumbs(); ui() }
+  $('#sync').onclick = () => { S.sync = !S.sync; sv('live', S.sync); film(); ui() }
   $('#old').onclick = () => { S.showOld = !S.showOld; film(); ui() }
   $('#zip').onclick = () => toast('«Снять варианты · ZIP» — пока в песочнице')
 
@@ -630,7 +644,7 @@ body.l2-on img,body.l2-on a{-webkit-user-drag:none}.l2-freeze{position:fixed;lef
       return
     }
     // миниатюра этой версии — тоже свежая
-    const th = thumbs.find((t) => t.src === FILES + `${f.lab}/${f.file}`); if (th?.f.src) th.f.src = th.src
+    const th = thumbs.find((t) => t.src === FILES + `${f.lab}/${f.file}`); if (th?.on) th.pic ? th.load() : (th.f.src = th.src)
     if (f.file !== S.ver) return setVer(f.file)
     // та же версия: перечитываем на месте, настройки и прокрутка остаются
     const sn = snap(LAB(main)); let y = 0; try { y = main.f.contentWindow.scrollY } catch (e) {}

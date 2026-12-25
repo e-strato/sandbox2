@@ -1,0 +1,107 @@
+{
+  "components": {
+    "ядро-components-окно-dialog-v2": {
+      "id": "ядро-components-окно-dialog-v2",
+      "name": "Dialog",
+      "path": "./src/atoms/Dialog/v2/Dialog.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { Dialog } from './Dialog';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "ядро-components-окно-dialog-v2--desktop": {
+          "id": "ядро-components-окно-dialog-v2--desktop",
+          "name": "Desktop",
+          "snippet": "const Desktop = () => (\n  <Dialog\n    title=\"Avatar\"\n    onClose={fn()}\n    actions={<Button variant=\"primary\" size=\"s\">Done</Button>}\n  >\n    <p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Content</p>\n  </Dialog>\n);",
+          "template": [
+            "const Desktop = () => (\n  <Dialog",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Avatar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<Button variant=\"primary\" size=\"s\">Done</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "onClose",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Content</p>",
+              "space": "\n    "
+            },
+            "\n  </Dialog>\n);"
+          ]
+        },
+        "ядро-components-окно-dialog-v2--phone": {
+          "id": "ядро-components-окно-dialog-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Dialog\n    title=\"Avatar\"\n    onClose={fn()}\n    actions={<Button variant=\"primary\" size=\"s\">Done</Button>}\n  >\n    <p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Content</p>\n  </Dialog>\n);",
+          "template": [
+            "const Phone = () => (\n  <Dialog",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Avatar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<Button variant=\"primary\" size=\"s\">Done</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "onClose",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p style={{ margin: 0, color: 'var(--c-text-2)', font: 'var(--type-body-2)' }}>Content</p>",
+              "space": "\n    "
+            },
+            "\n  </Dialog>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
