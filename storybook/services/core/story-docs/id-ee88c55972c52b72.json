@@ -55,6 +55,58 @@
             },
             " />;"
           ]
+        },
+        "движок-турнир-участники-roster-v5--tablet": {
+          "id": "движок-турнир-участники-roster-v5--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <Roster tour=\"ti\" />;",
+          "template": [
+            "const Tablet = () => <Roster",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Планшет (442): все пятеро сразу — ник, под ним рейтинг и медаль с местом"
+        },
+        "движок-турнир-участники-roster-v5--phone": {
+          "id": "движок-турнир-участники-roster-v5--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Roster tour=\"ti\" />;",
+          "template": [
+            "const Phone = () => <Roster",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Телефон (442): по одному игроку, позиции — вкладками"
         }
       }
     }

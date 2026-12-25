@@ -1,0 +1,152 @@
+{
+  "components": {
+    "движок-матч-драфт-draftpool-v1": {
+      "id": "движок-матч-драфт-draftpool-v1",
+      "name": "DraftPool",
+      "path": "./src/engine/match/DraftPool/v1/DraftPool.stories.tsx",
+      "import": "import { DraftPool } from './DraftPool';",
+      "stories": {
+        "движок-матч-драфт-draftpool-v1--collapsed": {
+          "id": "движок-матч-драфт-draftpool-v1--collapsed",
+          "name": "Phone · collapsed",
+          "snippet": "const Collapsed = () => (\n  <DraftPool label=\"Все герои\">\n    <p>Список героев</p>\n  </DraftPool>\n);",
+          "template": [
+            "const Collapsed = () => (\n  <DraftPool",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Все герои\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Список героев</p>",
+              "space": "\n    "
+            },
+            "\n  </DraftPool>\n);"
+          ]
+        },
+        "движок-матч-драфт-draftpool-v1--opened": {
+          "id": "движок-матч-драфт-draftpool-v1--opened",
+          "name": "Phone · opened",
+          "snippet": "const Opened = () => (\n  <DraftPool label=\"Все герои\">\n    <p>Список героев</p>\n  </DraftPool>\n);",
+          "template": [
+            "const Opened = () => (\n  <DraftPool",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Все герои\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Список героев</p>",
+              "space": "\n    "
+            },
+            "\n  </DraftPool>\n);"
+          ]
+        },
+        "движок-матч-драфт-draftpool-v1--draft-done": {
+          "id": "движок-матч-драфт-draftpool-v1--draft-done",
+          "name": "Draft done · always open",
+          "snippet": "const DraftDone = () => (\n  <DraftPool label=\"Все герои\" done>\n    <p>Список героев</p>\n  </DraftPool>\n);",
+          "template": [
+            "const DraftDone = () => (\n  <DraftPool",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Все герои\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "done",
+              "text": " done",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "done",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Список героев</p>",
+              "space": "\n    "
+            },
+            "\n  </DraftPool>\n);"
+          ]
+        },
+        "движок-матч-драфт-draftpool-v1--tablet": {
+          "id": "движок-матч-драфт-draftpool-v1--tablet",
+          "name": "Tablet · no button",
+          "snippet": "const Tablet = () => (\n  <DraftPool label=\"Все герои\">\n    <p>Список героев</p>\n  </DraftPool>\n);",
+          "template": [
+            "const Tablet = () => (\n  <DraftPool",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Все герои\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Список героев</p>",
+              "space": "\n    "
+            },
+            "\n  </DraftPool>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

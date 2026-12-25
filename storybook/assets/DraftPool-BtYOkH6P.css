@@ -1,0 +1,1 @@
+.draft-pool__button.draft-pool__button{display:none}@media(max-width:1199px){@container place (max-width: 599px){.draft-pool__button.draft-pool__button{display:flex;justify-content:center;width:100%;min-height:44px}.draft-pool:not(.is-open)>.draft-pool__list{display:none}.draft-pool.is-open>.draft-pool__button+.draft-pool__list{margin-top:var(--space-12)}}}

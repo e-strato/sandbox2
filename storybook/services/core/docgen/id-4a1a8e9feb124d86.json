@@ -1,0 +1,135 @@
+{
+  "components": {
+    "движок-общие-обложка-coverfold": {
+      "id": "движок-общие-обложка-coverfold",
+      "path": "./src/engine/common/CoverFold/CoverFold.stories.tsx",
+      "name": "CoverFoldRow",
+      "description": "Строка 44, в которую уже 1200 сжимается обложка страницы (448). Сама обложка — PageCover и MatchCover, здесь — на примере турнира.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CoverFoldRow",
+        "exportName": "CoverFoldRow",
+        "filePath": "src/engine/common/CoverFold/CoverFoldRow.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/CoverFold/CoverFoldRow.tsx"
+              }
+            ]
+          },
+          "nav": {
+            "name": "nav",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/CoverFold/CoverFoldRow.tsx"
+              }
+            ]
+          },
+          "right": {
+            "name": "right",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/CoverFold/CoverFoldRow.tsx"
+              }
+            ]
+          },
+          "mid": {
+            "name": "mid",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/CoverFold/CoverFoldRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "nav": {
+          "name": "nav",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "right": {
+          "name": "right",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "mid": {
+          "name": "mid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

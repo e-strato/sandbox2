@@ -1200,6 +1200,113 @@
             },
             "\n  />\n);"
           ]
+        },
+        "движок-страницы-tournament-v13--phone": {
+          "id": "движок-страницы-tournament-v13--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <TournamentPage\n    who=\"fan\"\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"ti-2026\"\n    section=\"teams\"\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti-2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "section",
+              "text": "\n    section=\"teams\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "who",
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "section"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Уже 1200 (442): обложка уезжает, раздел встаёт на 12 от края, шапка блока липнет там же"
+        },
+        "движок-страницы-tournament-v13--tablet": {
+          "id": "движок-страницы-tournament-v13--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => (\n  <TournamentPage\n    who=\"fan\"\n    seriesHref={(id) => '#match/' + id}\n    toursHref=\"#tournaments\"\n    tour=\"ti-2026\"\n    section=\"teams\"\n  />\n);",
+          "template": [
+            "const Tablet = () => (\n  <TournamentPage",
+            {
+              "kind": "attr",
+              "arg": "who",
+              "text": "\n    who=\"fan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": "\n    toursHref=\"#tournaments\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"ti-2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "section",
+              "text": "\n    section=\"teams\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "who",
+                "seriesHref",
+                "toursHref",
+                "tour",
+                "section"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

@@ -165,6 +165,32 @@
             " />;"
           ],
           "description": "436: состав во входе ещё не пришёл — игроков из базы не выдумываем"
+        },
+        "движок-матч-о-серии-seriesstats-v5--phone": {
+          "id": "движок-матч-о-серии-seriesstats-v5--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const Phone = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "443: телефон — сравнение сверху, под ним обе пятёрки"
         }
       }
     }

@@ -391,6 +391,32 @@
             },
             " />;"
           ]
+        },
+        "движок-матч-карта-команды-mapteams-v7--phone": {
+          "id": "движок-матч-карта-команды-mapteams-v7--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <MapTeams state=\"live\" />;",
+          "template": [
+            "const Phone = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "443: уже 1000 — плитки, игрок напротив игрока"
         }
       }
     }

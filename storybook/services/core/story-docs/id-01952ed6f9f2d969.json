@@ -1,0 +1,37 @@
+{
+  "components": {
+    "движок-расписание-row-switch-rowswitch-v1": {
+      "id": "движок-расписание-row-switch-rowswitch-v1",
+      "name": "RowSwitch",
+      "path": "./src/engine/schedule/RowSwitch/v1/RowSwitch.stories.tsx",
+      "import": "import { RowSwitch } from './RowSwitch';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-расписание-row-switch-rowswitch-v1--one": {
+          "id": "движок-расписание-row-switch-rowswitch-v1--one",
+          "name": "One",
+          "snippet": "const One = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "template": [
+            "const One = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+          ]
+        },
+        "движок-расписание-row-switch-rowswitch-v1--two": {
+          "id": "движок-расписание-row-switch-rowswitch-v1--two",
+          "name": "Two",
+          "snippet": "const Two = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "template": [
+            "const Two = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+          ]
+        },
+        "движок-расписание-row-switch-rowswitch-v1--press": {
+          "id": "движок-расписание-row-switch-rowswitch-v1--press",
+          "name": "Press",
+          "snippet": "const Press = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "template": [
+            "const Press = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

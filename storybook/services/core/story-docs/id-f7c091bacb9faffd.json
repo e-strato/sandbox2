@@ -180,6 +180,40 @@
             },
             "\n  </Tooltip>\n);"
           ]
+        },
+        "ядро-атомы-подсказка-tooltip-v1--касание": {
+          "id": "ядро-атомы-подсказка-tooltip-v1--касание",
+          "name": "Касание · открывает нажатие",
+          "snippet": "const Касание = () => (\n  <Tooltip content=\"Immortal · 66\">\n    <span tabIndex={0}>1747</span>\n  </Tooltip>\n);",
+          "template": [
+            "const Касание = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": " content=\"Immortal · 66\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <span tabIndex={0}>1747</span>",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ],
+          "description": "Телефон и планшет: наведения нет — открывает нажатие, второе нажатие закрывает (442)"
         }
       }
     }

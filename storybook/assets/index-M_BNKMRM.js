@@ -1,1 +1,0 @@
-function o(a){const n=a.bestOf.known?a.bestOf.value:Math.max(1,a.maps?.length??1),h=Math.ceil(n/2),[e,t]=a.score.known?a.score.value:[0,0],i=e+t;return a.phase.kind==="finished"?Math.max(1,Math.min(n,i)):Math.min(n,i+h-Math.max(e,t))}export{o as v};

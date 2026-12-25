@@ -1,0 +1,116 @@
+{
+  "components": {
+    "движок-матч-драфт-draftpool-v1": {
+      "id": "движок-матч-драфт-draftpool-v1",
+      "path": "./src/engine/match/DraftPool/v1/DraftPool.stories.tsx",
+      "name": "DraftPool",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DraftPool",
+        "exportName": "DraftPool",
+        "filePath": "src/engine/match/DraftPool/v1/DraftPool.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftPoolProps",
+              "fileName": "src/engine/match/DraftPool/v1/DraftPool.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/DraftPool/v1/DraftPool.tsx"
+              }
+            ]
+          },
+          "done": {
+            "name": "done",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftPoolProps",
+              "fileName": "src/engine/match/DraftPool/v1/DraftPool.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/DraftPool/v1/DraftPool.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DraftPoolProps",
+              "fileName": "src/engine/match/DraftPool/v1/DraftPool.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/DraftPool/v1/DraftPool.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "done": {
+          "name": "done",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

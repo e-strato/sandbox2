@@ -1,0 +1,1 @@
+import"./iframe-Jx2Rkf5u.js";/* empty css                */import{t as o}from"./index-BKvLzC-x.js";import"./data-Cl9-c_QT.js";/* empty css                 *//* empty css                *//* empty css                  */const d={live:o("schedule:tabs.live"),soon:o("schedule:tabs.soon"),done:o("schedule:tabs.done")};export{d as T};

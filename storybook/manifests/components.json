@@ -146,7 +146,7 @@
     "ядро-атомы-подсказка-tooltip-v1": {
       "id": "ядро-атомы-подсказка-tooltip-v1",
       "name": "Tooltip",
-      "description": "Подсказка при наведении и фокусе (Radix Tooltip; вид — как у вкладок матча .tabs__tab[data-tip], самый частый в ui/).\nКлавиатура: показ по фокусу, Esc закрывает; aria-describedby ставит Radix.",
+      "description": "Подсказка при наведении и фокусе (Radix Tooltip; вид — как у вкладок матча .tabs__tab[data-tip], самый частый в ui/).\nКасание (телефон, планшет): наведения нет — открывает нажатие, второе нажатие или нажатие мимо закрывает. На ссылке и кнопке нажатие остаётся их действием.\nКлавиатура: показ по фокусу, Esc закрывает; aria-describedby ставит Radix.",
       "docgen": {
         "$ref": "../services/core/docgen/id-f7c091bacb9faffd.json#/components/ядро-атомы-подсказка-tooltip-v1"
       },
@@ -318,15 +318,15 @@
         "$ref": "../services/core/story-docs/id-127f3b4d13f56d4c.json#/components/ядро-атомы-хлебные-крошки-breadcrumbs-v2"
       }
     },
-    "ядро-components-шторка-sheet-v1": {
-      "id": "ядро-components-шторка-sheet-v1",
+    "ядро-components-шторка-sheet-v2": {
+      "id": "ядро-components-шторка-sheet-v2",
       "name": "Sheet",
-      "description": "Шторка телефона и планшета: fit — список или окно, full — меню и настройки. Закрыть: потянуть вниз, нажать мимо, кнопка, Esc",
+      "description": "Шторка v2: fit — чёрный лист, как меню. fit — список или окно, full — меню и настройки. Закрыть: потянуть вниз, нажать мимо, кнопка, Esc",
       "docgen": {
-        "$ref": "../services/core/docgen/id-29b1cbc447f3dcc3.json#/components/ядро-components-шторка-sheet-v1"
+        "$ref": "../services/core/docgen/id-2cb1d07d48f3de56.json#/components/ядро-components-шторка-sheet-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-29b1cbc447f3dcc3.json#/components/ядро-components-шторка-sheet-v1"
+        "$ref": "../services/core/story-docs/id-2cb1d07d48f3de56.json#/components/ядро-components-шторка-sheet-v2"
       }
     },
     "ядро-components-searchinput-v1": {
@@ -448,15 +448,15 @@
         "$ref": "../services/core/story-docs/id-54d5cfce9b196449.json#/components/ядро-таблица-datatable-v5"
       }
     },
-    "ядро-фильтр-таблицы-tablefilter-v2": {
-      "id": "ядро-фильтр-таблицы-tablefilter-v2",
-      "name": "TableFilterv2",
-      "description": "Общий фильтр таблиц v2 (лаба tables-mob v38): по умолчанию спрятан — кнопка «Фильтр» в шапке виджета (число выбранных полей);\nкомпьютер — попап под кнопкой (атом Popover: Esc и клик мимо закрывают), телефон — шторка снизу. Полей немного: 2–3 (дирижёр 17.11).",
+    "ядро-фильтр-таблицы-tablefilter-v3": {
+      "id": "ядро-фильтр-таблицы-tablefilter-v3",
+      "name": "TableFilterv3",
+      "description": "Общий фильтр таблиц v3 (25.12, лаба phone-sheets): на телефоне — общая шторка Sheet, было — свой лист. Остальное — как в v2 (лаба tables-mob v38): по умолчанию спрятан — кнопка «Фильтр» в шапке виджета (число выбранных полей);\nкомпьютер — попап под кнопкой (атом Popover: Esc и клик мимо закрывают), телефон — шторка снизу. Полей немного: 2–3 (дирижёр 17.11).",
       "docgen": {
-        "$ref": "../services/core/docgen/id-0c24f214d6b033dd.json#/components/ядро-фильтр-таблицы-tablefilter-v2"
+        "$ref": "../services/core/docgen/id-0d24f3a7d5b0324a.json#/components/ядро-фильтр-таблицы-tablefilter-v3"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-0c24f214d6b033dd.json#/components/ядро-фильтр-таблицы-tablefilter-v2"
+        "$ref": "../services/core/story-docs/id-0d24f3a7d5b0324a.json#/components/ядро-фильтр-таблицы-tablefilter-v3"
       }
     },
     "ядро-особые-всплывашка-таблицы-tablepopover-v1": {
@@ -514,6 +514,17 @@
         "$ref": "../services/core/story-docs/id-0ead383116db0afe.json#/components/ядро-атомы-вспышка-flash-v1"
       }
     },
+    "движок-общие-обложка-coverfold": {
+      "id": "движок-общие-обложка-coverfold",
+      "name": "CoverFoldRow",
+      "description": "Строка 44, в которую уже 1200 сжимается обложка страницы (448). Сама обложка — PageCover и MatchCover, здесь — на примере турнира.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-4a1a8e9feb124d86.json#/components/движок-общие-обложка-coverfold"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-4a1a8e9feb124d86.json#/components/движок-общие-обложка-coverfold"
+      }
+    },
     "движок-общие-обложка-pagecover-v3": {
       "id": "движок-общие-обложка-pagecover-v3",
       "name": "PageCover",
@@ -525,15 +536,15 @@
         "$ref": "../services/core/story-docs/id-6df0aebb6e1ee03c.json#/components/движок-общие-обложка-pagecover-v3"
       }
     },
-    "движок-общие-сайдбар-sidepanel-v1": {
-      "id": "движок-общие-сайдбар-sidepanel-v1",
+    "движок-общие-сайдбар-sidepanel-v2": {
+      "id": "движок-общие-сайдбар-sidepanel-v2",
       "name": "SidePanel",
-      "description": "Сайдбар v1 — оболочка: шапка, прокрутка внутри, кнопка на страницу. Ширина — как правая колонка страницы (360), высота — 640.",
+      "description": "Сайдбар v2 — на телефоне общая шторка Sheet, шире — v1: оболочка: шапка, прокрутка внутри, кнопка на страницу. Ширина — как правая колонка страницы (360), высота — 640.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-a7bcc61fdd4b5f48.json#/components/движок-общие-сайдбар-sidepanel-v1"
+        "$ref": "../services/core/docgen/id-a8bcc7b2e04b6401.json#/components/движок-общие-сайдбар-sidepanel-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-a7bcc61fdd4b5f48.json#/components/движок-общие-сайдбар-sidepanel-v1"
+        "$ref": "../services/core/story-docs/id-a8bcc7b2e04b6401.json#/components/движок-общие-сайдбар-sidepanel-v2"
       }
     },
     "движок-общие-список-listpage-v1": {
@@ -706,6 +717,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-a8ad513dd8cedbb6.json#/components/ядро-атомы-сторона-карты-sidetag-v1"
+      }
+    },
+    "движок-матч-драфт-draftpool-v1": {
+      "id": "движок-матч-драфт-draftpool-v1",
+      "name": "DraftPool",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-a6af100698898187.json#/components/движок-матч-драфт-draftpool-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-a6af100698898187.json#/components/движок-матч-драфт-draftpool-v1"
       }
     },
     "движок-матч-драфт-heroespicked-v1": {
@@ -921,16 +942,6 @@
         "$ref": "../services/core/story-docs/id-b9e8ede0ab4838ef.json#/components/движок-матч-pageskeleton-v1"
       }
     },
-    "движок-матч-phonehead-v1": {
-      "id": "движок-матч-phonehead-v1",
-      "name": "PhoneHead",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-053e89dab33b972f.json#/components/движок-матч-phonehead-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-053e89dab33b972f.json#/components/движок-матч-phonehead-v1"
-      }
-    },
     "движок-матч-series-facts-seriesfacts-v1": {
       "id": "движок-матч-series-facts-seriesfacts-v1",
       "name": "SeriesFacts",
@@ -1061,14 +1072,14 @@
         "$ref": "../services/core/story-docs/id-44e0ae1e3446b449.json#/components/движок-турнир-tournament-teams-v2"
       }
     },
-    "движок-турниры-календарь-calendar-v13": {
-      "id": "движок-турниры-календарь-calendar-v13",
+    "движок-турниры-календарь-calendar-v15": {
+      "id": "движок-турниры-календарь-calendar-v15",
       "name": "Calendar",
       "docgen": {
-        "$ref": "../services/core/docgen/id-5367ecddae0f096a.json#/components/движок-турниры-календарь-calendar-v13"
+        "$ref": "../services/core/docgen/id-4d67e36ba80efff8.json#/components/движок-турниры-календарь-calendar-v15"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-5367ecddae0f096a.json#/components/движок-турниры-календарь-calendar-v13"
+        "$ref": "../services/core/story-docs/id-4d67e36ba80efff8.json#/components/движок-турниры-календарь-calendar-v15"
       }
     },
     "движок-турниры-month-tours-monthtours-v1": {
@@ -1137,15 +1148,15 @@
         "$ref": "../services/core/story-docs/id-452fc3178856395c.json#/components/движок-расписание-карточка-матча-ячейка-драфта-draftslot-v1"
       }
     },
-    "движок-расписание-карточка-матча-livecard-v12": {
-      "id": "движок-расписание-карточка-матча-livecard-v12",
+    "движок-расписание-карточка-матча-livecard-v13": {
+      "id": "движок-расписание-карточка-матча-livecard-v13",
       "name": "LiveCard",
-      "description": "Карточка матча v12: три игры, все состояния. Описание по props — у LiveCardProps",
+      "description": "Карточка матча v13: v12 плюс раскрытие, когда месту до 1000. три игры, все состояния. Описание по props — у LiveCardProps",
       "docgen": {
-        "$ref": "../services/core/docgen/id-444868c6fd33d7fd.json#/components/движок-расписание-карточка-матча-livecard-v12"
+        "$ref": "../services/core/docgen/id-45486a59fc33d66a.json#/components/движок-расписание-карточка-матча-livecard-v13"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-444868c6fd33d7fd.json#/components/движок-расписание-карточка-матча-livecard-v12"
+        "$ref": "../services/core/story-docs/id-45486a59fc33d66a.json#/components/движок-расписание-карточка-матча-livecard-v13"
       }
     },
     "движок-расписание-карточка-матча-minigraph-v5": {
@@ -1177,6 +1188,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-2c083851ce99af6c.json#/components/движок-расписание-полоса-фильтров-schedulebar-v4"
+      }
+    },
+    "движок-расписание-row-switch-rowswitch-v1": {
+      "id": "движок-расписание-row-switch-rowswitch-v1",
+      "name": "RowSwitch",
+      "description": "«Одна / две в ряд» на «Матчах»: планшет и компьютер, на телефоне его нет",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-01952ed6f9f2d969.json#/components/движок-расписание-row-switch-rowswitch-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-01952ed6f9f2d969.json#/components/движок-расписание-row-switch-rowswitch-v1"
       }
     },
     "движок-страницы-вход-v2": {
@@ -1278,25 +1300,25 @@
         "$ref": "../services/core/story-docs/id-5d6443e0ed03426d.json#/components/движок-страницы-профиль-v1-·-концепт"
       }
     },
-    "движок-страницы-расписание-v18": {
-      "id": "движок-страницы-расписание-v18",
+    "движок-страницы-расписание-v19": {
+      "id": "движок-страницы-расписание-v19",
       "name": "Demo",
       "docgen": {
-        "$ref": "../services/core/docgen/id-636d9a29bb563bb4.json#/components/движок-страницы-расписание-v18"
+        "$ref": "../services/core/docgen/id-626d9896bc563d47.json#/components/движок-страницы-расписание-v19"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-636d9a29bb563bb4.json#/components/движок-страницы-расписание-v18"
+        "$ref": "../services/core/story-docs/id-626d9896bc563d47.json#/components/движок-страницы-расписание-v19"
       }
     },
-    "движок-страницы-список-турниров-v17": {
-      "id": "движок-страницы-список-турниров-v17",
+    "движок-страницы-список-турниров-v18": {
+      "id": "движок-страницы-список-турниров-v18",
       "name": "ToursPage",
-      "description": "Список турниров движка v17 (лаба match-filters v23): строка фильтров как на «Матчах». v16 (лаба month-tours v12, задача 391): справа вместо трансферов — турниры текущего месяца. Остальное — как v15.",
+      "description": "Список турниров движка v18 (лаба tours-month-phone v7, задача 449): уже 1200 — период и выбор турнира строками, под календарём вкладки; компьютер — как v17. v17 (лаба match-filters v23): строка фильтров как на «Матчах». v16 (лаба month-tours v12, задача 391): справа вместо трансферов — турниры текущего месяца. Остальное — как v15.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-b84fc8ddf1236d46.json#/components/движок-страницы-список-турниров-v17"
+        "$ref": "../services/core/docgen/id-a94fb140fc237e97.json#/components/движок-страницы-список-турниров-v18"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-b84fc8ddf1236d46.json#/components/движок-страницы-список-турниров-v17"
+        "$ref": "../services/core/story-docs/id-a94fb140fc237e97.json#/components/движок-страницы-список-турниров-v18"
       }
     },
     "движок-страницы-юридическая-legalpage-v2": {

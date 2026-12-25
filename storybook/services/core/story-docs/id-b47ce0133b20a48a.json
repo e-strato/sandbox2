@@ -242,6 +242,40 @@
           ],
           "description": "В составе нет Jungle — место пустое, остальные на своих ролях",
           "warning": "Incomplete snippet: `...L.series`, `L` could not be resolved statically."
+        },
+        "движок-lol-teams-lolteams-v2--phone": {
+          "id": "движок-lol-teams-lolteams-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <LolTeams series={L.series} game={L.games[1]} />;",
+          "template": [
+            "const Phone = () => <LolTeams",
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": " series={L.series}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": " game={L.games[1]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "series",
+                "game"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "443: уже 1000 — плитки, игрок напротив игрока",
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
         }
       }
     }

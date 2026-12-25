@@ -1,0 +1,239 @@
+{
+  "components": {
+    "движок-страницы-список-турниров-v18": {
+      "id": "движок-страницы-список-турниров-v18",
+      "name": "ToursPage",
+      "path": "./src/engine/pages/Tournaments/v18/ToursPage.stories.tsx",
+      "import": "import { ToursPage } from './ToursPage';\nimport { tourPage } from '@/tournament/pages';",
+      "stories": {
+        "движок-страницы-список-турниров-v18--календарь": {
+          "id": "движок-страницы-список-турниров-v18--календарь",
+          "name": "Календарь · все игры",
+          "snippet": "const Календарь = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const Календарь = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-список-турниров-v18--month-year": {
+          "id": "движок-страницы-список-турниров-v18--month-year",
+          "name": "Month and year open on the current month",
+          "snippet": "const MonthYear = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const MonthYear = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-список-турниров-v18--однаигра": {
+          "id": "движок-страницы-список-турниров-v18--однаигра",
+          "name": "Одна игра · Dota 2",
+          "snippet": "const ОднаИгра = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const ОднаИгра = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-список-турниров-v18--другиеигры": {
+          "id": "движок-страницы-список-турниров-v18--другиеигры",
+          "name": "CS2 и LoL",
+          "snippet": "const ДругиеИгры = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const ДругиеИгры = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-список-турниров-v18--phone": {
+          "id": "движок-страницы-список-турниров-v18--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Телефон (449): ушёл с текущего месяца — в строке выбора появляется «Сегодня» и возвращает назад"
+        },
+        "движок-страницы-список-турниров-v18--phone-series": {
+          "id": "движок-страницы-список-турниров-v18--phone-series",
+          "name": "Phone · series picked",
+          "snippet": "const PhoneSeries = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const PhoneSeries = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Выбран турнир серии: третья вкладка «Всего» — вся серия сразу; у турнира без серии её нет; крестик возвращает все"
+        },
+        "движок-страницы-список-турниров-v18--tablet": {
+          "id": "движок-страницы-список-турниров-v18--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+          "template": [
+            "const Tablet = () => (\n  <ToursPage",
+            {
+              "kind": "attr",
+              "arg": "tourHref",
+              "text": "\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#match/' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tourHref",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

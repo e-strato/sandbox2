@@ -73,6 +73,24 @@
             },
             " />;"
           ]
+        },
+        "движок-страницы-игроки-v4--tablet": {
+          "id": "движок-страницы-игроки-v4--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <PlayersListPage />;",
+          "template": [
+            "const Tablet = () => <PlayersListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Планшет (442): одна колонка, вкладки таблицы на всю ширину"
         }
       }
     }

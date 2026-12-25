@@ -167,6 +167,47 @@
           ],
           "description": "Неизвестны и убийца, и жертва — чьё убийство, не понять: прочерк",
           "warning": "Incomplete snippet: `without`, `L` could not be resolved statically."
+        },
+        "движок-cs2-teams-csteams-v2--phone": {
+          "id": "движок-cs2-teams-csteams-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <CsTeams map={L.maps[2]} teams={teamsOf(L.series)} onFocus={fn()} />\n);",
+          "template": [
+            "const Phone = () => (\n  <CsTeams",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": " map={L.maps[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": " teams={teamsOf(L.series)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFocus",
+              "text": " onFocus={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "onFocus"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "443: уже 1000 — плитки, игрок напротив игрока",
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
         }
       }
     }

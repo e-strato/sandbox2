@@ -91,6 +91,24 @@
             },
             " />;"
           ]
+        },
+        "движок-страницы-команды-v3--tablet": {
+          "id": "движок-страницы-команды-v3--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <TeamsListPage />;",
+          "template": [
+            "const Tablet = () => <TeamsListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Планшет (442): одна колонка, вкладки таблицы на всю ширину"
         }
       }
     }

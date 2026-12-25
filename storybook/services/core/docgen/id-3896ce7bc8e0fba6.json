@@ -86,6 +86,44 @@
                 "fileName": "src/atoms/Dialog/v1/Dialog.tsx"
               }
             ]
+          },
+          "tall": {
+            "name": "tall",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/atoms/Dialog/v2/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Dialog/v2/Dialog.tsx"
+              }
+            ]
+          },
+          "out": {
+            "name": "out",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/atoms/Dialog/v2/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/Dialog/v2/Dialog.tsx"
+              }
+            ]
           }
         }
       },
@@ -142,6 +180,32 @@
           "table": {
             "type": {
               "summary": "ReactNode"
+            }
+          }
+        },
+        "tall": {
+          "name": "tall",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "out": {
+          "name": "out",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         }

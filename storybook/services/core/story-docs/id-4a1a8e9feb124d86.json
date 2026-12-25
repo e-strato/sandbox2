@@ -1,0 +1,40 @@
+{
+  "components": {
+    "движок-общие-обложка-coverfold": {
+      "id": "движок-общие-обложка-coverfold",
+      "name": "CoverFoldRow",
+      "path": "./src/engine/common/CoverFold/CoverFold.stories.tsx",
+      "import": "import { CoverFoldRow } from './CoverFoldRow';\nimport { PageCover } from '@/engine/common/PageCover';\nimport { Segment } from '@/atoms/Segment';",
+      "stories": {
+        "движок-общие-обложка-coverfold--phone": {
+          "id": "движок-общие-обложка-coverfold--phone",
+          "name": "Phone · folded",
+          "snippet": "const Phone = () => <div className=\"eng-surface\" style={{ height: 2400, padding: 'var(--space-12)', background: 'var(--w-page)' }}>\n  <PageCover crumbs={['Home', 'Tournaments', 'The International 2026']} title=\"The International 2026\" chips={['Shanghai', 'Aug 13–23']} nav={nav} about={{ label: 'About', body: 'Dota 2 world championship.' }} /></div>;",
+          "template": [
+            "const Phone = () => <div className=\"eng-surface\" style={{ height: 2400, padding: 'var(--space-12)', background: 'var(--w-page)' }}>\n  <PageCover crumbs={['Home', 'Tournaments', 'The International 2026']} title=\"The International 2026\" chips={['Shanghai', 'Aug 13–23']} nav={nav} about={{ label: 'About', body: 'Dota 2 world championship.' }} /></div>;"
+          ],
+          "description": "Телефон: прокрутил — строка; нажал на название — под ним разделы; Esc — закрылись"
+        },
+        "движок-общие-обложка-coverfold--phone-mid": {
+          "id": "движок-общие-обложка-coverfold--phone-mid",
+          "name": "Phone · tap mid-fold",
+          "snippet": "const PhoneMid = () => <div className=\"eng-surface\" style={{ height: 2400, padding: 'var(--space-12)', background: 'var(--w-page)' }}>\n  <PageCover crumbs={['Home', 'Tournaments', 'The International 2026']} title=\"The International 2026\" chips={['Shanghai', 'Aug 13–23']} nav={nav} about={{ label: 'About', body: 'Dota 2 world championship.' }} /></div>;",
+          "template": [
+            "const PhoneMid = () => <div className=\"eng-surface\" style={{ height: 2400, padding: 'var(--space-12)', background: 'var(--w-page)' }}>\n  <PageCover crumbs={['Home', 'Tournaments', 'The International 2026']} title=\"The International 2026\" chips={['Shanghai', 'Aug 13–23']} nav={nav} about={{ label: 'About', body: 'Dota 2 world championship.' }} /></div>;"
+          ],
+          "description": "Нажал, когда обложка сжалась ещё не до конца, — вкладки остаются открытыми, страница под ними не едет"
+        },
+        "движок-общие-обложка-coverfold--tablet": {
+          "id": "движок-общие-обложка-coverfold--tablet",
+          "name": "Tablet · folded",
+          "snippet": "const Tablet = () => <div className=\"eng-surface\" style={{ height: 2400, padding: 'var(--space-12)', background: 'var(--w-page)' }}>\n  <PageCover crumbs={['Home', 'Tournaments', 'The International 2026']} title=\"The International 2026\" chips={['Shanghai', 'Aug 13–23']} nav={nav} about={{ label: 'About', body: 'Dota 2 world championship.' }} /></div>;",
+          "template": [
+            "const Tablet = () => <div className=\"eng-surface\" style={{ height: 2400, padding: 'var(--space-12)', background: 'var(--w-page)' }}>\n  <PageCover crumbs={['Home', 'Tournaments', 'The International 2026']} title=\"The International 2026\" chips={['Shanghai', 'Aug 13–23']} nav={nav} about={{ label: 'About', body: 'Dota 2 world championship.' }} /></div>;"
+          ],
+          "description": "Планшет: разделы сразу в строке, справа — «i»"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

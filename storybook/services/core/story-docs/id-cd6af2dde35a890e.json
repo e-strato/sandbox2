@@ -4,7 +4,7 @@
       "id": "движок-матч-обложка-matchcover-v5",
       "name": "MatchCover",
       "path": "./src/engine/match/MatchCover/v5/MatchCover.stories.tsx",
-      "import": "import { MatchCover } from './MatchCover';",
+      "import": "import { MatchCover } from './MatchCover';\nimport { Segment } from '@/atoms/Segment';",
       "stories": {
         "движок-матч-обложка-matchcover-v5--идёт": {
           "id": "движок-матч-обложка-matchcover-v5--идёт",
@@ -110,6 +110,191 @@
             },
             " />;"
           ]
+        },
+        "движок-матч-обложка-matchcover-v5--phone": {
+          "id": "движок-матч-обложка-matchcover-v5--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <MatchCover\n    state=\"live\"\n    small\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": "\n    small",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "small",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-обложка-matchcover-v5--phone-fold": {
+          "id": "движок-матч-обложка-matchcover-v5--phone-fold",
+          "name": "Phone · folded",
+          "snippet": "const PhoneFold = () => (\n  <MatchCover\n    state=\"live\"\n    small\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const PhoneFold = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": "\n    small",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "small",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "448: телефон — прокрутил, обложка сжалась в строку 44; нажал на неё — под ней вкладки карт"
+        },
+        "движок-матч-обложка-matchcover-v5--phone-bo-5": {
+          "id": "движок-матч-обложка-matchcover-v5--phone-bo-5",
+          "name": "Phone · Bo5",
+          "snippet": "const PhoneBo5 = () => (\n  <MatchCover\n    state=\"live\"\n    small\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={['Overview', 'Mirage', 'Inferno', 'Dust2', 'Nuke', 'Ancient'].map((label, value) => ({ value, label }))} value={5} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const PhoneBo5 = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": "\n    small",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={['Overview', 'Mirage', 'Inferno', 'Dust2', 'Nuke', 'Ancient'].map((label, value) => ({ value, label }))} value={5} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "small",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Bo5, пять карт: ряд вкладок листается, выбранная видна сразу, подписи не налезают"
+        },
+        "движок-матч-обложка-matchcover-v5--tablet-tap": {
+          "id": "движок-матч-обложка-matchcover-v5--tablet-tap",
+          "name": "Tablet · tap on score",
+          "snippet": "const TabletTap = () => (\n  <MatchCover\n    state=\"live\"\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const TabletTap = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "450: планшет — нажал на счёт, по бокам цифры; ещё раз — убрались"
+        },
+        "движок-матч-обложка-matchcover-v5--phone-tap": {
+          "id": "движок-матч-обложка-matchcover-v5--phone-tap",
+          "name": "Phone · tap on score",
+          "snippet": "const PhoneTap = () => (\n  <MatchCover\n    state=\"live\"\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const PhoneTap = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "450: телефон — счёт не нажимается, строка под ним остаётся"
         }
       }
     }

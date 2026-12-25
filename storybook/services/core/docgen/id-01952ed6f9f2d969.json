@@ -1,0 +1,77 @@
+{
+  "components": {
+    "движок-расписание-row-switch-rowswitch-v1": {
+      "id": "движок-расписание-row-switch-rowswitch-v1",
+      "path": "./src/engine/schedule/RowSwitch/v1/RowSwitch.stories.tsx",
+      "name": "RowSwitch",
+      "description": "«Одна / две в ряд» на «Матчах»: планшет и компьютер, на телефоне его нет",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RowSwitch",
+        "exportName": "RowSwitch",
+        "filePath": "src/engine/schedule/RowSwitch/v1/RowSwitch.tsx",
+        "props": {
+          "two": {
+            "name": "two",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/RowSwitch/v1/RowSwitch.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(two: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/RowSwitch/v1/RowSwitch.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "two": {
+          "name": "two",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(two: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(two: boolean) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

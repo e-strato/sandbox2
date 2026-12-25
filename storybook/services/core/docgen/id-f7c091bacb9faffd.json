@@ -4,7 +4,7 @@
       "id": "ядро-атомы-подсказка-tooltip-v1",
       "path": "./src/atoms/Tooltip/v1/Tooltip.stories.tsx",
       "name": "Tooltip",
-      "description": "Подсказка при наведении и фокусе (Radix Tooltip; вид — как у вкладок матча .tabs__tab[data-tip], самый частый в ui/).\nКлавиатура: показ по фокусу, Esc закрывает; aria-describedby ставит Radix.",
+      "description": "Подсказка при наведении и фокусе (Radix Tooltip; вид — как у вкладок матча .tabs__tab[data-tip], самый частый в ui/).\nКасание (телефон, планшет): наведения нет — открывает нажатие, второе нажатие или нажатие мимо закрывает. На ссылке и кнопке нажатие остаётся их действием.\nКлавиатура: показ по фокусу, Esc закрывает; aria-describedby ставит Radix.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "Tooltip",

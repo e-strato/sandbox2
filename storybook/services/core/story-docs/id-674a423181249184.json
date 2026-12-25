@@ -98,6 +98,24 @@
             },
             " />;"
           ]
+        },
+        "движок-страницы-герои-v2--tablet": {
+          "id": "движок-страницы-герои-v2--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <HeroesListPage />;",
+          "template": [
+            "const Tablet = () => <HeroesListPage",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Планшет (442): одна колонка, вкладки таблицы на всю ширину"
         }
       }
     }

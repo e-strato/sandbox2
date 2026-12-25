@@ -1,0 +1,77 @@
+{
+  "components": {
+    "ядро-components-шторка-sheet-v2": {
+      "id": "ядро-components-шторка-sheet-v2",
+      "name": "Sheet",
+      "path": "./src/atoms/Sheet/v2/Sheet.stories.tsx",
+      "import": "import { Button } from '@/atoms/Button';\nimport { MenuGroup, MenuRow } from '@/atoms/MenuList';\nimport { Sheet } from './Sheet';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "ядро-components-шторка-sheet-v2--fit": {
+          "id": "ядро-components-шторка-sheet-v2--fit",
+          "name": "Fit",
+          "snippet": "const Fit = (a) => <Demo {...a} />;",
+          "template": [
+            "const Fit = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v2--fit-actions": {
+          "id": "ядро-components-шторка-sheet-v2--fit-actions",
+          "name": "Fit · actions",
+          "snippet": "const FitActions = (a) => <Demo {...a} />;",
+          "template": [
+            "const FitActions = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v2--subtitle": {
+          "id": "ядро-components-шторка-sheet-v2--subtitle",
+          "name": "Fit · subtitle",
+          "snippet": "const Subtitle = (a) => <Demo {...a} />;",
+          "template": [
+            "const Subtitle = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v2--tall": {
+          "id": "ядро-components-шторка-sheet-v2--tall",
+          "name": "Fit · tall",
+          "snippet": "const Tall = (a) => <Demo {...a} />;",
+          "template": [
+            "const Tall = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v2--full": {
+          "id": "ядро-components-шторка-sheet-v2--full",
+          "name": "Full",
+          "snippet": "const Full = (a) => <Demo {...a} />;",
+          "template": [
+            "const Full = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v2--full-tablet": {
+          "id": "ядро-components-шторка-sheet-v2--full-tablet",
+          "name": "Full · tablet",
+          "snippet": "const FullTablet = (a) => <Demo {...a} />;",
+          "template": [
+            "const FullTablet = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v2--fit-close": {
+          "id": "ядро-components-шторка-sheet-v2--fit-close",
+          "name": "Fit · open and close",
+          "snippet": "const FitClose = (a) => <Demo {...a} />;",
+          "template": [
+            "const FitClose = (a) => <Demo {...a} />;"
+          ]
+        },
+        "ядро-components-шторка-sheet-v2--open-and-close": {
+          "id": "ядро-components-шторка-sheet-v2--open-and-close",
+          "name": "Open and close",
+          "snippet": "const OpenAndClose = (a) => <Demo {...a} />;",
+          "template": [
+            "const OpenAndClose = (a) => <Demo {...a} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
