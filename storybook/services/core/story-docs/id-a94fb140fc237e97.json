@@ -38,12 +38,12 @@
             "\n  />\n);"
           ]
         },
-        "движок-страницы-список-турниров-v18--month-year": {
-          "id": "движок-страницы-список-турниров-v18--month-year",
-          "name": "Month and year open on the current month",
-          "snippet": "const MonthYear = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
+        "движок-страницы-список-турниров-v18--current-month": {
+          "id": "движок-страницы-список-турниров-v18--current-month",
+          "name": "No period switch · opens on the current month",
+          "snippet": "const CurrentMonth = () => (\n  <ToursPage\n    tourHref={(x: { id: string }) => (tourPage(x.id) ? '#tournament/' + x.id : undefined)}\n    seriesHref={(id: string) => '#match/' + id}\n  />\n);",
           "template": [
-            "const MonthYear = () => (\n  <ToursPage",
+            "const CurrentMonth = () => (\n  <ToursPage",
             {
               "kind": "attr",
               "arg": "tourHref",

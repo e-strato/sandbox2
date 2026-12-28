@@ -191,6 +191,14 @@
             },
             " />;"
           ]
+        },
+        "движок-общие-tournament-picker-v1--twin-names": {
+          "id": "движок-общие-tournament-picker-v1--twin-names",
+          "name": "Twin names and \"Other\"",
+          "snippet": "const TwinNames = function Twins() { const [v, setV] = useState<string | null>(null), other = t('common:tourPicker.other')\n  return <TourPicker cells={[...TWINS.map((n) => ({ id: n, name: n, title: n, edition: tellApart(n, TWINS) })), { id: OTHER, name: other, title: t('common:tourPicker.otherHint') }]} cell={v} onCell={setV}\n    items={[...TWINS.map((n) => ({ id: n, name: n, game: 'dota2' as const, side: 1 })), { id: OTHER, name: other, game: 'dota2', side: 3 }]} item={v} onItem={setV} /> };",
+          "template": [
+            "const TwinNames = function Twins() { const [v, setV] = useState<string | null>(null), other = t('common:tourPicker.other')\n  return <TourPicker cells={[...TWINS.map((n) => ({ id: n, name: n, title: n, edition: tellApart(n, TWINS) })), { id: OTHER, name: other, title: t('common:tourPicker.otherHint') }]} cell={v} onCell={setV}\n    items={[...TWINS.map((n) => ({ id: n, name: n, game: 'dota2' as const, side: 1 })), { id: OTHER, name: other, game: 'dota2', side: 3 }]} item={v} onItem={setV} /> };"
+          ]
         }
       }
     }

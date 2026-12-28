@@ -22,6 +22,48 @@
             "const Сверху = () => <Demo mode=\"month\" top />;"
           ]
         },
+        "движок-турниры-календарь-calendar-v15--наплыв5": {
+          "id": "движок-турниры-календарь-calendar-v15--наплыв5",
+          "name": "Наплыв5",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/tournaments/Calendar/v15/Calendar.stories.tsx: (43:26)\n> 43 | export const Наплыв5: S = rush(5, 5, 0)\n     |                           ^"
+          }
+        },
+        "движок-турниры-календарь-calendar-v15--наплыв6": {
+          "id": "движок-турниры-календарь-calendar-v15--наплыв6",
+          "name": "Наплыв6",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/tournaments/Calendar/v15/Calendar.stories.tsx: (44:26)\n> 44 | export const Наплыв6: S = rush(6, 4, 2)\n     |                           ^"
+          }
+        },
+        "движок-турниры-календарь-calendar-v15--наплыв16": {
+          "id": "движок-турниры-календарь-calendar-v15--наплыв16",
+          "name": "Наплыв16",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/tournaments/Calendar/v15/Calendar.stories.tsx: (45:27)\n> 45 | export const Наплыв16: S = rush(16, 4, 12)\n     |                            ^"
+          }
+        },
+        "движок-турниры-календарь-calendar-v15--разныедни": {
+          "id": "движок-турниры-календарь-calendar-v15--разныедни",
+          "name": "Месяц · турниры в разные дни",
+          "snippet": "const РазныеДни = () => {\n  const now = NOW(), m = now.slice(0, 8), one = (i: number, from: string, to: string, tier: 1 | 2): Tour => ({ ...ex(now)[0], id: 'gap-' + i, name: 'Cup ' + i, short: 'Cup ' + i, tier, from: m + from, to: m + to })\n  const mon = Array.from({ length: 7 }, (_, i) => i + 8).find((d) => new Date(m + String(d).padStart(2, '0') + 'T00:00:00Z').getUTCDay() === 1)!, at = (n: number) => String(mon + n).padStart(2, '0')\n  const rows = [1, 2, 3].flatMap((i) => [one(i, at(4), at(6), 1), one(i + 3, at(0), at(1), 2)])\n  return <Calendar rows={rows} play={{}} now={now} color={gameColors(rows)} start={now.slice(0, 7)} perDay={{}} mode=\"month\" focus={null} dayOn={null} onDayClick={() => {}} onMonth={() => {}} />\n};",
+          "template": [
+            "const РазныеДни = () => {\n  const now = NOW(), m = now.slice(0, 8), one = (i: number, from: string, to: string, tier: 1 | 2): Tour => ({ ...ex(now)[0], id: 'gap-' + i, name: 'Cup ' + i, short: 'Cup ' + i, tier, from: m + from, to: m + to })\n  const mon = Array.from({ length: 7 }, (_, i) => i + 8).find((d) => new Date(m + String(d).padStart(2, '0') + 'T00:00:00Z').getUTCDay() === 1)!, at = (n: number) => String(mon + n).padStart(2, '0')\n  const rows = [1, 2, 3].flatMap((i) => [one(i, at(4), at(6), 1), one(i + 3, at(0), at(1), 2)])\n  return <Calendar rows={rows} play={{}} now={now} color={gameColors(rows)} start={now.slice(0, 7)} perDay={{}} mode=\"month\" focus={null} dayOn={null} onDayClick={() => {}} onMonth={() => {}} />\n};"
+          ],
+          "description": "Турниры в разные дни недели: в дне не больше трёх — видны все, «Ещё» нет (ревью 457)"
+        },
+        "движок-турниры-календарь-calendar-v15--выбранный": {
+          "id": "движок-турниры-календарь-calendar-v15--выбранный",
+          "name": "Месяц · выбран турнир из «Ещё»",
+          "snippet": "const Выбранный = () => <Rush n={16} sel=\"rush-15\" />;",
+          "template": [
+            "const Выбранный = () => <Rush n={16} sel=\"rush-15\" />;"
+          ],
+          "description": "Выбран турнир, который был под «Ещё»: он виден, остальные полосы на местах"
+        },
         "движок-турниры-календарь-calendar-v15--год": {
           "id": "движок-турниры-календарь-calendar-v15--год",
           "name": "Год",

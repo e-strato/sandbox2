@@ -931,6 +931,17 @@
         "$ref": "../services/core/story-docs/id-5c42e1956eaaae96.json#/components/движок-матч-matchmissing-v1"
       }
     },
+    "движок-матч-nomatchdata-v1": {
+      "id": "движок-матч-nomatchdata-v1",
+      "name": "NoMatchData",
+      "description": "Страница матча без данных (455): строка, чего ждём, и до четырёх других матчей",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-b93186082fdb5421.json#/components/движок-матч-nomatchdata-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-b93186082fdb5421.json#/components/движок-матч-nomatchdata-v1"
+      }
+    },
     "движок-матч-pageskeleton-v1": {
       "id": "движок-матч-pageskeleton-v1",
       "name": "PageSkeleton",
@@ -1313,7 +1324,7 @@
     "движок-страницы-список-турниров-v18": {
       "id": "движок-страницы-список-турниров-v18",
       "name": "ToursPage",
-      "description": "Список турниров движка v18 (лаба tours-month-phone v7, задача 449): уже 1200 — период и выбор турнира строками, под календарём вкладки; компьютер — как v17. v17 (лаба match-filters v23): строка фильтров как на «Матчах». v16 (лаба month-tours v12, задача 391): справа вместо трансферов — турниры текущего месяца. Остальное — как v15.",
+      "description": "Список турниров движка v18 (лаба tours-month-phone v7, задача 449): уже 1200 — игры и выбор турнира строкой, под календарём вкладки; компьютер — как v17. v17 (лаба match-filters v23): строка фильтров как на «Матчах». v16 (лаба month-tours v12, задача 391): справа вместо трансферов — турниры текущего месяца. Остальное — как v15.",
       "docgen": {
         "$ref": "../services/core/docgen/id-a94fb140fc237e97.json#/components/движок-страницы-список-турниров-v18"
       },

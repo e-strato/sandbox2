@@ -731,6 +731,102 @@
           ],
           "warning": "Incomplete snippet: `tour`, `serie` could not be resolved statically."
         },
+        "движок-расписание-главные-матчи-topbanner-v8--tour-unnamed": {
+          "id": "движок-расписание-главные-матчи-topbanner-v8--tour-unnamed",
+          "name": "Турнир не назван — метки нет",
+          "snippet": "const TourUnnamed = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={[tour(serie(CS[0], 0), '')]}\n  />\n);",
+          "template": [
+            "const TourUnnamed = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={[tour(serie(CS[0], 0), '')]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "461: вход прислал вместо названия пусто — метки нет, а не «ТУРНИР»",
+          "warning": "Incomplete snippet: `tour`, `serie`, `CS` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v8--stub-logos": {
+          "id": "движок-расписание-главные-матчи-topbanner-v8--stub-logos",
+          "name": "Заглушки вместо логотипов — матча нет",
+          "snippet": "const StubLogos = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={[stub(serie(CS[0], 0), ['/a/no-logo-1.webp', null]), stub(serie(CS[1], 1), ['/x/star.png', '/x/star.png'])]}\n  />\n);",
+          "template": [
+            "const StubLogos = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={[stub(serie(CS[0], 0), ['/a/no-logo-1.webp', null]), stub(serie(CS[1], 1), ['/x/star.png', '/x/star.png'])]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "461: у обеих команд заглушка адресом, под любым именем — матч в баннер не идёт",
+          "warning": "Incomplete snippet: `stub`, `serie`, `CS` could not be resolved statically."
+        },
         "движок-расписание-главные-матчи-topbanner-v8--tour-marks": {
           "id": "движок-расписание-главные-матчи-topbanner-v8--tour-marks",
           "name": "Метка турнира — на узких коротко",

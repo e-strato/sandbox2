@@ -495,28 +495,9 @@
             "name": "onFold",
             "required": false,
             "type": {
-              "name": "(from: \"button\" | \"head\", e: MouseEvent<Element, MouseEvent>) => void"
+              "name": "() => void"
             },
-            "description": "Свернуть / развернуть. from — нажали на шапку или на кнопку: у шапки бывает двойной клик",
-            "defaultValue": null,
-            "parent": {
-              "name": "SideWidgetProps",
-              "fileName": "src/engine/common/SideWidget/v1/SideWidget.tsx"
-            },
-            "declarations": [
-              {
-                "name": "TypeLiteral",
-                "fileName": "src/engine/common/SideWidget/v1/SideWidget.tsx"
-              }
-            ]
-          },
-          "tip": {
-            "name": "tip",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "Подсказка шапки; нет — «Свернуть» / «Развернуть»",
+            "description": "Свернуть / развернуть — кнопкой",
             "defaultValue": null,
             "parent": {
               "name": "SideWidgetProps",
@@ -848,28 +829,15 @@
         },
         "onFold": {
           "name": "onFold",
-          "description": "Свернуть / развернуть. from — нажали на шапку или на кнопку: у шапки бывает двойной клик",
+          "description": "Свернуть / развернуть — кнопкой",
           "type": {
             "required": false,
             "name": "function",
-            "value": "(from: \"button\" | \"head\", e: MouseEvent<Element, MouseEvent>) => void"
+            "value": "() => void"
           },
           "table": {
             "type": {
-              "summary": "(from: \"button\" | \"head\", e: MouseEvent<Element, MouseEvent>) => void"
-            }
-          }
-        },
-        "tip": {
-          "name": "tip",
-          "description": "Подсказка шапки; нет — «Свернуть» / «Развернуть»",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
+              "summary": "() => void"
             }
           }
         },

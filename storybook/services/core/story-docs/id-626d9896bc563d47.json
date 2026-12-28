@@ -255,6 +255,39 @@
             "const Pinned = () => <SchedulePageV11Site />;"
           ],
           "description": "Закрепили второй матч — он встал первым; открепили — вернулся"
+        },
+        "движок-страницы-расписание-v19--no-tournament": {
+          "id": "движок-страницы-расписание-v19--no-tournament",
+          "name": "Matches without a tournament",
+          "snippet": "const NoTournament = () => (\n  <Demo\n    fixture=\"scheduled\"\n    edit={(v) => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s, i) => ({ ...s,\n      tournament: i % 2 || !s.tournament.known ? { known: false } : { known: true, value: { ...s.tournament.value, name: 'Турнир не указан' } } })) })}\n  />\n);",
+          "template": [
+            "const NoTournament = () => (\n  <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": "\n    fixture=\"scheduled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "edit",
+              "text": "\n    edit={(v) => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s, i) => ({ ...s,\n      tournament: i % 2 || !s.tournament.known ? { known: false } : { known: true, value: { ...s.tournament.value, name: 'Турнир не указан' } } })) })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "edit"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Турнир не назван или его нет совсем — один пункт «Другие», показывает и те и другие (456)"
         }
       }
     }

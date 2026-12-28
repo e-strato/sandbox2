@@ -1,0 +1,190 @@
+{
+  "components": {
+    "движок-матч-nomatchdata-v1": {
+      "id": "движок-матч-nomatchdata-v1",
+      "path": "./src/engine/match/NoMatchData/v1/NoMatchData.stories.tsx",
+      "name": "NoMatchData",
+      "description": "Страница матча без данных (455): строка, чего ждём, и до четырёх других матчей",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NoMatchData",
+        "exportName": "NoMatchData",
+        "filePath": "src/engine/match/NoMatchData/v1/NoMatchData.tsx",
+        "props": {
+          "s": {
+            "name": "s",
+            "required": true,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "Серия, о которой известны только команды и время (isBare)",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoMatchDataProps",
+              "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+              }
+            ]
+          },
+          "all": {
+            "name": "all",
+            "required": true,
+            "type": {
+              "name": "SeriesView[]",
+              "element": {
+                "name": "SeriesView"
+              }
+            },
+            "description": "Все серии входа — из них другие матчи",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoMatchDataProps",
+              "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+              }
+            ]
+          },
+          "feed": {
+            "name": "feed",
+            "required": true,
+            "type": {
+              "name": "Feed"
+            },
+            "description": "Связь с источником — у идущих матчей в списке",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoMatchDataProps",
+              "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoMatchDataProps",
+              "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+              }
+            ]
+          },
+          "tz": {
+            "name": "tz",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoMatchDataProps",
+              "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/NoMatchData/v1/NoMatchData.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "s": {
+          "name": "s",
+          "description": "Серия, о которой известны только команды и время (isBare)",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        },
+        "all": {
+          "name": "all",
+          "description": "Все серии входа — из них другие матчи",
+          "type": {
+            "required": true,
+            "raw": "SeriesView[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SeriesView"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView[]"
+            }
+          }
+        },
+        "feed": {
+          "name": "feed",
+          "description": "Связь с источником — у идущих матчей в списке",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Feed"
+          },
+          "table": {
+            "type": {
+              "summary": "Feed"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tz": {
+          "name": "tz",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

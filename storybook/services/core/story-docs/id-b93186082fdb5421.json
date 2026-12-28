@@ -1,0 +1,391 @@
+{
+  "components": {
+    "движок-матч-nomatchdata-v1": {
+      "id": "движок-матч-nomatchdata-v1",
+      "name": "NoMatchData",
+      "path": "./src/engine/match/NoMatchData/v1/NoMatchData.stories.tsx",
+      "import": "import { NoMatchData } from './NoMatchData';",
+      "stories": {
+        "движок-матч-nomatchdata-v1--before": {
+          "id": "движок-матч-nomatchdata-v1--before",
+          "name": "Before",
+          "snippet": "const Before = () => (\n  <NoMatchData\n    s={bare('scheduled')}\n    all={other.map((x) => ({ ...x, tournament: g.s!.tournament }))}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const Before = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={bare('scheduled')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={other.map((x) => ({ ...x, tournament: g.s!.tournament }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `bare`, `other`, `g`, `pack` could not be resolved statically."
+        },
+        "движок-матч-nomatchdata-v1--fold-inside": {
+          "id": "движок-матч-nomatchdata-v1--fold-inside",
+          "name": "Fold Inside",
+          "snippet": "const FoldInside = () => (\n  <NoMatchData\n    s={bare('scheduled')}\n    all={other.map((x) => ({ ...x, tournament: g.s!.tournament }))}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const FoldInside = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={bare('scheduled')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={other.map((x) => ({ ...x, tournament: g.s!.tournament }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `bare`, `other`, `g`, `pack` could not be resolved statically."
+        },
+        "движок-матч-nomatchdata-v1--nearest-matches": {
+          "id": "движок-матч-nomatchdata-v1--nearest-matches",
+          "name": "Nearest Matches",
+          "snippet": "const NearestMatches = () => (\n  <NoMatchData\n    s={bare('scheduled')}\n    all={all.map((x) => ({ ...x, tournament: { known: true as const, value: { ...(g.s!.tournament.known ? g.s!.tournament.value : { name: '' }), id: 'other-tour', name: 'Other Cup' } } }))}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const NearestMatches = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={bare('scheduled')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={all.map((x) => ({ ...x, tournament: { known: true as const, value: { ...(g.s!.tournament.known ? g.s!.tournament.value : { name: '' }), id: 'other-tour', name: 'Other Cup' } } }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `bare`, `all`, `g`, `pack` could not be resolved statically."
+        },
+        "движок-матч-nomatchdata-v1--no-other-matches": {
+          "id": "движок-матч-nomatchdata-v1--no-other-matches",
+          "name": "No Other Matches",
+          "snippet": "const NoOtherMatches = () => (\n  <NoMatchData\n    s={bare('scheduled')}\n    all={[]}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const NoOtherMatches = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={bare('scheduled')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `bare`, `pack`, `g` could not be resolved statically."
+        },
+        "движок-матч-nomatchdata-v1--live": {
+          "id": "движок-матч-nomatchdata-v1--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <NoMatchData\n    s={bare('event_feed')}\n    all={[]}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const Live = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={bare('event_feed')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `bare`, `pack`, `g` could not be resolved statically."
+        },
+        "движок-матч-nomatchdata-v1--finished": {
+          "id": "движок-матч-nomatchdata-v1--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <NoMatchData\n    s={bare('finished')}\n    all={[]}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const Finished = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={bare('finished')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `bare`, `pack`, `g` could not be resolved statically."
+        },
+        "движок-матч-nomatchdata-v1--cancelled": {
+          "id": "движок-матч-nomatchdata-v1--cancelled",
+          "name": "Cancelled",
+          "snippet": "const Cancelled = () => (\n  <NoMatchData\n    s={bare('cancelled')}\n    all={[]}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const Cancelled = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={bare('cancelled')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `bare`, `pack`, `g` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

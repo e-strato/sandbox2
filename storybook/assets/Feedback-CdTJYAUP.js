@@ -1,0 +1,1 @@
+import{r as e}from"./iframe-BUc25BBH.js";const t="gs-feedback-open",o=()=>{dispatchEvent(new Event(t))};function f(n){const r=e.useRef(n);e.useEffect(()=>{r.current=n}),e.useEffect(()=>{const s=()=>r.current();return addEventListener(t,s),()=>removeEventListener(t,s)},[])}export{o,f as u};

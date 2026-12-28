@@ -1,1 +1,0 @@
-import{j as t}from"./iframe-Jx2Rkf5u.js";import{E as a}from"./EmptyState-DS7DQJH7.js";import{u as n}from"./CsMap-CJpS10YI.js";function p({title:i,hint:m,action:e,fill:s}){const[o,r]=n();return t.jsxs("section",{ref:o,className:"match-missing"+(s?" match-missing--fill":""),style:s?{height:r}:void 0,children:[t.jsx(a,{size:"lg",title:i,hint:m}),e]})}export{p as M};

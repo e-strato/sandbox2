@@ -876,6 +876,70 @@
           "description": "Эффекты выключены: ни пролёта, ни вспышки — график сразу",
           "warning": "Incomplete snippet: `...still(move('Motion · off', { of: pre, sec: 1, clip: 3, steps: [[1, () => ({ ...live().s!, id: pre().s!.id })]] }, async ({ canvasElement }) => { await waitFor(() => expect(canvasElement.querySelector('.card-graph')).not.toBeNull(), { timeout: 4000 }); await expect(canvasElement.querySelector('.start-glint, .wait-card')).toBeNull() }))` could not be resolved statically."
         },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-before": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-before",
+          "name": "No Data Before",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (240:28)\n> 240 | export const NoDataBefore = st('No data · before', bareOf(pre), { sec: 2 * HOUR }, bareIs())\n      |                             ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-live": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-live",
+          "name": "No Data Live",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (241:26)\n> 241 | export const NoDataLive = st('No data · live', bareOf(live), {}, bareIs(/(Матч идёт|Match is live|Partido en curso).*\\d\\d:\\d\\d/))\n      |                           ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-draft": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-draft",
+          "name": "No Data Draft",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (242:27)\n> 242 | export const NoDataDraft = st('No data · draft', bareOf(dota('draft')), {}, bareIs(/Идёт драфт|Draft in progress|Draft en curso/))\n      |                            ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-finished": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-finished",
+          "name": "No Data Finished",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (243:30)\n> 243 | export const NoDataFinished = st('No data · finished', bareOf(fin), {}, bareIs())\n      |                               ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-cs": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-cs",
+          "name": "No Data Cs",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (244:24)\n> 244 | export const NoDataCs = st('No data · CS2, live', bareOf(cs('live')), {}, bareIs(/Матч идёт|Match is live|Partido en curso/))\n      |                         ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-tablet": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-tablet",
+          "name": "No Data Tablet",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (249:28)\n> 249 | export const NoDataTablet = bareFold(810)\n      |                             ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-phone": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-phone",
+          "name": "No Data Phone",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (250:27)\n> 250 | export const NoDataPhone = bareFold(366)\n      |                            ^"
+          }
+        },
+        "движок-расписание-карточка-матча-livecard-v13--no-data-phone-small": {
+          "id": "движок-расписание-карточка-матча-livecard-v13--no-data-phone-small",
+          "name": "No Data Phone Small",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/schedule/LiveCard/v13/LiveCard.stories.tsx: (251:32)\n> 251 | export const NoDataPhoneSmall = bareFold(328)\n      |                                 ^"
+          }
+        },
         "движок-расписание-карточка-матча-livecard-v13--loading": {
           "id": "движок-расписание-карточка-матча-livecard-v13--loading",
           "name": "Loading",

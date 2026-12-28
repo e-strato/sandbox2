@@ -450,12 +450,12 @@
           ],
           "warning": "Incomplete snippet: `shot` could not be resolved statically."
         },
-        "engine-common-feedback-v1-feedback--drag-left": {
-          "id": "engine-common-feedback-v1-feedback--drag-left",
-          "name": "Dragged to the left",
-          "snippet": "const DragLeft = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
+        "engine-common-feedback-v1-feedback--drag-right": {
+          "id": "engine-common-feedback-v1-feedback--drag-right",
+          "name": "Dragged to the right",
+          "snippet": "const DragRight = () => (\n  <Feedback onSend={fn(async () => {})} shoot={async () => shot} />\n);",
           "template": [
-            "const DragLeft = () => (\n  <Feedback",
+            "const DragRight = () => (\n  <Feedback",
             {
               "kind": "attr",
               "arg": "onSend",

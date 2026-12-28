@@ -1,0 +1,1 @@
+import{j as m}from"./iframe-BUc25BBH.js";import{A as i}from"./Avatar-CnDznOmA.js";function f({team:o,size:a=16,className:t,alt:r,muted:e}){return m.jsx(i,{kind:"team",id:o,size:a,alt:r,muted:e,className:["team-logo",t].filter(Boolean).join(" ")})}export{f as T};

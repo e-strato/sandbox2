@@ -46,6 +46,14 @@
             "const FullScreen = (a) => <Demo {...a} />;"
           ]
         },
+        "движок-общие-side-widget-sidewidget-v1--phone": {
+          "id": "движок-общие-side-widget-sidewidget-v1--phone",
+          "name": "Phone",
+          "snippet": "const Phone = (a) => <Demo {...a} />;",
+          "template": [
+            "const Phone = (a) => <Demo {...a} />;"
+          ]
+        },
         "движок-общие-side-widget-sidewidget-v1--actions": {
           "id": "движок-общие-side-widget-sidewidget-v1--actions",
           "name": "Switch in header",

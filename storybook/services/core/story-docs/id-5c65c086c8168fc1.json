@@ -55,6 +55,32 @@
             },
             " />;"
           ]
+        },
+        "движок-матч-matchabout-v1--nothing-to-say": {
+          "id": "движок-матч-matchabout-v1--nothing-to-say",
+          "name": "Nothing To Say",
+          "snippet": "const NothingToSay = () => (\n  <MatchAbout s={{ ...gsSeries('scheduled').s!, tournament: NO, stage: NO, bestOf: NO, roster: NO, map: null, maps: null, live: null, cs: null, veto: null, lastMap: null }} />\n);",
+          "template": [
+            "const NothingToSay = () => (\n  <MatchAbout",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": " s={{ ...gsSeries('scheduled').s!, tournament: NO, stage: NO, bestOf: NO, roster: NO, map: null, maps: null, live: null, cs: null, veto: null, lastMap: null }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...gsSeries('scheduled').s!`, `NO` could not be resolved statically."
         }
       }
     }
