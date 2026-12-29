@@ -91,6 +91,33 @@
           ],
           "description": "Одна сторона неизвестна — прочерк, лучшего нет (436)",
           "warning": "Incomplete snippet: `pc` could not be resolved statically."
+        },
+        "движок-общие-сравнение-двух-сторон-statcompare-v1--why-no-number": {
+          "id": "движок-общие-сравнение-двух-сторон-statcompare-v1--why-no-number",
+          "name": "Why No Number",
+          "snippet": "const WhyNoNumber = () => (\n  <StatCompare rows={[{ label: 'Винрейт карт', a: null, b: 58, format: pc, texts: ['M<5', undefined], tips: ['Сыграно 3 — меньше пяти', undefined] }, { label: 'Карты', a: null, b: 39, tips: ['Нет данных', undefined] }]} />\n);",
+          "template": [
+            "const WhyNoNumber = () => (\n  <StatCompare",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={[{ label: 'Винрейт карт', a: null, b: 58, format: pc, texts: ['M<5', undefined], tips: ['Сыграно 3 — меньше пяти', undefined] }, { label: 'Карты', a: null, b: 39, tips: ['Нет данных', undefined] }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Почему числа нет — подсказкой: мало карт, нет игр (463)",
+          "warning": "Incomplete snippet: `pc` could not be resolved statically."
         }
       }
     }

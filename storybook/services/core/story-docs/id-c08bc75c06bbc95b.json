@@ -1,0 +1,459 @@
+{
+  "components": {
+    "движок-lol-overview-lolseriesstats-v2": {
+      "id": "движок-lol-overview-lolseriesstats-v2",
+      "name": "LolSeriesStats",
+      "path": "./src/engine/lol/LolSeriesStats/v2/LolSeriesStats.stories.tsx",
+      "import": "import { LolSeriesStats } from './LolSeriesStats';\nimport { lolExample } from '@/data/fixtures/lol-match';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-lol-overview-lolseriesstats-v2--finished": {
+          "id": "движок-lol-overview-lolseriesstats-v2--finished",
+          "name": "Finished",
+          "snippet": "const Finished = () => (\n  <LolSeriesStats match={lolExample('fin21')} onGame={fn()} />\n);",
+          "template": [
+            "const Finished = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('fin21')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-lol-overview-lolseriesstats-v2--before-match": {
+          "id": "движок-lol-overview-lolseriesstats-v2--before-match",
+          "name": "Before Match",
+          "snippet": "const BeforeMatch = () => (\n  <LolSeriesStats match={lolExample('pre')} onGame={fn()} />\n);",
+          "template": [
+            "const BeforeMatch = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-lol-overview-lolseriesstats-v2--no-stats": {
+          "id": "движок-lol-overview-lolseriesstats-v2--no-stats",
+          "name": "No Stats",
+          "snippet": "const NoStats = () => (\n  <LolSeriesStats\n    match={{ ...lolExample('fin20'), info: null }}\n    onGame={fn()}\n  />\n);",
+          "template": [
+            "const NoStats = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...lolExample('fin20'), info: null }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": "\n    onGame={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...lolExample('fin20')` could not be resolved statically."
+        },
+        "движок-lol-overview-lolseriesstats-v2--no-player-stats": {
+          "id": "движок-lol-overview-lolseriesstats-v2--no-player-stats",
+          "name": "No Player Stats",
+          "snippet": "const NoPlayerStats = () => (\n  <LolSeriesStats\n    match={{ ...F, info: { ...I, players: [I.players[0], I.players[1].slice(0, 4)] } }}\n    onGame={fn()}\n  />\n);",
+          "template": [
+            "const NoPlayerStats = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...F, info: { ...I, players: [I.players[0], I.players[1].slice(0, 4)] } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": "\n    onGame={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "436: у одного игрока статистики нет — прочерки, страница не падает",
+          "warning": "Incomplete snippet: `...F`, `F`, `I` could not be resolved statically."
+        },
+        "движок-lol-overview-lolseriesstats-v2--substitute": {
+          "id": "движок-lol-overview-lolseriesstats-v2--substitute",
+          "name": "Substitute",
+          "snippet": "const Substitute = () => (\n  <LolSeriesStats match={lolExample('subMatch')} onGame={fn()} />\n);",
+          "template": [
+            "const Substitute = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('subMatch')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "445: новый игрок стоит в списке вместо прежнего, со значком; его цифр нет — прочерки"
+        },
+        "движок-lol-overview-lolseriesstats-v2--stand-in": {
+          "id": "движок-lol-overview-lolseriesstats-v2--stand-in",
+          "name": "Stand In",
+          "snippet": "const StandIn = () => (\n  <LolSeriesStats match={lolExample('subTour')} onGame={fn()} />\n);",
+          "template": [
+            "const StandIn = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('subTour')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-lol-overview-lolseriesstats-v2--own-periods": {
+          "id": "движок-lol-overview-lolseriesstats-v2--own-periods",
+          "name": "Свой период у каждого блока",
+          "snippet": "const OwnPeriods = () => (\n  <LolSeriesStats match={lolExample('pre')} onGame={fn()} />\n);",
+          "template": [
+            "const OwnPeriods = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "463: у каждого блока свой период, и от него ничего не сдвигается"
+        },
+        "движок-lol-overview-lolseriesstats-v2--history-unsure": {
+          "id": "движок-lol-overview-lolseriesstats-v2--history-unsure",
+          "name": "History Unsure",
+          "snippet": "const HistoryUnsure = () => (\n  <LolSeriesStats match={lolExample('pre')} onGame={fn()} history=\"unsure\" />\n);",
+          "template": [
+            "const HistoryUnsure = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "history",
+              "text": " history=\"unsure\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame",
+                "history"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "История первой команды не подтверждена: прочерки и причина, у второй цифры на месте"
+        },
+        "движок-lol-overview-lolseriesstats-v2--history-down": {
+          "id": "движок-lol-overview-lolseriesstats-v2--history-down",
+          "name": "History Down",
+          "snippet": "const HistoryDown = () => (\n  <LolSeriesStats match={lolExample('pre')} onGame={fn()} history=\"down\" />\n);",
+          "template": [
+            "const HistoryDown = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "history",
+              "text": " history=\"down\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame",
+                "history"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Источник недоступен — у обеих команд"
+        },
+        "движок-lol-overview-lolseriesstats-v2--history-empty": {
+          "id": "движок-lol-overview-lolseriesstats-v2--history-empty",
+          "name": "History Empty",
+          "snippet": "const HistoryEmpty = () => (\n  <LolSeriesStats match={lolExample('pre')} onGame={fn()} history=\"empty\" />\n);",
+          "template": [
+            "const HistoryEmpty = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "history",
+              "text": " history=\"empty\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame",
+                "history"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "За период не играли: ноль поражений у такой команды лучшим не считаем (485)"
+        },
+        "движок-lol-overview-lolseriesstats-v2--form-from-input": {
+          "id": "движок-lol-overview-lolseriesstats-v2--form-from-input",
+          "name": "Form From Input",
+          "snippet": "const FormFromInput = () => (\n  <LolSeriesStats match={lolExample('pre')} onGame={fn()} />\n);",
+          "template": [
+            "const FormFromInput = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Форма — из входа: точки и последние серии совпадают"
+        },
+        "движок-lol-overview-lolseriesstats-v2--tablet": {
+          "id": "движок-lol-overview-lolseriesstats-v2--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <LolSeriesStats match={lolExample('pre')} onGame={fn()} />;",
+          "template": [
+            "const Tablet = () => <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-lol-overview-lolseriesstats-v2--phone": {
+          "id": "движок-lol-overview-lolseriesstats-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <LolSeriesStats match={lolExample('pre')} onGame={fn()} />;",
+          "template": [
+            "const Phone = () => <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={lolExample('pre')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

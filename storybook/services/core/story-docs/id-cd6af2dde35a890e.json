@@ -295,6 +295,33 @@
             "\n  />\n);"
           ],
           "description": "450: телефон — счёт не нажимается, строка под ним остаётся"
+        },
+        "движок-матч-обложка-matchcover-v5--phone-long-names": {
+          "id": "движок-матч-обложка-matchcover-v5--phone-long-names",
+          "name": "Phone · long names",
+          "snippet": "const PhoneLongNames = () => (\n  <MatchCover\n    data={{ id: 'x', A: { id: 'owls', name: LONG }, B: { id: 'foxes', name: LONG }, st: 'subMatch', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'warn', icon: 'swap-horiz', top: 'Substitute', main: '16:08', bottom: LONG + ' · Reserve-Mock', who: LONG, notes: [], scheme: null, mini: null } }}\n  />\n);",
+          "template": [
+            "const PhoneLongNames = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{ id: 'x', A: { id: 'owls', name: LONG }, B: { id: 'foxes', name: LONG }, st: 'subMatch', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'warn', icon: 'swap-horiz', top: 'Substitute', main: '16:08', bottom: LONG + ' · Reserve-Mock', who: LONG, notes: [], scheme: null, mini: null } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "482: телефон, самое длинное название — логотипы и названия внутри карточки, ник замены виден целиком",
+          "warning": "Incomplete snippet: `LONG` could not be resolved statically."
         }
       }
     }

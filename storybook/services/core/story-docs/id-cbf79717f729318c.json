@@ -301,6 +301,39 @@
             " />;"
           ]
         },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-logout": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-logout",
+          "name": "Phone · log out",
+          "snippet": "const PhoneLogout = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const PhoneLogout = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "«Выйти» — отдельной кнопкой: меню остаётся, вместо настроек вход"
+        },
         "движок-общие-шапка-сайта-siteheader-v16--phone-avatar": {
           "id": "движок-общие-шапка-сайта-siteheader-v16--phone-avatar",
           "name": "Phone · avatar",
@@ -459,6 +492,125 @@
               "space": " "
             },
             " />;"
+          ]
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-inside": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-inside",
+          "name": "Phone · menu inside a match",
+          "snippet": "const PhoneInside = () => <SiteHeader active=\"matches\" viewer=\"in\" inside />;",
+          "template": [
+            "const PhoneInside = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "inside",
+              "text": " inside",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer",
+                "inside"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Внутри матча раздел «Матчи» в меню не текущий — в него можно вернуться"
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-no-matches": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-no-matches",
+          "name": "Phone · ticker without matches",
+          "snippet": "const PhoneNoMatches = () => (\n  <SiteHeader active=\"matches\" viewer=\"in\" matches={[]} />\n);",
+          "template": [
+            "const PhoneNoMatches = () => (\n  <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "matches",
+              "text": " matches={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer",
+                "matches"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Матчей в строке нет — место под ней не пропадает"
+        },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-no-ticker": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-no-ticker",
+          "name": "Phone · no ticker",
+          "snippet": "const PhoneNoTicker = () => (\n  <SiteHeader active=\"matches\" viewer=\"in\" ticker={false} />\n);",
+          "template": [
+            "const PhoneNoTicker = () => (\n  <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ticker",
+              "text": " ticker={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer",
+                "ticker"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
           ]
         }
       }

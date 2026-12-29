@@ -4,6 +4,7 @@
       "id": "движок-матч-match-side-chronicle-v1",
       "path": "./src/engine/match/Chronicle/v1/Chronicle.stories.tsx",
       "name": "Chronicle",
+      "description": "Переключатель стоит всегда и одинаковый: меняется только то, что под ним. Пока не нажимали — факты; фактов нет, а события пошли — события",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "Chronicle",

@@ -13,6 +13,15 @@
           "template": [
             "const Месяц = () => { const p = profile(\"month\"); return <ProfilePredictions p={{ ...p, series: [...openSeries(), ...p.series] }} /> };"
           ]
+        },
+        "движок-профиль-прогнозы-profilepredictions-v1--phone": {
+          "id": "движок-профиль-прогнозы-profilepredictions-v1--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => { const p = profile(\"month\"); return <ProfilePredictions p={{ ...p, series: [...openSeries(), ...p.series] }} /> };",
+          "template": [
+            "const Phone = () => { const p = profile(\"month\"); return <ProfilePredictions p={{ ...p, series: [...openSeries(), ...p.series] }} /> };"
+          ],
+          "description": "482: телефон — счёт серии в одну строку"
         }
       }
     }

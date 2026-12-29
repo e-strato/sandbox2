@@ -21,6 +21,15 @@
           "template": [
             "const Treant = () => <HeroMeta h={hero('treant')} />;"
           ]
+        },
+        "движок-герой-в-мете-турнира-herometa-v1--phone": {
+          "id": "движок-герой-в-мете-турнира-herometa-v1--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <HeroMeta h={hero('earth_spirit')} />;",
+          "template": [
+            "const Phone = () => <HeroMeta h={hero('earth_spirit')} />;"
+          ],
+          "description": "482: телефон — герой у правого края, подпись внутри блока"
         }
       }
     }

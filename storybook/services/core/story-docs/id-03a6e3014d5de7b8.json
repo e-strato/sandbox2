@@ -1,0 +1,188 @@
+{
+  "components": {
+    "движок-матч-о-серии-serieshistory-v1": {
+      "id": "движок-матч-о-серии-serieshistory-v1",
+      "name": "SeriesBlock",
+      "path": "./src/engine/match/SeriesHistory/v1/SeriesHistory.stories.tsx",
+      "import": "import { SeriesBlock, ThisSeries } from './SeriesHistory';\nimport { EXAMPLE_START } from './data';\nimport { t } from '@/i18n';",
+      "stories": {
+        "движок-матч-о-серии-serieshistory-v1--series": {
+          "id": "движок-матч-о-серии-serieshistory-v1--series",
+          "name": "Series",
+          "snippet": "const Series = () => (\n  <SeriesBlock\n    game=\"dota2\"\n    teams={[{ id: 'Team Yandex', name: 'Team Yandex' }, { id: 'Nigma Galaxy', name: 'Nigma Galaxy' }]}\n    tour=\"The International 2026\"\n    started={false}\n    time={{ start: EXAMPLE_START, updatedAt: EXAMPLE_START }}\n  />\n);",
+          "template": [
+            "const Series = () => (\n  <SeriesBlock",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game=\"dota2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={[{ id: 'Team Yandex', name: 'Team Yandex' }, { id: 'Nigma Galaxy', name: 'Nigma Galaxy' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"The International 2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "started",
+              "text": "\n    started={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "time",
+              "text": "\n    time={{ start: EXAMPLE_START, updatedAt: EXAMPLE_START }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "tour",
+                "started",
+                "time"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-о-серии-serieshistory-v1--few-series": {
+          "id": "движок-матч-о-серии-serieshistory-v1--few-series",
+          "name": "Few Series",
+          "snippet": "const FewSeries = () => (\n  <SeriesBlock\n    game=\"dota2\"\n    teams={[{ id: 'Team Yandex', name: 'Team Yandex' }, { id: 'Nigma Galaxy', name: 'Nigma Galaxy' }]}\n    tour=\"The International 2026\"\n    started={false}\n    time={{ start: EXAMPLE_START, updatedAt: EXAMPLE_START }}\n  />\n);",
+          "template": [
+            "const FewSeries = () => (\n  <SeriesBlock",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game=\"dota2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={[{ id: 'Team Yandex', name: 'Team Yandex' }, { id: 'Nigma Galaxy', name: 'Nigma Galaxy' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"The International 2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "started",
+              "text": "\n    started={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "time",
+              "text": "\n    time={{ start: EXAMPLE_START, updatedAt: EXAMPLE_START }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "tour",
+                "started",
+                "time"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "За турнир три серии: процента нет, места под строки — те же восемь"
+        },
+        "движок-матч-о-серии-serieshistory-v1--started": {
+          "id": "движок-матч-о-серии-serieshistory-v1--started",
+          "name": "Started",
+          "snippet": "const Started = () => (\n  <SeriesBlock\n    game=\"dota2\"\n    teams={[{ id: 'Team Yandex', name: 'Team Yandex' }, { id: 'Nigma Galaxy', name: 'Nigma Galaxy' }]}\n    tour=\"The International 2026\"\n    started\n    time={{ start: EXAMPLE_START, updatedAt: EXAMPLE_START }}\n    note={t('match:history.seriesPatch')}\n  />\n);",
+          "template": [
+            "const Started = () => (\n  <SeriesBlock",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game=\"dota2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={[{ id: 'Team Yandex', name: 'Team Yandex' }, { id: 'Nigma Galaxy', name: 'Nigma Galaxy' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": "\n    tour=\"The International 2026\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "started",
+              "text": "\n    started",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "time",
+              "text": "\n    time={{ start: EXAMPLE_START, updatedAt: EXAMPLE_START }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note={t('match:history.seriesPatch')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "tour",
+                "started",
+                "time",
+                "note"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-о-серии-serieshistory-v1--now": {
+          "id": "движок-матч-о-серии-serieshistory-v1--now",
+          "name": "В этой серии",
+          "snippet": "const Now = () => <ThisSeries teams={teams} score={[1, 1]} time={time} played={[{ name: 'Map 1', winner: 0, info: '41:12' }, { name: 'Map 2', winner: 1, info: '33:40' }, { name: 'Map 3', winner: null, info: '29:05' }]} />;",
+          "template": [
+            "const Now = () => <ThisSeries teams={teams} score={[1, 1]} time={time} played={[{ name: 'Map 1', winner: 0, info: '41:12' }, { name: 'Map 2', winner: 1, info: '33:40' }, { name: 'Map 3', winner: null, info: '29:05' }]} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

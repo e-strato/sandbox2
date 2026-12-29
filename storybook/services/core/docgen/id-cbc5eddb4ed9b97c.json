@@ -4,7 +4,6 @@
       "id": "движок-турнир-format-bracket-v3",
       "path": "./src/engine/tournament/FormatBracket/v3/FormatBracket.stories.tsx",
       "name": "FormatBracket",
-      "description": "Сетка любого формата v3: под парой — куда уходит проигравший (красная линия), победитель — только если его путь не видно линией; каркас — пока команд нет. Посев, состояния матча; наведение на команду подсвечивает её путь. Данные — турниры по форматам.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "FormatBracket",

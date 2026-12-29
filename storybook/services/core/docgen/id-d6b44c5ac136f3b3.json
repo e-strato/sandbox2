@@ -1,0 +1,347 @@
+{
+  "components": {
+    "движок-cs2-overview-csseriesstats-v2": {
+      "id": "движок-cs2-overview-csseriesstats-v2",
+      "path": "./src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.stories.tsx",
+      "name": "CsSeriesStats",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CsSeriesStats",
+        "exportName": "CsSeriesStats",
+        "filePath": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx",
+        "props": {
+          "info": {
+            "name": "info",
+            "required": true,
+            "type": {
+              "name": "CsSeriesInfo"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "veto": {
+            "name": "veto",
+            "required": true,
+            "type": {
+              "name": "CsVeto | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "maps": {
+            "name": "maps",
+            "required": true,
+            "type": {
+              "name": "CsMap[]",
+              "element": {
+                "name": "CsMap"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<CsTeamRef>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "roster": {
+            "name": "roster",
+            "required": false,
+            "type": {
+              "name": "Known<RosterSlot[]> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "series": {
+            "name": "series",
+            "required": false,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "серия входа: старт, турнир и счёт",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "tz": {
+            "name": "tz",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "updatedAt": {
+            "name": "updatedAt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          },
+          "history": {
+            "name": "history",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"unsure\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"empty\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "parent": {
+              "name": "CsSeriesStatsProps",
+              "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsSeriesStats/v2/CsSeriesStats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "info": {
+          "name": "info",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsSeriesInfo"
+          },
+          "table": {
+            "type": {
+              "summary": "CsSeriesInfo"
+            }
+          }
+        },
+        "veto": {
+          "name": "veto",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CsVeto | null"
+          },
+          "table": {
+            "type": {
+              "summary": "CsVeto | null"
+            }
+          }
+        },
+        "maps": {
+          "name": "maps",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "CsMap[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CsMap"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CsMap[]"
+            }
+          }
+        },
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<CsTeamRef>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<CsTeamRef>"
+            }
+          }
+        },
+        "roster": {
+          "name": "roster",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Known<RosterSlot[]> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Known<RosterSlot[]> | undefined"
+            }
+          }
+        },
+        "series": {
+          "name": "series",
+          "description": "серия входа: старт, турнир и счёт",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        },
+        "tz": {
+          "name": "tz",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "updatedAt": {
+          "name": "updatedAt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "history": {
+          "name": "history",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "unsure",
+              "down",
+              "empty"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"unsure\" | \"down\" | \"empty\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

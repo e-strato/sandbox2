@@ -4,7 +4,7 @@
       "id": "движок-общие-шапка-сайта-siteheader-v16",
       "path": "./src/engine/common/SiteHeader/v16/SiteHeader.stories.tsx",
       "name": "SiteHeader",
-      "description": "v16: от 1200 — как v15, у гостя знак игрока CS2 и ровное окно входа; уже — логотип по центру и нижнее меню (441)",
+      "description": "v16: от 1200 — как v15, у гостя знак игрока CS2 и ровное окно входа; уже — козёл, строка матчей и меню (462)",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "SiteHeader",
@@ -251,6 +251,21 @@
                 "fileName": "src/engine/common/SiteHeader/v16/SiteHeader.tsx"
               }
             ]
+          },
+          "inside": {
+            "name": "inside",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/SiteHeader/v16/SiteHeader.tsx"
+              }
+            ]
           }
         }
       },
@@ -426,6 +441,19 @@
           "table": {
             "type": {
               "summary": "TickerMatch[]"
+            }
+          }
+        },
+        "inside": {
+          "name": "inside",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         }

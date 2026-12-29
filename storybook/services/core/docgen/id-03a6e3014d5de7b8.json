@@ -1,0 +1,308 @@
+{
+  "components": {
+    "движок-матч-о-серии-serieshistory-v1": {
+      "id": "движок-матч-о-серии-serieshistory-v1",
+      "path": "./src/engine/match/SeriesHistory/v1/SeriesHistory.stories.tsx",
+      "name": "SeriesBlock",
+      "description": "Блоки «О серии» по истории команд: «Серии» и «В этой серии» (463). «Команды» — в историях SeriesStats, CsSeriesStats, LolSeriesStats",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SeriesBlock",
+        "exportName": "SeriesBlock",
+        "filePath": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx",
+        "props": {
+          "teams": {
+            "name": "teams",
+            "required": true,
+            "type": {
+              "name": "Two<Side>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BlockProps",
+              "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          },
+          "started": {
+            "name": "started",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BlockProps",
+              "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BlockProps",
+              "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          },
+          "time": {
+            "name": "time",
+            "required": true,
+            "type": {
+              "name": "SeriesTime"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BlockProps",
+              "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          },
+          "game": {
+            "name": "game",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"dota2\" | \"cs2\" | \"lol\"",
+              "value": [
+                {
+                  "value": "\"dota2\""
+                },
+                {
+                  "value": "\"cs2\""
+                },
+                {
+                  "value": "\"lol\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          },
+          "tour": {
+            "name": "tour",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "FormOf"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          },
+          "mode": {
+            "name": "mode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"unsure\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"empty\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesHistory/v1/SeriesHistory.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "teams": {
+          "name": "teams",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Two<Side>"
+          },
+          "table": {
+            "type": {
+              "summary": "Two<Side>"
+            }
+          }
+        },
+        "started": {
+          "name": "started",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "time": {
+          "name": "time",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SeriesTime"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesTime"
+            }
+          }
+        },
+        "game": {
+          "name": "game",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"dota2\" | \"cs2\" | \"lol\"",
+            "name": "enum",
+            "value": [
+              "dota2",
+              "cs2",
+              "lol"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dota2\" | \"cs2\" | \"lol\""
+            }
+          }
+        },
+        "tour": {
+          "name": "tour",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormOf"
+          },
+          "table": {
+            "type": {
+              "summary": "FormOf"
+            }
+          }
+        },
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "unsure",
+              "down",
+              "empty"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"unsure\" | \"down\" | \"empty\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

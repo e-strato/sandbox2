@@ -1,0 +1,111 @@
+{
+  "components": {
+    "движок-расписание-roleunknown-v1": {
+      "id": "движок-расписание-roleunknown-v1",
+      "name": "RoleHead",
+      "path": "./src/engine/schedule/RoleUnknown/v1/RoleUnknown.stories.tsx",
+      "import": "import { Icon } from '@/atoms/Icon';\nimport { RoleAsk, RoleHead } from './RoleUnknown';\nimport { t } from '@/i18n';",
+      "stories": {
+        "движок-расписание-roleunknown-v1--head-known": {
+          "id": "движок-расписание-roleunknown-v1--head-known",
+          "name": "Header, roles known",
+          "snippet": "const HeadKnown = () => (\n  <RoleHead\n    s={without(() => false)}\n    name={(k: number) => t(k ? 'cs:role.rifler' : 'cs:role.awp')}\n    icon={(k) => <Icon name={k ? 'cs-rifler' : 'cs-awp'} size={14} />}\n  />\n);",
+          "template": [
+            "const HeadKnown = () => (\n  <RoleHead",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={without(() => false)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name={(k: number) => t(k ? 'cs:role.rifler' : 'cs:role.awp')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={(k) => <Icon name={k ? 'cs-rifler' : 'cs-awp'} size={14} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "name",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `without` could not be resolved statically."
+        },
+        "движок-расписание-roleunknown-v1--head-unknown": {
+          "id": "движок-расписание-roleunknown-v1--head-unknown",
+          "name": "Header, no roles known",
+          "snippet": "const HeadUnknown = () => (\n  <RoleHead\n    s={without(() => true)}\n    name={(k: number) => t(k ? 'cs:role.rifler' : 'cs:role.awp')}\n    icon={(k) => <Icon name={k ? 'cs-rifler' : 'cs-awp'} size={14} />}\n  />\n);",
+          "template": [
+            "const HeadUnknown = () => (\n  <RoleHead",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={without(() => true)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name={(k: number) => t(k ? 'cs:role.rifler' : 'cs:role.awp')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={(k) => <Icon name={k ? 'cs-rifler' : 'cs-awp'} size={14} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "name",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `without` could not be resolved statically."
+        },
+        "движок-расписание-roleunknown-v1--on-picture": {
+          "id": "движок-расписание-roleunknown-v1--on-picture",
+          "name": "On the picture",
+          "snippet": "const OnPicture = () => <span className=\"live-card-pl__hero\" style={{ position: 'relative', display: 'inline-block', width: 28, height: 28, background: 'var(--c-control)' }}><RoleAsk s={one} team={1} slot={slotOf(one, '910')} /></span>;",
+          "template": [
+            "const OnPicture = () => <span className=\"live-card-pl__hero\" style={{ position: 'relative', display: 'inline-block', width: 28, height: 28, background: 'var(--c-control)' }}><RoleAsk s={one} team={1} slot={slotOf(one, '910')} /></span>;"
+          ],
+          "warning": "Incomplete snippet: `without` could not be resolved statically."
+        },
+        "движок-расписание-roleunknown-v1--known-on-picture": {
+          "id": "движок-расписание-roleunknown-v1--known-on-picture",
+          "name": "On the picture, role known",
+          "snippet": "const KnownOnPicture = () => <RoleAsk s={one} team={0} slot={slotOf(one, 'JBOEN')} />;",
+          "template": [
+            "const KnownOnPicture = () => <RoleAsk s={one} team={0} slot={slotOf(one, 'JBOEN')} />;"
+          ],
+          "warning": "Incomplete snippet: `without` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

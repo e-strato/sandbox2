@@ -92,6 +92,15 @@
             "const SideColors = () => <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 'var(--layout-widget-gap)' }}>\n  {TONES.map(([t, i, c]) => <Widget key={t} kind=\"side\" title={t} icon={i} tone={c}><div style={{ height: 40 }} /></Widget>)}</div>;"
           ],
           "description": "Цвет иконки — по смыслу виджета"
+        },
+        "ядро-атомы-карточка-виджета-widget-v2--phone-subtitle": {
+          "id": "ядро-атомы-карточка-виджета-widget-v2--phone-subtitle",
+          "name": "Phone · title with subtitle",
+          "snippet": "const PhoneSubtitle = () => <Widget title=\"Матчи\" sub=\"TI 2026 · 17 сыгранных карт · 13–21.08\" actions={<Segment size=\"sm\" aria-label=\"Стадия\" value=\"g\" options={[{ value: 'g', label: 'Группы' }, { value: 'p', label: 'Плей-офф' }]} />}><div style={{ height: 40 }} /></Widget>;",
+          "template": [
+            "const PhoneSubtitle = () => <Widget title=\"Матчи\" sub=\"TI 2026 · 17 сыгранных карт · 13–21.08\" actions={<Segment size=\"sm\" aria-label=\"Стадия\" value=\"g\" options={[{ value: 'g', label: 'Группы' }, { value: 'p', label: 'Плей-офф' }]} />}><div style={{ height: 40 }} /></Widget>;"
+          ],
+          "description": "482: телефон, подпись и переключатель в шапке — заголовок виден целиком, подпись под ним, шапка те же 48"
         }
       }
     }

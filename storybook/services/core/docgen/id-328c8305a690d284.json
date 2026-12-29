@@ -1,0 +1,73 @@
+{
+  "components": {
+    "движок-cs2-roles-csrole-v1": {
+      "id": "движок-cs2-roles-csrole-v1",
+      "path": "./src/engine/cs2/CsRole/v1/CsRole.stories.tsx",
+      "name": "CaptainMark",
+      "description": "Роли игроков CS2 (481): звезда у ника и знаки на картинке. В деле — LiveCard v13 «CS2 · roles» и CsTeams v2",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CaptainMark",
+        "exportName": "CaptainMark",
+        "filePath": "src/engine/cs2/CsRole/v1/CsRole.tsx",
+        "props": {
+          "roles": {
+            "name": "roles",
+            "required": true,
+            "type": {
+              "name": "Roles",
+              "element": {
+                "name": "enum",
+                "raw": "\"awp\" | \"igl\" | \"rifler\"",
+                "value": [
+                  {
+                    "value": "\"awp\""
+                  },
+                  {
+                    "value": "\"igl\""
+                  },
+                  {
+                    "value": "\"rifler\""
+                  }
+                ]
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/cs2/CsRole/v1/CsRole.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "roles": {
+          "name": "roles",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Roles",
+            "name": "array",
+            "value": {
+              "raw": "\"awp\" | \"igl\" | \"rifler\"",
+              "name": "enum",
+              "value": [
+                "awp",
+                "igl",
+                "rifler"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Roles"
+            }
+          }
+        }
+      }
+    }
+  }
+}

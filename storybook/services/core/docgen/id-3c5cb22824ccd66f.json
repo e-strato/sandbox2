@@ -1,0 +1,257 @@
+{
+  "components": {
+    "движок-общие-filter-island-v1": {
+      "id": "движок-общие-filter-island-v1",
+      "path": "./src/engine/common/FilterIsland/v1/FilterIsland.stories.tsx",
+      "name": "Demo",
+      "description": "Остров фильтров «Матчей» и «Турниров» — телефон и планшет, внизу экрана (462)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FilterIsland",
+        "exportName": "FilterIsland",
+        "filePath": "src/engine/common/FilterIsland/v1/FilterIsland.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "TourItem[]",
+              "element": {
+                "name": "TourItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourPickerProps",
+              "fileName": "src/engine/common/TourPicker/v1/TourPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourPicker/v1/TourPicker.tsx"
+              }
+            ]
+          },
+          "item": {
+            "name": "item",
+            "required": true,
+            "type": {
+              "name": "string | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourPickerProps",
+              "fileName": "src/engine/common/TourPicker/v1/TourPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourPicker/v1/TourPicker.tsx"
+              }
+            ]
+          },
+          "onItem": {
+            "name": "onItem",
+            "required": true,
+            "type": {
+              "name": "(id: string | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourPickerProps",
+              "fileName": "src/engine/common/TourPicker/v1/TourPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/TourPicker/v1/TourPicker.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterIslandProps",
+              "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+              }
+            ]
+          },
+          "lead": {
+            "name": "lead",
+            "required": true,
+            "type": {
+              "name": "(open: () => void, full: boolean) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterIslandProps",
+              "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+              }
+            ]
+          },
+          "sum": {
+            "name": "sum",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterIslandProps",
+              "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+              }
+            ]
+          },
+          "extra": {
+            "name": "extra",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterIslandProps",
+              "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/FilterIsland/v1/FilterIsland.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TourItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourItem[]"
+            }
+          }
+        },
+        "item": {
+          "name": "item",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "onItem": {
+          "name": "onItem",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string | null) => void"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "lead": {
+          "name": "lead",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(open: () => void, full: boolean) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: () => void, full: boolean) => ReactNode"
+            }
+          }
+        },
+        "sum": {
+          "name": "sum",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "extra": {
+          "name": "extra",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

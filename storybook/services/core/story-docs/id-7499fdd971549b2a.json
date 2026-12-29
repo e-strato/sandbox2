@@ -127,6 +127,87 @@
           "description": "436: игрок неизвестен — его убийства остаются у его команды, место в ряду тоже",
           "warning": "Incomplete snippet: `without`, `L` could not be resolved statically."
         },
+        "движок-cs2-teams-csteams-v2--sniper-captain": {
+          "id": "движок-cs2-teams-csteams-v2--sniper-captain",
+          "name": "Sniper Captain",
+          "snippet": "const SniperCaptain = () => (\n  <CsTeams\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => (p.id === 'cs-910' ? { ...p, roles: ['awp', 'igl'] } : p.id === 'cs-bLitz' ? { ...p, roles: ['rifler'] } : p)) }}\n    teams={teamsOf(L.series)}\n    onFocus={fn()}\n  />\n);",
+          "template": [
+            "const SniperCaptain = () => (\n  <CsTeams",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => (p.id === 'cs-910' ? { ...p, roles: ['awp', 'igl'] } : p.id === 'cs-bLitz' ? { ...p, roles: ['rifler'] } : p)) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFocus",
+              "text": "\n    onFocus={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "onFocus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "481: снайпер первый, капитан второй; на фото — прицел и звезда. Капитан со снайперкой — оба знака",
+          "warning": "Incomplete snippet: `...L.maps[2]`, `L` could not be resolved statically."
+        },
+        "движок-cs2-teams-csteams-v2--roles-unknown": {
+          "id": "движок-cs2-teams-csteams-v2--roles-unknown",
+          "name": "Roles Unknown",
+          "snippet": "const RolesUnknown = () => (\n  <CsTeams\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => ({ ...p, roles: null })) }}\n    teams={teamsOf(L.series)}\n    onFocus={fn()}\n  />\n);",
+          "template": [
+            "const RolesUnknown = () => (\n  <CsTeams",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => ({ ...p, roles: null })) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFocus",
+              "text": "\n    onFocus={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "onFocus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...L.maps[2]`, `L` could not be resolved statically."
+        },
         "движок-cs2-teams-csteams-v2--unknown-in-both-teams": {
           "id": "движок-cs2-teams-csteams-v2--unknown-in-both-teams",
           "name": "Unknown In Both Teams",

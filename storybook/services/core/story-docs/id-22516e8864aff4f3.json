@@ -417,6 +417,32 @@
             " />;"
           ],
           "description": "443: уже 1000 — плитки, игрок напротив игрока"
+        },
+        "движок-матч-карта-команды-mapteams-v7--phone-long-names": {
+          "id": "движок-матч-карта-команды-mapteams-v7--phone-long-names",
+          "name": "Phone · long names",
+          "snippet": "const PhoneLongNames = () => <MapTeams state=\"live\" />;",
+          "template": [
+            "const PhoneLongNames = () => <MapTeams",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "482: телефон, два самых длинных названия — у каждой команды своя половина строки"
         }
       }
     }

@@ -1,0 +1,1 @@
+[data-hint="1"] :is(.schedule-note,.schedule-late){border-radius:var(--radius-widget);outline:2px solid #00e5ff;outline-offset:4px;animation:lab-hint 1.4s ease-in-out infinite}@keyframes lab-hint{50%{outline-color:transparent}}@media(prefers-reduced-motion:reduce){[data-hint="1"] :is(.schedule-note,.schedule-late){animation:none}}

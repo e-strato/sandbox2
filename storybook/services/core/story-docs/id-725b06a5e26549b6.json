@@ -73,8 +73,46 @@
           "template": [
             "const NoFacts = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
           ],
-          "description": "Фактов нет — сразу события, без переключателя",
+          "description": "Фактов нет, а события идут — открыты события; переключатель стоит (467)",
           "warning": "Incomplete snippet: `live` could not be resolved statically."
+        },
+        "движок-матч-match-side-chronicle-v1--event-count": {
+          "id": "движок-матч-match-side-chronicle-v1--event-count",
+          "name": "Event Count",
+          "snippet": "const EventCount = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const EventCount = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "description": "У «Событий» счётчик: сколько строк в списке",
+          "warning": "Incomplete snippet: `live` could not be resolved statically."
+        },
+        "движок-матч-match-side-chronicle-v1--before-start": {
+          "id": "движок-матч-match-side-chronicle-v1--before-start",
+          "name": "Before start",
+          "snippet": "const BeforeStart = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const BeforeStart = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "description": "До старта: событий ещё нет — факты и «События 0»"
+        },
+        "движок-матч-match-side-chronicle-v1--nothing": {
+          "id": "движок-матч-match-side-chronicle-v1--nothing",
+          "name": "Nothing",
+          "snippet": "const Nothing = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const Nothing = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "description": "Нет ни фактов, ни событий — переключатель стоит, под ним козёл: с лупой в «Фактах», с попкорном в «Событиях»; место одно и то же"
+        },
+        "движок-матч-match-side-chronicle-v1--one-of-maps-empty": {
+          "id": "движок-матч-match-side-chronicle-v1--one-of-maps-empty",
+          "name": "One Of Maps Empty",
+          "snippet": "const OneOfMapsEmpty = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;",
+          "template": [
+            "const OneOfMapsEmpty = (a) => <div className=\"eng-surface\" style={{ display: 'flex', width: 320, height: 390 }}><SideWidget title={t('match:log.title')} icon=\"bolt\" tone=\"yellow\"><Chronicle {...a} /></SideWidget></div>;"
+          ],
+          "description": "Карт несколько, на одной событий нет — у неё только строка",
+          "warning": "Incomplete snippet: `one` could not be resolved statically."
         }
       }
     }

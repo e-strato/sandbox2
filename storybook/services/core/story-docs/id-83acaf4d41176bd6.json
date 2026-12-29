@@ -140,7 +140,158 @@
             },
             " />;"
           ],
-          "description": "Ни фактов, ни событий — виджета нет"
+          "description": "Ни фактов, ни событий — «Хроника» стоит, в ней козёл и строка (467)"
+        },
+        "движок-матч-match-side-matchside-v2--finished-nothing": {
+          "id": "движок-матч-match-side-matchside-v2--finished-nothing",
+          "name": "Finished · nothing",
+          "snippet": "const FinishedNothing = () => <MatchSide facts={[]} state=\"post\" />;",
+          "template": [
+            "const FinishedNothing = () => <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": " facts={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Матч закончен, ни фактов, ни событий — ждать нечего, «Хроники» нет"
+        },
+        "движок-матч-match-side-matchside-v2--bare": {
+          "id": "движок-матч-match-side-matchside-v2--bare",
+          "name": "Bare",
+          "snippet": "const Bare = () => <MatchSide facts={[]} state=\"pre0\" bare />;",
+          "template": [
+            "const Bare = () => <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": " facts={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "bare",
+              "text": " bare",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state",
+                "bare"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Известны только команды и время — «Хроники» нет: об этом говорит сама страница (455)"
+        },
+        "движок-матч-match-side-matchside-v2--height-cap": {
+          "id": "движок-матч-match-side-matchside-v2--height-cap",
+          "name": "Height cap",
+          "snippet": "const HeightCap = () => (\n  <MatchSide\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}\n    state=\"pre0\"\n  />\n);",
+          "template": [
+            "const HeightCap = () => (\n  <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"pre0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-match-side-matchside-v2--height-cap-events": {
+          "id": "движок-матч-match-side-matchside-v2--height-cap-events",
+          "name": "Height cap · events",
+          "snippet": "const HeightCapEvents = () => (\n  <MatchSide\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}\n    state=\"live\"\n    draft={3}\n    log={<ul><li>Roshan killed</li></ul>}\n  />\n);",
+          "template": [
+            "const HeightCapEvents = () => (\n  <MatchSide",
+            {
+              "kind": "attr",
+              "arg": "facts",
+              "text": "\n    facts={[['Map 2', 'Team Spirit took the map, 29 : 8'], ['Series', 'The winner advances to the upper bracket final']].map(([at, text]) => ({ at, text }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "draft",
+              "text": "\n    draft={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "log",
+              "text": "\n    log={<ul><li>Roshan killed</li></ul>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "facts",
+                "state",
+                "draft",
+                "log"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

@@ -1,0 +1,271 @@
+{
+  "components": {
+    "движок-матч-о-серии-seriesstats-v6": {
+      "id": "движок-матч-о-серии-seriesstats-v6",
+      "path": "./src/engine/match/SeriesStats/v6/SeriesStats.stories.tsx",
+      "name": "SeriesStats",
+      "description": "v6: «Игроки», «Команды» и «Серии» — у каждого свой период, списки — StatList (463)",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SeriesStats",
+        "exportName": "SeriesStats",
+        "filePath": "src/engine/match/SeriesStats/v6/SeriesStats.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+              "value": [
+                {
+                  "value": "\"pre0\""
+                },
+                {
+                  "value": "\"draft\""
+                },
+                {
+                  "value": "\"pre\""
+                },
+                {
+                  "value": "\"live12\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"post\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesStatsProps",
+              "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+              }
+            ]
+          },
+          "roster": {
+            "name": "roster",
+            "required": false,
+            "type": {
+              "name": "Known<RosterSlot[]> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesStatsProps",
+              "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+              }
+            ]
+          },
+          "series": {
+            "name": "series",
+            "required": false,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "серия входа: старт, турнир, счёт и сыгранные карты",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesStatsProps",
+              "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+              }
+            ]
+          },
+          "tz": {
+            "name": "tz",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesStatsProps",
+              "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+              }
+            ]
+          },
+          "updatedAt": {
+            "name": "updatedAt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeriesStatsProps",
+              "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+              }
+            ]
+          },
+          "history": {
+            "name": "history",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"unsure\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"empty\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "parent": {
+              "name": "SeriesStatsProps",
+              "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/SeriesStats/v6/SeriesStats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\"",
+            "name": "enum",
+            "value": [
+              "pre0",
+              "draft",
+              "pre",
+              "live12",
+              "live",
+              "post"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pre0\" | \"draft\" | \"pre\" | \"live12\" | \"live\" | \"post\""
+            }
+          }
+        },
+        "roster": {
+          "name": "roster",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Known<RosterSlot[]> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Known<RosterSlot[]> | undefined"
+            }
+          }
+        },
+        "series": {
+          "name": "series",
+          "description": "серия входа: старт, турнир, счёт и сыгранные карты",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        },
+        "tz": {
+          "name": "tz",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "updatedAt": {
+          "name": "updatedAt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "history": {
+          "name": "history",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "unsure",
+              "down",
+              "empty"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"unsure\" | \"down\" | \"empty\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

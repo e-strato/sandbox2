@@ -1,0 +1,205 @@
+{
+  "components": {
+    "движок-общие-filter-island-v1": {
+      "id": "движок-общие-filter-island-v1",
+      "name": "Demo",
+      "path": "./src/engine/common/FilterIsland/v1/FilterIsland.stories.tsx",
+      "import": "import { FilterIsland } from './FilterIsland';\nimport { Segment } from '@/atoms/Segment';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-общие-filter-island-v1--closed": {
+          "id": "движок-общие-filter-island-v1--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => <FilterIsland onItem={fn()} />;",
+          "template": [
+            "const Closed = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-filter-island-v1--narrowed": {
+          "id": "движок-общие-filter-island-v1--narrowed",
+          "name": "Narrowed",
+          "snippet": "const Narrowed = () => <FilterIsland onItem={fn()} start=\"ti\" />;",
+          "template": [
+            "const Narrowed = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "start",
+              "text": " start=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem",
+                "start"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Список сужен — на кнопке точка"
+        },
+        "движок-общие-filter-island-v1--open": {
+          "id": "движок-общие-filter-island-v1--open",
+          "name": "Open",
+          "snippet": "const Open = () => <FilterIsland onItem={fn()} />;",
+          "template": [
+            "const Open = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-filter-island-v1--pick-and-close": {
+          "id": "движок-общие-filter-island-v1--pick-and-close",
+          "name": "Pick And Close",
+          "snippet": "const PickAndClose = () => <FilterIsland onItem={fn()} />;",
+          "template": [
+            "const PickAndClose = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Выбрали турнир — остров открыт; закрыли — фокус на кнопке"
+        },
+        "движок-общие-filter-island-v1--nothing-found": {
+          "id": "движок-общие-filter-island-v1--nothing-found",
+          "name": "Nothing Found",
+          "snippet": "const NothingFound = () => <FilterIsland onItem={fn()} />;",
+          "template": [
+            "const NothingFound = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-filter-island-v1--small": {
+          "id": "движок-общие-filter-island-v1--small",
+          "name": "Small",
+          "snippet": "const Small = () => <FilterIsland onItem={fn()} tall />;",
+          "template": [
+            "const Small = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tall",
+              "text": " tall",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem",
+                "tall"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Листают вниз — остаётся выбранное"
+        },
+        "движок-общие-filter-island-v1--tablet": {
+          "id": "движок-общие-filter-island-v1--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <FilterIsland onItem={fn()} />;",
+          "template": [
+            "const Tablet = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

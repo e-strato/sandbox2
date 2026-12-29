@@ -558,6 +558,16 @@
         "$ref": "../services/core/story-docs/id-b15ad2d35c439eac.json#/components/движок-общие-список-listpage-v1"
       }
     },
+    "движок-общие-список-statlist-v1": {
+      "id": "движок-общие-список-statlist-v1",
+      "name": "StatList",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-c61c7b38276e983f.json#/components/движок-общие-список-statlist-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-c61c7b38276e983f.json#/components/движок-общие-список-statlist-v1"
+      }
+    },
     "движок-общие-сравнение-двух-сторон-statcompare-v1": {
       "id": "движок-общие-сравнение-двух-сторон-statcompare-v1",
       "name": "StatCompare",
@@ -592,7 +602,7 @@
     "движок-общие-шапка-сайта-siteheader-v16": {
       "id": "движок-общие-шапка-сайта-siteheader-v16",
       "name": "SiteHeader",
-      "description": "v16: от 1200 — как v15, у гостя знак игрока CS2 и ровное окно входа; уже — логотип по центру и нижнее меню (441)",
+      "description": "v16: от 1200 — как v15, у гостя знак игрока CS2 и ровное окно входа; уже — козёл, строка матчей и меню (462)",
       "docgen": {
         "$ref": "../services/core/docgen/id-cbf79717f729318c.json#/components/движок-общие-шапка-сайта-siteheader-v16"
       },
@@ -620,6 +630,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-f5ccbe1b43533c90.json#/components/движок-общие-data-status-v1"
+      }
+    },
+    "движок-общие-filter-island-v1": {
+      "id": "движок-общие-filter-island-v1",
+      "name": "Demo",
+      "description": "Остров фильтров «Матчей» и «Турниров» — телефон и планшет, внизу экрана (462)",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-3c5cb22824ccd66f.json#/components/движок-общие-filter-island-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-3c5cb22824ccd66f.json#/components/движок-общие-filter-island-v1"
       }
     },
     "движок-общие-game-filter-v3": {
@@ -824,15 +845,26 @@
         "$ref": "../services/core/story-docs/id-2d386e6a59324c13.json#/components/движок-матч-карта-nomapdata-v1"
       }
     },
-    "движок-матч-о-серии-seriesstats-v5": {
-      "id": "движок-матч-о-серии-seriesstats-v5",
-      "name": "SeriesStats",
-      "description": "v5: «Игроки» и «Команды» — шапками стандартного виджета: 48, заголовок 14; без «Превью серии» (с v4)",
+    "движок-матч-о-серии-serieshistory-v1": {
+      "id": "движок-матч-о-серии-serieshistory-v1",
+      "name": "SeriesBlock",
+      "description": "Блоки «О серии» по истории команд: «Серии» и «В этой серии» (463). «Команды» — в историях SeriesStats, CsSeriesStats, LolSeriesStats",
       "docgen": {
-        "$ref": "../services/core/docgen/id-8100a5b0254f84e1.json#/components/движок-матч-о-серии-seriesstats-v5"
+        "$ref": "../services/core/docgen/id-03a6e3014d5de7b8.json#/components/движок-матч-о-серии-serieshistory-v1"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-8100a5b0254f84e1.json#/components/движок-матч-о-серии-seriesstats-v5"
+        "$ref": "../services/core/story-docs/id-03a6e3014d5de7b8.json#/components/движок-матч-о-серии-serieshistory-v1"
+      }
+    },
+    "движок-матч-о-серии-seriesstats-v6": {
+      "id": "движок-матч-о-серии-seriesstats-v6",
+      "name": "SeriesStats",
+      "description": "v6: «Игроки», «Команды» и «Серии» — у каждого свой период, списки — StatList (463)",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-8400aa69224f8028.json#/components/движок-матч-о-серии-seriesstats-v6"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-8400aa69224f8028.json#/components/движок-матч-о-серии-seriesstats-v6"
       }
     },
     "движок-матч-обложка-matchcover-v5": {
@@ -891,6 +923,7 @@
     "движок-матч-match-side-chronicle-v1": {
       "id": "движок-матч-match-side-chronicle-v1",
       "name": "Chronicle",
+      "description": "Переключатель стоит всегда и одинаковый: меняется только то, что под ним. Пока не нажимали — факты; фактов нет, а события пошли — события",
       "docgen": {
         "$ref": "../services/core/docgen/id-725b06a5e26549b6.json#/components/движок-матч-match-side-chronicle-v1"
       },
@@ -1042,7 +1075,6 @@
     "движок-турнир-format-bracket-v3": {
       "id": "движок-турнир-format-bracket-v3",
       "name": "FormatBracket",
-      "description": "Сетка любого формата v3: под парой — куда уходит проигравший (красная линия), победитель — только если его путь не видно линией; каркас — пока команд нет. Посев, состояния матча; наведение на команду подсвечивает её путь. Данные — турниры по форматам.",
       "docgen": {
         "$ref": "../services/core/docgen/id-cbc5eddb4ed9b97c.json#/components/движок-турнир-format-bracket-v3"
       },
@@ -1104,15 +1136,15 @@
         "$ref": "../services/core/story-docs/id-248aae28d8f25d69.json#/components/движок-турниры-month-tours-monthtours-v1"
       }
     },
-    "движок-расписание-главные-матчи-topbanner-v8": {
-      "id": "движок-расписание-главные-матчи-topbanner-v8",
+    "движок-расписание-главные-матчи-topbanner-v9": {
+      "id": "движок-расписание-главные-матчи-topbanner-v9",
       "name": "TopBanner",
-      "description": "Баннер «Главные матчи»: показывает матчи списка под ним. Обложки: фон рисует код, на нём логотипы двух команд",
+      "description": "Баннер «Главные матчи»: показывает матчи списка под ним. Открытый матч — большая афиша слева, дальше по убыванию; точка-полоска заполняется — следующий. Обложки: фон рисует код, на нём логотипы двух команд",
       "docgen": {
-        "$ref": "../services/core/docgen/id-804bd5029de74973.json#/components/движок-расписание-главные-матчи-topbanner-v8"
+        "$ref": "../services/core/docgen/id-814bd6959ce747e0.json#/components/движок-расписание-главные-матчи-topbanner-v9"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-804bd5029de74973.json#/components/движок-расписание-главные-матчи-topbanner-v8"
+        "$ref": "../services/core/story-docs/id-814bd6959ce747e0.json#/components/движок-расписание-главные-матчи-topbanner-v9"
       }
     },
     "движок-расписание-значок-игры-gameicon-v1": {
@@ -1199,6 +1231,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-2c083851ce99af6c.json#/components/движок-расписание-полоса-фильтров-schedulebar-v4"
+      }
+    },
+    "движок-расписание-roleunknown-v1": {
+      "id": "движок-расписание-roleunknown-v1",
+      "name": "RoleHead",
+      "description": "Роль или игрок неизвестны (481): шапка карточки матча и «?» на картинке. В деле — LiveCard v13, «one player unknown», «roles unknown»",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-8c560f0e6c41b5cf.json#/components/движок-расписание-roleunknown-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-8c560f0e6c41b5cf.json#/components/движок-расписание-roleunknown-v1"
       }
     },
     "движок-расписание-row-switch-rowswitch-v1": {
@@ -1324,7 +1367,7 @@
     "движок-страницы-список-турниров-v18": {
       "id": "движок-страницы-список-турниров-v18",
       "name": "ToursPage",
-      "description": "Список турниров движка v18 (лаба tours-month-phone v7, задача 449): уже 1200 — игры и выбор турнира строкой, под календарём вкладки; компьютер — как v17. v17 (лаба match-filters v23): строка фильтров как на «Матчах». v16 (лаба month-tours v12, задача 391): справа вместо трансферов — турниры текущего месяца. Остальное — как v15.",
+      "description": "Список турниров движка v18 (449, 462): уже 1200 — игры и выбор турнира в острове внизу, под календарём вкладки; компьютер — как v17. v17 (лаба match-filters v23): строка фильтров как на «Матчах». v16 (лаба month-tours v12, задача 391): справа вместо трансферов — турниры текущего месяца. Остальное — как v15.",
       "docgen": {
         "$ref": "../services/core/docgen/id-a94fb140fc237e97.json#/components/движок-страницы-список-турниров-v18"
       },
@@ -1778,14 +1821,25 @@
         "$ref": "../services/core/story-docs/id-9eddd8f533870208.json#/components/движок-cs2-maps-csmaplist-v1"
       }
     },
-    "движок-cs2-overview-csseriesstats-v1": {
-      "id": "движок-cs2-overview-csseriesstats-v1",
+    "движок-cs2-overview-csseriesstats-v2": {
+      "id": "движок-cs2-overview-csseriesstats-v2",
       "name": "CsSeriesStats",
       "docgen": {
-        "$ref": "../services/core/docgen/id-d5b44ac7c236f546.json#/components/движок-cs2-overview-csseriesstats-v1"
+        "$ref": "../services/core/docgen/id-d6b44c5ac136f3b3.json#/components/движок-cs2-overview-csseriesstats-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-d5b44ac7c236f546.json#/components/движок-cs2-overview-csseriesstats-v1"
+        "$ref": "../services/core/story-docs/id-d6b44c5ac136f3b3.json#/components/движок-cs2-overview-csseriesstats-v2"
+      }
+    },
+    "движок-cs2-roles-csrole-v1": {
+      "id": "движок-cs2-roles-csrole-v1",
+      "name": "CaptainMark",
+      "description": "Роли игроков CS2 (481): звезда у ника и знаки на картинке. В деле — LiveCard v13 «CS2 · roles» и CsTeams v2",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-328c8305a690d284.json#/components/движок-cs2-roles-csrole-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-328c8305a690d284.json#/components/движок-cs2-roles-csrole-v1"
       }
     },
     "движок-cs2-round-graph-roundgraph-v1": {
@@ -1880,14 +1934,14 @@
         "$ref": "../services/core/story-docs/id-0efcfb3f72399b5c.json#/components/движок-lol-icons-lolicon-v1"
       }
     },
-    "движок-lol-overview-lolseriesstats-v1": {
-      "id": "движок-lol-overview-lolseriesstats-v1",
+    "движок-lol-overview-lolseriesstats-v2": {
+      "id": "движок-lol-overview-lolseriesstats-v2",
       "name": "LolSeriesStats",
       "docgen": {
-        "$ref": "../services/core/docgen/id-c38bcc1507bbcaee.json#/components/движок-lol-overview-lolseriesstats-v1"
+        "$ref": "../services/core/docgen/id-c08bc75c06bbc95b.json#/components/движок-lol-overview-lolseriesstats-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-c38bcc1507bbcaee.json#/components/движок-lol-overview-lolseriesstats-v1"
+        "$ref": "../services/core/story-docs/id-c08bc75c06bbc95b.json#/components/движок-lol-overview-lolseriesstats-v2"
       }
     },
     "движок-lol-side-draft-lolsidedraft-v2": {

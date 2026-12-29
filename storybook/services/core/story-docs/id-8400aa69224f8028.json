@@ -1,0 +1,349 @@
+{
+  "components": {
+    "движок-матч-о-серии-seriesstats-v6": {
+      "id": "движок-матч-о-серии-seriesstats-v6",
+      "name": "SeriesStats",
+      "path": "./src/engine/match/SeriesStats/v6/SeriesStats.stories.tsx",
+      "import": "import { SeriesStats } from './SeriesStats';",
+      "stories": {
+        "движок-матч-о-серии-seriesstats-v6--доматча": {
+          "id": "движок-матч-о-серии-seriesstats-v6--доматча",
+          "name": "ДоМатча",
+          "snippet": "const ДоМатча = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const ДоМатча = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v6--идёт": {
+          "id": "движок-матч-о-серии-seriesstats-v6--идёт",
+          "name": "Идёт",
+          "snippet": "const Идёт = () => <SeriesStats state=\"live\" />;",
+          "template": [
+            "const Идёт = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v6--после": {
+          "id": "движок-матч-о-серии-seriesstats-v6--после",
+          "name": "После",
+          "snippet": "const После = () => <SeriesStats state=\"post\" />;",
+          "template": [
+            "const После = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"post\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v6--другаяпозиция": {
+          "id": "движок-матч-о-серии-seriesstats-v6--другаяпозиция",
+          "name": "Выбрана вторая позиция",
+          "snippet": "const ДругаяПозиция = () => <SeriesStats state=\"live\" />;",
+          "template": [
+            "const ДругаяПозиция = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"live\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Нажали на строку игрока — в середине сравнение пары на этой позиции"
+        },
+        "движок-матч-о-серии-seriesstats-v6--no-roster": {
+          "id": "движок-матч-о-серии-seriesstats-v6--no-roster",
+          "name": "No Roster",
+          "snippet": "const NoRoster = () => <SeriesStats state=\"pre0\" roster={{ known: false }} />;",
+          "template": [
+            "const NoRoster = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "roster",
+              "text": " roster={{ known: false }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "roster"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "436: состав во входе ещё не пришёл — игроков из базы не выдумываем"
+        },
+        "движок-матч-о-серии-seriesstats-v6--phone": {
+          "id": "движок-матч-о-серии-seriesstats-v6--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const Phone = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "443: телефон — сравнение сверху, под ним обе пятёрки"
+        },
+        "движок-матч-о-серии-seriesstats-v6--own-periods": {
+          "id": "движок-матч-о-серии-seriesstats-v6--own-periods",
+          "name": "Свой период у каждого блока",
+          "snippet": "const OwnPeriods = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const OwnPeriods = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "463: у каждого блока свой период, и от него ничего не сдвигается"
+        },
+        "движок-матч-о-серии-seriesstats-v6--history-unsure": {
+          "id": "движок-матч-о-серии-seriesstats-v6--history-unsure",
+          "name": "History Unsure",
+          "snippet": "const HistoryUnsure = () => <SeriesStats state=\"pre0\" history=\"unsure\" />;",
+          "template": [
+            "const HistoryUnsure = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "history",
+              "text": " history=\"unsure\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "history"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "История первой команды не подтверждена: прочерки и причина, у второй цифры на месте"
+        },
+        "движок-матч-о-серии-seriesstats-v6--history-down": {
+          "id": "движок-матч-о-серии-seriesstats-v6--history-down",
+          "name": "History Down",
+          "snippet": "const HistoryDown = () => <SeriesStats state=\"pre0\" history=\"down\" />;",
+          "template": [
+            "const HistoryDown = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "history",
+              "text": " history=\"down\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "history"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Источник недоступен — у обеих команд"
+        },
+        "движок-матч-о-серии-seriesstats-v6--history-empty": {
+          "id": "движок-матч-о-серии-seriesstats-v6--history-empty",
+          "name": "History Empty",
+          "snippet": "const HistoryEmpty = () => <SeriesStats state=\"pre0\" history=\"empty\" />;",
+          "template": [
+            "const HistoryEmpty = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "history",
+              "text": " history=\"empty\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "history"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "За период не играли: ноль поражений у такой команды лучшим не считаем (485)"
+        },
+        "движок-матч-о-серии-seriesstats-v6--show-more": {
+          "id": "движок-матч-о-серии-seriesstats-v6--show-more",
+          "name": "Show More",
+          "snippet": "const ShowMore = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const ShowMore = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "«3 месяца»: больше восьми серий — список раскрывается вниз"
+        },
+        "движок-матч-о-серии-seriesstats-v6--tablet": {
+          "id": "движок-матч-о-серии-seriesstats-v6--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => <SeriesStats state=\"pre0\" />;",
+          "template": [
+            "const Tablet = () => <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pre0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

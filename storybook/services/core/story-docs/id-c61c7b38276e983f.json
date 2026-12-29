@@ -1,0 +1,307 @@
+{
+  "components": {
+    "движок-общие-список-statlist-v1": {
+      "id": "движок-общие-список-statlist-v1",
+      "name": "StatList",
+      "path": "./src/engine/common/StatList/v1/StatList.stories.tsx",
+      "import": "import { EntityTag } from '@/atoms/EntityTag';\nimport { Form } from '@/atoms/Form';\nimport { StatList } from './StatList';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-общие-список-statlist-v1--series": {
+          "id": "движок-общие-список-statlist-v1--series",
+          "name": "Series",
+          "snippet": "const Series = () => (\n  <StatList\n    head={team('Nigma Galaxy')}\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}\n    title=\"Соперник\"\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}\n  />\n);",
+          "template": [
+            "const Series = () => (\n  <StatList",
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": "\n    head={team('Nigma Galaxy')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": "\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Соперник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cols",
+              "text": "\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "head",
+                "end",
+                "title",
+                "cols",
+                "rows"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Шахматка — от шапки: подписи с фоном, первая строка без, вторая с фоном",
+          "warning": "Incomplete snippet: `team` could not be resolved statically."
+        },
+        "движок-общие-список-statlist-v1--slots": {
+          "id": "движок-общие-список-statlist-v1--slots",
+          "name": "Slots",
+          "snippet": "const Slots = () => (\n  <StatList\n    head={team('Nigma Galaxy')}\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}\n    title=\"Соперник\"\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}\n    slots={5}\n  />\n);",
+          "template": [
+            "const Slots = () => (\n  <StatList",
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": "\n    head={team('Nigma Galaxy')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": "\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Соперник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cols",
+              "text": "\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slots",
+              "text": "\n    slots={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "head",
+                "end",
+                "title",
+                "cols",
+                "rows",
+                "slots"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Мест больше, чем строк, — пустые строки держат высоту",
+          "warning": "Incomplete snippet: `team` could not be resolved statically."
+        },
+        "движок-общие-список-statlist-v1--more": {
+          "id": "движок-общие-список-statlist-v1--more",
+          "name": "More",
+          "snippet": "const More = () => (\n  <StatList\n    head={team('Nigma Galaxy')}\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}\n    title=\"Соперник\"\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}\n    more={{ label: 'Показать ещё 5', onClick: fn() }}\n  />\n);",
+          "template": [
+            "const More = () => (\n  <StatList",
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": "\n    head={team('Nigma Galaxy')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": "\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Соперник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cols",
+              "text": "\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "more",
+              "text": "\n    more={{ label: 'Показать ещё 5', onClick: fn() }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "head",
+                "end",
+                "title",
+                "cols",
+                "rows",
+                "more"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `team` could not be resolved statically."
+        },
+        "движок-общие-список-statlist-v1--heroes": {
+          "id": "движок-общие-список-statlist-v1--heroes",
+          "name": "Heroes",
+          "snippet": "const Heroes = () => (\n  <StatList\n    head={team('Nigma Galaxy')}\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}\n    title=\"Лучшие герои за месяц\"\n    cols={[{ label: 'Карт', width: 40 }, { label: 'Побед', width: 48 }]}\n    rows={[['hoodwink', 12, 42], ['lion', 11, 55]].map(([h, n, w]) => ({ key: h, lead: <EntityTag kind=\"hero\" id={h} />, cells: [{ v: n }, { v: w + '%', tone: 'up' as const }] }))}\n  />\n);",
+          "template": [
+            "const Heroes = () => (\n  <StatList",
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": "\n    head={team('Nigma Galaxy')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": "\n    end={<Form res={['l', 'l', 'w', 'l', 'w']} label=\"Последние 5 серий\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Лучшие герои за месяц\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cols",
+              "text": "\n    cols={[{ label: 'Карт', width: 40 }, { label: 'Побед', width: 48 }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[['hoodwink', 12, 42], ['lion', 11, 55]].map(([h, n, w]) => ({ key: h, lead: <EntityTag kind=\"hero\" id={h} />, cells: [{ v: n }, { v: w + '%', tone: 'up' as const }] }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "head",
+                "end",
+                "title",
+                "cols",
+                "rows"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `team` could not be resolved statically."
+        },
+        "движок-общие-список-statlist-v1--no-data": {
+          "id": "движок-общие-список-statlist-v1--no-data",
+          "name": "No Data",
+          "snippet": "const NoData = () => (\n  <StatList\n    head={team('Nigma Galaxy')}\n    end={undefined}\n    title=\"Соперник\"\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}\n    empty={<p style={{ padding: 'var(--space-16)', textAlign: 'center' }}>{'Нет данных'}</p>}\n  />\n);",
+          "template": [
+            "const NoData = () => (\n  <StatList",
+            {
+              "kind": "attr",
+              "arg": "head",
+              "text": "\n    head={team('Nigma Galaxy')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "end",
+              "text": "\n    end={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Соперник\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cols",
+              "text": "\n    cols={[{ label: 'Дата', width: 48, narrow: 'under' }, { label: 'Счёт', width: 40 }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[['Tundra Esports', '18.08', '2:1'], ['Team Falcons', '15.08', '0:2'], ['Team Spirit', '11.08', '2:0']]\n      .map(([n, d, s]) => ({ key: d, lead: team(n), note: 'The International 2026', cells: [{ v: d }, { v: s, tone: s[0] === '2' ? 'up' : 'down' }] }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "empty",
+              "text": "\n    empty={<p style={{ padding: 'var(--space-16)', textAlign: 'center' }}>{'Нет данных'}</p>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "head",
+                "end",
+                "title",
+                "cols",
+                "rows",
+                "empty"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Данных нет — вместо строк",
+          "warning": "Incomplete snippet: `team` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,332 @@
+{
+  "components": {
+    "движок-общие-список-statlist-v1": {
+      "id": "движок-общие-список-statlist-v1",
+      "path": "./src/engine/common/StatList/v1/StatList.stories.tsx",
+      "name": "StatList",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatList",
+        "exportName": "StatList",
+        "filePath": "src/engine/common/StatList/v1/StatList.tsx",
+        "props": {
+          "head": {
+            "name": "head",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "end": {
+            "name": "end",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "cols": {
+            "name": "cols",
+            "required": true,
+            "type": {
+              "name": "StatListCol[]",
+              "element": {
+                "name": "StatListCol"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "StatListRow[]",
+              "element": {
+                "name": "StatListRow"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "мест под строки: строк меньше — пустые, блок не меняет высоту",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "more": {
+            "name": "more",
+            "required": false,
+            "type": {
+              "name": "{ label: string; onClick: () => void; }"
+            },
+            "description": "кнопка — в последней строке",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "empty": {
+            "name": "empty",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "вместо строк: данных нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatListProps",
+              "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/common/StatList/v1/StatList.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "head": {
+          "name": "head",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "end": {
+          "name": "end",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cols": {
+          "name": "cols",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "StatListCol[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "StatListCol"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "StatListCol[]"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "StatListRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "StatListRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "StatListRow[]"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "мест под строки: строк меньше — пустые, блок не меняет высоту",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "more": {
+          "name": "more",
+          "description": "кнопка — в последней строке",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ label: string; onClick: () => void; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ label: string; onClick: () => void; }"
+            }
+          }
+        },
+        "empty": {
+          "name": "empty",
+          "description": "вместо строк: данных нет",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

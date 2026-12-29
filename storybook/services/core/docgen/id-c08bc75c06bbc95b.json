@@ -1,0 +1,144 @@
+{
+  "components": {
+    "движок-lol-overview-lolseriesstats-v2": {
+      "id": "движок-lol-overview-lolseriesstats-v2",
+      "path": "./src/engine/lol/LolSeriesStats/v2/LolSeriesStats.stories.tsx",
+      "name": "LolSeriesStats",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LolSeriesStats",
+        "exportName": "LolSeriesStats",
+        "filePath": "src/engine/lol/LolSeriesStats/v2/LolSeriesStats.tsx",
+        "props": {
+          "match": {
+            "name": "match",
+            "required": true,
+            "type": {
+              "name": "LolMatch"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolSeriesStatsProps",
+              "fileName": "src/engine/lol/LolSeriesStats/v2/LolSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSeriesStats/v2/LolSeriesStats.tsx"
+              }
+            ]
+          },
+          "onGame": {
+            "name": "onGame",
+            "required": false,
+            "type": {
+              "name": "(no: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LolSeriesStatsProps",
+              "fileName": "src/engine/lol/LolSeriesStats/v2/LolSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSeriesStats/v2/LolSeriesStats.tsx"
+              }
+            ]
+          },
+          "history": {
+            "name": "history",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+              "value": [
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"unsure\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"empty\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'ok'"
+            },
+            "parent": {
+              "name": "LolSeriesStatsProps",
+              "fileName": "src/engine/lol/LolSeriesStats/v2/LolSeriesStats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/lol/LolSeriesStats/v2/LolSeriesStats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "match": {
+          "name": "match",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LolMatch"
+          },
+          "table": {
+            "type": {
+              "summary": "LolMatch"
+            }
+          }
+        },
+        "onGame": {
+          "name": "onGame",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(no: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(no: number) => void"
+            }
+          }
+        },
+        "history": {
+          "name": "history",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ok\" | \"unsure\" | \"down\" | \"empty\"",
+            "name": "enum",
+            "value": [
+              "ok",
+              "unsure",
+              "down",
+              "empty"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ok\" | \"unsure\" | \"down\" | \"empty\""
+            },
+            "defaultValue": {
+              "summary": "'ok'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

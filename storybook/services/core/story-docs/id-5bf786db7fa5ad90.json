@@ -4,7 +4,7 @@
       "id": "ядро-атомы-нет-данных-emptystate-v1",
       "name": "EmptyState",
       "path": "./src/atoms/EmptyState/v1/EmptyState.stories.tsx",
-      "import": "import { EmptyState } from './EmptyState';",
+      "import": "import { EmptyState } from './EmptyState';\nimport GOAT from '@/engine/match/Chronicle/v1/img/search.webp';\nimport { t } from '@/i18n';",
       "stories": {
         "ядро-атомы-нет-данных-emptystate-v1--обычное": {
           "id": "ядро-атомы-нет-данных-emptystate-v1--обычное",
@@ -81,6 +81,46 @@
             " />\n);"
           ],
           "description": "Как в графике карты: на всю высоту, по центру"
+        },
+        "ядро-атомы-нет-данных-emptystate-v1--with-art": {
+          "id": "ядро-атомы-нет-данных-emptystate-v1--with-art",
+          "name": "With art",
+          "snippet": "const WithArt = () => (\n  <EmptyState fill art={GOAT} title={t('match:facts.none')} />\n);",
+          "template": [
+            "const WithArt = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": " art={GOAT}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title={t('match:facts.none')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fill",
+                "art",
+                "title"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Козёл над строкой — «Хроника», когда фактов о серии нет"
         }
       }
     }

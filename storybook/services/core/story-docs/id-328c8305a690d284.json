@@ -1,0 +1,96 @@
+{
+  "components": {
+    "движок-cs2-roles-csrole-v1": {
+      "id": "движок-cs2-roles-csrole-v1",
+      "name": "CaptainMark",
+      "path": "./src/engine/cs2/CsRole/v1/CsRole.stories.tsx",
+      "import": "import { CaptainMark, RolePic } from './CsRole';",
+      "stories": {
+        "движок-cs2-roles-csrole-v1--captain": {
+          "id": "движок-cs2-roles-csrole-v1--captain",
+          "name": "Captain",
+          "snippet": "const Captain = () => <CaptainMark roles={['igl', 'rifler']} />;",
+          "template": [
+            "const Captain = () => <CaptainMark",
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": " roles={['igl', 'rifler']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "roles"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-cs2-roles-csrole-v1--not-captain": {
+          "id": "движок-cs2-roles-csrole-v1--not-captain",
+          "name": "Not Captain",
+          "snippet": "const NotCaptain = () => <CaptainMark roles={['rifler']} />;",
+          "template": [
+            "const NotCaptain = () => <CaptainMark",
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": " roles={['rifler']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "roles"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-cs2-roles-csrole-v1--unknown-role": {
+          "id": "движок-cs2-roles-csrole-v1--unknown-role",
+          "name": "Role unknown",
+          "snippet": "const UnknownRole = () => <CaptainMark roles={null} />;",
+          "template": [
+            "const UnknownRole = () => <CaptainMark",
+            {
+              "kind": "attr",
+              "arg": "roles",
+              "text": " roles={null}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "roles"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-cs2-roles-csrole-v1--on-picture": {
+          "id": "движок-cs2-roles-csrole-v1--on-picture",
+          "name": "On the picture, sniper and captain",
+          "snippet": "const OnPicture = () => <div className=\"cs-teams\"><span className=\"map-teams__icon\" style={{ position: 'relative', display: 'inline-block', width: 34, height: 34, background: 'var(--c-control)' }}><RolePic roles={['awp', 'igl']} /></span></div>;",
+          "template": [
+            "const OnPicture = () => <div className=\"cs-teams\"><span className=\"map-teams__icon\" style={{ position: 'relative', display: 'inline-block', width: 34, height: 34, background: 'var(--c-control)' }}><RolePic roles={['awp', 'igl']} /></span></div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

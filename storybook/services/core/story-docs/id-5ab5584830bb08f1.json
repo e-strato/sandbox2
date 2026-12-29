@@ -21,6 +21,15 @@
           "template": [
             "const Pub = () => <PlayerTrend p={player('pub')} />;"
           ]
+        },
+        "движок-игрок-динамика-playertrend-v3--phone": {
+          "id": "движок-игрок-динамика-playertrend-v3--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <PlayerTrend p={player('pro')} />;",
+          "template": [
+            "const Phone = () => <PlayerTrend p={player('pro')} />;"
+          ],
+          "description": "482: телефон — даты под колонками не наезжают"
         }
       }
     }

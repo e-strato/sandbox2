@@ -339,6 +339,15 @@
           ],
           "warning": "Incomplete snippet: `of` could not be resolved statically."
         },
+        "движок-турнир-format-bracket-v3--phone-back": {
+          "id": "движок-турнир-format-bracket-v3--phone-back",
+          "name": "Phone · Back keeps the round",
+          "snippet": "const PhoneBack = () => <Leave />;",
+          "template": [
+            "const PhoneBack = () => <Leave />;"
+          ],
+          "warning": "Incomplete snippet: `of` could not be resolved statically."
+        },
         "движок-турнир-format-bracket-v3--skeleton": {
           "id": "движок-турнир-format-bracket-v3--skeleton",
           "name": "Каркас · посев известен",

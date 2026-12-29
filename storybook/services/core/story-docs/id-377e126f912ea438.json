@@ -165,6 +165,89 @@
             },
             " />\n);"
           ]
+        },
+        "движок-матч-драфт-mapdraft-v4--phone-long-names": {
+          "id": "движок-матч-драфт-mapdraft-v4--phone-long-names",
+          "name": "Phone · long names",
+          "snippet": "const PhoneLongNames = () => <MapDraft state=\"draft\" step={17} />;",
+          "template": [
+            "const PhoneLongNames = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={17}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "step"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "482: телефон, длинное название — «кто ходит» в одну строку"
+        },
+        "движок-матч-драфт-mapdraft-v4--maybe-pick": {
+          "id": "движок-матч-драфт-mapdraft-v4--maybe-pick",
+          "name": "Maybe pick",
+          "snippet": "const MaybePick = () => <MapDraft state=\"draft\" />;",
+          "template": [
+            "const MaybePick = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-драфт-mapdraft-v4--maybe-ban": {
+          "id": "движок-матч-драфт-mapdraft-v4--maybe-ban",
+          "name": "Maybe ban",
+          "snippet": "const MaybeBan = () => <MapDraft state=\"draft\" />;",
+          "template": [
+            "const MaybeBan = () => <MapDraft",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"draft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
         }
       }
     }

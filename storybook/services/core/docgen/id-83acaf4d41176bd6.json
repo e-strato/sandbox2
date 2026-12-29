@@ -196,6 +196,25 @@
               }
             ]
           },
+          "bare": {
+            "name": "bare",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Известны только команды и время: об этом говорит сама страница (455) — «Хроники» нет",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchSideProps",
+              "fileName": "src/engine/match/MatchSide/v2/MatchSide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchSide/v2/MatchSide.tsx"
+              }
+            ]
+          },
           "log": {
             "name": "log",
             "required": false,
@@ -340,6 +359,19 @@
           "table": {
             "type": {
               "summary": "(el: HTMLElement | null) => void"
+            }
+          }
+        },
+        "bare": {
+          "name": "bare",
+          "description": "Известны только команды и время: об этом говорит сама страница (455) — «Хроники» нет",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         },

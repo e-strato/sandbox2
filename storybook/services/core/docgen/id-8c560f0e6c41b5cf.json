@@ -1,0 +1,107 @@
+{
+  "components": {
+    "движок-расписание-roleunknown-v1": {
+      "id": "движок-расписание-roleunknown-v1",
+      "path": "./src/engine/schedule/RoleUnknown/v1/RoleUnknown.stories.tsx",
+      "name": "RoleHead",
+      "description": "Роль или игрок неизвестны (481): шапка карточки матча и «?» на картинке. В деле — LiveCard v13, «one player unknown», «roles unknown»",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RoleHead",
+        "exportName": "RoleHead",
+        "filePath": "src/engine/schedule/RoleUnknown/v1/RoleUnknown.tsx",
+        "props": {
+          "s": {
+            "name": "s",
+            "required": true,
+            "type": {
+              "name": "SeriesView"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/RoleUnknown/v1/RoleUnknown.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "(k: number) => string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/RoleUnknown/v1/RoleUnknown.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": true,
+            "type": {
+              "name": "(k: number) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/RoleUnknown/v1/RoleUnknown.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "s": {
+          "name": "s",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SeriesView"
+          },
+          "table": {
+            "type": {
+              "summary": "SeriesView"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(k: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(k: number) => string"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(k: number) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(k: number) => ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}
