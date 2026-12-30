@@ -1,0 +1,1 @@
+import{c as f}from"./d3-shape-DLMIwWTU.js";import{j as i}from"./app-2c5lNs2v.js";function l(r){let{top:s=0,left:t=0,transform:e,className:o,children:a,innerRef:n,...m}=r;return i.jsx("g",{ref:n,className:f("visx-group",o),transform:e||`translate(${t}, ${s})`,...m,children:a})}export{l as G};

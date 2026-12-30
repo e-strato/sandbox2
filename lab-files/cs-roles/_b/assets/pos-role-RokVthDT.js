@@ -1,0 +1,1 @@
+import{t as o}from"./app-CdO-Ye6H.js";const t={1:"dota-carry",2:"dota-mid",3:"dota-offlane",4:"dota-support",5:"dota-hard-support"},a={1:o("common:posRole.1"),2:o("common:posRole.2"),3:o("common:posRole.3"),4:o("common:posRole.4"),5:o("common:posRole.5")};export{t as P,a};
