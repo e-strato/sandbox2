@@ -1,0 +1,118 @@
+{
+  "components": {
+    "движок-команда-сейчас-на-турнире-teamnow-v1": {
+      "id": "движок-команда-сейчас-на-турнире-teamnow-v1",
+      "path": "./src/engine/team/TeamNow/v1/TeamNow.stories.tsx",
+      "name": "TeamNow",
+      "description": "Страница команды — «Сейчас на турнире» (470): первый блок страницы.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamNow",
+        "exportName": "TeamNow",
+        "filePath": "src/engine/team/TeamNow/v1/TeamNow.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamProfile"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamNowProps",
+              "fileName": "src/engine/team/TeamNow/v1/TeamNow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamNow/v1/TeamNow.tsx"
+              }
+            ]
+          },
+          "failed": {
+            "name": "failed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamNowProps",
+              "fileName": "src/engine/team/TeamNow/v1/TeamNow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamNow/v1/TeamNow.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamNowProps",
+              "fileName": "src/engine/team/TeamNow/v1/TeamNow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamNow/v1/TeamNow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamProfile"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamProfile"
+            }
+          }
+        },
+        "failed": {
+          "name": "failed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

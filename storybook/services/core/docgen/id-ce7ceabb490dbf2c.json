@@ -1,0 +1,151 @@
+{
+  "components": {
+    "движок-команда-последние-матчи-teammatches-v3": {
+      "id": "движок-команда-последние-матчи-teammatches-v3",
+      "path": "./src/engine/team/TeamMatches/v3/TeamMatches.stories.tsx",
+      "name": "TeamMatches",
+      "description": "Страница команды — «Последние матчи» v3 (470): идущая серия крупно, остальные строками. Прошлые серии CS2 и LoL — пример, страниц у них нет.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamMatches",
+        "exportName": "TeamMatches",
+        "filePath": "src/engine/team/TeamMatches/v3/TeamMatches.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamProfile"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamMatchesProps",
+              "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+              }
+            ]
+          },
+          "seriesHref": {
+            "name": "seriesHref",
+            "required": false,
+            "type": {
+              "name": "(id: string) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamMatchesProps",
+              "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+              }
+            ]
+          },
+          "failed": {
+            "name": "failed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamMatchesProps",
+              "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamMatchesProps",
+              "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamMatches/v3/TeamMatches.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamProfile"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamProfile"
+            }
+          }
+        },
+        "seriesHref": {
+          "name": "seriesHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => string | undefined"
+            }
+          }
+        },
+        "failed": {
+          "name": "failed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

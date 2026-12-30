@@ -25,6 +25,23 @@
                 "fileName": "src/engine/match/MatchAbout/v1/MatchAbout.tsx"
               }
             ]
+          },
+          "maps": {
+            "name": "maps",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchAbout/v1/MatchAbout.tsx"
+              }
+            ]
           }
         }
       },
@@ -40,6 +57,22 @@
           "table": {
             "type": {
               "summary": "SeriesView"
+            }
+          }
+        },
+        "maps": {
+          "name": "maps",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
             }
           }
         }

@@ -4,7 +4,7 @@
       "id": "движок-страницы-вход-v2",
       "name": "LoginPage",
       "path": "./src/engine/pages/Login/v2/LoginPage.stories.tsx",
-      "import": "import { LoginPage } from './LoginPage';",
+      "import": "import { LoginPage } from './LoginPage';\nimport { fn } from 'storybook/test';",
       "stories": {
         "движок-страницы-вход-v2--вход": {
           "id": "движок-страницы-вход-v2--вход",
@@ -122,6 +122,495 @@
             },
             " />\n);"
           ]
+        },
+        "движок-страницы-вход-v2--waiting": {
+          "id": "движок-страницы-вход-v2--waiting",
+          "name": "Telegram · waiting, Esc cancels",
+          "snippet": "const Waiting = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    onTelegram={() => new Promise(() => {})}\n  />\n);",
+          "template": [
+            "const Waiting = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTelegram",
+              "text": "\n    onTelegram={() => new Promise(() => {})}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "onTelegram"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-вход-v2--retry": {
+          "id": "движок-страницы-вход-v2--retry",
+          "name": "Telegram · canceled, then retry",
+          "snippet": "const Retry = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    onTelegram={answers('cancel', 'ok')}\n    onDone={fn()}\n  />\n);",
+          "template": [
+            "const Retry = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTelegram",
+              "text": "\n    onTelegram={answers('cancel', 'ok')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDone",
+              "text": "\n    onDone={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "onTelegram",
+                "onDone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `answers` could not be resolved statically."
+        },
+        "движок-страницы-вход-v2--silent": {
+          "id": "движок-страницы-вход-v2--silent",
+          "name": "Telegram · no reply",
+          "snippet": "const Silent = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    onTelegram={() => Promise.reject(new Error('timeout'))}\n  />\n);",
+          "template": [
+            "const Silent = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTelegram",
+              "text": "\n    onTelegram={() => Promise.reject(new Error('timeout'))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "onTelegram"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-вход-v2--no-invite": {
+          "id": "движок-страницы-вход-v2--no-invite",
+          "name": "Telegram · no invite, code asked",
+          "snippet": "const NoInvite = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    onTelegram={answers('noinvite')}\n  />\n);",
+          "template": [
+            "const NoInvite = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTelegram",
+              "text": "\n    onTelegram={answers('noinvite')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "onTelegram"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `answers` could not be resolved statically."
+        },
+        "движок-страницы-вход-v2--bad-code": {
+          "id": "движок-страницы-вход-v2--bad-code",
+          "name": "Code · did not work",
+          "snippet": "const BadCode = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    step=\"code\"\n    onCode={() => Promise.resolve(false)}\n  />\n);",
+          "template": [
+            "const BadCode = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step=\"code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCode",
+              "text": "\n    onCode={() => Promise.resolve(false)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "step",
+                "onCode"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-вход-v2--code-checking": {
+          "id": "движок-страницы-вход-v2--code-checking",
+          "name": "Code · checking, then left",
+          "snippet": "const CodeChecking = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    step=\"code\"\n    onCode={fn(() => new Promise<boolean>((ok) => setTimeout(() => ok(false), 400)))}\n  />\n);",
+          "template": [
+            "const CodeChecking = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step=\"code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCode",
+              "text": "\n    onCode={fn(() => new Promise<boolean>((ok) => setTimeout(() => ok(false), 400)))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "step",
+                "onCode"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Пока код проверяется, второй раз его не отправить; ушли на вход — поздний ответ ничего не меняет"
+        },
+        "движок-страницы-вход-v2--over-dota": {
+          "id": "движок-страницы-вход-v2--over-dota",
+          "name": "Over a match · Dota 2",
+          "snippet": "const OverDota = () => (\n  <LoginPage termsHref=\"#terms\" privacyHref=\"#privacy\" match=\"dota2\" />\n);",
+          "template": [
+            "const OverDota = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": " termsHref=\"#terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": " privacyHref=\"#privacy\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match=\"dota2\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "match"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-страницы-вход-v2--over-cs": {
+          "id": "движок-страницы-вход-v2--over-cs",
+          "name": "Over a match · CS2, canceled",
+          "snippet": "const OverCs = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    match=\"cs2\"\n    state=\"cancel\"\n  />\n);",
+          "template": [
+            "const OverCs = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match=\"cs2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"cancel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "match",
+                "state"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-вход-v2--over-lol": {
+          "id": "движок-страницы-вход-v2--over-lol",
+          "name": "Over a match · LoL, invited",
+          "snippet": "const OverLol = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    match=\"lol\"\n    step=\"tg\"\n    invited\n  />\n);",
+          "template": [
+            "const OverLol = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match=\"lol\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step=\"tg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invited",
+              "text": "\n    invited",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "match",
+                "step",
+                "invited"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-страницы-вход-v2--over-phone": {
+          "id": "движок-страницы-вход-v2--over-phone",
+          "name": "Over a match · phone",
+          "snippet": "const OverPhone = () => (\n  <LoginPage termsHref=\"#terms\" privacyHref=\"#privacy\" match=\"dota2\" />\n);",
+          "template": [
+            "const OverPhone = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": " termsHref=\"#terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": " privacyHref=\"#privacy\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match=\"dota2\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "match"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "движок-страницы-вход-v2--over-enter": {
+          "id": "движок-страницы-вход-v2--over-enter",
+          "name": "Over a match · signed in",
+          "snippet": "const OverEnter = () => (\n  <LoginPage\n    termsHref=\"#terms\"\n    privacyHref=\"#privacy\"\n    match=\"dota2\"\n    onTelegram={answers('ok')}\n    onDone={fn()}\n  />\n);",
+          "template": [
+            "const OverEnter = () => (\n  <LoginPage",
+            {
+              "kind": "attr",
+              "arg": "termsHref",
+              "text": "\n    termsHref=\"#terms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "privacyHref",
+              "text": "\n    privacyHref=\"#privacy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match=\"dota2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTelegram",
+              "text": "\n    onTelegram={answers('ok')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDone",
+              "text": "\n    onDone={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "termsHref",
+                "privacyHref",
+                "match",
+                "onTelegram",
+                "onDone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `answers` could not be resolved statically."
         }
       }
     }

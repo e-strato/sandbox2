@@ -4,7 +4,7 @@
       "id": "движок-матч-о-серии-seriesstats-v6",
       "name": "SeriesStats",
       "path": "./src/engine/match/SeriesStats/v6/SeriesStats.stories.tsx",
-      "import": "import { SeriesStats } from './SeriesStats';",
+      "import": "import { SeriesStats } from './SeriesStats';\nimport { seriesStats } from './data';",
       "stories": {
         "движок-матч-о-серии-seriesstats-v6--доматча": {
           "id": "движок-матч-о-серии-seriesstats-v6--доматча",
@@ -139,6 +139,71 @@
             " />;"
           ],
           "description": "436: состав во входе ещё не пришёл — игроков из базы не выдумываем"
+        },
+        "движок-матч-о-серии-seriesstats-v6--no-player-numbers": {
+          "id": "движок-матч-о-серии-seriesstats-v6--no-player-numbers",
+          "name": "No Player Numbers",
+          "snippet": "const NoPlayerNumbers = () => (\n  <SeriesStats\n    state=\"post\"\n    roster={{ known: true as const, value: seriesStats('post', 2).flatMap((x) => [1, 2, 3, 4, 5].map((slot) => ({ team: String(x.team), slot, player: { id: `new-${x.team}-${slot}`, nick: 'New ' + slot, photo: null }, confirmed: true, sub: null }))) }}\n  />\n);",
+          "template": [
+            "const NoPlayerNumbers = () => (\n  <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"post\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "roster",
+              "text": "\n    roster={{ known: true as const, value: seriesStats('post', 2).flatMap((x) => [1, 2, 3, 4, 5].map((slot) => ({ team: String(x.team), slot, player: { id: `new-${x.team}-${slot}`, nick: 'New ' + slot, photo: null }, confirmed: true, sub: null }))) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "roster"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-о-серии-seriesstats-v6--no-numbers-yet": {
+          "id": "движок-матч-о-серии-seriesstats-v6--no-numbers-yet",
+          "name": "No Numbers Yet",
+          "snippet": "const NoNumbersYet = () => (\n  <SeriesStats\n    state=\"live\"\n    roster={{ known: true as const, value: seriesStats('post', 2).flatMap((x) => [1, 2, 3, 4, 5].map((slot) => ({ team: String(x.team), slot, player: { id: `new-${x.team}-${slot}`, nick: 'New ' + slot, photo: null }, confirmed: true, sub: null }))) }}\n  />\n);",
+          "template": [
+            "const NoNumbersYet = () => (\n  <SeriesStats",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "roster",
+              "text": "\n    roster={{ known: true as const, value: seriesStats('post', 2).flatMap((x) => [1, 2, 3, 4, 5].map((slot) => ({ team: String(x.team), slot, player: { id: `new-${x.team}-${slot}`, nick: 'New ' + slot, photo: null }, confirmed: true, sub: null }))) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "roster"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "До старта и в игре состав без цифр остаётся: видно, кто играет"
         },
         "движок-матч-о-серии-seriesstats-v6--phone": {
           "id": "движок-матч-о-серии-seriesstats-v6--phone",

@@ -1,0 +1,1 @@
+import{j as s}from"./iframe-Dey_4NWV.js";function t({value:e,muted:o,title:n,className:r}){return s.jsx("span",{className:["score-badge num",e==null&&"score-badge--none",o&&"score-badge--muted",r].filter(Boolean).join(" "),title:n,children:e??"—"})}export{t as S};

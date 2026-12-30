@@ -1,0 +1,118 @@
+{
+  "components": {
+    "движок-расписание-pin-board-pinboard-v1": {
+      "id": "движок-расписание-pin-board-pinboard-v1",
+      "path": "./src/engine/schedule/PinBoard/v1/PinBoard.stories.tsx",
+      "name": "PinBoard",
+      "description": "«Мои» · «Крупно» на компьютере и повёрнутом телефоне (465): до четырёх матчей делят экран, на мониторе шире 2080 — по три в ряд",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PinBoard",
+        "exportName": "PinBoard",
+        "filePath": "src/engine/schedule/PinBoard/v1/PinBoard.tsx",
+        "props": {
+          "n": {
+            "name": "n",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Сколько матчей",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinBoardProps",
+              "fileName": "src/engine/schedule/PinBoard/v1/PinBoard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/PinBoard/v1/PinBoard.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "(expand: Expand) => ReactNode"
+            },
+            "description": "Карточки; expand — передать каждой",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinBoardProps",
+              "fileName": "src/engine/schedule/PinBoard/v1/PinBoard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/PinBoard/v1/PinBoard.tsx"
+              }
+            ]
+          },
+          "onAdd": {
+            "name": "onAdd",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "«Выбрать матчи» на пустом месте",
+            "defaultValue": null,
+            "parent": {
+              "name": "PinBoardProps",
+              "fileName": "src/engine/schedule/PinBoard/v1/PinBoard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/PinBoard/v1/PinBoard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "n": {
+          "name": "n",
+          "description": "Сколько матчей",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Карточки; expand — передать каждой",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(expand: Expand) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(expand: Expand) => ReactNode"
+            }
+          }
+        },
+        "onAdd": {
+          "name": "onAdd",
+          "description": "«Выбрать матчи» на пустом месте",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

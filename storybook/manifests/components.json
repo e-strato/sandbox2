@@ -22,6 +22,17 @@
         "$ref": "../services/core/story-docs/id-34684b4531674312.json#/components/ядро-атомы-аватар-avatar-v7"
       }
     },
+    "ядро-атомы-академия-academytag-v1": {
+      "id": "ядро-атомы-академия-academytag-v1",
+      "name": "AcademyTag",
+      "description": "Пометка «(Академия)» после названия: академия без своего логотипа стоит под логотипом основной команды. Ставит её сам EntityTag; в шапке матча и баннере — свои места. ‼️ Академии здесь — выдуманный пример",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-d770e3584b6b5b8b.json#/components/ядро-атомы-академия-academytag-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-d770e3584b6b5b8b.json#/components/ядро-атомы-академия-academytag-v1"
+      }
+    },
     "ядро-атомы-заглушка-загрузки-skeleton-v1": {
       "id": "ядро-атомы-заглушка-загрузки-skeleton-v1",
       "name": "Skeleton",
@@ -578,25 +589,14 @@
         "$ref": "../services/core/story-docs/id-3c0c7b45bc6dca82.json#/components/движок-общие-сравнение-двух-сторон-statcompare-v1"
       }
     },
-    "движок-общие-трансферы-transfers-v5": {
-      "id": "движок-общие-трансферы-transfers-v5",
-      "name": "Transfers",
-      "description": "Трансферы движка v5 — в общем виджете колонки SideWidget, сворачиваются; таблица от края до края, роль под ником. Страницы: список турниров (все, во всю высоту колонки), команда (её переходы).",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-fb5048d9b1c2cb36.json#/components/движок-общие-трансферы-transfers-v5"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-fb5048d9b1c2cb36.json#/components/движок-общие-трансферы-transfers-v5"
-      }
-    },
-    "движок-общие-футер-сайта-sitefooter-v5": {
-      "id": "движок-общие-футер-сайта-sitefooter-v5",
+    "движок-общие-футер-сайта-sitefooter-v6": {
+      "id": "движок-общие-футер-сайта-sitefooter-v6",
       "name": "SiteFooter",
       "docgen": {
-        "$ref": "../services/core/docgen/id-15f7c4ceae7fcadb.json#/components/движок-общие-футер-сайта-sitefooter-v5"
+        "$ref": "../services/core/docgen/id-14f7c33baf7fcc6e.json#/components/движок-общие-футер-сайта-sitefooter-v6"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-15f7c4ceae7fcadb.json#/components/движок-общие-футер-сайта-sitefooter-v5"
+        "$ref": "../services/core/story-docs/id-14f7c33baf7fcc6e.json#/components/движок-общие-футер-сайта-sitefooter-v6"
       }
     },
     "движок-общие-шапка-сайта-siteheader-v16": {
@@ -886,6 +886,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/id-3d2d67478502a3b6.json#/components/движок-матч-прогнозы-enginepredictions-v11"
+      }
+    },
+    "движок-матч-live-map-v1": {
+      "id": "движок-матч-live-map-v1",
+      "name": "LiveMap",
+      "description": "Идущая карта во вкладке шапки матча (484, лаба match-status-strip v9): идёт — «Live», данные отстали — «Lag», данных нет — «Down». До 860 и на 1200–1232 слова нет, только точка.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-2618121309a2f7dc.json#/components/движок-матч-live-map-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-2618121309a2f7dc.json#/components/движок-матч-live-map-v1"
       }
     },
     "движок-матч-map-time-v1": {
@@ -1233,6 +1244,17 @@
         "$ref": "../services/core/story-docs/id-2c083851ce99af6c.json#/components/движок-расписание-полоса-фильтров-schedulebar-v4"
       }
     },
+    "движок-расписание-pin-board-pinboard-v1": {
+      "id": "движок-расписание-pin-board-pinboard-v1",
+      "name": "PinBoard",
+      "description": "«Мои» · «Крупно» на компьютере и повёрнутом телефоне (465): до четырёх матчей делят экран, на мониторе шире 2080 — по три в ряд",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-29d5576874bdbf97.json#/components/движок-расписание-pin-board-pinboard-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-29d5576874bdbf97.json#/components/движок-расписание-pin-board-pinboard-v1"
+      }
+    },
     "движок-расписание-roleunknown-v1": {
       "id": "движок-расписание-roleunknown-v1",
       "name": "RoleHead",
@@ -1247,7 +1269,7 @@
     "движок-расписание-row-switch-rowswitch-v1": {
       "id": "движок-расписание-row-switch-rowswitch-v1",
       "name": "RowSwitch",
-      "description": "«Одна / две в ряд» на «Матчах»: планшет и компьютер, на телефоне его нет",
+      "description": "Вид списка на «Матчах»: одна или две карточки в ряд, на «Моих» — ещё «крупно» (465). Планшет и компьютер — значками, в острове фильтров «Моих» — словами (RowBar)",
       "docgen": {
         "$ref": "../services/core/docgen/id-01952ed6f9f2d969.json#/components/движок-расписание-row-switch-rowswitch-v1"
       },
@@ -1258,7 +1280,7 @@
     "движок-страницы-вход-v2": {
       "id": "движок-страницы-вход-v2",
       "name": "LoginPage",
-      "description": "Страница входа v2 — закрытая бета, вход только через Telegram (лаба login v11, задача 204-10). Ни к чему не подключена.",
+      "description": "Страница входа v2 — закрытая бета, вход только через Telegram (лаба login v11, задача 204-10); ответы Telegram и вход поверх матча — 487. Ни к чему не подключена.",
       "docgen": {
         "$ref": "../services/core/docgen/id-8911baa2123a95c9.json#/components/движок-страницы-вход-v2"
       },
@@ -1310,15 +1332,15 @@
         "$ref": "../services/core/story-docs/id-27edf8328a0a17a9.json#/components/движок-страницы-игроки-v4"
       }
     },
-    "движок-страницы-команда-v2-·-концепт": {
-      "id": "движок-страницы-команда-v2-·-концепт",
+    "движок-страницы-команда-v3": {
+      "id": "движок-страницы-команда-v3",
       "name": "TeamPage",
-      "description": "Страница команды движка — ‼️ концепт (лаба team-page v36). Команды TI 2026 из базы. Окно — 1440.",
+      "description": "Страница команды v3 — первый запуск (470, лаба team-mvp1 v5): одна колонка, Dota 2, CS2 и LoL. Показатели и прошлые серии CS2 и LoL — пример.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-c1a115e0d3bbc191.json#/components/движок-страницы-команда-v2-·-концепт"
+        "$ref": "../services/core/docgen/id-72e5fcf9ea0126c4.json#/components/движок-страницы-команда-v3"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-c1a115e0d3bbc191.json#/components/движок-страницы-команда-v2-·-концепт"
+        "$ref": "../services/core/story-docs/id-72e5fcf9ea0126c4.json#/components/движок-страницы-команда-v3"
       }
     },
     "движок-страницы-команды-v3": {
@@ -1617,92 +1639,48 @@
         "$ref": "../services/core/story-docs/id-33214a3696c943f7.json#/components/движок-игрок-шапка-playerheader-v1"
       }
     },
-    "движок-команда-драфт-teamdraft-v2": {
-      "id": "движок-команда-драфт-teamdraft-v2",
-      "name": "TeamDraft",
-      "description": "Страница команды движка (концепт) — «Драфт». Стоит на странице команды v1. Команды — TI 2026 из базы.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-af7b8d487a73be8f.json#/components/движок-команда-драфт-teamdraft-v2"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-af7b8d487a73be8f.json#/components/движок-команда-драфт-teamdraft-v2"
-      }
-    },
-    "движок-команда-кто-драфтит-похоже-teamsimilar-v1": {
-      "id": "движок-команда-кто-драфтит-похоже-teamsimilar-v1",
-      "name": "TeamSimilar",
-      "description": "Страница команды движка (концепт) — «Кто драфтит похоже». Стоит на странице команды v1. Команды — TI 2026 из базы.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-b723761a9a8818ff.json#/components/движок-команда-кто-драфтит-похоже-teamsimilar-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-b723761a9a8818ff.json#/components/движок-команда-кто-драфтит-похоже-teamsimilar-v1"
-      }
-    },
-    "движок-команда-на-турнире-teamtotals-v1": {
-      "id": "движок-команда-на-турнире-teamtotals-v1",
-      "name": "TeamTotals",
-      "description": "Страница команды движка (концепт) — «На турнире». Стоит на странице команды v1. Команды — TI 2026 из базы.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-9e96b1a83d63e37f.json#/components/движок-команда-на-турнире-teamtotals-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-9e96b1a83d63e37f.json#/components/движок-команда-на-турнире-teamtotals-v1"
-      }
-    },
-    "движок-команда-обложка-teamcover-v1": {
-      "id": "движок-команда-обложка-teamcover-v1",
+    "движок-команда-обложка-teamcover-v2": {
+      "id": "движок-команда-обложка-teamcover-v2",
       "name": "TeamCover",
-      "description": "Шапка-обложка команды (PageCover v1, лаба page-banner v22, 154-33): тег рядом с названием; ярлыки — место на TI 2026 (кубком, главное), регион (Европа — флагом ЕС), серии;\nплитки — винрейт карт, на TI 2026, пул героев, средняя карта; «О команде» — регион, год, призовые, путь на TI и ссылки (как TeamHeader v1).",
+      "description": "Страница команды — обложка v2 (470): Dota 2, CS2 и LoL, над ней — возврат в турнир.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-09b6b03b77c686e4.json#/components/движок-команда-обложка-teamcover-v1"
+        "$ref": "../services/core/docgen/id-0ab6b1ce7ac68b9d.json#/components/движок-команда-обложка-teamcover-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-09b6b03b77c686e4.json#/components/движок-команда-обложка-teamcover-v1"
+        "$ref": "../services/core/story-docs/id-0ab6b1ce7ac68b9d.json#/components/движок-команда-обложка-teamcover-v2"
       }
     },
-    "движок-команда-плитки-teamtiles-v1": {
-      "id": "движок-команда-плитки-teamtiles-v1",
-      "name": "TeamTiles",
-      "description": "Страница команды движка (концепт) — «Плитки». Стоит на странице команды v1. Команды — TI 2026 из базы.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-74efe1af75dd6b8a.json#/components/движок-команда-плитки-teamtiles-v1"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-74efe1af75dd6b8a.json#/components/движок-команда-плитки-teamtiles-v1"
-      }
-    },
-    "движок-команда-последние-матчи-teammatches-v2": {
-      "id": "движок-команда-последние-матчи-teammatches-v2",
+    "движок-команда-последние-матчи-teammatches-v3": {
+      "id": "движок-команда-последние-матчи-teammatches-v3",
       "name": "TeamMatches",
-      "description": "Страница команды движка (концепт) — «Последние матчи». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "description": "Страница команды — «Последние матчи» v3 (470): идущая серия крупно, остальные строками. Прошлые серии CS2 и LoL — пример, страниц у них нет.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-cd7ce9284a0dc0bf.json#/components/движок-команда-последние-матчи-teammatches-v2"
+        "$ref": "../services/core/docgen/id-ce7ceabb490dbf2c.json#/components/движок-команда-последние-матчи-teammatches-v3"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-cd7ce9284a0dc0bf.json#/components/движок-команда-последние-матчи-teammatches-v2"
+        "$ref": "../services/core/story-docs/id-ce7ceabb490dbf2c.json#/components/движок-команда-последние-матчи-teammatches-v3"
       }
     },
-    "движок-команда-состав-teamroster-v1": {
-      "id": "движок-команда-состав-teamroster-v1",
+    "движок-команда-сейчас-на-турнире-teamnow-v1": {
+      "id": "движок-команда-сейчас-на-турнире-teamnow-v1",
+      "name": "TeamNow",
+      "description": "Страница команды — «Сейчас на турнире» (470): первый блок страницы.",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-e97f6663852fca94.json#/components/движок-команда-сейчас-на-турнире-teamnow-v1"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-e97f6663852fca94.json#/components/движок-команда-сейчас-на-турнире-teamnow-v1"
+      }
+    },
+    "движок-команда-состав-teamroster-v2": {
+      "id": "движок-команда-состав-teamroster-v2",
       "name": "TeamRoster",
-      "description": "Страница команды движка (концепт) — «Состав». Стоит на странице команды v1. Команды — TI 2026 из базы.",
+      "description": "Страница команды — «Состав» v2 (470): Dota 2, CS2 и LoL; телефон открывается таблицей. Показатели CS2 и LoL — пример.",
       "docgen": {
-        "$ref": "../services/core/docgen/id-1b76be195acc4c0e.json#/components/движок-команда-состав-teamroster-v1"
+        "$ref": "../services/core/docgen/id-1876b96059cc4a7b.json#/components/движок-команда-состав-teamroster-v2"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/id-1b76be195acc4c0e.json#/components/движок-команда-состав-teamroster-v1"
-      }
-    },
-    "движок-команда-турнир-teamtournament-v2": {
-      "id": "движок-команда-турнир-teamtournament-v2",
-      "name": "TeamTournament",
-      "description": "Страница команды движка (концепт) — «Турнир». Стоит на странице команды v1. Команды — TI 2026 из базы.",
-      "docgen": {
-        "$ref": "../services/core/docgen/id-b56de0963f0e48a5.json#/components/движок-команда-турнир-teamtournament-v2"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/id-b56de0963f0e48a5.json#/components/движок-команда-турнир-teamtournament-v2"
+        "$ref": "../services/core/story-docs/id-1876b96059cc4a7b.json#/components/движок-команда-состав-teamroster-v2"
       }
     },
     "движок-профиль-баллы-по-матчам-profilegraph-v2": {
@@ -1834,7 +1812,7 @@
     "движок-cs2-roles-csrole-v1": {
       "id": "движок-cs2-roles-csrole-v1",
       "name": "CaptainMark",
-      "description": "Роли игроков CS2 (481): звезда у ника и знаки на картинке. В деле — LiveCard v13 «CS2 · roles» и CsTeams v2",
+      "description": "Роли игроков CS2 (481): звезда капитана у ника и на картинке, знак роли над игроком. В деле — LiveCard v13 «CS2 · roles» и CsTeams v2",
       "docgen": {
         "$ref": "../services/core/docgen/id-328c8305a690d284.json#/components/движок-cs2-roles-csrole-v1"
       },
@@ -1986,15 +1964,15 @@
         "$ref": "../services/core/story-docs/atoms-textarea-v1-textarea.json#/components/atoms-textarea-v1-textarea"
       }
     },
-    "engine-common-feedback-v1-feedback": {
-      "id": "engine-common-feedback-v1-feedback",
+    "engine-common-feedback-v2-feedback": {
+      "id": "engine-common-feedback-v2-feedback",
       "name": "Feedback",
       "description": "Кнопка «Отзыв» в углу сайта и форма: вид отзыва, текст, матч и снимок экрана. Ставится один раз в каркас сайта.",
       "docgen": {
-        "$ref": "../services/core/docgen/engine-common-feedback-v1-feedback.json#/components/engine-common-feedback-v1-feedback"
+        "$ref": "../services/core/docgen/engine-common-feedback-v2-feedback.json#/components/engine-common-feedback-v2-feedback"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/engine-common-feedback-v1-feedback.json#/components/engine-common-feedback-v1-feedback"
+        "$ref": "../services/core/story-docs/engine-common-feedback-v2-feedback.json#/components/engine-common-feedback-v2-feedback"
       }
     }
   },

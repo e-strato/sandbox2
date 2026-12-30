@@ -215,6 +215,44 @@
               }
             ]
           },
+          "hidden": {
+            "name": "hidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Источник скрыл данные: итогов в ответах нет (475)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchSideProps",
+              "fileName": "src/engine/match/MatchSide/v2/MatchSide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchSide/v2/MatchSide.tsx"
+              }
+            ]
+          },
+          "noMvp": {
+            "name": "noMvp",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Игроков карты вход не назвал — MVP не показываем (476)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MatchSideProps",
+              "fileName": "src/engine/match/MatchSide/v2/MatchSide.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MatchSide/v2/MatchSide.tsx"
+              }
+            ]
+          },
           "log": {
             "name": "log",
             "required": false,
@@ -365,6 +403,32 @@
         "bare": {
           "name": "bare",
           "description": "Известны только команды и время: об этом говорит сама страница (455) — «Хроники» нет",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "hidden": {
+          "name": "hidden",
+          "description": "Источник скрыл данные: итогов в ответах нет (475)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "noMvp": {
+          "name": "noMvp",
+          "description": "Игроков карты вход не назвал — MVP не показываем (476)",
           "type": {
             "required": false,
             "name": "boolean"

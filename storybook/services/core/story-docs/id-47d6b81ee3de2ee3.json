@@ -188,10 +188,42 @@
         "движок-страницы-match-lol-v6--awaiting": {
           "id": "движок-страницы-match-lol-v6--awaiting",
           "name": "Awaiting",
-          "error": {
-            "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (23:27)\n> 23 | export const Awaiting: S = at('await')\n     |                            ^"
-          }
+          "snippet": "const Awaiting = () => (\n  <MatchLolPage\n    match={lolExample('live')}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const Awaiting = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={lolExample('live')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...at('await')` could not be resolved statically."
         },
         "движок-страницы-match-lol-v6--between-games": {
           "id": "движок-страницы-match-lol-v6--between-games",
@@ -242,12 +274,182 @@
           "description": "Серия сыграна — открыта последняя игра, прогнозов нет",
           "warning": "Incomplete snippet: `...at('fin21')` could not be resolved statically."
         },
+        "движок-страницы-match-lol-v6--last-map-only": {
+          "id": "движок-страницы-match-lol-v6--last-map-only",
+          "name": "Last Map Only",
+          "snippet": "const LastMapOnly = () => (\n  <MatchLolPage\n    match={{ ...F, info: null, games: F.games.slice(-1) }}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const LastMapOnly = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...F, info: null, games: F.games.slice(-1) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...F`, `F` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v6--winners-only": {
+          "id": "движок-страницы-match-lol-v6--winners-only",
+          "name": "Winners Only",
+          "snippet": "const WinnersOnly = () => (\n  <MatchLolPage\n    match={{ ...F, info: null, games: [], facts: [] }}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const WinnersOnly = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...F, info: null, games: [], facts: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "476: известно только, кто взял карты — «О серии» с таблицей, блоков с цифрами и правой колонки нет",
+          "warning": "Incomplete snippet: `...F`, `F` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v6--map-link": {
+          "id": "движок-страницы-match-lol-v6--map-link",
+          "name": "Map Link",
+          "snippet": "const MapLink = () => (\n  <MatchLolPage\n    match={{ ...F, info: null, facts: [], games: F.games.slice(-1), series: { ...F.series, maps: F.series.maps!.map((x) => ({ ...x, id: 'series:map-' + x.number })) } }}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n    mapId=\"series:map-1\"\n  />\n);",
+          "template": [
+            "const MapLink = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...F, info: null, facts: [], games: F.games.slice(-1), series: { ...F.series, maps: F.series.maps!.map((x) => ({ ...x, id: 'series:map-' + x.number })) } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mapId",
+              "text": "\n    mapId=\"series:map-1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange",
+                "mapId"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "476: ссылка на карту — по ID из входа",
+          "warning": "Incomplete snippet: `...F`, `F` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v6--last-map-no-gold": {
+          "id": "движок-страницы-match-lol-v6--last-map-no-gold",
+          "name": "Last Map No Gold",
+          "snippet": "const LastMapNoGold = () => (\n  <MatchLolPage\n    match={{ ...F, info: null, games: F.games.slice(-1).map((g) => ({ ...g, points: null })) }}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const LastMapNoGold = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...F, info: null, games: F.games.slice(-1).map((g) => ({ ...g, points: null })) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "476: последняя игра без золота",
+          "warning": "Incomplete snippet: `...F`, `F` could not be resolved statically."
+        },
         "движок-страницы-match-lol-v6--finished-in-two": {
           "id": "движок-страницы-match-lol-v6--finished-in-two",
           "name": "Finished In Two",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (27:32)\n> 27 | export const FinishedInTwo: S = at('fin20')\n     |                                 ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (37:32)\n> 37 | export const FinishedInTwo: S = at('fin20')\n     |                                 ^"
           }
         },
         "движок-страницы-match-lol-v6--overview": {
@@ -301,7 +503,7 @@
           "name": "Before Match",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (29:30)\n> 29 | export const BeforeMatch: S = at('pre')\n     |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (39:30)\n> 39 | export const BeforeMatch: S = at('pre')\n     |                               ^"
           }
         },
         "движок-страницы-match-lol-v6--start-delay": {
@@ -309,7 +511,7 @@
           "name": "Start Delay",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (30:29)\n> 30 | export const StartDelay: S = at('delay')\n     |                              ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (40:29)\n> 40 | export const StartDelay: S = at('delay')\n     |                              ^"
           }
         },
         "движок-страницы-match-lol-v6--postponed": {
@@ -317,7 +519,7 @@
           "name": "Postponed",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (31:28)\n> 31 | export const Postponed: S = at('postponed')\n     |                             ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (41:28)\n> 41 | export const Postponed: S = at('postponed')\n     |                             ^"
           }
         },
         "движок-страницы-match-lol-v6--cancelled": {
@@ -325,7 +527,7 @@
           "name": "Cancelled",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (32:28)\n> 32 | export const Cancelled: S = at('cancel')\n     |                             ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (42:28)\n> 42 | export const Cancelled: S = at('cancel')\n     |                             ^"
           }
         },
         "движок-страницы-match-lol-v6--first-draft": {
@@ -333,7 +535,7 @@
           "name": "First Draft",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (33:29)\n> 33 | export const FirstDraft: S = at('draft1')\n     |                              ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (43:29)\n> 43 | export const FirstDraft: S = at('draft1')\n     |                              ^"
           }
         },
         "движок-страницы-match-lol-v6--second-draft": {
@@ -341,7 +543,7 @@
           "name": "Second Draft",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (34:30)\n> 34 | export const SecondDraft: S = at('draft')\n     |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (44:30)\n> 44 | export const SecondDraft: S = at('draft')\n     |                               ^"
           }
         },
         "движок-страницы-match-lol-v6--loading": {
@@ -349,7 +551,7 @@
           "name": "Loading",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (35:26)\n> 35 | export const Loading: S = at('loading')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (45:26)\n> 45 | export const Loading: S = at('loading')\n     |                           ^"
           }
         },
         "движок-страницы-match-lol-v6--third-draft": {
@@ -357,7 +559,7 @@
           "name": "Third Draft",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (36:29)\n> 36 | export const ThirdDraft: S = at('draft3')\n     |                              ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (46:29)\n> 46 | export const ThirdDraft: S = at('draft3')\n     |                              ^"
           }
         },
         "движок-страницы-match-lol-v6--waiting-start": {
@@ -365,7 +567,7 @@
           "name": "Waiting Start",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (37:31)\n> 37 | export const WaitingStart: S = at('waiting')\n     |                                ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (47:31)\n> 47 | export const WaitingStart: S = at('waiting')\n     |                                ^"
           }
         },
         "движок-страницы-match-lol-v6--replacement": {
@@ -373,7 +575,7 @@
           "name": "Replacement",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (38:30)\n> 38 | export const Replacement: S = at('subMatch')\n     |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (48:30)\n> 48 | export const Replacement: S = at('subMatch')\n     |                               ^"
           }
         },
         "движок-страницы-match-lol-v6--stand-in": {
@@ -381,7 +583,7 @@
           "name": "Stand In",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (39:26)\n> 39 | export const StandIn: S = at('subTour')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (49:26)\n> 49 | export const StandIn: S = at('subTour')\n     |                           ^"
           }
         },
         "движок-страницы-match-lol-v6--forfeit": {
@@ -430,7 +632,7 @@
           "name": "Delayed",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (42:26)\n> 42 | export const Delayed: S = at('stale')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchLol/v6/MatchLolPage.stories.tsx: (52:26)\n> 52 | export const Delayed: S = at('stale')\n     |                           ^"
           }
         },
         "движок-страницы-match-lol-v6--phone": {
@@ -592,6 +794,86 @@
             "\n  />\n);"
           ],
           "description": "445: прокрутили до конца — обложка сжата целиком или раскрыта целиком, посередине не застревает"
+        },
+        "движок-страницы-match-lol-v6--no-game-stats": {
+          "id": "движок-страницы-match-lol-v6--no-game-stats",
+          "name": "No Game Stats",
+          "snippet": "const NoGameStats = () => (\n  <MatchLolPage\n    match={odd({ blank: true })}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const NoGameStats = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={odd({ blank: true })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `odd` could not be resolved statically."
+        },
+        "движок-страницы-match-lol-v6--hidden-stats": {
+          "id": "движок-страницы-match-lol-v6--hidden-stats",
+          "name": "Hidden Stats",
+          "snippet": "const HiddenStats = () => (\n  <MatchLolPage\n    match={odd({ hidden: true })}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const HiddenStats = () => (\n  <MatchLolPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={odd({ hidden: true })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `odd` could not be resolved statically."
         }
       }
     }

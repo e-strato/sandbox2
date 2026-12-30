@@ -107,6 +107,32 @@
             " />;"
           ],
           "description": "Телефон (442): по одному игроку, позиции — вкладками"
+        },
+        "движок-турнир-участники-roster-v5--academy": {
+          "id": "движок-турнир-участники-roster-v5--academy",
+          "name": "Academy",
+          "snippet": "const Academy = () => <Roster tour=\"ti\" />;",
+          "template": [
+            "const Academy = () => <Roster",
+            {
+              "kind": "attr",
+              "arg": "tour",
+              "text": " tour=\"ti\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tour"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Академия под логотипом основной команды (469): «(Акад.)» перед названием. Имя прежнее: по нему таблица находит состав"
         }
       }
     }

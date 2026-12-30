@@ -1,0 +1,166 @@
+{
+  "components": {
+    "движок-команда-сейчас-на-турнире-teamnow-v1": {
+      "id": "движок-команда-сейчас-на-турнире-teamnow-v1",
+      "name": "TeamNow",
+      "path": "./src/engine/team/TeamNow/v1/TeamNow.stories.tsx",
+      "import": "import { EntityHrefProvider } from '@/atoms/EntityTag';\nimport { TeamNow } from './TeamNow';\nimport { teamProfile } from '../../profile';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-команда-сейчас-на-турнире-teamnow-v1--playing": {
+          "id": "движок-команда-сейчас-на-турнире-teamnow-v1--playing",
+          "name": "Playing",
+          "snippet": "const Playing = (a) => <EntityHrefProvider value={(kind, id) => (kind === 'tour' ? '#' + id : undefined)}><TeamNow {...a} /></EntityHrefProvider>;",
+          "template": [
+            "const Playing = (a) => <EntityHrefProvider value={(kind, id) => (kind === 'tour' ? '#' + id : undefined)}><TeamNow {...a} /></EntityHrefProvider>;"
+          ],
+          "description": "Страница турнира есть — строка ведёт на неё"
+        },
+        "движок-команда-сейчас-на-турнире-teamnow-v1--no-tournament-page": {
+          "id": "движок-команда-сейчас-на-турнире-teamnow-v1--no-tournament-page",
+          "name": "No Tournament Page",
+          "snippet": "const NoTournamentPage = () => <TeamNow t={teamProfile('faze-clan')} />;",
+          "template": [
+            "const NoTournamentPage = () => <TeamNow",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('faze-clan')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Страницы турнира нет — без ссылки"
+        },
+        "движок-команда-сейчас-на-турнире-teamnow-v1--two-tournaments": {
+          "id": "движок-команда-сейчас-на-турнире-teamnow-v1--two-tournaments",
+          "name": "Two Tournaments",
+          "snippet": "const TwoTournaments = () => (\n  <TeamNow t={{ ...spirit, tours: [...spirit.tours, { id: 'x', name: 'Universe Cup · Season 7', stage: 'Группа B', dates: '20.08–28.08' }] }} />\n);",
+          "template": [
+            "const TwoTournaments = () => (\n  <TeamNow",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, tours: [...spirit.tours, { id: 'x', name: 'Universe Cup · Season 7', stage: 'Группа B', dates: '20.08–28.08' }] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-сейчас-на-турнире-teamnow-v1--eliminated": {
+          "id": "движок-команда-сейчас-на-турнире-teamnow-v1--eliminated",
+          "name": "Eliminated",
+          "snippet": "const Eliminated = () => (\n  <TeamNow t={{ ...spirit, tours: [{ ...spirit.tours[0], out: true }] }} />\n);",
+          "template": [
+            "const Eliminated = () => (\n  <TeamNow",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, tours: [{ ...spirit.tours[0], out: true }] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Команда выбыла — это уже не «сейчас»",
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-сейчас-на-турнире-teamnow-v1--no-tournament": {
+          "id": "движок-команда-сейчас-на-турнире-teamnow-v1--no-tournament",
+          "name": "No Tournament",
+          "snippet": "const NoTournament = () => <TeamNow t={{ ...spirit, tours: [] }} />;",
+          "template": [
+            "const NoTournament = () => <TeamNow",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, tours: [] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-сейчас-на-турнире-teamnow-v1--failed": {
+          "id": "движок-команда-сейчас-на-турнире-teamnow-v1--failed",
+          "name": "Failed",
+          "snippet": "const Failed = () => (\n  <TeamNow t={teamProfile('team-spirit')} failed onRetry={fn()} />\n);",
+          "template": [
+            "const Failed = () => (\n  <TeamNow",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "failed",
+              "text": " failed",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "failed",
+                "onRetry"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

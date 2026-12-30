@@ -70,6 +70,25 @@
               }
             ]
           },
+          "hidden": {
+            "name": "hidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Источник скрыл данные: чем кончилась карта, по ответам не видно — все ждут (475)",
+            "defaultValue": null,
+            "parent": {
+              "name": "EnginePredictionsProps",
+              "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/Predictions/v11/EnginePredictions.tsx"
+              }
+            ]
+          },
           "questions": {
             "name": "questions",
             "required": false,
@@ -273,6 +292,19 @@
         "between": {
           "name": "between",
           "description": "Перерыв между картами: открыт только вопрос о серии",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "hidden": {
+          "name": "hidden",
+          "description": "Источник скрыл данные: чем кончилась карта, по ответам не видно — все ждут (475)",
           "type": {
             "required": false,
             "name": "boolean"

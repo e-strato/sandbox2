@@ -4,7 +4,7 @@
       "id": "движок-страницы-расписание-v19",
       "name": "Demo",
       "path": "./src/engine/pages/Schedule/v19/SchedulePage.stories.tsx",
-      "import": "import { SchedulePageV11 } from './SchedulePage';\nimport { SchedulePageV11Site } from './SchedulePageSite';",
+      "import": "import { SchedulePageV11, tabOf } from './SchedulePage';\nimport { SchedulePageV11Site } from './SchedulePageSite';",
       "stories": {
         "движок-страницы-расписание-v19--порасписанию": {
           "id": "движок-страницы-расписание-v19--порасписанию",
@@ -249,29 +249,103 @@
         },
         "движок-страницы-расписание-v19--pinned": {
           "id": "движок-страницы-расписание-v19--pinned",
-          "name": "Pin moves the match to the top",
+          "name": "Pinned matches: a tab of their own",
           "snippet": "const Pinned = () => <SchedulePageV11Site />;",
           "template": [
             "const Pinned = () => <SchedulePageV11Site />;"
-          ],
-          "description": "Закрепили второй матч — он встал первым; открепили — вернулся"
+          ]
         },
         "движок-страницы-расписание-v19--no-tournament": {
           "id": "движок-страницы-расписание-v19--no-tournament",
           "name": "Matches without a tournament",
-          "snippet": "const NoTournament = () => (\n  <Demo\n    fixture=\"scheduled\"\n    edit={(v) => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s, i) => ({ ...s,\n      tournament: i % 2 || !s.tournament.known ? { known: false } : { known: true, value: { ...s.tournament.value, name: 'Турнир не указан' } } })) })}\n  />\n);",
+          "snippet": "const NoTournament = () => <Demo fixture=\"scheduled\" edit={nameless(true)} />;",
           "template": [
-            "const NoTournament = () => (\n  <Demo",
+            "const NoTournament = () => <Demo",
             {
               "kind": "attr",
               "arg": "fixture",
-              "text": "\n    fixture=\"scheduled\"",
+              "text": " fixture=\"scheduled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "edit",
+              "text": " edit={nameless(true)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "edit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `nameless` could not be resolved statically."
+        },
+        "движок-страницы-расписание-v19--only-no-tournament": {
+          "id": "движок-страницы-расписание-v19--only-no-tournament",
+          "name": "No tournaments at all — nothing to pick",
+          "snippet": "const OnlyNoTournament = () => (\n  <Demo fixture=\"scheduled\" edit={nameless(false)} />\n);",
+          "template": [
+            "const OnlyNoTournament = () => (\n  <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": " fixture=\"scheduled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "edit",
+              "text": " edit={nameless(false)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "edit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `nameless` could not be resolved statically."
+        },
+        "движок-страницы-расписание-v19--done-tab": {
+          "id": "движок-страницы-расписание-v19--done-tab",
+          "name": "Results: smooth scroll, same banner",
+          "snippet": "const DoneTab = () => <SchedulePageV11Site />;",
+          "template": [
+            "const DoneTab = () => <SchedulePageV11Site />;"
+          ],
+          "description": "Баннер от вкладки не меняется; «Итоги» — без числа, нажали — плавно до списка, внизу — где остальные (480)"
+        },
+        "движок-страницы-расписание-v19--old-results": {
+          "id": "движок-страницы-расписание-v19--old-results",
+          "name": "Results older than three days",
+          "snippet": "const OldResults = () => (\n  <Demo\n    fixture=\"finished\"\n    edit={(v: ScheduleView): ScheduleView => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s) => ({ ...s, start: { known: true, value: new Date(Date.parse(v.now) - 5 * 864e5).toISOString() } })) })}\n  />\n);",
+          "template": [
+            "const OldResults = () => (\n  <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": "\n    fixture=\"finished\"",
               "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "edit",
-              "text": "\n    edit={(v) => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s, i) => ({ ...s,\n      tournament: i % 2 || !s.tournament.known ? { known: false } : { known: true, value: { ...s.tournament.value, name: 'Турнир не указан' } } })) })}",
+              "text": "\n    edit={(v: ScheduleView): ScheduleView => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s) => ({ ...s, start: { known: true, value: new Date(Date.parse(v.now) - 5 * 864e5).toISOString() } })) })}",
               "space": "\n    "
             },
             {
@@ -287,7 +361,79 @@
             },
             "\n  />\n);"
           ],
-          "description": "Турнир не назван или его нет совсем — один пункт «Другие», показывает и те и другие (456)"
+          "description": "Все итоги старше трёх дней — список пустой, ссылка на месте"
+        },
+        "движок-страницы-расписание-v19--old-picked": {
+          "id": "движок-страницы-расписание-v19--old-picked",
+          "name": "Picked tournament with old results only",
+          "snippet": "const OldPicked = () => (\n  <Demo\n    fixture=\"finished\"\n    edit={(v: ScheduleView): ScheduleView => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s) => ({ ...s, start: { known: true, value: new Date(Date.parse(v.now) - 5 * 864e5).toISOString() } })) })}\n    picked\n  />\n);",
+          "template": [
+            "const OldPicked = () => (\n  <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": "\n    fixture=\"finished\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "edit",
+              "text": "\n    edit={(v: ScheduleView): ScheduleView => (v.kind !== 'ready' ? v : { ...v, series: v.series.map((s) => ({ ...s, start: { known: true, value: new Date(Date.parse(v.now) - 5 * 864e5).toISOString() } })) })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "picked",
+              "text": "\n    picked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "edit",
+                "picked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Турнир выбран по ссылке, а его итоги старше трёх дней — кнопка на месте, выбор можно снять"
+        },
+        "движок-страницы-расписание-v19--pick-keeps-order": {
+          "id": "движок-страницы-расписание-v19--pick-keeps-order",
+          "name": "Picking a tournament keeps the order",
+          "snippet": "const PickKeepsOrder = () => (\n  <Demo\n    fixture=\"finished\"\n    edit={(v: ScheduleView): ScheduleView => { if (v.kind !== 'ready') return v\n      const a = v.series.find((s) => tabOf(s) === 'done') ?? v.series[0], one = (k: string, i: number, days: number) => ({ ...a, id: `lab:${k}${i}`, start: { known: true as const, value: new Date(Date.parse(v.now) - days * 864e5).toISOString() }, tournament: { known: true as const, value: { id: 'lab:' + k, name: k, tier: 1 as const, logo: null } } })\n      return { ...v, series: [...[0, 1, 2].map((i) => one('Alpha Cup', i, 0)), one('Beta Cup', 0, 0), ...[1, 2, 3, 4, 5, 6].map((i) => one('Beta Cup', i, 5))] } }}\n  />\n);",
+          "template": [
+            "const PickKeepsOrder = () => (\n  <Demo",
+            {
+              "kind": "attr",
+              "arg": "fixture",
+              "text": "\n    fixture=\"finished\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "edit",
+              "text": "\n    edit={(v: ScheduleView): ScheduleView => { if (v.kind !== 'ready') return v\n      const a = v.series.find((s) => tabOf(s) === 'done') ?? v.series[0], one = (k: string, i: number, days: number) => ({ ...a, id: `lab:${k}${i}`, start: { known: true as const, value: new Date(Date.parse(v.now) - days * 864e5).toISOString() }, tournament: { known: true as const, value: { id: 'lab:' + k, name: k, tier: 1 as const, logo: null } } })\n      return { ...v, series: [...[0, 1, 2].map((i) => one('Alpha Cup', i, 0)), one('Beta Cup', 0, 0), ...[1, 2, 3, 4, 5, 6].map((i) => one('Beta Cup', i, 5))] } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fixture",
+                "edit"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

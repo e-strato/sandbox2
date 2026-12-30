@@ -1,0 +1,175 @@
+{
+  "components": {
+    "движок-команда-обложка-teamcover-v2": {
+      "id": "движок-команда-обложка-teamcover-v2",
+      "name": "TeamCover",
+      "path": "./src/engine/team/TeamCover/v2/TeamCover.stories.tsx",
+      "import": "import { TeamCover } from './TeamCover';\nimport { teamProfile } from '../../profile';",
+      "stories": {
+        "движок-команда-обложка-teamcover-v2--playing": {
+          "id": "движок-команда-обложка-teamcover-v2--playing",
+          "name": "Playing",
+          "snippet": "const Playing = () => <TeamCover t={teamProfile('team-spirit')} />;",
+          "template": [
+            "const Playing = () => <TeamCover",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-команда-обложка-teamcover-v2--cs-2": {
+          "id": "движок-команда-обложка-teamcover-v2--cs-2",
+          "name": "CS2",
+          "snippet": "const Cs2 = () => <TeamCover t={teamProfile('faze-clan')} />;",
+          "template": [
+            "const Cs2 = () => <TeamCover",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('faze-clan')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-команда-обложка-teamcover-v2--eliminated": {
+          "id": "движок-команда-обложка-teamcover-v2--eliminated",
+          "name": "Eliminated",
+          "snippet": "const Eliminated = () => (\n  <TeamCover t={{ ...spirit, tours: [{ ...spirit.tours[0], stage: 'Раунд на вылет', out: true }] }} />\n);",
+          "template": [
+            "const Eliminated = () => (\n  <TeamCover",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, tours: [{ ...spirit.tours[0], stage: 'Раунд на вылет', out: true }] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-обложка-teamcover-v2--no-tournament": {
+          "id": "движок-команда-обложка-teamcover-v2--no-tournament",
+          "name": "No Tournament",
+          "snippet": "const NoTournament = () => (\n  <TeamCover t={{ ...spirit, tours: [] }} toursHref=\"#tours\" />\n);",
+          "template": [
+            "const NoTournament = () => (\n  <TeamCover",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, tours: [] }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "toursHref",
+              "text": " toursHref=\"#tours\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "toursHref"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Турнира нет — возврат в список турниров",
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-обложка-teamcover-v2--long-name": {
+          "id": "движок-команда-обложка-teamcover-v2--long-name",
+          "name": "Long Name",
+          "snippet": "const LongName = () => (\n  <TeamCover t={{ ...spirit, name: 'Northern Owls International Development' }} />\n);",
+          "template": [
+            "const LongName = () => (\n  <TeamCover",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, name: 'Northern Owls International Development' }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-обложка-teamcover-v2--phone": {
+          "id": "движок-команда-обложка-teamcover-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <TeamCover t={teamProfile('team-spirit')} />;",
+          "template": [
+            "const Phone = () => <TeamCover",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "482: телефон — плашки под логотипом, этап виден целиком"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

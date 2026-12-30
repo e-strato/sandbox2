@@ -1,0 +1,1 @@
+import{G as i}from"./maps-DxJ7u-w0.js";const p={8957527957:i[8957527957].picks_bans.map(a=>({hero:a.hero_id,pick:a.is_pick,team:a.team}))};export{p as D};

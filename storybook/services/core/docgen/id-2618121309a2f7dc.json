@@ -1,0 +1,99 @@
+{
+  "components": {
+    "движок-матч-live-map-v1": {
+      "id": "движок-матч-live-map-v1",
+      "path": "./src/engine/match/LiveMap/v1/LiveMap.stories.tsx",
+      "name": "LiveMap",
+      "description": "Идущая карта во вкладке шапки матча (484, лаба match-status-strip v9): идёт — «Live», данные отстали — «Lag», данных нет — «Down». До 860 и на 1200–1232 слова нет, только точка.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LiveMap",
+        "exportName": "LiveMap",
+        "filePath": "src/engine/match/LiveMap/v1/LiveMap.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveMapProps",
+              "fileName": "src/engine/match/LiveMap/v1/LiveMap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/LiveMap/v1/LiveMap.tsx"
+              }
+            ]
+          },
+          "hold": {
+            "name": "hold",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"delay\" | \"nodata\"",
+              "value": [
+                {
+                  "value": "\"delay\""
+                },
+                {
+                  "value": "\"nodata\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveMapProps",
+              "fileName": "src/engine/match/LiveMap/v1/LiveMap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/LiveMap/v1/LiveMap.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hold": {
+          "name": "hold",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"delay\" | \"nodata\"",
+            "name": "enum",
+            "value": [
+              "delay",
+              "nodata"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"delay\" | \"nodata\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

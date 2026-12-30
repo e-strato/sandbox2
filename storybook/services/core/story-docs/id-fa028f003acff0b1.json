@@ -722,6 +722,40 @@
           ],
           "warning": "Incomplete snippet: `...snap('cancelled')` could not be resolved statically."
         },
+        "движок-страницы-матч-v44--pack-finished": {
+          "id": "движок-страницы-матч-v44--pack-finished",
+          "name": "GoatScout · завершён",
+          "snippet": "const PackFinished = () => (\n  <MatchPage matchesHref=\"#matches\" onMapChange={fn()} />\n);",
+          "template": [
+            "const PackFinished = () => (\n  <MatchPage",
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": " matchesHref=\"#matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": " onMapChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "476: серия кончилась, графиков карт нет — нет и чужого MVP; пустых вкладок нет",
+          "warning": "Incomplete snippet: `...snap('finished')` could not be resolved statically."
+        },
         "движок-страницы-матч-v44--postponed-no-date": {
           "id": "движок-страницы-матч-v44--postponed-no-date",
           "name": "GoatScout · перенесён без даты",

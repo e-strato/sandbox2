@@ -1,0 +1,140 @@
+{
+  "components": {
+    "ядро-атомы-академия-academytag-v1": {
+      "id": "ядро-атомы-академия-academytag-v1",
+      "name": "AcademyTag",
+      "path": "./src/atoms/AcademyTag/v1/AcademyTag.stories.tsx",
+      "import": "import { AcademyName, AcademyTag } from './AcademyTag';\nimport { EntityTag } from '@/atoms/EntityTag';",
+      "stories": {
+        "ядро-атомы-академия-academytag-v1--short": {
+          "id": "ядро-атомы-академия-academytag-v1--short",
+          "name": "Short",
+          "snippet": "const Short = () => <AcademyTag id=\"the-mongolz\" />;",
+          "template": [
+            "const Short = () => <AcademyTag",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"the-mongolz\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-академия-academytag-v1--big": {
+          "id": "ядро-атомы-академия-academytag-v1--big",
+          "name": "Big",
+          "snippet": "const Big = () => <AcademyTag id=\"the-mongolz\" big />;",
+          "template": [
+            "const Big = () => <AcademyTag",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"the-mongolz\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "big",
+              "text": " big",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "big"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ядро-атомы-академия-academytag-v1--in-team-tag": {
+          "id": "ядро-атомы-академия-academytag-v1--in-team-tag",
+          "name": "In Team Tag",
+          "snippet": "const InTeamTag = () => <div style={{ display: 'grid', gap: 'var(--space-8)', justifyItems: 'start' }}>{(['xs', 's', 'm', 'l', 'xl'] as const).map((x) => <EntityTag key={x} kind=\"team\" id=\"the-mongolz\" size={x} />)}</div>;",
+          "template": [
+            "const InTeamTag = () => <div style={{ display: 'grid', gap: 'var(--space-8)', justifyItems: 'start' }}>{(['xs', 's', 'm', 'l', 'xl'] as const).map((x) => <EntityTag key={x} kind=\"team\" id=\"the-mongolz\" size={x} />)}</div>;"
+          ]
+        },
+        "ядро-атомы-академия-academytag-v1--in-team-tag-phone": {
+          "id": "ядро-атомы-академия-academytag-v1--in-team-tag-phone",
+          "name": "In Team Tag Phone",
+          "snippet": "const InTeamTagPhone = () => <div style={{ display: 'grid', gap: 'var(--space-8)', justifyItems: 'start' }}>{(['xs', 's', 'm', 'l', 'xl'] as const).map((x) => <EntityTag key={x} kind=\"team\" id=\"the-mongolz\" size={x} />)}</div>;",
+          "template": [
+            "const InTeamTagPhone = () => <div style={{ display: 'grid', gap: 'var(--space-8)', justifyItems: 'start' }}>{(['xs', 's', 'm', 'l', 'xl'] as const).map((x) => <EntityTag key={x} kind=\"team\" id=\"the-mongolz\" size={x} />)}</div>;"
+          ]
+        },
+        "ядро-атомы-академия-academytag-v1--name-says-academy": {
+          "id": "ядро-атомы-академия-academytag-v1--name-says-academy",
+          "name": "Name Says Academy",
+          "snippet": "const NameSaysAcademy = () => <EntityTag kind=\"team\" id=\"the-mongolz\" size=\"xl\" />;",
+          "template": [
+            "const NameSaysAcademy = () => <EntityTag kind=\"team\" id=\"the-mongolz\" size=\"xl\" />;"
+          ],
+          "description": "«Academy» уже в имени — слово не повторяется"
+        },
+        "ядро-атомы-академия-academytag-v1--long-name": {
+          "id": "ядро-атомы-академия-academytag-v1--long-name",
+          "name": "Long Name",
+          "snippet": "const LongName = () => <div style={{ width: 200 }}><EntityTag kind=\"team\" id=\"the-mongolz\" /></div>;",
+          "template": [
+            "const LongName = () => <div style={{ width: 200 }}><EntityTag kind=\"team\" id=\"the-mongolz\" /></div>;"
+          ],
+          "description": "Места мало — обрезается название, пометка остаётся"
+        },
+        "ядро-атомы-академия-academytag-v1--own-logo": {
+          "id": "ядро-атомы-академия-academytag-v1--own-logo",
+          "name": "Own Logo",
+          "snippet": "const OwnLogo = () => <EntityTag kind=\"team\" id=\"the-mongolz\" href=\"#team\" />;",
+          "template": [
+            "const OwnLogo = () => <EntityTag kind=\"team\" id=\"the-mongolz\" href=\"#team\" />;"
+          ],
+          "description": "Свой логотип есть — признака в данных нет, название обычное, даже если в нём есть «Academy»"
+        },
+        "ядро-атомы-академия-academytag-v1--no-logo": {
+          "id": "ядро-атомы-академия-academytag-v1--no-logo",
+          "name": "No Logo",
+          "snippet": "const NoLogo = () => <EntityTag kind=\"team\" id=\"the-mongolz\" href=\"#team\" />;",
+          "template": [
+            "const NoLogo = () => <EntityTag kind=\"team\" id=\"the-mongolz\" href=\"#team\" />;"
+          ],
+          "description": "Признак есть, а логотипа нет — чужого знака на экране нет, пометка не нужна"
+        },
+        "ядро-атомы-академия-academytag-v1--name-line": {
+          "id": "ядро-атомы-академия-academytag-v1--name-line",
+          "name": "Name Line",
+          "snippet": "const NameLine = () => <div style={{ display: 'grid', width: 200 }}><AcademyName id=\"the-mongolz\" name=\"Northern Owls International Development\" /></div>;",
+          "template": [
+            "const NameLine = () => <div style={{ display: 'grid', width: 200 }}><AcademyName id=\"the-mongolz\" name=\"Northern Owls International Development\" /></div>;"
+          ],
+          "description": "Название без логотипа рядом (драфт, «В этой серии», ветка вето): места мало — многоточие у названия, пометка целая"
+        },
+        "ядро-атомы-академия-academytag-v1--in-phrase": {
+          "id": "ядро-атомы-академия-academytag-v1--in-phrase",
+          "name": "In Phrase",
+          "snippet": "const InPhrase = () => <p>{academyText('the-mongolz', 'MOUZ NXT')} — <AcademyName id=\"faze-clan\" name=\"FaZe Clan\" /></p>;",
+          "template": [
+            "const InPhrase = () => <p>{academyText('the-mongolz', 'MOUZ NXT')} — <AcademyName id=\"faze-clan\" name=\"FaZe Clan\" /></p>;"
+          ],
+          "description": "Внутри готовой фразы — словом; обычная команда — без обёртки и без пометки"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

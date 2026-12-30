@@ -111,6 +111,40 @@
             "\n  />\n);"
           ],
           "warning": "Incomplete snippet: `...base`, `base`, `team` could not be resolved statically."
+        },
+        "движок-матч-карта-nomapdata-v1--hidden": {
+          "id": "движок-матч-карта-nomapdata-v1--hidden",
+          "name": "Hidden",
+          "snippet": "const Hidden = () => <NoMapData s={{ ...played, hidden: true }} n={1} />;",
+          "template": [
+            "const Hidden = () => <NoMapData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": " s={{ ...played, hidden: true }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "n",
+              "text": " n={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "n"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Источник закрыл показ (475): глаз и причина; победителя не называем, даже если он пришёл",
+          "warning": "Incomplete snippet: `...played`, `played` could not be resolved statically."
         }
       }
     }

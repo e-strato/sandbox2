@@ -4,7 +4,7 @@
       "id": "движок-страницы-match-cs2-v89",
       "name": "MatchCsPage",
       "path": "./src/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx",
-      "import": "import { MatchCsPage } from './MatchCsPage';\nimport { csExample } from '@/data/fixtures/cs2-match';\nimport { fn } from 'storybook/test';",
+      "import": "import { Button } from '@/atoms/Button';\nimport { MatchCsPage } from './MatchCsPage';\nimport { csExample } from '@/data/fixtures/cs2-match';\nimport { fn } from 'storybook/test';",
       "stories": {
         "движок-страницы-match-cs2-v89--live": {
           "id": "движок-страницы-match-cs2-v89--live",
@@ -140,7 +140,7 @@
           "name": "Pistol Round",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (28:30)\n> 28 | export const PistolRound: S = at('pistol')\n     |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (30:30)\n> 30 | export const PistolRound: S = at('pistol')\n     |                               ^"
           }
         },
         "движок-страницы-match-cs2-v89--halftime": {
@@ -148,7 +148,7 @@
           "name": "Halftime",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (29:27)\n> 29 | export const Halftime: S = at('half')\n     |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (31:27)\n> 31 | export const Halftime: S = at('half')\n     |                            ^"
           }
         },
         "движок-страницы-match-cs2-v89--tactical-pause": {
@@ -156,7 +156,7 @@
           "name": "Tactical Pause",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (30:32)\n> 30 | export const TacticalPause: S = at('tactical')\n     |                                 ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (32:32)\n> 32 | export const TacticalPause: S = at('tactical')\n     |                                 ^"
           }
         },
         "движок-страницы-match-cs2-v89--overtime": {
@@ -164,7 +164,7 @@
           "name": "Overtime",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (31:27)\n> 31 | export const Overtime: S = at('ot')\n     |                            ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (33:27)\n> 33 | export const Overtime: S = at('ot')\n     |                            ^"
           }
         },
         "движок-страницы-match-cs2-v89--offline": {
@@ -172,7 +172,7 @@
           "name": "Offline",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (32:26)\n> 32 | export const Offline: S = at('offline')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (34:26)\n> 34 | export const Offline: S = at('offline')\n     |                           ^"
           }
         },
         "движок-страницы-match-cs2-v89--between-maps": {
@@ -180,7 +180,7 @@
           "name": "Between Maps",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (33:30)\n> 33 | export const BetweenMaps: S = at('between')\n     |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (35:30)\n> 35 | export const BetweenMaps: S = at('between')\n     |                               ^"
           }
         },
         "движок-страницы-match-cs2-v89--finished": {
@@ -228,7 +228,7 @@
           "name": "Finished In Two",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (35:32)\n> 35 | export const FinishedInTwo: S = at('fin20')\n     |                                 ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (37:32)\n> 37 | export const FinishedInTwo: S = at('fin20')\n     |                                 ^"
           }
         },
         "движок-страницы-match-cs2-v89--overview": {
@@ -282,7 +282,7 @@
           "name": "Before Match",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (37:30)\n> 37 | export const BeforeMatch: S = at('pre')\n     |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (39:30)\n> 39 | export const BeforeMatch: S = at('pre')\n     |                               ^"
           }
         },
         "движок-страницы-match-cs2-v89--start-delay": {
@@ -290,7 +290,7 @@
           "name": "Start Delay",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (38:29)\n> 38 | export const StartDelay: S = at('delay')\n     |                              ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (40:29)\n> 40 | export const StartDelay: S = at('delay')\n     |                              ^"
           }
         },
         "движок-страницы-match-cs2-v89--postponed": {
@@ -298,7 +298,7 @@
           "name": "Postponed",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (39:28)\n> 39 | export const Postponed: S = at('postponed')\n     |                             ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (41:28)\n> 41 | export const Postponed: S = at('postponed')\n     |                             ^"
           }
         },
         "движок-страницы-match-cs2-v89--cancelled": {
@@ -306,7 +306,7 @@
           "name": "Cancelled",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (40:28)\n> 40 | export const Cancelled: S = at('cancel')\n     |                             ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (42:28)\n> 42 | export const Cancelled: S = at('cancel')\n     |                             ^"
           }
         },
         "движок-страницы-match-cs2-v89--veto-bo-3": {
@@ -314,7 +314,7 @@
           "name": "Veto Bo 3",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (41:26)\n> 41 | export const VetoBo3: S = at('veto')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (43:26)\n> 43 | export const VetoBo3: S = at('veto')\n     |                           ^"
           }
         },
         "движок-страницы-match-cs2-v89--veto-bo-1": {
@@ -322,7 +322,7 @@
           "name": "Veto Bo 1",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (42:26)\n> 42 | export const VetoBo1: S = at('veto1')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (44:26)\n> 44 | export const VetoBo1: S = at('veto1')\n     |                           ^"
           }
         },
         "движок-страницы-match-cs2-v89--veto-bo-5": {
@@ -330,7 +330,7 @@
           "name": "Veto Bo 5",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (43:26)\n> 43 | export const VetoBo5: S = at('veto5')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (45:26)\n> 45 | export const VetoBo5: S = at('veto5')\n     |                           ^"
           }
         },
         "движок-страницы-match-cs2-v89--maps-selected": {
@@ -338,7 +338,7 @@
           "name": "Maps Selected",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (44:31)\n> 44 | export const MapsSelected: S = at('intro')\n     |                                ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (46:31)\n> 46 | export const MapsSelected: S = at('intro')\n     |                                ^"
           }
         },
         "движок-страницы-match-cs2-v89--waiting-start": {
@@ -346,7 +346,7 @@
           "name": "Waiting Start",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (45:31)\n> 45 | export const WaitingStart: S = at('waiting')\n     |                                ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (47:31)\n> 47 | export const WaitingStart: S = at('waiting')\n     |                                ^"
           }
         },
         "движок-страницы-match-cs2-v89--replacement": {
@@ -354,7 +354,7 @@
           "name": "Replacement",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (46:30)\n> 46 | export const Replacement: S = at('subMatch')\n     |                               ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (48:30)\n> 48 | export const Replacement: S = at('subMatch')\n     |                               ^"
           }
         },
         "движок-страницы-match-cs2-v89--stand-in": {
@@ -362,7 +362,7 @@
           "name": "Stand In",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (47:26)\n> 47 | export const StandIn: S = at('subTour')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (49:26)\n> 49 | export const StandIn: S = at('subTour')\n     |                           ^"
           }
         },
         "движок-страницы-match-cs2-v89--forfeit": {
@@ -411,7 +411,7 @@
           "name": "Delayed",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (50:26)\n> 50 | export const Delayed: S = at('stale')\n     |                           ^"
+            "message": "Expected story to be csf factory, function or an object expression\nsrc/engine/pages/MatchCs/v89/MatchCsPage.stories.tsx: (52:26)\n> 52 | export const Delayed: S = at('stale')\n     |                           ^"
           }
         },
         "движок-страницы-match-cs2-v89--phone": {
@@ -533,6 +533,105 @@
             "\n  />\n);"
           ],
           "warning": "Incomplete snippet: `lost` could not be resolved statically."
+        },
+        "движок-страницы-match-cs2-v89--no-map-stats": {
+          "id": "движок-страницы-match-cs2-v89--no-map-stats",
+          "name": "No Map Stats",
+          "snippet": "const NoMapStats = () => (\n  <MatchCsPage\n    match={onTwo({ blank: true })}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const NoMapStats = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={onTwo({ blank: true })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `onTwo` could not be resolved statically."
+        },
+        "движок-страницы-match-cs2-v89--hidden-stats": {
+          "id": "движок-страницы-match-cs2-v89--hidden-stats",
+          "name": "Hidden Stats",
+          "snippet": "const HiddenStats = () => (\n  <MatchCsPage\n    match={onTwo({ hidden: true })}\n    matchesHref=\"#matches\"\n    onMapChange={fn()}\n  />\n);",
+          "template": [
+            "const HiddenStats = () => (\n  <MatchCsPage",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={onTwo({ hidden: true })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "matchesHref",
+              "text": "\n    matchesHref=\"#matches\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMapChange",
+              "text": "\n    onMapChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "matchesHref",
+                "onMapChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Источник закрыл показ: счёта, раундов и победителей карт нет нигде",
+          "warning": "Incomplete snippet: `onTwo` could not be resolved statically."
+        },
+        "движок-страницы-match-cs2-v89--postponed-and-back": {
+          "id": "движок-страницы-match-cs2-v89--postponed-and-back",
+          "name": "Postponed And Back",
+          "snippet": "const PostponedAndBack = function Back(a) { const [off, setOff] = useState(false); return <><Button size=\"s\" onClick={() => setOff(!off)}>Toggle</Button><MatchCsPage {...a} match={csExample(off ? 'postponed' : 'live')} /></> };",
+          "template": [
+            "const PostponedAndBack = function Back(a) { const [off, setOff] = useState(false); return <><Button size=\"s\" onClick={() => setOff(!off)}>Toggle</Button><MatchCsPage {...a} match={csExample(off ? 'postponed' : 'live')} /></> };"
+          ],
+          "description": "Перенесли при открытой карте — «О серии», вернулись — та же карта"
+        },
+        "движок-страницы-match-cs2-v89--hidden-while-open": {
+          "id": "движок-страницы-match-cs2-v89--hidden-while-open",
+          "name": "Hidden While Open",
+          "snippet": "const HiddenWhileOpen = function Hide(a) { const [off, setOff] = useState(false), m = onTwo({ hidden: off }); return <><Button size=\"s\" onClick={() => setOff(true)}>Hide</Button><MatchCsPage {...a} match={off ? { ...m, feed: csExample('offline').feed } : m} /></> };",
+          "template": [
+            "const HiddenWhileOpen = function Hide(a) { const [off, setOff] = useState(false), m = onTwo({ hidden: off }); return <><Button size=\"s\" onClick={() => setOff(true)}>Hide</Button><MatchCsPage {...a} match={off ? { ...m, feed: csExample('offline').feed } : m} /></> };"
+          ],
+          "description": "Скрыли при открытом «Разборе»: панель уходит, в ответах вместо очков — «ждём», карта та же; связи нет — об этом говорит плашка"
         }
       }
     }

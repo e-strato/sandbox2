@@ -103,6 +103,74 @@
           ],
           "warning": "Incomplete snippet: `...lolExample('fin20')` could not be resolved statically."
         },
+        "движок-lol-overview-lolseriesstats-v2--last-map-only": {
+          "id": "движок-lol-overview-lolseriesstats-v2--last-map-only",
+          "name": "Last Map Only",
+          "snippet": "const LastMapOnly = () => (\n  <LolSeriesStats\n    match={{ ...F, info: null, games: F.games.slice(-1) }}\n    onGame={fn()}\n  />\n);",
+          "template": [
+            "const LastMapOnly = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": "\n    match={{ ...F, info: null, games: F.games.slice(-1) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": "\n    onGame={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "476: о первых картах известен только победитель, подробно — последняя",
+          "warning": "Incomplete snippet: `...F`, `F` could not be resolved statically."
+        },
+        "движок-lol-overview-lolseriesstats-v2--winners-only": {
+          "id": "движок-lol-overview-lolseriesstats-v2--winners-only",
+          "name": "Winners Only",
+          "snippet": "const WinnersOnly = () => (\n  <LolSeriesStats match={{ ...F, info: null, games: [] }} onGame={fn()} />\n);",
+          "template": [
+            "const WinnersOnly = () => (\n  <LolSeriesStats",
+            {
+              "kind": "attr",
+              "arg": "match",
+              "text": " match={{ ...F, info: null, games: [] }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGame",
+              "text": " onGame={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "match",
+                "onGame"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "476: известно только, кто взял карты",
+          "warning": "Incomplete snippet: `...F`, `F` could not be resolved statically."
+        },
         "движок-lol-overview-lolseriesstats-v2--no-player-stats": {
           "id": "движок-lol-overview-lolseriesstats-v2--no-player-stats",
           "name": "No Player Stats",

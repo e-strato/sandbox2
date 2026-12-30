@@ -257,6 +257,86 @@
             " />\n);"
           ],
           "warning": "Incomplete snippet: `...L.games[1]`, `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--offline-since": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--offline-since",
+          "name": "Offline Since",
+          "snippet": "const OfflineSince = () => (\n  <GoldGraph\n    game={L.games[1]}\n    teams={teamsOf(L.series)}\n    link={{ kind: 'nodata', age: 300, seen: '12:05' }}\n  />\n);",
+          "template": [
+            "const OfflineSince = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={L.games[1]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": "\n    link={{ kind: 'nodata', age: 300, seen: '12:05' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "link"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `L` could not be resolved statically."
+        },
+        "движок-lol-gold-graph-goldgraph-v2--offline-first-minute": {
+          "id": "движок-lol-gold-graph-goldgraph-v2--offline-first-minute",
+          "name": "Offline First Minute",
+          "snippet": "const OfflineFirstMinute = () => (\n  <GoldGraph\n    game={{ ...L.games[1], clock: 60, points: L.games[1].points!.filter((p) => p.clock <= 60), events: [] }}\n    teams={teamsOf(L.series)}\n    link={{ kind: 'nodata', age: 300, seen: '12:05' }}\n  />\n);",
+          "template": [
+            "const OfflineFirstMinute = () => (\n  <GoldGraph",
+            {
+              "kind": "attr",
+              "arg": "game",
+              "text": "\n    game={{ ...L.games[1], clock: 60, points: L.games[1].points!.filter((p) => p.clock <= 60), events: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": "\n    link={{ kind: 'nodata', age: 300, seen: '12:05' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "game",
+                "teams",
+                "link"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...L.games[1]`, `L` could not be resolved statically."
         }
       }
     }

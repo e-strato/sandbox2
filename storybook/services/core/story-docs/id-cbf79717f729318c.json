@@ -4,7 +4,7 @@
       "id": "движок-общие-шапка-сайта-siteheader-v16",
       "name": "SiteHeader",
       "path": "./src/engine/common/SiteHeader/v16/SiteHeader.stories.tsx",
-      "import": "import { SiteHeader } from './SiteHeader';",
+      "import": "import { Feedback } from '@/engine/common/Feedback';\nimport { SiteHeader } from './SiteHeader';",
       "stories": {
         "движок-общие-шапка-сайта-siteheader-v16--logged-in": {
           "id": "движок-общие-шапка-сайта-siteheader-v16--logged-in",
@@ -301,6 +301,39 @@
             " />;"
           ]
         },
+        "движок-общие-шапка-сайта-siteheader-v16--phone-menu-over-feedback": {
+          "id": "движок-общие-шапка-сайта-siteheader-v16--phone-menu-over-feedback",
+          "name": "Phone · menu closes feedback",
+          "snippet": "const PhoneMenuOverFeedback = () => <SiteHeader active=\"matches\" viewer=\"in\" />;",
+          "template": [
+            "const PhoneMenuOverFeedback = () => <SiteHeader",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"matches\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "viewer",
+              "text": " viewer=\"in\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "viewer"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "«Выйти» — отдельной кнопкой: меню остаётся, вместо настроек вход\n491: открыли «Меню» — форма «Отзыв» под ним закрылась, текст ждёт в черновике"
+        },
         "движок-общие-шапка-сайта-siteheader-v16--phone-logout": {
           "id": "движок-общие-шапка-сайта-siteheader-v16--phone-logout",
           "name": "Phone · log out",
@@ -331,8 +364,7 @@
               "space": " "
             },
             " />;"
-          ],
-          "description": "«Выйти» — отдельной кнопкой: меню остаётся, вместо настроек вход"
+          ]
         },
         "движок-общие-шапка-сайта-siteheader-v16--phone-avatar": {
           "id": "движок-общие-шапка-сайта-siteheader-v16--phone-avatar",

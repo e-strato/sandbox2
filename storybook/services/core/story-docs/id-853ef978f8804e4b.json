@@ -61,6 +61,23 @@
           "template": [
             "const Done = (a) => <MapTime {...a} style={{ left: 120, top: 32 }} />;"
           ]
+        },
+        "движок-матч-map-time-v1--no-data-since": {
+          "id": "движок-матч-map-time-v1--no-data-since",
+          "name": "No Data Since",
+          "snippet": "const NoDataSince = (a) => <MapTime {...a} style={{ left: 120, top: 32 }} />;",
+          "template": [
+            "const NoDataSince = (a) => <MapTime {...a} style={{ left: 120, top: 32 }} />;"
+          ],
+          "description": "475: связи нет — рядом время последних данных; под курсором его нет"
+        },
+        "движок-матч-map-time-v1--at-without-since": {
+          "id": "движок-матч-map-time-v1--at-without-since",
+          "name": "At Without Since",
+          "snippet": "const AtWithoutSince = (a) => <MapTime {...a} style={{ left: 120, top: 32 }} />;",
+          "template": [
+            "const AtWithoutSince = (a) => <MapTime {...a} style={{ left: 120, top: 32 }} />;"
+          ]
         }
       }
     }

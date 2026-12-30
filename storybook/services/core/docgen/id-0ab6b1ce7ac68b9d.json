@@ -1,0 +1,85 @@
+{
+  "components": {
+    "движок-команда-обложка-teamcover-v2": {
+      "id": "движок-команда-обложка-teamcover-v2",
+      "path": "./src/engine/team/TeamCover/v2/TeamCover.stories.tsx",
+      "name": "TeamCover",
+      "description": "Страница команды — обложка v2 (470): Dota 2, CS2 и LoL, над ней — возврат в турнир.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamCover",
+        "exportName": "TeamCover",
+        "filePath": "src/engine/team/TeamCover/v2/TeamCover.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamProfile"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamCoverProps",
+              "fileName": "src/engine/team/TeamCover/v2/TeamCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamCover/v2/TeamCover.tsx"
+              }
+            ]
+          },
+          "toursHref": {
+            "name": "toursHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamCoverProps",
+              "fileName": "src/engine/team/TeamCover/v2/TeamCover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamCover/v2/TeamCover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamProfile"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamProfile"
+            }
+          }
+        },
+        "toursHref": {
+          "name": "toursHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

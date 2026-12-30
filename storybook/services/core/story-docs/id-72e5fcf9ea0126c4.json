@@ -1,0 +1,230 @@
+{
+  "components": {
+    "движок-страницы-команда-v3": {
+      "id": "движок-страницы-команда-v3",
+      "name": "TeamPage",
+      "path": "./src/engine/pages/Team/v3/TeamPage.stories.tsx",
+      "import": "import { TeamPage } from './TeamPage';",
+      "stories": {
+        "движок-страницы-команда-v3--dota": {
+          "id": "движок-страницы-команда-v3--dota",
+          "name": "Dota",
+          "snippet": "const Dota = () => <TeamPage id=\"team-spirit\" />;",
+          "template": [
+            "const Dota = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Порядок блоков: турнир, состав, матчи"
+        },
+        "движок-страницы-команда-v3--cs-2": {
+          "id": "движок-страницы-команда-v3--cs-2",
+          "name": "CS2",
+          "snippet": "const Cs2 = () => <TeamPage id=\"faze-clan\" />;",
+          "template": [
+            "const Cs2 = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"faze-clan\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-команда-v3--lol": {
+          "id": "движок-страницы-команда-v3--lol",
+          "name": "LoL",
+          "snippet": "const Lol = () => <TeamPage id=\"g2-esports\" />;",
+          "template": [
+            "const Lol = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"g2-esports\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-команда-v3--only-roster": {
+          "id": "движок-страницы-команда-v3--only-roster",
+          "name": "Only Roster",
+          "snippet": "const OnlyRoster = () => <TeamPage id=\"the-mongolz\" />;",
+          "template": [
+            "const OnlyRoster = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"the-mongolz\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "О команде прислали только состав и идущую серию"
+        },
+        "движок-страницы-команда-v3--nothing-yet": {
+          "id": "движок-страницы-команда-v3--nothing-yet",
+          "name": "Nothing Yet",
+          "snippet": "const NothingYet = () => (\n  <TeamPage\n    id=\"team-spirit\"\n    data={{ ...spirit, tours: [], roster: [], series: [] }}\n  />\n);",
+          "template": [
+            "const NothingYet = () => (\n  <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"team-spirit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{ ...spirit, tours: [], roster: [], series: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-страницы-команда-v3--failed": {
+          "id": "движок-страницы-команда-v3--failed",
+          "name": "Failed",
+          "snippet": "const Failed = () => <TeamPage id=\"team-spirit\" failed />;",
+          "template": [
+            "const Failed = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "failed",
+              "text": " failed",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "failed"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-команда-v3--academy": {
+          "id": "движок-страницы-команда-v3--academy",
+          "name": "Academy",
+          "snippet": "const Academy = () => <TeamPage id=\"parivision\" />;",
+          "template": [
+            "const Academy = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"parivision\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-страницы-команда-v3--phone": {
+          "id": "движок-страницы-команда-v3--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <TeamPage id=\"team-spirit\" />;",
+          "template": [
+            "const Phone = () => <TeamPage",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": " id=\"team-spirit\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

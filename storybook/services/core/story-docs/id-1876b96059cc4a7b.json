@@ -1,0 +1,285 @@
+{
+  "components": {
+    "движок-команда-состав-teamroster-v2": {
+      "id": "движок-команда-состав-teamroster-v2",
+      "name": "TeamRoster",
+      "path": "./src/engine/team/TeamRoster/v2/TeamRoster.stories.tsx",
+      "import": "import { TeamRoster } from './TeamRoster';\nimport { teamProfile } from '../../profile';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-команда-состав-teamroster-v2--dota": {
+          "id": "движок-команда-состав-teamroster-v2--dota",
+          "name": "Dota",
+          "snippet": "const Dota = () => <TeamRoster t={teamProfile('team-spirit')} />;",
+          "template": [
+            "const Dota = () => <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-команда-состав-teamroster-v2--cs-2": {
+          "id": "движок-команда-состав-teamroster-v2--cs-2",
+          "name": "CS2",
+          "snippet": "const Cs2 = () => <TeamRoster t={teamProfile('faze-clan')} />;",
+          "template": [
+            "const Cs2 = () => <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('faze-clan')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Снайпер первым, звезда капитана у ника"
+        },
+        "движок-команда-состав-teamroster-v2--lol": {
+          "id": "движок-команда-состав-teamroster-v2--lol",
+          "name": "LoL",
+          "snippet": "const Lol = () => <TeamRoster t={teamProfile('g2-esports')} />;",
+          "template": [
+            "const Lol = () => <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('g2-esports')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-команда-состав-teamroster-v2--switch-to-table": {
+          "id": "движок-команда-состав-teamroster-v2--switch-to-table",
+          "name": "Switch To Table",
+          "snippet": "const SwitchToTable = () => <TeamRoster t={teamProfile('team-spirit')} />;",
+          "template": [
+            "const SwitchToTable = () => <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Карточки ↔ таблица: таблица своей высоты, пустоты под ней нет"
+        },
+        "движок-команда-состав-teamroster-v2--phone": {
+          "id": "движок-команда-состав-teamroster-v2--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <TeamRoster t={teamProfile('team-spirit')} />;",
+          "template": [
+            "const Phone = () => <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Телефон — сразу таблица, карточки по переключателю"
+        },
+        "движок-команда-состав-teamroster-v2--no-stats": {
+          "id": "движок-команда-состав-teamroster-v2--no-stats",
+          "name": "No Stats",
+          "snippet": "const NoStats = () => <TeamRoster t={teamProfile('the-mongolz')} />;",
+          "template": [
+            "const NoStats = () => <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('the-mongolz')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Источник прислал только состав — прочерки, чисел не выдумываем"
+        },
+        "движок-команда-состав-teamroster-v2--incomplete": {
+          "id": "движок-команда-состав-teamroster-v2--incomplete",
+          "name": "Incomplete",
+          "snippet": "const Incomplete = () => (\n  <TeamRoster t={{ ...spirit, roster: spirit.roster.slice(0, 3) }} />\n);",
+          "template": [
+            "const Incomplete = () => (\n  <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, roster: spirit.roster.slice(0, 3) }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-состав-teamroster-v2--not-confirmed": {
+          "id": "движок-команда-состав-teamroster-v2--not-confirmed",
+          "name": "Not Confirmed",
+          "snippet": "const NotConfirmed = () => <TeamRoster t={{ ...spirit, roster: [] }} />;",
+          "template": [
+            "const NotConfirmed = () => <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, roster: [] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-состав-teamroster-v2--long-nicks": {
+          "id": "движок-команда-состав-teamroster-v2--long-nicks",
+          "name": "Long Nicks",
+          "snippet": "const LongNicks = () => (\n  <TeamRoster t={{ ...teamProfile('faze-clan'), roster: teamProfile('faze-clan').roster.map((p) => ({ ...p, nick: 'BrokenBladeMaster_the_Great_2007' })) }} />\n);",
+          "template": [
+            "const LongNicks = () => (\n  <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...teamProfile('faze-clan'), roster: teamProfile('faze-clan').roster.map((p) => ({ ...p, nick: 'BrokenBladeMaster_the_Great_2007' })) }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Длинный ник: многоточие, звезда на месте",
+          "warning": "Incomplete snippet: `...teamProfile('faze-clan')` could not be resolved statically."
+        },
+        "движок-команда-состав-teamroster-v2--failed": {
+          "id": "движок-команда-состав-teamroster-v2--failed",
+          "name": "Failed",
+          "snippet": "const Failed = () => (\n  <TeamRoster t={teamProfile('team-spirit')} failed onRetry={fn()} />\n);",
+          "template": [
+            "const Failed = () => (\n  <TeamRoster",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "failed",
+              "text": " failed",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "failed",
+                "onRetry"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

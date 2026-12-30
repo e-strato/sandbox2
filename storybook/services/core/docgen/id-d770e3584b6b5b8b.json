@@ -1,0 +1,85 @@
+{
+  "components": {
+    "ядро-атомы-академия-academytag-v1": {
+      "id": "ядро-атомы-академия-academytag-v1",
+      "path": "./src/atoms/AcademyTag/v1/AcademyTag.stories.tsx",
+      "name": "AcademyTag",
+      "description": "Пометка «(Академия)» после названия: академия без своего логотипа стоит под логотипом основной команды. Ставит её сам EntityTag; в шапке матча и баннере — свои места. ‼️ Академии здесь — выдуманный пример",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AcademyTag",
+        "exportName": "AcademyTag",
+        "filePath": "src/atoms/AcademyTag/v1/AcademyTag.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string | number | null | undefined"
+            },
+            "description": "Команда — id как в базе",
+            "defaultValue": null,
+            "parent": {
+              "name": "AcademyTagProps",
+              "fileName": "src/atoms/AcademyTag/v1/AcademyTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AcademyTag/v1/AcademyTag.tsx"
+              }
+            ]
+          },
+          "big": {
+            "name": "big",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Крупное место (карточка, баннер, шапка матча) — слово целиком; иначе «Акад.»",
+            "defaultValue": null,
+            "parent": {
+              "name": "AcademyTagProps",
+              "fileName": "src/atoms/AcademyTag/v1/AcademyTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/atoms/AcademyTag/v1/AcademyTag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "Команда — id как в базе",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | null | undefined"
+            }
+          }
+        },
+        "big": {
+          "name": "big",
+          "description": "Крупное место (карточка, баннер, шапка матча) — слово целиком; иначе «Акад.»",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

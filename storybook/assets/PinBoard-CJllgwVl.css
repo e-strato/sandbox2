@@ -1,0 +1,1 @@
+.pin-board{display:grid;gap:var(--layout-widget-gap)}.pin-board>*{min-width:0;min-height:0}.pin-board__slot{display:grid;place-content:center;justify-items:center;gap:var(--space-12);border:1px dashed var(--w-white-16);border-radius:var(--radius-widget);color:var(--c-text-2);font:var(--type-body-2)}

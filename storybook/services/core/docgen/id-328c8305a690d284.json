@@ -4,7 +4,7 @@
       "id": "движок-cs2-roles-csrole-v1",
       "path": "./src/engine/cs2/CsRole/v1/CsRole.stories.tsx",
       "name": "CaptainMark",
-      "description": "Роли игроков CS2 (481): звезда у ника и знаки на картинке. В деле — LiveCard v13 «CS2 · roles» и CsTeams v2",
+      "description": "Роли игроков CS2 (481): звезда капитана у ника и на картинке, знак роли над игроком. В деле — LiveCard v13 «CS2 · roles» и CsTeams v2",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "CaptainMark",

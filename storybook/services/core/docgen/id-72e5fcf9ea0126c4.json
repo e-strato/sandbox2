@@ -1,0 +1,304 @@
+{
+  "components": {
+    "движок-страницы-команда-v3": {
+      "id": "движок-страницы-команда-v3",
+      "path": "./src/engine/pages/Team/v3/TeamPage.stories.tsx",
+      "name": "TeamPage",
+      "description": "Страница команды v3 — первый запуск (470, лаба team-mvp1 v5): одна колонка, Dota 2, CS2 и LoL. Показатели и прошлые серии CS2 и LoL — пример.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamPage",
+        "exportName": "TeamPage",
+        "filePath": "src/engine/pages/Team/v3/TeamPage.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": false,
+            "type": {
+              "name": "TeamProfile"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          },
+          "failed": {
+            "name": "failed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          },
+          "viewer": {
+            "name": "viewer",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"in\" | \"guest\"",
+              "value": [
+                {
+                  "value": "\"in\""
+                },
+                {
+                  "value": "\"guest\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'in'"
+            },
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          },
+          "entityHref": {
+            "name": "entityHref",
+            "required": false,
+            "type": {
+              "name": "EntityHref"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => undefined"
+            },
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          },
+          "seriesHref": {
+            "name": "seriesHref",
+            "required": false,
+            "type": {
+              "name": "(id: string) => string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          },
+          "toursHref": {
+            "name": "toursHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamPageProps",
+              "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Team/v3/TeamPage.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TeamProfile"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamProfile"
+            }
+          }
+        },
+        "failed": {
+          "name": "failed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "viewer": {
+          "name": "viewer",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"in\" | \"guest\"",
+            "name": "enum",
+            "value": [
+              "in",
+              "guest"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"in\" | \"guest\""
+            },
+            "defaultValue": {
+              "summary": "'in'"
+            }
+          }
+        },
+        "entityHref": {
+          "name": "entityHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EntityHref"
+          },
+          "table": {
+            "type": {
+              "summary": "EntityHref"
+            },
+            "defaultValue": {
+              "summary": "() => undefined"
+            }
+          }
+        },
+        "seriesHref": {
+          "name": "seriesHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => string | undefined"
+            }
+          }
+        },
+        "toursHref": {
+          "name": "toursHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

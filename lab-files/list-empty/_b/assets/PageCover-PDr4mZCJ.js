@@ -1,0 +1,1 @@
+import{j as s,L as e}from"./app-DH--hL8R.js";import"./PlayerPhoto-R0khysXS.js";import"./index-DfuZicQM.js";import"./PageCover-19E-rydo.js";const m=({text:t,cls:o})=>s.jsxs("span",{className:"page-cover-dot "+(o??""),children:[/\bis-live\b/.test(o??"")?s.jsx(e,{}):s.jsx("i",{}),t]});export{m as C};

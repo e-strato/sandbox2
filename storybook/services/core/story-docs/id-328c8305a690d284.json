@@ -4,7 +4,7 @@
       "id": "движок-cs2-roles-csrole-v1",
       "name": "CaptainMark",
       "path": "./src/engine/cs2/CsRole/v1/CsRole.stories.tsx",
-      "import": "import { CaptainMark, RolePic } from './CsRole';",
+      "import": "import { CaptainMark, RolePic, SeatIcon } from './CsRole';",
       "stories": {
         "движок-cs2-roles-csrole-v1--captain": {
           "id": "движок-cs2-roles-csrole-v1--captain",
@@ -83,10 +83,18 @@
         },
         "движок-cs2-roles-csrole-v1--on-picture": {
           "id": "движок-cs2-roles-csrole-v1--on-picture",
-          "name": "On the picture, sniper and captain",
+          "name": "On the picture, only the captain star",
           "snippet": "const OnPicture = () => <div className=\"cs-teams\"><span className=\"map-teams__icon\" style={{ position: 'relative', display: 'inline-block', width: 34, height: 34, background: 'var(--c-control)' }}><RolePic roles={['awp', 'igl']} /></span></div>;",
           "template": [
             "const OnPicture = () => <div className=\"cs-teams\"><span className=\"map-teams__icon\" style={{ position: 'relative', display: 'inline-block', width: 34, height: 34, background: 'var(--c-control)' }}><RolePic roles={['awp', 'igl']} /></span></div>;"
+          ]
+        },
+        "движок-cs2-roles-csrole-v1--seats": {
+          "id": "движок-cs2-roles-csrole-v1--seats",
+          "name": "Above a player, sniper and rifler",
+          "snippet": "const Seats = () => <span style={{ display: 'inline-flex', gap: 'var(--space-8)' }}><SeatIcon seat=\"awp\" /><SeatIcon seat=\"rifler\" /></span>;",
+          "template": [
+            "const Seats = () => <span style={{ display: 'inline-flex', gap: 'var(--space-8)' }}><SeatIcon seat=\"awp\" /><SeatIcon seat=\"rifler\" /></span>;"
           ]
         }
       }

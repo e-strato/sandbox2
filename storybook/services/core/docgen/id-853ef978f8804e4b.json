@@ -70,6 +70,25 @@
               }
             ]
           },
+          "seen": {
+            "name": "seen",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "карта стоит без связи — время последних данных, «12:05» (475)",
+            "defaultValue": null,
+            "parent": {
+              "name": "MapTimeProps",
+              "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/match/MapTime/v1/MapTime.tsx"
+              }
+            ]
+          },
           "className": {
             "name": "className",
             "required": false,
@@ -143,6 +162,20 @@
           "table": {
             "type": {
               "summary": "\"live\" | \"at\" | \"done\" | \"paused\" | \"delay\" | \"nodata\""
+            }
+          }
+        },
+        "seen": {
+          "name": "seen",
+          "description": "карта стоит без связи — время последних данных, «12:05» (475)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
             }
           }
         },

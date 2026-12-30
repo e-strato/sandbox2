@@ -1,0 +1,110 @@
+{
+  "components": {
+    "движок-матч-live-map-v1": {
+      "id": "движок-матч-live-map-v1",
+      "name": "LiveMap",
+      "path": "./src/engine/match/LiveMap/v1/LiveMap.stories.tsx",
+      "import": "import { LiveMap } from './LiveMap';\nimport { Segment } from '@/atoms/Segment';",
+      "stories": {
+        "движок-матч-live-map-v1--live": {
+          "id": "движок-матч-live-map-v1--live",
+          "name": "Идёт",
+          "snippet": "const Live = () => <LiveMap name=\"Map 3\" />;",
+          "template": [
+            "const Live = () => <LiveMap",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Map 3\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-live-map-v1--delay": {
+          "id": "движок-матч-live-map-v1--delay",
+          "name": "Данные отстают",
+          "snippet": "const Delay = () => <LiveMap name=\"Map 3\" hold=\"delay\" />;",
+          "template": [
+            "const Delay = () => <LiveMap",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Map 3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": " hold=\"delay\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "hold"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-live-map-v1--no-data": {
+          "id": "движок-матч-live-map-v1--no-data",
+          "name": "Нет данных",
+          "snippet": "const NoData = () => <LiveMap name=\"Map 3\" hold=\"nodata\" />;",
+          "template": [
+            "const NoData = () => <LiveMap",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Map 3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hold",
+              "text": " hold=\"nodata\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "hold"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-матч-live-map-v1--in-tabs": {
+          "id": "движок-матч-live-map-v1--in-tabs",
+          "name": "Во вкладках",
+          "snippet": "const InTabs = (a) => <Segment size=\"tabs\" value={3} onChange={() => {}} options={[{ value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }, { value: 3, label: <LiveMap {...a} /> }]} />;",
+          "template": [
+            "const InTabs = (a) => <Segment size=\"tabs\" value={3} onChange={() => {}} options={[{ value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }, { value: 3, label: <LiveMap {...a} /> }]} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

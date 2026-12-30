@@ -1,0 +1,38 @@
+{
+  "components": {
+    "движок-расписание-pin-board-pinboard-v1": {
+      "id": "движок-расписание-pin-board-pinboard-v1",
+      "name": "PinBoard",
+      "path": "./src/engine/schedule/PinBoard/v1/PinBoard.stories.tsx",
+      "import": "import { LiveCard } from '@/engine/schedule/LiveCard';\nimport { PinBoard } from './PinBoard';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-расписание-pin-board-pinboard-v1--two": {
+          "id": "движок-расписание-pin-board-pinboard-v1--two",
+          "name": "Two",
+          "snippet": "const Two = (a) => <PinBoard {...a}>{(expand) => Array.from({ length: a.n }, (_, i) => { const m = M[i % 2]; return <LiveCard key={i} s={m.s} now={m.now} timezone={m.tz} expand={expand} /> })}</PinBoard>;",
+          "template": [
+            "const Two = (a) => <PinBoard {...a}>{(expand) => Array.from({ length: a.n }, (_, i) => { const m = M[i % 2]; return <LiveCard key={i} s={m.s} now={m.now} timezone={m.tz} expand={expand} /> })}</PinBoard>;"
+          ]
+        },
+        "движок-расписание-pin-board-pinboard-v1--three": {
+          "id": "движок-расписание-pin-board-pinboard-v1--three",
+          "name": "Three",
+          "snippet": "const Three = (a) => <PinBoard {...a}>{(expand) => Array.from({ length: a.n }, (_, i) => { const m = M[i % 2]; return <LiveCard key={i} s={m.s} now={m.now} timezone={m.tz} expand={expand} /> })}</PinBoard>;",
+          "template": [
+            "const Three = (a) => <PinBoard {...a}>{(expand) => Array.from({ length: a.n }, (_, i) => { const m = M[i % 2]; return <LiveCard key={i} s={m.s} now={m.now} timezone={m.tz} expand={expand} /> })}</PinBoard>;"
+          ],
+          "description": "Нечётное число — на пустом месте кнопка «Выбрать матчи»"
+        },
+        "движок-расписание-pin-board-pinboard-v1--four": {
+          "id": "движок-расписание-pin-board-pinboard-v1--four",
+          "name": "Four",
+          "snippet": "const Four = (a) => <PinBoard {...a}>{(expand) => Array.from({ length: a.n }, (_, i) => { const m = M[i % 2]; return <LiveCard key={i} s={m.s} now={m.now} timezone={m.tz} expand={expand} /> })}</PinBoard>;",
+          "template": [
+            "const Four = (a) => <PinBoard {...a}>{(expand) => Array.from({ length: a.n }, (_, i) => { const m = M[i % 2]; return <LiveCard key={i} s={m.s} now={m.now} timezone={m.tz} expand={expand} /> })}</PinBoard>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

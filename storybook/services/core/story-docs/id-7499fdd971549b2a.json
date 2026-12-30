@@ -165,7 +165,89 @@
             },
             "\n  />\n);"
           ],
-          "description": "481: снайпер первый, капитан второй; на фото — прицел и звезда. Капитан со снайперкой — оба знака",
+          "description": "481: снайпер первый, капитан второй; над фото — роль, на фото — звезда капитана",
+          "warning": "Incomplete snippet: `...L.maps[2]`, `L` could not be resolved statically."
+        },
+        "движок-cs2-teams-csteams-v2--one-role-unknown": {
+          "id": "движок-cs2-teams-csteams-v2--one-role-unknown",
+          "name": "One Role Unknown",
+          "snippet": "const OneRoleUnknown = () => (\n  <CsTeams\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => (p.id === 'cs-Neityu' ? { ...p, roles: null } : p)) }}\n    teams={teamsOf(L.series)}\n    onFocus={fn()}\n  />\n);",
+          "template": [
+            "const OneRoleUnknown = () => (\n  <CsTeams",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => (p.id === 'cs-Neityu' ? { ...p, roles: null } : p)) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFocus",
+              "text": "\n    onFocus={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "onFocus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "роль одного неизвестна — снайпер всё равно первый, над неизвестным знака нет",
+          "warning": "Incomplete snippet: `...L.maps[2]`, `L` could not be resolved statically."
+        },
+        "движок-cs2-teams-csteams-v2--two-snipers": {
+          "id": "движок-cs2-teams-csteams-v2--two-snipers",
+          "name": "Two Snipers",
+          "snippet": "const TwoSnipers = () => (\n  <CsTeams\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => (p.id === 'cs-Neityu' ? { ...p, roles: ['awp'] } : p)) }}\n    teams={teamsOf(L.series)}\n    onFocus={fn()}\n  />\n);",
+          "template": [
+            "const TwoSnipers = () => (\n  <CsTeams",
+            {
+              "kind": "attr",
+              "arg": "map",
+              "text": "\n    map={{ ...L.maps[2], players: L.maps[2].players.map((p) => (p.id === 'cs-Neityu' ? { ...p, roles: ['awp'] } : p)) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "teams",
+              "text": "\n    teams={teamsOf(L.series)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFocus",
+              "text": "\n    onFocus={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "map",
+                "teams",
+                "onFocus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "двое снайперов без отметки main — у этой команды ролей над фото нет, у соперника есть",
           "warning": "Incomplete snippet: `...L.maps[2]`, `L` could not be resolved statically."
         },
         "движок-cs2-teams-csteams-v2--roles-unknown": {

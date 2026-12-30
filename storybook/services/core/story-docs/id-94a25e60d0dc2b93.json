@@ -199,6 +199,50 @@
           "template": [
             "const TwinNames = function Twins() { const [v, setV] = useState<string | null>(null), other = t('common:tourPicker.other')\n  return <TourPicker cells={[...TWINS.map((n) => ({ id: n, name: n, title: n, edition: tellApart(n, TWINS) })), { id: OTHER, name: other, title: t('common:tourPicker.otherHint') }]} cell={v} onCell={setV}\n    items={[...TWINS.map((n) => ({ id: n, name: n, game: 'dota2' as const, side: 1 })), { id: OTHER, name: other, game: 'dota2', side: 3 }]} item={v} onItem={setV} /> };"
           ]
+        },
+        "движок-общие-tournament-picker-v1--named": {
+          "id": "движок-общие-tournament-picker-v1--named",
+          "name": "Named",
+          "snippet": "const Named = () => <NamedDemo list={NAMED.slice(0, 3)} />;",
+          "template": [
+            "const Named = () => <NamedDemo list={NAMED.slice(0, 3)} />;"
+          ]
+        },
+        "движок-общие-tournament-picker-v1--named-overflow": {
+          "id": "движок-общие-tournament-picker-v1--named-overflow",
+          "name": "Named Overflow",
+          "snippet": "const NamedOverflow = () => <NamedDemo list={NAMED} />;",
+          "template": [
+            "const NamedOverflow = () => <NamedDemo list={NAMED} />;"
+          ],
+          "description": "Не влезли — листаются; у похожих названий отличие видно"
+        },
+        "движок-общие-tournament-picker-v1--named-one": {
+          "id": "движок-общие-tournament-picker-v1--named-one",
+          "name": "Named One",
+          "snippet": "const NamedOne = () => <NamedDemo list={NAMED.slice(1, 2)} />;",
+          "template": [
+            "const NamedOne = () => <NamedDemo list={NAMED.slice(1, 2)} />;"
+          ],
+          "description": "Турнир один — выбирать не из чего"
+        },
+        "движок-общие-tournament-picker-v1--named-one-picked": {
+          "id": "движок-общие-tournament-picker-v1--named-one-picked",
+          "name": "Named One Picked",
+          "snippet": "const NamedOnePicked = () => <NamedDemo list={NAMED.slice(1, 2)} start=\"IEM Cologne 2026cs2\" />;",
+          "template": [
+            "const NamedOnePicked = () => <NamedDemo list={NAMED.slice(1, 2)} start=\"IEM Cologne 2026cs2\" />;"
+          ],
+          "description": "Один, но выбран — остаётся: выбор можно снять"
+        },
+        "движок-общие-tournament-picker-v1--named-same-name": {
+          "id": "движок-общие-tournament-picker-v1--named-same-name",
+          "name": "Named Same Name",
+          "snippet": "const NamedSameName = () => <NamedDemo list={EWC} />;",
+          "template": [
+            "const NamedSameName = () => <NamedDemo list={EWC} />;"
+          ],
+          "description": "Одно название у трёх игр — три турнира"
         }
       }
     }

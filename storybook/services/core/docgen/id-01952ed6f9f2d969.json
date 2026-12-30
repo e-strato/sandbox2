@@ -4,18 +4,30 @@
       "id": "движок-расписание-row-switch-rowswitch-v1",
       "path": "./src/engine/schedule/RowSwitch/v1/RowSwitch.stories.tsx",
       "name": "RowSwitch",
-      "description": "«Одна / две в ряд» на «Матчах»: планшет и компьютер, на телефоне его нет",
+      "description": "Вид списка на «Матчах»: одна или две карточки в ряд, на «Моих» — ещё «крупно» (465). Планшет и компьютер — значками, в острове фильтров «Моих» — словами (RowBar)",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "RowSwitch",
         "exportName": "RowSwitch",
         "filePath": "src/engine/schedule/RowSwitch/v1/RowSwitch.tsx",
         "props": {
-          "two": {
-            "name": "two",
+          "look": {
+            "name": "look",
             "required": true,
             "type": {
-              "name": "boolean"
+              "name": "enum",
+              "raw": "\"1\" | \"2\" | \"big\"",
+              "value": [
+                {
+                  "value": "\"1\""
+                },
+                {
+                  "value": "\"2\""
+                },
+                {
+                  "value": "\"big\""
+                }
+              ]
             },
             "description": "",
             "defaultValue": null,
@@ -30,7 +42,22 @@
             "name": "onChange",
             "required": true,
             "type": {
-              "name": "(two: boolean) => void"
+              "name": "(look: Look) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/RowSwitch/v1/RowSwitch.tsx"
+              }
+            ]
+          },
+          "big": {
+            "name": "big",
+            "required": false,
+            "type": {
+              "name": "boolean"
             },
             "description": "",
             "defaultValue": null,
@@ -44,16 +71,22 @@
         }
       },
       "argTypes": {
-        "two": {
-          "name": "two",
+        "look": {
+          "name": "look",
           "description": "",
           "type": {
             "required": true,
-            "name": "boolean"
+            "raw": "\"1\" | \"2\" | \"big\"",
+            "name": "enum",
+            "value": [
+              "1",
+              "2",
+              "big"
+            ]
           },
           "table": {
             "type": {
-              "summary": "boolean"
+              "summary": "\"1\" | \"2\" | \"big\""
             }
           }
         },
@@ -63,11 +96,24 @@
           "type": {
             "required": true,
             "name": "function",
-            "value": "(two: boolean) => void"
+            "value": "(look: Look) => void"
           },
           "table": {
             "type": {
-              "summary": "(two: boolean) => void"
+              "summary": "(look: Look) => void"
+            }
+          }
+        },
+        "big": {
+          "name": "big",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         }

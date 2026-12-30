@@ -466,6 +466,91 @@
             " />;"
           ],
           "description": "GS-076: карта загрузилась, горна ещё не было"
+        },
+        "движок-матч-карта-график-mapgraph-v5--offline-since": {
+          "id": "движок-матч-карта-график-mapgraph-v5--offline-since",
+          "name": "Offline Since",
+          "snippet": "const OfflineSince = () => (\n  <MapGraph\n    state=\"live\"\n    glide={false}\n    link={{ kind: 'nodata', age: 134, seen: '12:05' }}\n  />\n);",
+          "template": [
+            "const OfflineSince = () => (\n  <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": "\n    glide={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": "\n    link={{ kind: 'nodata', age: 134, seen: '12:05' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "glide",
+                "link"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-карта-график-mapgraph-v5--offline-first-minute": {
+          "id": "движок-матч-карта-график-mapgraph-v5--offline-first-minute",
+          "name": "Offline First Minute",
+          "snippet": "const OfflineFirstMinute = () => (\n  <MapGraph\n    state=\"live\"\n    glide={false}\n    now={60}\n    link={{ kind: 'nodata', age: 134, seen: '12:05' }}\n  />\n);",
+          "template": [
+            "const OfflineFirstMinute = () => (\n  <MapGraph",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"live\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "glide",
+              "text": "\n    glide={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": "\n    link={{ kind: 'nodata', age: 134, seen: '12:05' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "glide",
+                "now",
+                "link"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

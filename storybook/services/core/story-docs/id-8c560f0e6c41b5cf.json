@@ -4,7 +4,7 @@
       "id": "движок-расписание-roleunknown-v1",
       "name": "RoleHead",
       "path": "./src/engine/schedule/RoleUnknown/v1/RoleUnknown.stories.tsx",
-      "import": "import { Icon } from '@/atoms/Icon';\nimport { RoleAsk, RoleHead } from './RoleUnknown';\nimport { t } from '@/i18n';",
+      "import": "import { Icon } from '@/atoms/Icon';\nimport { RoleAsk, RoleHead, RoleRow, seatRoles } from './RoleUnknown';\nimport { t } from '@/i18n';",
       "stories": {
         "движок-расписание-roleunknown-v1--head-known": {
           "id": "движок-расписание-roleunknown-v1--head-known",
@@ -48,7 +48,7 @@
         },
         "движок-расписание-roleunknown-v1--head-unknown": {
           "id": "движок-расписание-roleunknown-v1--head-unknown",
-          "name": "Header, no roles known",
+          "name": "Header, main sniper unknown",
           "snippet": "const HeadUnknown = () => (\n  <RoleHead\n    s={without(() => true)}\n    name={(k: number) => t(k ? 'cs:role.rifler' : 'cs:role.awp')}\n    icon={(k) => <Icon name={k ? 'cs-rifler' : 'cs-awp'} size={14} />}\n  />\n);",
           "template": [
             "const HeadUnknown = () => (\n  <RoleHead",
@@ -86,12 +86,70 @@
           ],
           "warning": "Incomplete snippet: `without` could not be resolved statically."
         },
+        "движок-расписание-roleunknown-v1--head-no-sniper": {
+          "id": "движок-расписание-roleunknown-v1--head-no-sniper",
+          "name": "Header, no sniper in a team",
+          "snippet": "const HeadNoSniper = () => (\n  <RoleHead\n    s={seatRoles({ ...base, roster: base.roster.known ? { known: true, value: base.roster.value.map((r) => ({ ...r, csRoles: { known: true, value: ['rifler'] } })) } : base.roster })}\n    name={(k: number) => t(k ? 'cs:role.rifler' : 'cs:role.awp')}\n    icon={(k) => <Icon name={k ? 'cs-rifler' : 'cs-awp'} size={14} />}\n  />\n);",
+          "template": [
+            "const HeadNoSniper = () => (\n  <RoleHead",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={seatRoles({ ...base, roster: base.roster.known ? { known: true, value: base.roster.value.map((r) => ({ ...r, csRoles: { known: true, value: ['rifler'] } })) } : base.roster })}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name={(k: number) => t(k ? 'cs:role.rifler' : 'cs:role.awp')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={(k) => <Icon name={k ? 'cs-rifler' : 'cs-awp'} size={14} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "name",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `base` could not be resolved statically."
+        },
+        "движок-расписание-roleunknown-v1--row": {
+          "id": "движок-расписание-roleunknown-v1--row",
+          "name": "Row above players",
+          "snippet": "const Row = () => <Narrow s={half} team={0} />;",
+          "template": [
+            "const Row = () => <Narrow s={half} team={0} />;"
+          ],
+          "warning": "Incomplete snippet: `without` could not be resolved statically."
+        },
+        "движок-расписание-roleunknown-v1--row-unknown": {
+          "id": "движок-расписание-roleunknown-v1--row-unknown",
+          "name": "Row above players, main sniper unknown",
+          "snippet": "const RowUnknown = () => <Narrow s={half} team={1} />;",
+          "template": [
+            "const RowUnknown = () => <Narrow s={half} team={1} />;"
+          ],
+          "warning": "Incomplete snippet: `without` could not be resolved statically."
+        },
         "движок-расписание-roleunknown-v1--on-picture": {
           "id": "движок-расписание-roleunknown-v1--on-picture",
           "name": "On the picture",
-          "snippet": "const OnPicture = () => <span className=\"live-card-pl__hero\" style={{ position: 'relative', display: 'inline-block', width: 28, height: 28, background: 'var(--c-control)' }}><RoleAsk s={one} team={1} slot={slotOf(one, '910')} /></span>;",
+          "snippet": "const OnPicture = () => <span className=\"live-card-pl__hero\" style={{ position: 'relative', display: 'inline-block', width: 28, height: 28, background: 'var(--c-control)' }}><RoleAsk s={one} team={0} slot={slotOf(one, 'Neityu')} /></span>;",
           "template": [
-            "const OnPicture = () => <span className=\"live-card-pl__hero\" style={{ position: 'relative', display: 'inline-block', width: 28, height: 28, background: 'var(--c-control)' }}><RoleAsk s={one} team={1} slot={slotOf(one, '910')} /></span>;"
+            "const OnPicture = () => <span className=\"live-card-pl__hero\" style={{ position: 'relative', display: 'inline-block', width: 28, height: 28, background: 'var(--c-control)' }}><RoleAsk s={one} team={0} slot={slotOf(one, 'Neityu')} /></span>;"
           ],
           "warning": "Incomplete snippet: `without` could not be resolved statically."
         },

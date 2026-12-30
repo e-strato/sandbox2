@@ -1,0 +1,1 @@
+import{j as o}from"./iframe-Dey_4NWV.js";import{t as a}from"./index-De1mDtCQ.js";function m({side:t,label:r,className:i}){return o.jsx("span",{className:["side-tag","side-tag--"+t,i].filter(Boolean).join(" "),title:r?void 0:a("match:razbor.sideTip."+t),children:r??a("match:draft."+t)})}export{m as S};

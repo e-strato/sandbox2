@@ -279,13 +279,13 @@
         "движок-матч-nomatchdata-v1--finished": {
           "id": "движок-матч-nomatchdata-v1--finished",
           "name": "Finished",
-          "snippet": "const Finished = () => (\n  <NoMatchData\n    s={bare('finished')}\n    all={[]}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "snippet": "const Finished = () => (\n  <NoMatchData\n    s={{ ...bare('finished'), score: NO }}\n    all={[]}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
           "template": [
             "const Finished = () => (\n  <NoMatchData",
             {
               "kind": "attr",
               "arg": "s",
-              "text": "\n    s={bare('finished')}",
+              "text": "\n    s={{ ...bare('finished'), score: NO }}",
               "space": "\n    "
             },
             {
@@ -328,7 +328,62 @@
             },
             "\n  />\n);"
           ],
-          "warning": "Incomplete snippet: `bare`, `pack`, `g` could not be resolved statically."
+          "warning": "Incomplete snippet: `...bare('finished')`, `bare`, `NO`, `pack`, `g` could not be resolved statically."
+        },
+        "движок-матч-nomatchdata-v1--only-score": {
+          "id": "движок-матч-nomatchdata-v1--only-score",
+          "name": "Only Score",
+          "snippet": "const OnlyScore = () => (\n  <NoMatchData\n    s={{ ...bare('finished'), score: { known: true, value: [2, 1] } }}\n    all={[]}\n    feed={pack.kind === 'ready' ? pack.feed : undefined}\n    now={new Date(g.now).toISOString()}\n    tz={g.timezone}\n  />\n);",
+          "template": [
+            "const OnlyScore = () => (\n  <NoMatchData",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": "\n    s={{ ...bare('finished'), score: { known: true, value: [2, 1] } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "all",
+              "text": "\n    all={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feed",
+              "text": "\n    feed={pack.kind === 'ready' ? pack.feed : undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={new Date(g.now).toISOString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tz",
+              "text": "\n    tz={g.timezone}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "all",
+                "feed",
+                "now",
+                "tz"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "476: счёт серии известен, карт нет",
+          "warning": "Incomplete snippet: `...bare('finished')`, `bare`, `pack`, `g` could not be resolved statically."
         },
         "движок-матч-nomatchdata-v1--cancelled": {
           "id": "движок-матч-nomatchdata-v1--cancelled",

@@ -4,7 +4,7 @@
       "id": "движок-расписание-главные-матчи-topbanner-v9",
       "name": "TopBanner",
       "path": "./src/engine/schedule/TopBanner/v9/TopBanner.stories.tsx",
-      "import": "import { TopBanner } from './TopBanner';",
+      "import": "import { Button } from '@/atoms/Button';\nimport { TopBanner } from './TopBanner';",
       "stories": {
         "движок-расписание-главные-матчи-topbanner-v9--all-games": {
           "id": "движок-расписание-главные-матчи-topbanner-v9--all-games",
@@ -1398,6 +1398,63 @@
           ],
           "description": "Планшет, два матча: обе раскрыты и не шире контента",
           "warning": "Incomplete snippet: `list`, `CS` could not be resolved statically."
+        },
+        "движок-расписание-главные-матчи-topbanner-v9--academy": {
+          "id": "движок-расписание-главные-матчи-topbanner-v9--academy",
+          "name": "Academy",
+          "snippet": "const Academy = (a) => <TopBanner {...a} series={list(ALL)} />;",
+          "template": [
+            "const Academy = (a) => <TopBanner {...a} series={list(ALL)} />;"
+          ],
+          "description": "Академия под логотипом основной команды (469): «(Академия)» над названием, логотип чистый. Матч против своей основной команды тоже показываем, хотя логотипы одинаковые"
+        },
+        "движок-расписание-главные-матчи-topbanner-v9--return": {
+          "id": "движок-расписание-главные-матчи-topbanner-v9--return",
+          "name": "Back from a match — full height at once",
+          "snippet": "const Return = () => (\n  <TopBanner\n    now={Date.parse('2026-08-21T13:00:00Z')}\n    timezone=\"Europe/Moscow\"\n    href={(s) => '#match-' + s.id}\n    series={list(ALL)}\n  />\n);",
+          "template": [
+            "const Return = () => (\n  <TopBanner",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse('2026-08-21T13:00:00Z')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "timezone",
+              "text": "\n    timezone=\"Europe/Moscow\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={(s) => '#match-' + s.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "series",
+              "text": "\n    series={list(ALL)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "timezone",
+                "href",
+                "series"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Ушли в матч и вернулись «Назад»: баннер сразу своей высоты, список под ним не съезжает (490)",
+          "warning": "Incomplete snippet: `list`, `ALL` could not be resolved statically."
         }
       }
     }

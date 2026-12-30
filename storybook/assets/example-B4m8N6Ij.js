@@ -1,0 +1,1 @@
+import{D as r}from"./db-Dse3CVJf.js";function f(t,s,a,e={}){const o=r().data.teams,c={...o[t]};return Object.assign(o[t],{name:s,mid:s,tag:s,logo:a?o[a].logo:void 0,logoStub:!a,parentLogo:!0,...e}),()=>{for(const g of Object.keys(o[t]))delete o[t][g];Object.assign(o[t],c)}}export{f as a};

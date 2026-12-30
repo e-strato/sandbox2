@@ -1,0 +1,118 @@
+{
+  "components": {
+    "движок-команда-состав-teamroster-v2": {
+      "id": "движок-команда-состав-teamroster-v2",
+      "path": "./src/engine/team/TeamRoster/v2/TeamRoster.stories.tsx",
+      "name": "TeamRoster",
+      "description": "Страница команды — «Состав» v2 (470): Dota 2, CS2 и LoL; телефон открывается таблицей. Показатели CS2 и LoL — пример.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TeamRoster",
+        "exportName": "TeamRoster",
+        "filePath": "src/engine/team/TeamRoster/v2/TeamRoster.tsx",
+        "props": {
+          "t": {
+            "name": "t",
+            "required": true,
+            "type": {
+              "name": "TeamProfile"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamRosterProps",
+              "fileName": "src/engine/team/TeamRoster/v2/TeamRoster.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamRoster/v2/TeamRoster.tsx"
+              }
+            ]
+          },
+          "failed": {
+            "name": "failed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamRosterProps",
+              "fileName": "src/engine/team/TeamRoster/v2/TeamRoster.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamRoster/v2/TeamRoster.tsx"
+              }
+            ]
+          },
+          "onRetry": {
+            "name": "onRetry",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TeamRosterProps",
+              "fileName": "src/engine/team/TeamRoster/v2/TeamRoster.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/team/TeamRoster/v2/TeamRoster.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "t": {
+          "name": "t",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "TeamProfile"
+          },
+          "table": {
+            "type": {
+              "summary": "TeamProfile"
+            }
+          }
+        },
+        "failed": {
+          "name": "failed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onRetry": {
+          "name": "onRetry",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -322,6 +322,164 @@
           ],
           "description": "482: телефон, самое длинное название — логотипы и названия внутри карточки, ник замены виден целиком",
           "warning": "Incomplete snippet: `LONG` could not be resolved statically."
+        },
+        "движок-матч-обложка-matchcover-v5--academy": {
+          "id": "движок-матч-обложка-matchcover-v5--academy",
+          "name": "Academy",
+          "snippet": "const Academy = () => (\n  <MatchCover\n    data={{ id: 'x', A: { id: 'parivision', name: 'PARIVISION', logo: '/lab/_db/img/teams-fit/parivision.png' }, B: { id: 'the-mongolz', name: 'Team Nemesis Academy', logo: '/lab/_db/img/teams-fit/mouz.png' }, st: 'pre', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' } }}\n    small\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const Academy = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{ id: 'x', A: { id: 'parivision', name: 'PARIVISION', logo: '/lab/_db/img/teams-fit/parivision.png' }, B: { id: 'the-mongolz', name: 'Team Nemesis Academy', logo: '/lab/_db/img/teams-fit/mouz.png' }, st: 'pre', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": "\n    small",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "small",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-обложка-matchcover-v5--academy-tablet": {
+          "id": "движок-матч-обложка-matchcover-v5--academy-tablet",
+          "name": "Academy Tablet",
+          "snippet": "const AcademyTablet = () => (\n  <MatchCover\n    data={{ id: 'x', A: { id: 'parivision', name: 'PARIVISION', logo: '/lab/_db/img/teams-fit/parivision.png' }, B: { id: 'the-mongolz', name: 'Team Nemesis Academy', logo: '/lab/_db/img/teams-fit/mouz.png' }, st: 'pre', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' } }}\n    small\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const AcademyTablet = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{ id: 'x', A: { id: 'parivision', name: 'PARIVISION', logo: '/lab/_db/img/teams-fit/parivision.png' }, B: { id: 'the-mongolz', name: 'Team Nemesis Academy', logo: '/lab/_db/img/teams-fit/mouz.png' }, st: 'pre', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": "\n    small",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "small",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-обложка-matchcover-v5--academy-phone": {
+          "id": "движок-матч-обложка-matchcover-v5--academy-phone",
+          "name": "Academy Phone",
+          "snippet": "const AcademyPhone = () => (\n  <MatchCover\n    data={{ id: 'x', A: { id: 'parivision', name: 'PARIVISION', logo: '/lab/_db/img/teams-fit/parivision.png' }, B: { id: 'the-mongolz', name: 'Team Nemesis Academy', logo: '/lab/_db/img/teams-fit/mouz.png' }, st: 'pre', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' } }}\n    small\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const AcademyPhone = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{ id: 'x', A: { id: 'parivision', name: 'PARIVISION', logo: '/lab/_db/img/teams-fit/parivision.png' }, B: { id: 'the-mongolz', name: 'Team Nemesis Academy', logo: '/lab/_db/img/teams-fit/mouz.png' }, st: 'pre', tour: null, bo: 3, stage: null, start: null, tz: 'Europe/Moscow', score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": "\n    small",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "small",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "движок-матч-обложка-matchcover-v5--academy-left": {
+          "id": "движок-матч-обложка-matchcover-v5--academy-left",
+          "name": "Academy Left",
+          "snippet": "const AcademyLeft = () => (\n  <MatchCover\n    data={{\n      id: 'x',\n      A: academy.args.data.B,\n      B: academy.args.data.A,\n      st: 'pre',\n      tour: null,\n      bo: 3,\n      stage: null,\n      start: null,\n      tz: 'Europe/Moscow',\n      score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' }\n    }}\n    small\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}\n  />\n);",
+          "template": [
+            "const AcademyLeft = () => (\n  <MatchCover",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      id: 'x',\n      A: academy.args.data.B,\n      B: academy.args.data.A,\n      st: 'pre',\n      tour: null,\n      bo: 3,\n      stage: null,\n      start: null,\n      tz: 'Europe/Moscow',\n      score: null,\n      center: { tone: 'dim', icon: 'schedule', top: 'Soon', main: '18:00', bottom: '', notes: [], scheme: null, mini: '18:00' }\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "small",
+              "text": "\n    small",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tabs",
+              "text": "\n    tabs={<Segment size=\"tabs\" aria-label=\"Карты\" options={[{ value: 0, label: 'Overview' }, { value: 1, label: 'Map 1' }, { value: 2, label: 'Map 2' }]} value={2} onChange={() => {}} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "small",
+                "tabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Академия слева, страница прокручена: у левой команды тот же запас, что у правой — название целиком",
+          "warning": "Incomplete snippet: `academy` could not be resolved statically."
         }
       }
     }

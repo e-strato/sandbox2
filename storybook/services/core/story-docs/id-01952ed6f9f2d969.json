@@ -4,30 +4,64 @@
       "id": "движок-расписание-row-switch-rowswitch-v1",
       "name": "RowSwitch",
       "path": "./src/engine/schedule/RowSwitch/v1/RowSwitch.stories.tsx",
-      "import": "import { RowSwitch } from './RowSwitch';\nimport { fn } from 'storybook/test';",
+      "import": "import { RowBar, RowSwitch } from './RowSwitch';\nimport { fn } from 'storybook/test';",
       "stories": {
         "движок-расписание-row-switch-rowswitch-v1--one": {
           "id": "движок-расписание-row-switch-rowswitch-v1--one",
           "name": "One",
-          "snippet": "const One = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "snippet": "const One = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
           "template": [
-            "const One = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+            "const One = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
           ]
         },
         "движок-расписание-row-switch-rowswitch-v1--two": {
           "id": "движок-расписание-row-switch-rowswitch-v1--two",
           "name": "Two",
-          "snippet": "const Two = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "snippet": "const Two = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
           "template": [
-            "const Two = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+            "const Two = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
           ]
         },
         "движок-расписание-row-switch-rowswitch-v1--press": {
           "id": "движок-расписание-row-switch-rowswitch-v1--press",
           "name": "Press",
-          "snippet": "const Press = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "snippet": "const Press = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
           "template": [
-            "const Press = (a) => { const Demo = () => { const [two, set] = useState(a.two); return <RowSwitch two={two} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+            "const Press = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+          ]
+        },
+        "движок-расписание-row-switch-rowswitch-v1--large": {
+          "id": "движок-расписание-row-switch-rowswitch-v1--large",
+          "name": "Large",
+          "snippet": "const Large = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "template": [
+            "const Large = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+          ],
+          "description": "«Мои»: третий пункт раскрыт"
+        },
+        "движок-расписание-row-switch-rowswitch-v1--large-hidden": {
+          "id": "движок-расписание-row-switch-rowswitch-v1--large-hidden",
+          "name": "Large Hidden",
+          "snippet": "const LargeHidden = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };",
+          "template": [
+            "const LargeHidden = (a) => { const Demo = () => { const [look, set] = useState<Look>(a.look); return <RowSwitch big={a.big} look={look} onChange={(x) => { set(x); a.onChange(x) }} /> }; return <Demo /> };"
+          ],
+          "description": "Остальные вкладки: третий пункт закрыт, нажать его нельзя"
+        },
+        "движок-расписание-row-switch-rowswitch-v1--words-tablet": {
+          "id": "движок-расписание-row-switch-rowswitch-v1--words-tablet",
+          "name": "Words Tablet",
+          "snippet": "const WordsTablet = () => <Words two />;",
+          "template": [
+            "const WordsTablet = () => <Words two />;"
+          ]
+        },
+        "движок-расписание-row-switch-rowswitch-v1--words-phone": {
+          "id": "движок-расписание-row-switch-rowswitch-v1--words-phone",
+          "name": "Words Phone",
+          "snippet": "const WordsPhone = () => <Words two={false} />;",
+          "template": [
+            "const WordsPhone = () => <Words two={false} />;"
           ]
         }
       }

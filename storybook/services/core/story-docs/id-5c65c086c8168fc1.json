@@ -31,6 +31,39 @@
             " />;"
           ]
         },
+        "движок-матч-matchabout-v1--no-maps": {
+          "id": "движок-матч-matchabout-v1--no-maps",
+          "name": "No Maps",
+          "snippet": "const NoMaps = () => <MatchAbout s={gsSeries('scheduled').s} maps={false} />;",
+          "template": [
+            "const NoMaps = () => <MatchAbout",
+            {
+              "kind": "attr",
+              "arg": "s",
+              "text": " s={gsSeries('scheduled').s}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maps",
+              "text": " maps={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "s",
+                "maps"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "476: подробности есть не по каждой карте — драфт и графики не обещаем"
+        },
         "движок-матч-matchabout-v1--lol": {
           "id": "движок-матч-matchabout-v1--lol",
           "name": "Lol",

@@ -4,7 +4,7 @@
       "id": "движок-страницы-вход-v2",
       "path": "./src/engine/pages/Login/v2/LoginPage.stories.tsx",
       "name": "LoginPage",
-      "description": "Страница входа v2 — закрытая бета, вход только через Telegram (лаба login v11, задача 204-10). Ни к чему не подключена.",
+      "description": "Страница входа v2 — закрытая бета, вход только через Telegram (лаба login v11, задача 204-10); ответы Telegram и вход поверх матча — 487. Ни к чему не подключена.",
       "jsDocTags": {},
       "reactComponentMeta": {
         "displayName": "LoginPage",
@@ -44,13 +44,146 @@
               }
             ]
           },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"idle\" | \"wait\" | \"done\" | \"badcode\" | \"cancel\" | \"noinvite\" | \"silent\"",
+              "value": [
+                {
+                  "value": "\"idle\""
+                },
+                {
+                  "value": "\"wait\""
+                },
+                {
+                  "value": "\"done\""
+                },
+                {
+                  "value": "\"badcode\""
+                },
+                {
+                  "value": "\"cancel\""
+                },
+                {
+                  "value": "\"noinvite\""
+                },
+                {
+                  "value": "\"silent\""
+                }
+              ]
+            },
+            "description": "с какого состояния открыть (для историй и песочницы)",
+            "defaultValue": {
+              "value": "'idle'"
+            },
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+              }
+            ]
+          },
+          "match": {
+            "name": "match",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"dota2\" | \"cs2\" | \"lol\"",
+              "value": [
+                {
+                  "value": "\"dota2\""
+                },
+                {
+                  "value": "\"cs2\""
+                },
+                {
+                  "value": "\"lol\""
+                }
+              ]
+            },
+            "description": "пришли по ссылке на матч этой игры — под входом его размытая заглушка. Настоящих данных в ней нет: до входа они закрыты",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+              }
+            ]
+          },
+          "invited": {
+            "name": "invited",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "пришли по приглашению, код из ссылки уже принят (шаг tg)",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+              }
+            ]
+          },
+          "onTelegram": {
+            "name": "onTelegram",
+            "required": false,
+            "type": {
+              "name": "(signal: AbortSignal) => Promise<TelegramAnswer>"
+            },
+            "description": "спросить Telegram; signal — человек нажал «Отменить» или Esc. Промис отклонён — считаем, что Telegram не ответил",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+              }
+            ]
+          },
+          "onCode": {
+            "name": "onCode",
+            "required": false,
+            "type": {
+              "name": "(code: string) => Promise<boolean>"
+            },
+            "description": "проверить код приглашения",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginPageProps",
+              "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/pages/Login/v2/LoginPage.tsx"
+              }
+            ]
+          },
           "onDone": {
             "name": "onDone",
             "required": false,
             "type": {
               "name": "() => void"
             },
-            "description": "вошёл или зарегистрировался — дальше открывается сайт",
+            "description": "вошёл или зарегистрировался — дальше открывается сайт: свой матч или расписание",
             "defaultValue": null,
             "parent": {
               "name": "LoginPageProps",
@@ -130,9 +263,95 @@
             }
           }
         },
+        "state": {
+          "name": "state",
+          "description": "с какого состояния открыть (для историй и песочницы)",
+          "type": {
+            "required": false,
+            "raw": "\"idle\" | \"wait\" | \"done\" | \"badcode\" | \"cancel\" | \"noinvite\" | \"silent\"",
+            "name": "enum",
+            "value": [
+              "idle",
+              "wait",
+              "done",
+              "badcode",
+              "cancel",
+              "noinvite",
+              "silent"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"idle\" | \"wait\" | \"done\" | \"badcode\" | \"cancel\" | \"noinvite\" | \"silent\""
+            },
+            "defaultValue": {
+              "summary": "'idle'"
+            }
+          }
+        },
+        "match": {
+          "name": "match",
+          "description": "пришли по ссылке на матч этой игры — под входом его размытая заглушка. Настоящих данных в ней нет: до входа они закрыты",
+          "type": {
+            "required": false,
+            "raw": "\"dota2\" | \"cs2\" | \"lol\"",
+            "name": "enum",
+            "value": [
+              "dota2",
+              "cs2",
+              "lol"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dota2\" | \"cs2\" | \"lol\""
+            }
+          }
+        },
+        "invited": {
+          "name": "invited",
+          "description": "пришли по приглашению, код из ссылки уже принят (шаг tg)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onTelegram": {
+          "name": "onTelegram",
+          "description": "спросить Telegram; signal — человек нажал «Отменить» или Esc. Промис отклонён — считаем, что Telegram не ответил",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(signal: AbortSignal) => Promise<TelegramAnswer>"
+          },
+          "table": {
+            "type": {
+              "summary": "(signal: AbortSignal) => Promise<TelegramAnswer>"
+            }
+          }
+        },
+        "onCode": {
+          "name": "onCode",
+          "description": "проверить код приглашения",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(code: string) => Promise<boolean>"
+          },
+          "table": {
+            "type": {
+              "summary": "(code: string) => Promise<boolean>"
+            }
+          }
+        },
         "onDone": {
           "name": "onDone",
-          "description": "вошёл или зарегистрировался — дальше открывается сайт",
+          "description": "вошёл или зарегистрировался — дальше открывается сайт: свой матч или расписание",
           "type": {
             "required": false,
             "name": "function",

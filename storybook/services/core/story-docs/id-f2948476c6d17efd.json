@@ -4,7 +4,7 @@
       "id": "ядро-атомы-сегмент-segment-v3",
       "name": "Живой",
       "path": "./src/atoms/Segment/v3/Segment.stories.tsx",
-      "import": "import { Segment } from './Segment';",
+      "import": "import { Button } from '@/atoms/Button';\nimport { Segment } from './Segment';",
       "stories": {
         "ядро-атомы-сегмент-segment-v3--обычный": {
           "id": "ядро-атомы-сегмент-segment-v3--обычный",
@@ -115,6 +115,54 @@
             },
             "\n  />\n);"
           ]
+        },
+        "ядро-атомы-сегмент-segment-v3--hidden-item": {
+          "id": "ядро-атомы-сегмент-segment-v3--hidden-item",
+          "name": "Hidden Item",
+          "snippet": "const HiddenItem = () => <Folding />;",
+          "template": [
+            "const HiddenItem = () => <Folding />;"
+          ]
+        },
+        "ядро-атомы-сегмент-segment-v3--tracks": {
+          "id": "ядро-атомы-сегмент-segment-v3--tracks",
+          "name": "Tracks",
+          "snippet": "const Tracks = () => (\n  <Segment\n    value=\"a\"\n    fill\n    options={[{ value: 'a', label: 'Live', track: 'minmax(0, 1fr)' }, { value: 'b', label: 'Скоро', track: 'minmax(0, 2fr)' }, { value: 'c', label: '3', track: '52px' }]}\n  />\n);",
+          "template": [
+            "const Tracks = () => (\n  <Segment",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[{ value: 'a', label: 'Live', track: 'minmax(0, 1fr)' }, { value: 'b', label: 'Скоро', track: 'minmax(0, 2fr)' }, { value: 'c', label: '3', track: '52px' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "fill",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Своя ширина у каждого пункта"
         }
       }
     }

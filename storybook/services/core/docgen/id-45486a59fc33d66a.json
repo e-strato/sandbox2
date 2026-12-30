@@ -260,7 +260,41 @@
             "type": {
               "name": "(s: SeriesView) => void"
             },
-            "description": "«Открыть матч» в раскрытой карточке",
+            "description": "Нажали на турнир или команду, когда месту до 1000; нет — нажатие раскрывает. Шире 1000 нажатие ловит страница",
+            "defaultValue": null,
+            "parent": {
+              "name": "LiveCardProps",
+              "fileName": "src/engine/schedule/LiveCard/v13/LiveCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/engine/schedule/LiveCard/v13/LiveCard.tsx"
+              }
+            ]
+          },
+          "expand": {
+            "name": "expand",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"players\" | \"full\" | \"fill\" | \"tight\"",
+              "value": [
+                {
+                  "value": "\"players\""
+                },
+                {
+                  "value": "\"full\""
+                },
+                {
+                  "value": "\"fill\""
+                },
+                {
+                  "value": "\"tight\""
+                }
+              ]
+            },
+            "description": "Раскрыта сразу; нет — закрыта, раскрывает палочка",
             "defaultValue": null,
             "parent": {
               "name": "LiveCardProps",
@@ -478,7 +512,7 @@
         },
         "onOpen": {
           "name": "onOpen",
-          "description": "«Открыть матч» в раскрытой карточке",
+          "description": "Нажали на турнир или команду, когда месту до 1000; нет — нажатие раскрывает. Шире 1000 нажатие ловит страница",
           "type": {
             "required": false,
             "name": "function",
@@ -487,6 +521,26 @@
           "table": {
             "type": {
               "summary": "(s: SeriesView) => void"
+            }
+          }
+        },
+        "expand": {
+          "name": "expand",
+          "description": "Раскрыта сразу; нет — закрыта, раскрывает палочка",
+          "type": {
+            "required": false,
+            "raw": "\"players\" | \"full\" | \"fill\" | \"tight\"",
+            "name": "enum",
+            "value": [
+              "players",
+              "full",
+              "fill",
+              "tight"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"players\" | \"full\" | \"fill\" | \"tight\""
             }
           }
         },

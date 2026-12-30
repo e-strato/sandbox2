@@ -1,0 +1,237 @@
+{
+  "components": {
+    "движок-команда-последние-матчи-teammatches-v3": {
+      "id": "движок-команда-последние-матчи-teammatches-v3",
+      "name": "TeamMatches",
+      "path": "./src/engine/team/TeamMatches/v3/TeamMatches.stories.tsx",
+      "import": "import { TeamMatches } from './TeamMatches';\nimport { teamProfile } from '../../profile';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "движок-команда-последние-матчи-teammatches-v3--live": {
+          "id": "движок-команда-последние-матчи-teammatches-v3--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <TeamMatches\n    t={teamProfile('team-spirit')}\n    seriesHref={(id: string) => '#' + id}\n  />\n);",
+          "template": [
+            "const Live = () => (\n  <TeamMatches",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": "\n    t={teamProfile('team-spirit')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Нажать любую серию — её страница"
+        },
+        "движок-команда-последние-матчи-teammatches-v3--not-playing-now": {
+          "id": "движок-команда-последние-матчи-teammatches-v3--not-playing-now",
+          "name": "Not Playing Now",
+          "snippet": "const NotPlayingNow = () => (\n  <TeamMatches\n    t={{ ...spirit, series: spirit.series.filter((s) => !s.live) }}\n    seriesHref={(id: string) => '#' + id}\n  />\n);",
+          "template": [
+            "const NotPlayingNow = () => (\n  <TeamMatches",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": "\n    t={{ ...spirit, series: spirit.series.filter((s) => !s.live) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-последние-матчи-teammatches-v3--no-series-page": {
+          "id": "движок-команда-последние-матчи-teammatches-v3--no-series-page",
+          "name": "No Series Page",
+          "snippet": "const NoSeriesPage = () => (\n  <TeamMatches\n    t={teamProfile('faze-clan')}\n    seriesHref={(id: string) => '#' + id}\n  />\n);",
+          "template": [
+            "const NoSeriesPage = () => (\n  <TeamMatches",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": "\n    t={teamProfile('faze-clan')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Страницы серии нет — строка без стрелки и перехода"
+        },
+        "движок-команда-последние-матчи-teammatches-v3--long-names": {
+          "id": "движок-команда-последние-матчи-teammatches-v3--long-names",
+          "name": "Long Names",
+          "snippet": "const LongNames = () => (\n  <TeamMatches\n    t={{ ...spirit, name: LONG, series: spirit.series.map((s) => ({ ...s, vsName: LONG })) }}\n    seriesHref={(id: string) => '#' + id}\n  />\n);",
+          "template": [
+            "const LongNames = () => (\n  <TeamMatches",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": "\n    t={{ ...spirit, name: LONG, series: spirit.series.map((s) => ({ ...s, vsName: LONG })) }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "seriesHref",
+              "text": "\n    seriesHref={(id: string) => '#' + id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "seriesHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit`, `LONG` could not be resolved statically."
+        },
+        "движок-команда-последние-матчи-teammatches-v3--academy": {
+          "id": "движок-команда-последние-матчи-teammatches-v3--academy",
+          "name": "Academy",
+          "snippet": "const Academy = () => (\n  <TeamMatches t={{ ...spirit, series: spirit.series.map((s) => ({ ...s, vs: 'parivision', vsName: 'PARIVISION Academy' })) }} />\n);",
+          "template": [
+            "const Academy = () => (\n  <TeamMatches",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, series: spirit.series.map((s) => ({ ...s, vs: 'parivision', vsName: 'PARIVISION Academy' })) }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Академия под логотипом основной команды — пометка у названия",
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-последние-матчи-teammatches-v3--empty": {
+          "id": "движок-команда-последние-матчи-teammatches-v3--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <TeamMatches t={{ ...spirit, series: [] }} />;",
+          "template": [
+            "const Empty = () => <TeamMatches",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={{ ...spirit, series: [] }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...spirit`, `spirit` could not be resolved statically."
+        },
+        "движок-команда-последние-матчи-teammatches-v3--failed": {
+          "id": "движок-команда-последние-матчи-teammatches-v3--failed",
+          "name": "Failed",
+          "snippet": "const Failed = () => (\n  <TeamMatches t={teamProfile('team-spirit')} failed onRetry={fn()} />\n);",
+          "template": [
+            "const Failed = () => (\n  <TeamMatches",
+            {
+              "kind": "attr",
+              "arg": "t",
+              "text": " t={teamProfile('team-spirit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "failed",
+              "text": " failed",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRetry",
+              "text": " onRetry={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "t",
+                "failed",
+                "onRetry"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

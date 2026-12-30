@@ -4,7 +4,7 @@
       "id": "движок-общие-filter-island-v1",
       "name": "Demo",
       "path": "./src/engine/common/FilterIsland/v1/FilterIsland.stories.tsx",
-      "import": "import { FilterIsland } from './FilterIsland';\nimport { Segment } from '@/atoms/Segment';\nimport { fn } from 'storybook/test';",
+      "import": "import { FilterIsland } from './FilterIsland';\nimport { RowBar } from '@/engine/schedule/RowSwitch';\nimport { Segment } from '@/atoms/Segment';\nimport { fn } from 'storybook/test';",
       "stories": {
         "движок-общие-filter-island-v1--closed": {
           "id": "движок-общие-filter-island-v1--closed",
@@ -115,6 +115,39 @@
           ],
           "description": "Выбрали турнир — остров открыт; закрыли — фокус на кнопке"
         },
+        "движок-общие-filter-island-v1--game-icons": {
+          "id": "движок-общие-filter-island-v1--game-icons",
+          "name": "Game Icons",
+          "snippet": "const GameIcons = () => <FilterIsland onItem={fn()} games />;",
+          "template": [
+            "const GameIcons = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "games",
+              "text": " games",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem",
+                "games"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "«Матчи» (480): у каждого турнира значок игры, а не знак"
+        },
         "движок-общие-filter-island-v1--nothing-found": {
           "id": "движок-общие-filter-island-v1--nothing-found",
           "name": "Nothing Found",
@@ -190,6 +223,71 @@
               "spread": true,
               "except": [
                 "onItem"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "движок-общие-filter-island-v1--two-lines": {
+          "id": "движок-общие-filter-island-v1--two-lines",
+          "name": "Two Lines",
+          "snippet": "const TwoLines = () => <FilterIsland onItem={fn()} above />;",
+          "template": [
+            "const TwoLines = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "above",
+              "text": " above",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem",
+                "above"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "«Мои» (465): над вкладками — вид списка, вкладки стоят на месте"
+        },
+        "движок-общие-filter-island-v1--second-line-closed": {
+          "id": "движок-общие-filter-island-v1--second-line-closed",
+          "name": "Second Line Closed",
+          "snippet": "const SecondLineClosed = () => <FilterIsland onItem={fn()} above={false} />;",
+          "template": [
+            "const SecondLineClosed = () => <FilterIsland",
+            {
+              "kind": "attr",
+              "arg": "onItem",
+              "text": " onItem={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "above",
+              "text": " above={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItem",
+                "above"
               ],
               "separator": " ",
               "text": "",
